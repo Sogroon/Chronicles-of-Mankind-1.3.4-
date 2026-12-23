@@ -1,0 +1,100 @@
+<?xml version="1.0"?>
+<!-- edited with XMLSPY v2004 rel. 2 U (http://www.xmlspy.com) by Firaxis Games (Firaxis Games) -->
+<!-- Sid Meier's Civilization 4 -->
+<!-- Copyright Firaxis Games 2005 -->
+<!-- -->
+<!-- Civilization Infos -->
+<Civ4CivilizationInfos xmlns="x-schema:CIV4CivilizationsSchema.xml">
+	<CivilizationInfos>
+		<CivilizationInfo>
+			<Type>CIVILIZATION_MISSISSIPPI</Type>
+			<Description>TXT_KEY_CIV_MISSISSIPPI_DESC</Description>
+			<ShortDescription>TXT_KEY_CIV_MISSISSIPPI_SHORT_DESC</ShortDescription>
+			<Adjective>TXT_KEY_CIV_MISSISSIPPI_ADJECTIVE</Adjective>
+			<Civilopedia>TXT_KEY_CIV_MISSISSIPPI_PEDIA</Civilopedia>
+			<DefaultPlayerColor>PLAYERCOLOR_NATURE</DefaultPlayerColor>
+			<ArtDefineTag>ART_DEF_CIVILIZATION_MISSISSIPPI</ArtDefineTag>
+			<ArtStyleType>ARTSTYLE_MESO_AMERICA</ArtStyleType>
+			<UnitArtStyleType>UNIT_ARTSTYLE_SOUTH_AMERICA</UnitArtStyleType>
+			<bPlayable>1</bPlayable>
+			<bAIPlayable>1</bAIPlayable>
+			<Cities>
+				<City>Cahokia</City>
+				<City>Emerald Mound</City>
+				<City>Moundville</City>
+				<City>Etowah</City>
+				<City>Parkin</City>
+				<City>Angel Mounds</City>
+				<City>Grand Village of the Natchez</City>
+				<City>Kincaid</City>
+				<City>Joara</City>
+				<City>Spiro Mounds</City>
+				<City>Monks Mound</City>
+				<City>Ocmulgee</City>
+				<City>Serpent Mound</City>
+				<City>Town Creek</City>
+				<City>Winterville</City>
+				<City>Aztalan</City>
+				<City>Mound Bottom</City>
+				<City>Nodena</City>
+				<City>Towosahgy</City>
+				<City>Eaker</City>
+				<City>Lake Jackson</City>
+				<City>Castelian Springs</City>
+				<City>Shiloh</City>
+				<City>Rowlandton</City>
+				<City>Holly Bluff</City>
+				<City>Fewkes</City>
+				<City>Key Marco</City>
+				<City>Wickliffe Mounds</City>
+				<City>Jaketown</City>
+				<City>Dickson Mounds</City>
+			</Cities>
+			<Buildings>
+				<Building>
+					<BuildingClassType>BUILDINGCLASS_GRAVEYARD</BuildingClassType>
+					<BuildingType>BUILDING_MISSISSIPPI_MOUND</BuildingType>
+				</Building>
+			</Buildings>
+			<Units>
+				<Unit>
+					<UnitClassType>UNITCLASS_ARQUEBUSIER</UnitClassType>
+					<UnitType>UNIT_MISSISSIPPI_NATCHEZ</UnitType>
+				</Unit>
+			</Units>
+			<FreeUnitClasses>
+				<FreeUnitClass>
+					<UnitClassType>UNITCLASS_SETTLER</UnitClassType>
+					<iFreeUnits>1</iFreeUnits>
+				</FreeUnitClass>
+			</FreeUnitClasses>
+			<FreeBuildingClasses>
+				<FreeBuildingClass>
+					<BuildingClassType>BUILDINGCLASS_PALACE</BuildingClassType>
+					<bFreeBuildingClass>1</bFreeBuildingClass>
+				</FreeBuildingClass>
+			</FreeBuildingClasses>
+			<FreeTechs>
+				<FreeTech>
+					<TechType>TECH_AGRICULTURE</TechType>
+					<bFreeTech>1</bFreeTech>
+				</FreeTech>
+				<FreeTech>
+					<TechType>TECH_RITUALISM</TechType>
+					<bFreeTech>1</bFreeTech>
+				</FreeTech>
+			</FreeTechs>
+			<DisableTechs/>
+			<InitialCivics/>
+			<Leaders>
+				<Leader>
+					<LeaderName>LEADER_TUSKALOOSA</LeaderName>
+					<bLeaderAvailability>1</bLeaderAvailability>
+				</Leader>
+			</Leaders>
+			<DerivativeCiv>CIVILIZATION_NATIVE_AMERICA</DerivativeCiv>
+			<CivilizationSelectionSound>AS3D_NATIVE_AMERICA_SELECT</CivilizationSelectionSound>
+			<CivilizationActionSound>AS3D_NATIVE_AMERICA_ORDER</CivilizationActionSound>
+		</CivilizationInfo>
+	</CivilizationInfos>
+</Civ4CivilizationInfos>

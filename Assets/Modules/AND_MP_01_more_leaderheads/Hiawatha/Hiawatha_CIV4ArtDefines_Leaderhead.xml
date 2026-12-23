@@ -1,0 +1,16 @@
+<?xml version="1.0"?>
+<!-- Sid Meier's Civilization 4 Beyond the Sword -->
+<!-- Modified by the Civ Gold Team -->
+<!-- -->
+<Civ4ArtDefines xmlns="x-schema:Hiawatha_CIV4ArtDefinesSchema.xml">
+	<LeaderheadArtInfos>
+		<LeaderheadArtInfo>
+			<Type>ART_DEF_LEADER_HIAWATHA</Type>
+			<Button>art/Hiawatha/HiawathaButton.dds</Button>
+			<NIF>art/Hiawatha/shaka.nif</NIF>
+			<KFM>art/Hiawatha/shaka.kfm</KFM>
+			<NoShaderNIF>art/Hiawatha/shaka_noshader.nif</NoShaderNIF>
+			<BackgroundKFM>art/Hiawatha/Boudica_BG.kfm</BackgroundKFM>
+		</LeaderheadArtInfo>
+	</LeaderheadArtInfos>
+</Civ4ArtDefines>

@@ -1,0 +1,2604 @@
+<?xml version="1.0"?>
+<!-- edited with XMLSPY v2004 rel. 2 U (http://www.xmlspy.com) by Jason Winokur (Firaxis Games) -->
+<!-- Sid Meier's Civilization 4 -->
+<!-- Copyright Firaxis Games 2005 -->
+<!-- -->
+<!-- Feature art path information -->
+<Civ4ArtDefines xmlns="x-schema:CIV4ArtDefinesSchema.xml">
+	<FeatureArtInfos>
+		<FeatureArtInfo>
+			<Type>ART_DEF_FEATURE_ICE</Type>
+			<bAnimated>0</bAnimated>
+			<bRiverArt>0</bRiverArt>
+			<TileArtType>TILE_ART_TYPE_HALF_TILING</TileArtType>
+			<LightType>LIGHT_TYPE_SUN</LightType>
+			<fScale>1.0</fScale>
+			<fInterfaceScale>1.0</fInterfaceScale>
+			<Button>,Art/Interface/Buttons/TerrainFeatures/Ice.dds,Art/Interface/Buttons/Atlases/BaseTerrain_TerrainFeatures_Atlas.dds,4,3</Button>
+			<FeatureVariety>
+				<FeatureArtPieces>
+					<FeatureArtPiece>
+						<ModelFile>Art/Terrain/Features/IcePack/Ice01_01.nif</ModelFile>
+						<ModelFile>Art/Terrain/Features/IcePack/Ice01_02.nif</ModelFile>
+						<ModelFile>Art/Terrain/Features/IcePack/Ice01_03.nif</ModelFile>
+						<Connections>NW</Connections>
+					</FeatureArtPiece>
+					<FeatureArtPiece>
+						<ModelFile>Art/Terrain/Features/IcePack/Ice02_01.nif</ModelFile>
+						<ModelFile>Art/Terrain/Features/IcePack/Ice02_02.nif</ModelFile>
+						<ModelFile>Art/Terrain/Features/IcePack/Ice02_03.nif</ModelFile>
+						<Connections>NE</Connections>
+					</FeatureArtPiece>
+					<FeatureArtPiece>
+						<ModelFile>Art/Terrain/Features/IcePack/Ice03_01.nif</ModelFile>
+						<ModelFile>Art/Terrain/Features/IcePack/Ice03_02.nif</ModelFile>
+						<ModelFile>Art/Terrain/Features/IcePack/Ice03_03.nif</ModelFile>
+						<Connections>NW NE</Connections>
+					</FeatureArtPiece>
+					<FeatureArtPiece>
+						<ModelFile>Art/Terrain/Features/IcePack/Ice04_01.nif</ModelFile>
+						<ModelFile>Art/Terrain/Features/IcePack/Ice04_02.nif</ModelFile>
+						<ModelFile>Art/Terrain/Features/IcePack/Ice04_03.nif</ModelFile>
+						<Connections>SE</Connections>
+					</FeatureArtPiece>
+					<FeatureArtPiece>
+						<ModelFile>Art/Terrain/Features/IcePack/Ice05_01.nif</ModelFile>
+						<ModelFile>Art/Terrain/Features/IcePack/Ice05_02.nif</ModelFile>
+						<ModelFile>Art/Terrain/Features/IcePack/Ice05_03.nif</ModelFile>
+						<Connections>NW SE</Connections>
+					</FeatureArtPiece>
+					<FeatureArtPiece>
+						<ModelFile>Art/Terrain/Features/IcePack/Ice06_01.nif</ModelFile>
+						<ModelFile>Art/Terrain/Features/IcePack/Ice06_02.nif</ModelFile>
+						<ModelFile>Art/Terrain/Features/IcePack/Ice06_03.nif</ModelFile>
+						<Connections>NE SE</Connections>
+					</FeatureArtPiece>
+					<FeatureArtPiece>
+						<ModelFile>Art/Terrain/Features/IcePack/Ice07_01.nif</ModelFile>
+						<ModelFile>Art/Terrain/Features/IcePack/Ice07_02.nif</ModelFile>
+						<ModelFile>Art/Terrain/Features/IcePack/Ice07_03.nif</ModelFile>
+						<Connections>NW NE SE</Connections>
+					</FeatureArtPiece>
+					<FeatureArtPiece>
+						<ModelFile>Art/Terrain/Features/IcePack/Ice08_01.nif</ModelFile>
+						<ModelFile>Art/Terrain/Features/IcePack/Ice08_02.nif</ModelFile>
+						<ModelFile>Art/Terrain/Features/IcePack/Ice08_03.nif</ModelFile>
+						<Connections>SW</Connections>
+					</FeatureArtPiece>
+					<FeatureArtPiece>
+						<ModelFile>Art/Terrain/Features/IcePack/Ice09_01.nif</ModelFile>
+						<ModelFile>Art/Terrain/Features/IcePack/Ice09_02.nif</ModelFile>
+						<ModelFile>Art/Terrain/Features/IcePack/Ice09_03.nif</ModelFile>
+						<Connections>NW SW</Connections>
+					</FeatureArtPiece>
+					<FeatureArtPiece>
+						<ModelFile>Art/Terrain/Features/IcePack/Ice10_01.nif</ModelFile>
+						<ModelFile>Art/Terrain/Features/IcePack/Ice10_02.nif</ModelFile>
+						<ModelFile>Art/Terrain/Features/IcePack/Ice10_03.nif</ModelFile>
+						<Connections>NE SW</Connections>
+					</FeatureArtPiece>
+					<FeatureArtPiece>
+						<ModelFile>Art/Terrain/Features/IcePack/Ice11_01.nif</ModelFile>
+						<ModelFile>Art/Terrain/Features/IcePack/Ice11_02.nif</ModelFile>
+						<ModelFile>Art/Terrain/Features/IcePack/Ice11_03.nif</ModelFile>
+						<Connections>NW NE SW</Connections>
+					</FeatureArtPiece>
+					<FeatureArtPiece>
+						<ModelFile>Art/Terrain/Features/IcePack/Ice12_01.nif</ModelFile>
+						<ModelFile>Art/Terrain/Features/IcePack/Ice12_02.nif</ModelFile>
+						<ModelFile>Art/Terrain/Features/IcePack/Ice12_03.nif</ModelFile>
+						<Connections>SE SW</Connections>
+					</FeatureArtPiece>
+					<FeatureArtPiece>
+						<ModelFile>Art/Terrain/Features/IcePack/Ice13_01.nif</ModelFile>
+						<ModelFile>Art/Terrain/Features/IcePack/Ice13_02.nif</ModelFile>
+						<ModelFile>Art/Terrain/Features/IcePack/Ice13_03.nif</ModelFile>
+						<Connections>NW SE SW</Connections>
+					</FeatureArtPiece>
+					<FeatureArtPiece>
+						<ModelFile>Art/Terrain/Features/IcePack/Ice14_01.nif</ModelFile>
+						<ModelFile>Art/Terrain/Features/IcePack/Ice14_02.nif</ModelFile>
+						<ModelFile>Art/Terrain/Features/IcePack/Ice14_03.nif</ModelFile>
+						<Connections>NE SE SW</Connections>
+					</FeatureArtPiece>
+					<FeatureArtPiece>
+						<ModelFile>Art/Terrain/Features/IcePack/Ice15_01.nif</ModelFile>
+						<ModelFile>Art/Terrain/Features/IcePack/Ice15_02.nif</ModelFile>
+						<ModelFile>Art/Terrain/Features/IcePack/Ice15_03.nif</ModelFile>
+						<ModelFile>Art/Terrain/Features/IcePack/Ice15_04.nif</ModelFile>
+						<ModelFile>Art/Terrain/Features/IcePack/Ice15_05.nif</ModelFile>
+						<ModelFile>Art/Terrain/Features/IcePack/Ice15_06.nif</ModelFile>
+						<ModelFile>Art/Terrain/Features/IcePack/Ice15_07.nif</ModelFile>
+						<ModelFile>Art/Terrain/Features/IcePack/Ice15_08.nif</ModelFile>
+						<Connections>NW NE SE SW</Connections>
+					</FeatureArtPiece>
+				</FeatureArtPieces>
+				<FeatureDummyNodes/>
+				<bGenerateRotations>0</bGenerateRotations>
+				<VarietyButton>Art/Interface/Buttons/TerrainFeatures/Ice.dds</VarietyButton>
+			</FeatureVariety>
+		</FeatureArtInfo>
+		<FeatureArtInfo>
+			<Type>ART_DEF_FEATURE_JUNGLE</Type>
+			<bAnimated>0</bAnimated>
+			<bRiverArt>0</bRiverArt>
+			<TileArtType>TILE_ART_TYPE_TREES</TileArtType>
+			<LightType>LIGHT_TYPE_SUN</LightType>
+			<fScale>1.0</fScale>
+			<fInterfaceScale>1.0</fInterfaceScale>
+			<Button>,Art/Interface/Buttons/TerrainFeatures/Jungle.dds,Art/Interface/Buttons/Atlases/BaseTerrain_TerrainFeatures_Atlas.dds,5,3</Button>
+			<FeatureVariety>
+				<FeatureArtPieces>
+					<FeatureArtPiece>
+						<ModelFile>Art/Terrain/Features/Jungle/Jungle01_01.nif</ModelFile>
+						<Connections>NW</Connections>
+					</FeatureArtPiece>
+					<FeatureArtPiece>
+						<ModelFile>Art/Terrain/Features/Jungle/Jungle02_01.nif</ModelFile>
+						<Connections>NE</Connections>
+					</FeatureArtPiece>
+					<FeatureArtPiece>
+						<ModelFile>Art/Terrain/Features/Jungle/Jungle03_01.nif</ModelFile>
+						<Connections>NW NE</Connections>
+					</FeatureArtPiece>
+					<FeatureArtPiece>
+						<ModelFile>Art/Terrain/Features/Jungle/Jungle04_01.nif</ModelFile>
+						<Connections>SE</Connections>
+					</FeatureArtPiece>
+					<FeatureArtPiece>
+						<ModelFile>Art/Terrain/Features/Jungle/Jungle05_01.nif</ModelFile>
+						<Connections>NW SE</Connections>
+					</FeatureArtPiece>
+					<FeatureArtPiece>
+						<ModelFile>Art/Terrain/Features/Jungle/Jungle06_01.nif</ModelFile>
+						<Connections>NE SE</Connections>
+					</FeatureArtPiece>
+					<FeatureArtPiece>
+						<ModelFile>Art/Terrain/Features/Jungle/Jungle07_01.nif</ModelFile>
+						<Connections>NW NE SE</Connections>
+					</FeatureArtPiece>
+					<FeatureArtPiece>
+						<ModelFile>Art/Terrain/Features/Jungle/Jungle08_01.nif</ModelFile>
+						<Connections>SW</Connections>
+					</FeatureArtPiece>
+					<FeatureArtPiece>
+						<ModelFile>Art/Terrain/Features/Jungle/Jungle09_01.nif</ModelFile>
+						<Connections>NW SW</Connections>
+					</FeatureArtPiece>
+					<FeatureArtPiece>
+						<ModelFile>Art/Terrain/Features/Jungle/Jungle10_01.nif</ModelFile>
+						<Connections>NE SW</Connections>
+					</FeatureArtPiece>
+					<FeatureArtPiece>
+						<ModelFile>Art/Terrain/Features/Jungle/Jungle11_01.nif</ModelFile>
+						<Connections>NW NE SW</Connections>
+					</FeatureArtPiece>
+					<FeatureArtPiece>
+						<ModelFile>Art/Terrain/Features/Jungle/Jungle12_01.nif</ModelFile>
+						<Connections>SE SW</Connections>
+					</FeatureArtPiece>
+					<FeatureArtPiece>
+						<ModelFile>Art/Terrain/Features/Jungle/Jungle13_01.nif</ModelFile>
+						<Connections>NW SE SW</Connections>
+					</FeatureArtPiece>
+					<FeatureArtPiece>
+						<ModelFile>Art/Terrain/Features/Jungle/Jungle14_01.nif</ModelFile>
+						<Connections>NE SE SW</Connections>
+					</FeatureArtPiece>
+					<FeatureArtPiece>
+						<ModelFile>Art/Terrain/Features/Jungle/Jungle15_01.nif</ModelFile>
+						<Connections>NW NE SE SW</Connections>
+					</FeatureArtPiece>
+				</FeatureArtPieces>
+				<FeatureDummyNodes/>
+				<bGenerateRotations>0</bGenerateRotations>
+				<VarietyButton>Art/Interface/Buttons/TerrainFeatures/Jungle.dds</VarietyButton>
+			</FeatureVariety>
+		</FeatureArtInfo>
+		<FeatureArtInfo>
+			<Type>ART_DEF_FEATURE_OASIS</Type>
+			<bAnimated>1</bAnimated>
+			<bRiverArt>0</bRiverArt>
+			<TileArtType>TILE_ART_TYPE_NONE</TileArtType>
+			<LightType>LIGHT_TYPE_SUN</LightType>
+			<fScale>1.0</fScale>
+			<fInterfaceScale>1.0</fInterfaceScale>
+			<Button>,Art/Interface/Buttons/TerrainFeatures/Oasis.dds,Art/Interface/Buttons/Atlases/BaseTerrain_TerrainFeatures_Atlas.dds,6,3</Button>
+			<FeatureVariety>
+				<FeatureArtPieces>
+					<FeatureArtPiece>
+						<ModelFile>Art/Terrain/Features/Oasis/Oasis.nif</ModelFile>
+						<Connections></Connections>
+					</FeatureArtPiece>
+				</FeatureArtPieces>
+				<FeatureDummyNodes/>
+				<bGenerateRotations>0</bGenerateRotations>
+				<VarietyButton>Art/Interface/Buttons/TerrainFeatures/Oasis.dds</VarietyButton>
+			</FeatureVariety>
+		</FeatureArtInfo>
+		<FeatureArtInfo>
+			<Type>ART_DEF_FEATURE_FLOOD_PLAINS</Type>
+			<bAnimated>0</bAnimated>
+			<bRiverArt>1</bRiverArt>
+			<TileArtType>TILE_ART_TYPE_NONE</TileArtType>
+			<LightType>LIGHT_TYPE_SUN</LightType>
+			<fScale>1.0</fScale>
+			<fInterfaceScale>1.0</fInterfaceScale>
+			<Button>,Art/Interface/Buttons/TerrainFeatures/FloodPlains.dds,Art/Interface/Buttons/Atlases/BaseTerrain_TerrainFeatures_Atlas.dds,2,3</Button>
+			<FeatureVariety>
+				<FeatureArtPieces>
+					<FeatureArtPiece>
+						<ModelFile>Art/Terrain/Features/Floodplain/FloodPlain_baseALL.dds</ModelFile>
+						<Connections/>
+					</FeatureArtPiece>
+				</FeatureArtPieces>
+				<FeatureDummyNodes/>
+				<bGenerateRotations>0</bGenerateRotations>
+				<VarietyButton>Art/Interface/Buttons/TerrainFeatures/FloodPlains.dds</VarietyButton>
+			</FeatureVariety>
+		</FeatureArtInfo>
+		<FeatureArtInfo>
+			<Type>ART_DEF_FEATURE_FOREST</Type>
+			<bAnimated>0</bAnimated>
+			<bRiverArt>0</bRiverArt>
+			<TileArtType>TILE_ART_TYPE_TREES</TileArtType>
+			<LightType>LIGHT_TYPE_SUN</LightType>
+			<fScale>1.0</fScale>
+			<fInterfaceScale>1.0</fInterfaceScale>
+			<Button>,Art/Interface/Buttons/TerrainFeatures/Forest.dds,Art/Interface/Buttons/Atlases/BaseTerrain_TerrainFeatures_Atlas.dds,3,3</Button>
+			<FeatureVariety>
+				<FeatureArtPieces>
+					<FeatureArtPiece>
+						<ModelFile>Art/Terrain/Features/TreeLeafy/Leafy01_01.nif</ModelFile>
+						<Connections>NW</Connections>
+					</FeatureArtPiece>
+					<FeatureArtPiece>
+						<ModelFile>Art/Terrain/Features/TreeLeafy/Leafy02_01.nif</ModelFile>
+						<Connections>NE</Connections>
+					</FeatureArtPiece>
+					<FeatureArtPiece>
+						<ModelFile>Art/Terrain/Features/TreeLeafy/Leafy03_01.nif</ModelFile>
+						<Connections>NW NE</Connections>
+					</FeatureArtPiece>
+					<FeatureArtPiece>
+						<ModelFile>Art/Terrain/Features/TreeLeafy/Leafy04_01.nif</ModelFile>
+						<Connections>SE</Connections>
+					</FeatureArtPiece>
+					<FeatureArtPiece>
+						<ModelFile>Art/Terrain/Features/TreeLeafy/Leafy05_01.nif</ModelFile>
+						<Connections>NW SE</Connections>
+					</FeatureArtPiece>
+					<FeatureArtPiece>
+						<ModelFile>Art/Terrain/Features/TreeLeafy/Leafy06_01.nif</ModelFile>
+						<Connections>NE SE</Connections>
+					</FeatureArtPiece>
+					<FeatureArtPiece>
+						<ModelFile>Art/Terrain/Features/TreeLeafy/Leafy07_01.nif</ModelFile>
+						<Connections>NW NE SE</Connections>
+					</FeatureArtPiece>
+					<FeatureArtPiece>
+						<ModelFile>Art/Terrain/Features/TreeLeafy/Leafy08_01.nif</ModelFile>
+						<Connections>SW</Connections>
+					</FeatureArtPiece>
+					<FeatureArtPiece>
+						<ModelFile>Art/Terrain/Features/TreeLeafy/Leafy09_01.nif</ModelFile>
+						<Connections>NW SW</Connections>
+					</FeatureArtPiece>
+					<FeatureArtPiece>
+						<ModelFile>Art/Terrain/Features/TreeLeafy/Leafy10_01.nif</ModelFile>
+						<Connections>NE SW</Connections>
+					</FeatureArtPiece>
+					<FeatureArtPiece>
+						<ModelFile>Art/Terrain/Features/TreeLeafy/Leafy11_01.nif</ModelFile>
+						<Connections>NW NE SW</Connections>
+					</FeatureArtPiece>
+					<FeatureArtPiece>
+						<ModelFile>Art/Terrain/Features/TreeLeafy/Leafy12_01.nif</ModelFile>
+						<Connections>SE SW</Connections>
+					</FeatureArtPiece>
+					<FeatureArtPiece>
+						<ModelFile>Art/Terrain/Features/TreeLeafy/Leafy13_01.nif</ModelFile>
+						<Connections>NW SE SW</Connections>
+					</FeatureArtPiece>
+					<FeatureArtPiece>
+						<ModelFile>Art/Terrain/Features/TreeLeafy/Leafy14_01.nif</ModelFile>
+						<Connections>NE SE SW</Connections>
+					</FeatureArtPiece>
+					<FeatureArtPiece>
+						<ModelFile>Art/Terrain/Features/TreeLeafy/Leafy15_01.nif</ModelFile>
+						<Connections>NW NE SE SW</Connections>
+					</FeatureArtPiece>
+				</FeatureArtPieces>
+				<FeatureDummyNodes/>
+				<bGenerateRotations>0</bGenerateRotations>
+				<VarietyButton>Art/Interface/Buttons/TerrainFeatures/Forest.dds</VarietyButton>
+			</FeatureVariety>
+			<FeatureVariety>
+				<FeatureArtPieces>
+					<FeatureArtPiece>
+						<ModelFile>Art/Terrain/Features/TreeEvergreen/Evergreen01_01.nif</ModelFile>
+						<Connections>NW</Connections>
+					</FeatureArtPiece>
+					<FeatureArtPiece>
+						<ModelFile>Art/Terrain/Features/TreeEvergreen/Evergreen02_01.nif</ModelFile>
+						<Connections>NE</Connections>
+					</FeatureArtPiece>
+					<FeatureArtPiece>
+						<ModelFile>Art/Terrain/Features/TreeEvergreen/Evergreen03_01.nif</ModelFile>
+						<Connections>NW NE</Connections>
+					</FeatureArtPiece>
+					<FeatureArtPiece>
+						<ModelFile>Art/Terrain/Features/TreeEvergreen/Evergreen04_01.nif</ModelFile>
+						<Connections>SE</Connections>
+					</FeatureArtPiece>
+					<FeatureArtPiece>
+						<ModelFile>Art/Terrain/Features/TreeEvergreen/Evergreen05_01.nif</ModelFile>
+						<Connections>NW SE</Connections>
+					</FeatureArtPiece>
+					<FeatureArtPiece>
+						<ModelFile>Art/Terrain/Features/TreeEvergreen/Evergreen06_01.nif</ModelFile>
+						<Connections>NE SE</Connections>
+					</FeatureArtPiece>
+					<FeatureArtPiece>
+						<ModelFile>Art/Terrain/Features/TreeEvergreen/Evergreen07_01.nif</ModelFile>
+						<Connections>NW NE SE</Connections>
+					</FeatureArtPiece>
+					<FeatureArtPiece>
+						<ModelFile>Art/Terrain/Features/TreeEvergreen/Evergreen08_01.nif</ModelFile>
+						<Connections>SW</Connections>
+					</FeatureArtPiece>
+					<FeatureArtPiece>
+						<ModelFile>Art/Terrain/Features/TreeEvergreen/Evergreen09_01.nif</ModelFile>
+						<Connections>NW SW</Connections>
+					</FeatureArtPiece>
+					<FeatureArtPiece>
+						<ModelFile>Art/Terrain/Features/TreeEvergreen/Evergreen10_01.nif</ModelFile>
+						<Connections>NE SW</Connections>
+					</FeatureArtPiece>
+					<FeatureArtPiece>
+						<ModelFile>Art/Terrain/Features/TreeEvergreen/Evergreen11_01.nif</ModelFile>
+						<Connections>NW NE SW</Connections>
+					</FeatureArtPiece>
+					<FeatureArtPiece>
+						<ModelFile>Art/Terrain/Features/TreeEvergreen/Evergreen12_01.nif</ModelFile>
+						<Connections>SE SW</Connections>
+					</FeatureArtPiece>
+					<FeatureArtPiece>
+						<ModelFile>Art/Terrain/Features/TreeEvergreen/Evergreen13_01.nif</ModelFile>
+						<Connections>NW SE SW</Connections>
+					</FeatureArtPiece>
+					<FeatureArtPiece>
+						<ModelFile>Art/Terrain/Features/TreeEvergreen/Evergreen14_01.nif</ModelFile>
+						<Connections>NE SE SW</Connections>
+					</FeatureArtPiece>
+					<FeatureArtPiece>
+						<ModelFile>Art/Terrain/Features/TreeEvergreen/Evergreen15_01.nif</ModelFile>
+						<Connections>NW NE SE SW</Connections>
+					</FeatureArtPiece>
+				</FeatureArtPieces>
+				<FeatureDummyNodes/>
+				<bGenerateRotations>0</bGenerateRotations>
+				<VarietyButton>Art/Interface/Buttons/TerrainFeatures/ForestEvergreen.dds</VarietyButton>
+			</FeatureVariety>
+			<FeatureVariety>
+				<FeatureArtPieces>
+					<FeatureArtPiece>
+						<ModelFile>Art/Terrain/Features/TreeSnowy/Snowy01_01.nif</ModelFile>
+						<Connections>NW</Connections>
+					</FeatureArtPiece>
+					<FeatureArtPiece>
+						<ModelFile>Art/Terrain/Features/TreeSnowy/Snowy02_01.nif</ModelFile>
+						<Connections>NE</Connections>
+					</FeatureArtPiece>
+					<FeatureArtPiece>
+						<ModelFile>Art/Terrain/Features/TreeSnowy/Snowy03_01.nif</ModelFile>
+						<Connections>NW NE</Connections>
+					</FeatureArtPiece>
+					<FeatureArtPiece>
+						<ModelFile>Art/Terrain/Features/TreeSnowy/Snowy04_01.nif</ModelFile>
+						<Connections>SE</Connections>
+					</FeatureArtPiece>
+					<FeatureArtPiece>
+						<ModelFile>Art/Terrain/Features/TreeSnowy/Snowy05_01.nif</ModelFile>
+						<Connections>NW SE</Connections>
+					</FeatureArtPiece>
+					<FeatureArtPiece>
+						<ModelFile>Art/Terrain/Features/TreeSnowy/Snowy06_01.nif</ModelFile>
+						<Connections>NE SE</Connections>
+					</FeatureArtPiece>
+					<FeatureArtPiece>
+						<ModelFile>Art/Terrain/Features/TreeSnowy/Snowy07_01.nif</ModelFile>
+						<Connections>NW NE SE</Connections>
+					</FeatureArtPiece>
+					<FeatureArtPiece>
+						<ModelFile>Art/Terrain/Features/TreeSnowy/Snowy08_01.nif</ModelFile>
+						<Connections>SW</Connections>
+					</FeatureArtPiece>
+					<FeatureArtPiece>
+						<ModelFile>Art/Terrain/Features/TreeSnowy/Snowy09_01.nif</ModelFile>
+						<Connections>NW SW</Connections>
+					</FeatureArtPiece>
+					<FeatureArtPiece>
+						<ModelFile>Art/Terrain/Features/TreeSnowy/Snowy10_01.nif</ModelFile>
+						<Connections>NE SW</Connections>
+					</FeatureArtPiece>
+					<FeatureArtPiece>
+						<ModelFile>Art/Terrain/Features/TreeSnowy/Snowy11_01.nif</ModelFile>
+						<Connections>NW NE SW</Connections>
+					</FeatureArtPiece>
+					<FeatureArtPiece>
+						<ModelFile>Art/Terrain/Features/TreeSnowy/Snowy12_01.nif</ModelFile>
+						<Connections>SE SW</Connections>
+					</FeatureArtPiece>
+					<FeatureArtPiece>
+						<ModelFile>Art/Terrain/Features/TreeSnowy/Snowy13_01.nif</ModelFile>
+						<Connections>NW SE SW</Connections>
+					</FeatureArtPiece>
+					<FeatureArtPiece>
+						<ModelFile>Art/Terrain/Features/TreeSnowy/Snowy14_01.nif</ModelFile>
+						<Connections>NE SE SW</Connections>
+					</FeatureArtPiece>
+					<FeatureArtPiece>
+						<ModelFile>Art/Terrain/Features/TreeSnowy/Snowy15_01.nif</ModelFile>
+						<Connections>NW NE SE SW</Connections>
+					</FeatureArtPiece>
+				</FeatureArtPieces>
+				<FeatureDummyNodes/>
+				<bGenerateRotations>0</bGenerateRotations>
+				<VarietyButton>Art/Interface/Buttons/TerrainFeatures/ForestSnowyEvergreen.dds</VarietyButton>
+			</FeatureVariety>
+		</FeatureArtInfo>
+		<FeatureArtInfo>
+			<Type>ART_DEF_FEATURE_SWAMP</Type>
+			<bAnimated>1</bAnimated>
+			<bRiverArt>0</bRiverArt>
+			<TileArtType>TILE_ART_TYPE_NONE</TileArtType>
+			<LightType>LIGHT_TYPE_SUN</LightType>
+			<fScale>1.0</fScale>
+			<fInterfaceScale>1.0</fInterfaceScale>
+			<Button>,Art/Interface/Buttons/Worldbuilder/swamp.dds,Art/Interface/Buttons/Atlases/BaseTerrain_TerrainFeatures_Atlas.dds,3,4</Button>
+			<FeatureVariety>
+				<FeatureArtPieces>
+					<FeatureArtPiece>
+						<ModelFile>Art/Terrain/Resources/Swamp/wheat.nif</ModelFile>
+						<Connections/>
+					</FeatureArtPiece>
+				</FeatureArtPieces>
+				<FeatureDummyNodes/>
+				<bGenerateRotations>0</bGenerateRotations>
+				<VarietyButton>Art/Interface/Buttons/Worldbuilder/swamp.dds</VarietyButton>
+			</FeatureVariety>
+		</FeatureArtInfo>
+		<FeatureArtInfo>
+			<Type>ART_DEF_FEATURE_STORM</Type>
+			<bAnimated>1</bAnimated>
+			<bRiverArt>0</bRiverArt>
+			<TileArtType>TILE_ART_TYPE_NONE</TileArtType>
+			<LightType>LIGHT_TYPE_SUN</LightType>
+			<fScale>1.0</fScale>
+			<fInterfaceScale>1.0</fInterfaceScale>
+			<Button>,Art/Interface/Buttons/Empty.dds,Art/Interface/Buttons/Atlases/AND_misc_buttons.dds,5,3</Button>
+			<FeatureVariety>
+				<FeatureArtPieces>
+					<FeatureArtPiece>
+						<ModelFile>Art/Effects/sunami/Sunami.nif</ModelFile>
+						<Connections></Connections>
+					</FeatureArtPiece>
+				</FeatureArtPieces>
+				<FeatureDummyNodes/>
+				<bGenerateRotations>0</bGenerateRotations>
+				<VarietyButton>,Art/Interface/Buttons/Empty.dds,Art/Interface/Buttons/Atlases/AND_misc_buttons.dds,5,3</VarietyButton>
+			</FeatureVariety>
+		</FeatureArtInfo>
+		<FeatureArtInfo>
+			<Type>ART_DEF_FEATURE_FALLOUT</Type>
+			<bAnimated>1</bAnimated>
+			<bRiverArt>0</bRiverArt>
+			<TileArtType>TILE_ART_TYPE_NONE</TileArtType>
+			<LightType>LIGHT_TYPE_SUN</LightType>
+			<fScale>1.0</fScale>
+			<fInterfaceScale>1.0</fInterfaceScale>
+			<Button>,Art/Interface/Buttons/TerrainFeatures/Fallout.dds,Art/Interface/Buttons/Atlases/BaseTerrain_TerrainFeatures_Atlas.dds,1,3</Button>
+			<FeatureVariety>
+				<FeatureArtPieces>
+					<FeatureArtPiece>
+						<ModelFile>Art/Effects/cities_irradiated/fx_cities_iradiated.nif</ModelFile>
+						<Connections></Connections>
+					</FeatureArtPiece>
+				</FeatureArtPieces>
+				<FeatureDummyNodes/>
+				<bGenerateRotations>0</bGenerateRotations>
+				<VarietyButton>Art/Interface/Buttons/TerrainFeatures/Fallout.dds</VarietyButton>
+			</FeatureVariety>
+		</FeatureArtInfo>
+		<FeatureArtInfo>
+			<Type>ART_DEF_FEATURE_BIOGAS</Type>
+			<bAnimated>1</bAnimated>
+			<bRiverArt>0</bRiverArt>
+			<TileArtType>TILE_ART_TYPE_NONE</TileArtType>
+			<LightType>LIGHT_TYPE_SUN</LightType>
+			<fScale>1.0</fScale>
+			<fInterfaceScale>1.0</fInterfaceScale>
+			<Button>,Art/Interface/Buttons/Empty.dds,Art/Interface/Buttons/Atlases/AND_misc_buttons.dds,6,8</Button>
+			<FeatureVariety>
+				<FeatureArtPieces>
+					<FeatureArtPiece>
+						<ModelFile>Art/Terrain/Features/Biogas/Radiation.nif</ModelFile>
+						<Connections/>
+					</FeatureArtPiece>
+				</FeatureArtPieces>
+				<FeatureDummyNodes/>
+				<bGenerateRotations>0</bGenerateRotations>
+			<Button>,Art/Interface/Buttons/Empty.dds,Art/Interface/Buttons/Atlases/AND_misc_buttons.dds,6,8</Button>
+			</FeatureVariety>
+		</FeatureArtInfo>
+		<FeatureArtInfo>
+			<Type>ART_DEF_FEATURE_PLAGUEGAS</Type>
+			<bAnimated>1</bAnimated>
+			<bRiverArt>0</bRiverArt>
+			<TileArtType>TILE_ART_TYPE_NONE</TileArtType>
+			<LightType>LIGHT_TYPE_SUN</LightType>
+			<fScale>1.0</fScale>
+			<fInterfaceScale>1.0</fInterfaceScale>
+			<Button>,Art/Interface/Buttons/Empty.dds,Art/Interface/Buttons/Atlases/AND_misc_buttons.dds,7,8</Button>
+			<FeatureVariety>
+				<FeatureArtPieces>
+					<FeatureArtPiece>
+						<ModelFile>Art/Terrain/Features/Biogas/Radiation.nif</ModelFile>
+						<Connections/>
+					</FeatureArtPiece>
+				</FeatureArtPieces>
+				<FeatureDummyNodes/>
+				<bGenerateRotations>0</bGenerateRotations>
+			<Button>,Art/Interface/Buttons/Empty.dds,Art/Interface/Buttons/Atlases/AND_misc_buttons.dds,7,8</Button>
+			</FeatureVariety>
+		</FeatureArtInfo>
+
+<!-- Chronicles -->
+
+		<FeatureArtInfo>
+			<Type>ART_DEF_FEATURE_SCRUB</Type>
+			<bAnimated>0</bAnimated>
+			<bRiverArt>0</bRiverArt>
+			<TileArtType>TILE_ART_TYPE_PLOT_TILING</TileArtType>
+			<LightType>LIGHT_TYPE_SUN</LightType>
+			<fScale>1.0</fScale>
+			<fInterfaceScale>1.0</fInterfaceScale>
+			<Button>Art/Interface/Buttons/TerrainFeatures/scrub.dds</Button>
+			<FeatureVariety>
+				<!-- Note from Josh (2010-03-16): Do we need to add Art Pieces? -->
+				<FeatureArtPieces>
+					<FeatureArtPiece>
+						<ModelFile>Art/Terrain/Features/scrub/scrub15_01.nif</ModelFile>
+						<ModelFile>Art/Terrain/Features/scrub/scrub15_02.nif</ModelFile>
+						<ModelFile>Art/Terrain/Features/scrub/scrub15_03.nif</ModelFile>
+						<ModelFile>Art/Terrain/Features/scrub/scrub15_04.nif</ModelFile>
+						<ModelFile>Art/Terrain/Features/scrub/scrub15_05.nif</ModelFile>
+						<ModelFile>Art/Terrain/Features/scrub/scrub15_06.nif</ModelFile>
+						<ModelFile>Art/Terrain/Features/scrub/scrub15_07.nif</ModelFile>
+						<ModelFile>Art/Terrain/Features/scrub/scrub15_08.nif</ModelFile>
+						<ModelFile>Art/Terrain/Features/scrub/scrub15_09.nif</ModelFile>
+						<ModelFile>Art/Terrain/Features/scrub/scrub15_10.nif</ModelFile>
+						<ModelFile>Art/Terrain/Features/scrub/scrub15_11.nif</ModelFile>
+						<ModelFile>Art/Terrain/Features/scrub/scrub15_12.nif</ModelFile>
+						<Connections></Connections>
+					</FeatureArtPiece>
+				</FeatureArtPieces>
+				<FeatureDummyNodes/>
+				<bGenerateRotations>0</bGenerateRotations>
+				<VarietyButton>Art/Interface/Buttons/TerrainFeatures/scrub.dds</VarietyButton>
+			</FeatureVariety>
+		</FeatureArtInfo>
+		<FeatureArtInfo>
+			<Type>ART_DEF_FEATURE_HOTSPRINGS</Type>
+			<bAnimated>1</bAnimated>
+			<bRiverArt>0</bRiverArt>
+			<TileArtType>TILE_ART_TYPE_NONE</TileArtType>
+			<LightType>LIGHT_TYPE_SUN</LightType>
+			<fScale>0.5</fScale>
+			<fInterfaceScale>1.0</fInterfaceScale>
+			<Button>Art/Interface/Buttons/TerrainFeatures/hot_springs_bt.dds</Button>
+			<FeatureVariety>
+				<!-- Note from Josh (2010-03-16): Do we need to add Art Pieces? -->
+				<FeatureArtPieces>
+					<FeatureArtPiece>
+						<ModelFile>Art/Terrain/Features/Hot springs/thermal.nif</ModelFile>
+						<Connections></Connections>
+					</FeatureArtPiece>
+				</FeatureArtPieces>
+				<FeatureDummyNodes/>
+				<bGenerateRotations>0</bGenerateRotations>
+				<VarietyButton>Art/Interface/Buttons/TerrainFeatures/hot_springs_bt.dds</VarietyButton>
+			</FeatureVariety>
+		</FeatureArtInfo>
+		<!--FeatureArtInfo>
+			<Type>ART_DEF_FEATURE_SAVANNA</Type>
+			<bAnimated>0</bAnimated>
+			<bRiverArt>0</bRiverArt>
+			<TileArtType>TILE_ART_TYPE_TREES</TileArtType>
+			<LightType>LIGHT_TYPE_SUN</LightType>
+			<fScale>1.0</fScale>
+			<fInterfaceScale>1.0</fInterfaceScale>
+			<Button>Art/Interface/Buttons/TerrainFeatures/button_savanna.dds</Button>
+			<FeatureVariety>
+				<FeatureArtPieces>
+					<FeatureArtPiece>
+						<ModelFile>Art/Terrain/Features/Savanna/Palms01_01.nif</ModelFile>
+						<Connections>NW</Connections>
+					</FeatureArtPiece>
+					<FeatureArtPiece>
+						<ModelFile>Art/Terrain/Features/Savanna/Palms02_01.nif</ModelFile>
+						<Connections>NE</Connections>
+					</FeatureArtPiece>
+					<FeatureArtPiece>
+						<ModelFile>Art/Terrain/Features/Savanna/Palms03_01.nif</ModelFile>
+						<Connections>NW NE</Connections>
+					</FeatureArtPiece>
+					<FeatureArtPiece>
+						<ModelFile>Art/Terrain/Features/Savanna/Palms04_01.nif</ModelFile>
+						<Connections>SE</Connections>
+					</FeatureArtPiece>
+					<FeatureArtPiece>
+						<ModelFile>Art/Terrain/Features/Savanna/Palms05_01.nif</ModelFile>
+						<Connections>NW SE</Connections>
+					</FeatureArtPiece>
+					<FeatureArtPiece>
+						<ModelFile>Art/Terrain/Features/Savanna/Palms06_01.nif</ModelFile>
+						<Connections>NE SE</Connections>
+					</FeatureArtPiece>
+					<FeatureArtPiece>
+						<ModelFile>Art/Terrain/Features/Savanna/Palms07_01.nif</ModelFile>
+						<Connections>NW NE SE</Connections>
+					</FeatureArtPiece>
+					<FeatureArtPiece>
+						<ModelFile>Art/Terrain/Features/Savanna/Palms08_01.nif</ModelFile>
+						<Connections>SW</Connections>
+					</FeatureArtPiece>
+					<FeatureArtPiece>
+						<ModelFile>Art/Terrain/Features/Savanna/Palms09_01.nif</ModelFile>
+						<Connections>NW SW</Connections>
+					</FeatureArtPiece>
+					<FeatureArtPiece>
+						<ModelFile>Art/Terrain/Features/Savanna/Palms10_01.nif</ModelFile>
+						<Connections>NE SW</Connections>
+					</FeatureArtPiece>
+					<FeatureArtPiece>
+						<ModelFile>Art/Terrain/Features/Savanna/Palms11_01.nif</ModelFile>
+						<Connections>NW NE SW</Connections>
+					</FeatureArtPiece>
+					<FeatureArtPiece>
+						<ModelFile>Art/Terrain/Features/Savanna/Palms12_01.nif</ModelFile>
+						<Connections>SE SW</Connections>
+					</FeatureArtPiece>
+					<FeatureArtPiece>
+						<ModelFile>Art/Terrain/Features/Savanna/Palms13_01.nif</ModelFile>
+						<Connections>NW SE SW</Connections>
+					</FeatureArtPiece>
+					<FeatureArtPiece>
+						<ModelFile>Art/Terrain/Features/Savanna/Palms14_01.nif</ModelFile>
+						<Connections>NE SE SW</Connections>
+					</FeatureArtPiece>
+					<FeatureArtPiece>
+						<ModelFile>Art/Terrain/Features/Savanna/Palms15_01.nif</ModelFile>
+					<Connections>NW NE SE SW</Connections>
+					</FeatureArtPiece>
+				</FeatureArtPieces>
+				<FeatureDummyNodes/>
+				<bGenerateRotations>0</bGenerateRotations>
+				<VarietyButton>Art/Interface/Buttons/TerrainFeatures/button_savanna.dds</VarietyButton>
+			</FeatureVariety>
+		</FeatureArtInfo-->
+		<FeatureArtInfo>
+			<Type>ART_DEF_FEATURE_SAVANNA</Type>
+			<bAnimated>0</bAnimated>
+			<bRiverArt>0</bRiverArt>
+			<TileArtType>TILE_ART_TYPE_TREES</TileArtType>
+			<LightType>LIGHT_TYPE_SUN</LightType>
+			<fScale>1.0</fScale>
+			<fInterfaceScale>1.0</fInterfaceScale>
+			<Button>Art/Interface/Buttons/TerrainFeatures/Savanna_BT.dds</Button>
+			<FeatureVariety>
+				<FeatureArtPieces>
+					<FeatureArtPiece>
+						<ModelFile>Art/Terrain/Features/Savanna/Savanna01_01.nif</ModelFile>
+						<Connections>NW</Connections>
+					</FeatureArtPiece>
+					<FeatureArtPiece>
+						<ModelFile>Art/Terrain/Features/Savanna/Savanna02_01.nif</ModelFile>
+						<Connections>NE</Connections>
+					</FeatureArtPiece>
+					<FeatureArtPiece>
+						<ModelFile>Art/Terrain/Features/Savanna/Savanna03_01.nif</ModelFile>
+						<Connections>NW NE</Connections>
+					</FeatureArtPiece>
+					<FeatureArtPiece>
+						<ModelFile>Art/Terrain/Features/Savanna/Savanna04_01.nif</ModelFile>
+						<Connections>SE</Connections>
+					</FeatureArtPiece>
+					<FeatureArtPiece>
+						<ModelFile>Art/Terrain/Features/Savanna/Savanna05_01.nif</ModelFile>
+						<Connections>NW SE</Connections>
+					</FeatureArtPiece>
+					<FeatureArtPiece>
+						<ModelFile>Art/Terrain/Features/Savanna/Savanna06_01.nif</ModelFile>
+						<Connections>NE SE</Connections>
+					</FeatureArtPiece>
+					<FeatureArtPiece>
+						<ModelFile>Art/Terrain/Features/Savanna/Savanna07_01.nif</ModelFile>
+						<Connections>NW NE SE</Connections>
+					</FeatureArtPiece>
+					<FeatureArtPiece>
+						<ModelFile>Art/Terrain/Features/Savanna/Savanna08_01.nif</ModelFile>
+						<Connections>SW</Connections>
+					</FeatureArtPiece>
+					<FeatureArtPiece>
+						<ModelFile>Art/Terrain/Features/Savanna/Savanna09_01.nif</ModelFile>
+						<Connections>NW SW</Connections>
+					</FeatureArtPiece>
+					<FeatureArtPiece>
+						<ModelFile>Art/Terrain/Features/Savanna/Savanna10_01.nif</ModelFile>
+						<Connections>NE SW</Connections>
+					</FeatureArtPiece>
+					<FeatureArtPiece>
+						<ModelFile>Art/Terrain/Features/Savanna/Savanna11_01.nif</ModelFile>
+						<Connections>NW NE SW</Connections>
+					</FeatureArtPiece>
+					<FeatureArtPiece>
+						<ModelFile>Art/Terrain/Features/Savanna/Savanna12_01.nif</ModelFile>
+						<Connections>SE SW</Connections>
+					</FeatureArtPiece>
+					<FeatureArtPiece>
+						<ModelFile>Art/Terrain/Features/Savanna/Savanna13_01.nif</ModelFile>
+						<Connections>NW SE SW</Connections>
+					</FeatureArtPiece>
+					<FeatureArtPiece>
+						<ModelFile>Art/Terrain/Features/Savanna/Savanna14_01.nif</ModelFile>
+						<Connections>NE SE SW</Connections>
+					</FeatureArtPiece>
+					<FeatureArtPiece>
+						<ModelFile>Art/Terrain/Features/Savanna/Savanna15_01.nif</ModelFile>
+					<Connections>NW NE SE SW</Connections>
+					</FeatureArtPiece>
+				</FeatureArtPieces>
+				<FeatureDummyNodes/>
+				<bGenerateRotations>0</bGenerateRotations>
+				<VarietyButton>Art/Interface/Buttons/TerrainFeatures/Savanna_BT.dds</VarietyButton>
+			</FeatureVariety>
+		</FeatureArtInfo>
+		<FeatureArtInfo>
+			<Type>ART_DEF_FEATURE_REEF</Type>
+			<bAnimated>0</bAnimated>
+			<bRiverArt>0</bRiverArt>
+			<TileArtType>TILE_ART_TYPE_HALF_TILING</TileArtType>
+			<LightType>LIGHT_TYPE_SUN</LightType>
+			<fScale>0.4</fScale>
+			<fInterfaceScale>1.0</fInterfaceScale>
+			<Button>Art/Interface/Buttons/TerrainFeatures/reefs.dds</Button>
+			<FeatureVariety>
+				<FeatureArtPieces>
+					<FeatureArtPiece>
+						<ModelFile>Art/Terrain/Features/Reef/stone_nw.nif</ModelFile>
+						<ModelFile>Art/Terrain/Features/Reef/stone_nw2.nif</ModelFile>
+						<ModelFile>Art/Terrain/Features/Reef/stone_nw3.nif</ModelFile>
+						<Connections>NW</Connections>
+					</FeatureArtPiece>
+					<FeatureArtPiece>
+						<ModelFile>Art/Terrain/Features/Reef/stone_ne.nif</ModelFile>
+						<ModelFile>Art/Terrain/Features/Reef/stone_ne2.nif</ModelFile>
+						<ModelFile>Art/Terrain/Features/Reef/stone_ne3.nif</ModelFile>
+						<Connections>NE</Connections>
+					</FeatureArtPiece>
+					<FeatureArtPiece>
+						<ModelFile>Art/Terrain/Features/Reef/stone_sw.nif</ModelFile>
+						<ModelFile>Art/Terrain/Features/Reef/stone_sw2.nif</ModelFile>
+						<ModelFile>Art/Terrain/Features/Reef/stone_sw3.nif</ModelFile>
+						<Connections>SW</Connections>
+					</FeatureArtPiece>
+					<FeatureArtPiece>
+						<ModelFile>Art/Terrain/Features/Reef/stone_se.nif</ModelFile>
+						<ModelFile>Art/Terrain/Features/Reef/stone_se2.nif</ModelFile>
+						<ModelFile>Art/Terrain/Features/Reef/stone_se3.nif</ModelFile>
+						<Connections>SE</Connections>
+					</FeatureArtPiece>
+				</FeatureArtPieces>
+				<FeatureDummyNodes/>
+				<bGenerateRotations>0</bGenerateRotations>
+				<VarietyButton>Art/Interface/Buttons/TerrainFeatures/reefs.dds</VarietyButton>
+			</FeatureVariety>
+		</FeatureArtInfo>
+		<FeatureArtInfo>
+			<Type>ART_DEF_FEATURE_ISLAND</Type>
+			<bAnimated>0</bAnimated>
+			<bRiverArt>0</bRiverArt>
+			<TileArtType>TILE_ART_TYPE_HALF_TILING</TileArtType>
+			<LightType>LIGHT_TYPE_SUN</LightType>
+			<fScale>0.3</fScale>
+			<fInterfaceScale>1.0</fInterfaceScale>
+			<Button>Art/Interface/Buttons/TerrainFeatures/island.dds</Button>
+			<FeatureVariety>
+				<FeatureArtPieces>
+					<FeatureArtPiece>
+						<ModelFile>Art/Terrain/Features/Island/island1_nw.nif</ModelFile>
+						<ModelFile>Art/Terrain/Features/Island/island2_nw.nif</ModelFile>
+						<ModelFile>Art/Terrain/Features/Island/island3_nw.nif</ModelFile>
+						<Connections>NW</Connections>
+					</FeatureArtPiece>
+					<FeatureArtPiece>
+						<ModelFile>Art/Terrain/Features/Island/island0.nif</ModelFile>
+						<ModelFile>Art/Terrain/Features/Island/island1_ne.nif</ModelFile>
+						<ModelFile>Art/Terrain/Features/Island/island2_ne.nif</ModelFile>
+						<ModelFile>Art/Terrain/Features/Island/island3_ne.nif</ModelFile>
+						<Connections>NE</Connections>
+					</FeatureArtPiece>
+					<FeatureArtPiece>
+						<ModelFile>Art/Terrain/Features/Island/island0.nif</ModelFile>
+						<ModelFile>Art/Terrain/Features/Island/island1_sw.nif</ModelFile>
+						<ModelFile>Art/Terrain/Features/Island/island2_sw.nif</ModelFile>
+						<ModelFile>Art/Terrain/Features/Island/island3_sw.nif</ModelFile>
+						<Connections>SW</Connections>
+					</FeatureArtPiece>
+					<FeatureArtPiece>
+						<ModelFile>Art/Terrain/Features/Island/island0.nif</ModelFile>
+						<ModelFile>Art/Terrain/Features/Island/island1_se.nif</ModelFile>
+						<ModelFile>Art/Terrain/Features/Island/island2_se.nif</ModelFile>
+						<ModelFile>Art/Terrain/Features/Island/island3_se.nif</ModelFile>
+						<Connections>SE</Connections>
+					</FeatureArtPiece>
+				</FeatureArtPieces>
+				<FeatureDummyNodes/>
+				<bGenerateRotations>0</bGenerateRotations>
+				<VarietyButton>Art/Interface/Buttons/TerrainFeatures/island.dds</VarietyButton>
+			</FeatureVariety>
+		</FeatureArtInfo>
+		<FeatureArtInfo>
+			<Type>ART_DEF_FEATURE_ISLAND_NORTH</Type>
+			<bAnimated>0</bAnimated>
+			<bRiverArt>0</bRiverArt>
+			<TileArtType>TILE_ART_TYPE_HALF_TILING</TileArtType>
+			<LightType>LIGHT_TYPE_SUN</LightType>
+			<fScale>0.3</fScale>
+			<fInterfaceScale>1.0</fInterfaceScale>
+			<Button>Art/Interface/Buttons/TerrainFeatures/island_north.dds</Button>
+			<FeatureVariety>
+				<FeatureArtPieces>
+					<FeatureArtPiece>
+						<ModelFile>Art/Terrain/Features/Island_north/island1_nw.nif</ModelFile>
+						<ModelFile>Art/Terrain/Features/Island_north/island2_nw.nif</ModelFile>
+						<ModelFile>Art/Terrain/Features/Island_north/island3_nw.nif</ModelFile>
+						<Connections>NW</Connections>
+					</FeatureArtPiece>
+					<FeatureArtPiece>
+						<ModelFile>Art/Terrain/Features/Island_north/island0.nif</ModelFile>
+						<ModelFile>Art/Terrain/Features/Island_north/island1_ne.nif</ModelFile>
+						<ModelFile>Art/Terrain/Features/Island_north/island2_ne.nif</ModelFile>
+						<ModelFile>Art/Terrain/Features/Island_north/island3_ne.nif</ModelFile>
+						<Connections>NE</Connections>
+					</FeatureArtPiece>
+					<FeatureArtPiece>
+						<ModelFile>Art/Terrain/Features/Island_north/island0.nif</ModelFile>
+						<ModelFile>Art/Terrain/Features/Island_north/island1_sw.nif</ModelFile>
+						<ModelFile>Art/Terrain/Features/Island_north/island2_sw.nif</ModelFile>
+						<ModelFile>Art/Terrain/Features/Island_north/island3_sw.nif</ModelFile>
+						<Connections>SW</Connections>
+					</FeatureArtPiece>
+					<FeatureArtPiece>
+						<ModelFile>Art/Terrain/Features/Island_north/island0.nif</ModelFile>
+						<ModelFile>Art/Terrain/Features/Island_north/island1_se.nif</ModelFile>
+						<ModelFile>Art/Terrain/Features/Island_north/island2_se.nif</ModelFile>
+						<ModelFile>Art/Terrain/Features/Island_north/island3_se.nif</ModelFile>
+						<Connections>SE</Connections>
+					</FeatureArtPiece>
+				</FeatureArtPieces>
+				<FeatureDummyNodes/>
+				<bGenerateRotations>0</bGenerateRotations>
+				<VarietyButton>Art/Interface/Buttons/TerrainFeatures/island_north.dds</VarietyButton>
+			</FeatureVariety>
+		</FeatureArtInfo>
+		<FeatureArtInfo>
+			<Type>ART_DEF_FEATURE_BAMBOO</Type>
+			<bAnimated>0</bAnimated>
+			<bRiverArt>0</bRiverArt>
+			<TileArtType>TILE_ART_TYPE_NONE</TileArtType>
+			<LightType>LIGHT_TYPE_SUN</LightType>
+			<fScale>1.0</fScale>
+			<fInterfaceScale>1.0</fInterfaceScale>
+			<Button>Art/Interface/Buttons/TerrainFeatures/Bamboo.dds</Button>
+			<FeatureVariety>
+				<FeatureArtPieces>
+					<FeatureArtPiece>
+						<ModelFile>Art/Terrain/Features/Bamboo/corn.nif</ModelFile>
+						<Connections/>
+					</FeatureArtPiece>
+				</FeatureArtPieces>
+				<FeatureDummyNodes/>
+				<bGenerateRotations>0</bGenerateRotations>
+				<VarietyButton>Art/Interface/Buttons/TerrainFeatures/Bamboo.dds</VarietyButton>
+			</FeatureVariety>
+		</FeatureArtInfo>
+		<FeatureArtInfo>
+			<Type>ART_DEF_FEATURE_KELP</Type>
+			<bAnimated>0</bAnimated>
+			<bRiverArt>0</bRiverArt>
+			<TileArtType>TILE_ART_TYPE_NONE</TileArtType>
+			<LightType>LIGHT_TYPE_SUN</LightType>
+			<fScale>0.5</fScale>
+			<fInterfaceScale>1.0</fInterfaceScale>
+			<Button>Art/Interface/Buttons/terrainfeatures/kelpforest.dds</Button>
+			<FeatureVariety>
+				<FeatureArtPieces>
+					<FeatureArtPiece>
+						<ModelFile>Art/Terrain/Features/Kelp/wheat.nif</ModelFile>
+						<Connections/>
+					</FeatureArtPiece>
+				</FeatureArtPieces>
+				<FeatureDummyNodes/>
+				<bGenerateRotations>0</bGenerateRotations>
+				<VarietyButton>Art/Interface/Buttons/terrainfeatures/kelpforest.dds</VarietyButton>
+			</FeatureVariety>
+		</FeatureArtInfo>
+		<FeatureArtInfo>
+			<Type>ART_DEF_FEATURE_PEAK</Type>
+			<bAnimated>0</bAnimated>
+			<bRiverArt>0</bRiverArt>
+			<TileArtType>TILE_ART_TYPE_NONE</TileArtType>
+			<LightType>LIGHT_TYPE_SUN</LightType>
+			<fScale>1.0</fScale>
+			<fInterfaceScale>-2.5</fInterfaceScale>
+			<Button>,Art/Interface/Buttons/BaseTerrain/Peak.dds,Art/Interface/Buttons/BaseTerrain_TerrainFeatures_Atlas.dds,7,1</Button>
+			<FeatureVariety>
+				<FeatureArtPieces>
+					<FeatureArtPiece>
+						<ModelFile>Art/Terrain/Features/peak/peak_single.nif</ModelFile>
+						<Connections></Connections>
+					</FeatureArtPiece>
+				</FeatureArtPieces>
+				<FeatureDummyNodes/>
+				<bGenerateRotations>0</bGenerateRotations>
+				<VarietyButton>,Art/Interface/Buttons/BaseTerrain/Peak.dds,Art/Interface/Buttons/BaseTerrain_TerrainFeatures_Atlas.dds,7,1</VarietyButton>
+			</FeatureVariety>
+			<FeatureVariety>
+				<FeatureArtPieces>
+					<FeatureArtPiece>
+						<ModelFile>Art/Terrain/Features/peak/peak_singlea.nif</ModelFile>
+						<Connections></Connections>
+					</FeatureArtPiece>
+				</FeatureArtPieces>
+				<FeatureDummyNodes/>
+				<bGenerateRotations>0</bGenerateRotations>
+				<VarietyButton>,Art/Interface/Buttons/BaseTerrain/Peak.dds,Art/Interface/Buttons/BaseTerrain_TerrainFeatures_Atlas.dds,7,1</VarietyButton>
+			</FeatureVariety>
+			<FeatureVariety>
+				<FeatureArtPieces>
+					<FeatureArtPiece>
+						<ModelFile>Art/Terrain/Features/peak/peak_singleb.nif</ModelFile>
+						<Connections></Connections>
+					</FeatureArtPiece>
+				</FeatureArtPieces>
+				<FeatureDummyNodes/>
+				<bGenerateRotations>0</bGenerateRotations>
+				<VarietyButton>,Art/Interface/Buttons/BaseTerrain/Peak.dds,Art/Interface/Buttons/BaseTerrain_TerrainFeatures_Atlas.dds,7,1</VarietyButton>
+			</FeatureVariety>
+			<FeatureVariety>
+				<FeatureArtPieces>
+					<FeatureArtPiece>
+						<ModelFile>Art/Terrain/Features/peak/peak_singlec.nif</ModelFile>
+						<Connections></Connections>
+					</FeatureArtPiece>
+				</FeatureArtPieces>
+				<FeatureDummyNodes/>
+				<bGenerateRotations>0</bGenerateRotations>
+				<VarietyButton>,Art/Interface/Buttons/BaseTerrain/Peak.dds,Art/Interface/Buttons/BaseTerrain_TerrainFeatures_Atlas.dds,7,1</VarietyButton>
+			</FeatureVariety>
+		</FeatureArtInfo>
+		<FeatureArtInfo>
+			<Type>ART_DEF_FEATURE_CORALREEF</Type>
+			<bAnimated>0</bAnimated>
+			<bRiverArt>0</bRiverArt>
+			<TileArtType>TILE_ART_TYPE_HALF_TILING</TileArtType>
+			<LightType>LIGHT_TYPE_SUN</LightType>
+			<fScale>1.0</fScale>
+			<fInterfaceScale>1.0</fInterfaceScale>
+			<Button>Art/Interface/Buttons/TerrainFeatures/coralreef.dds</Button>
+			<FeatureVariety>
+				<FeatureArtPieces>
+					<FeatureArtPiece>
+						<ModelFile>Art/Terrain/Features/Reef/fungus01_01.nif</ModelFile>
+						<Connections>NW</Connections>
+					</FeatureArtPiece>
+					<FeatureArtPiece>
+						<ModelFile>Art/Terrain/Features/Reef/fungus02_01.nif</ModelFile>
+						<Connections>NE</Connections>
+					</FeatureArtPiece>
+					<FeatureArtPiece>
+						<ModelFile>Art/Terrain/Features/Reef/fungus03_01.nif</ModelFile>
+						<Connections>NW NE</Connections>
+					</FeatureArtPiece>
+					<FeatureArtPiece>
+						<ModelFile>Art/Terrain/Features/Reef/fungus04_01.nif</ModelFile>
+						<Connections>SE</Connections>
+					</FeatureArtPiece>
+					<FeatureArtPiece>
+						<ModelFile>Art/Terrain/Features/Reef/fungus05_01.nif</ModelFile>
+						<Connections>NW SE</Connections>
+					</FeatureArtPiece>
+					<FeatureArtPiece>
+						<ModelFile>Art/Terrain/Features/Reef/fungus06_01.nif</ModelFile>
+						<Connections>NE SE</Connections>
+					</FeatureArtPiece>
+					<FeatureArtPiece>
+						<ModelFile>Art/Terrain/Features/Reef/fungus07_01.nif</ModelFile>
+						<Connections>NW NE SE</Connections>
+					</FeatureArtPiece>
+					<FeatureArtPiece>
+						<ModelFile>Art/Terrain/Features/Reef/fungus08_01.nif</ModelFile>
+						<Connections>SW</Connections>
+					</FeatureArtPiece>
+					<FeatureArtPiece>
+						<ModelFile>Art/Terrain/Features/Reef/fungus09_01.nif</ModelFile>
+						<Connections>NW SW</Connections>
+					</FeatureArtPiece>
+					<FeatureArtPiece>
+						<ModelFile>Art/Terrain/Features/Reef/fungus10_01.nif</ModelFile>
+						<Connections>NE SW</Connections>
+					</FeatureArtPiece>
+					<FeatureArtPiece>
+						<ModelFile>Art/Terrain/Features/Reef/fungus11_01.nif</ModelFile>
+						<Connections>NW NE SW</Connections>
+					</FeatureArtPiece>
+					<FeatureArtPiece>
+						<ModelFile>Art/Terrain/Features/Reef/fungus12_01.nif</ModelFile>
+						<Connections>SE SW</Connections>
+					</FeatureArtPiece>
+					<FeatureArtPiece>
+						<ModelFile>Art/Terrain/Features/Reef/fungus13_01.nif</ModelFile>
+						<Connections>NW SE SW</Connections>
+					</FeatureArtPiece>
+					<FeatureArtPiece>
+						<ModelFile>Art/Terrain/Features/Reef/fungus14_01.nif</ModelFile>
+						<Connections>NE SE SW</Connections>
+					</FeatureArtPiece>
+					<FeatureArtPiece>
+						<ModelFile>Art/Terrain/Features/Reef/fungus15_01.nif</ModelFile>
+						<Connections>NW NE SE SW</Connections>
+					</FeatureArtPiece>
+				</FeatureArtPieces>
+				<FeatureDummyNodes/>
+				<bGenerateRotations>0</bGenerateRotations>
+				<VarietyButton>Art/Interface/Buttons/TerrainFeatures/coralreef.dds</VarietyButton>
+			</FeatureVariety>
+		</FeatureArtInfo>
+		<FeatureArtInfo>
+			<Type>ART_DEF_FEATURE_FOG</Type>
+			<bAnimated>1</bAnimated>
+			<bRiverArt>0</bRiverArt>
+			<TileArtType>TILE_ART_TYPE_NONE</TileArtType>
+			<LightType>LIGHT_TYPE_SUN</LightType>
+			<fScale>0.2</fScale>
+			<fInterfaceScale>0.2</fInterfaceScale>
+			<Button>,Art/Interface/Buttons/TerrainFeatures/Fog_Button.dds</Button>
+			<FeatureVariety>
+				<FeatureArtPieces>
+					<FeatureArtPiece>
+						<ModelFile>Art/terrain/features/fog/sandstorm.nif</ModelFile>
+						<Connections/>
+					</FeatureArtPiece>
+				</FeatureArtPieces>
+				<FeatureDummyNodes/>
+				<bGenerateRotations>0</bGenerateRotations>
+				<VarietyButton>,Art/Interface/Buttons/TerrainFeatures/Fog_Button.dds</VarietyButton>
+			</FeatureVariety>
+		</FeatureArtInfo>
+		<FeatureArtInfo>
+			<Type>ART_DEF_FEATURE_SANDSTORM</Type>
+			<bAnimated>1</bAnimated>
+			<bRiverArt>0</bRiverArt>
+			<TileArtType>TILE_ART_TYPE_NONE</TileArtType>
+			<LightType>LIGHT_TYPE_SUN</LightType>
+			<fScale>0.2</fScale>
+			<fInterfaceScale>0.2</fInterfaceScale>
+			<Button>,Art/Interface/Buttons/TerrainFeatures/Sandstorm_Button.dds</Button>
+			<FeatureVariety>
+				<FeatureArtPieces>
+					<FeatureArtPiece>
+						<ModelFile>Art/terrain/features/sandstorm/sandstorm.nif</ModelFile>
+						<Connections/>
+					</FeatureArtPiece>
+				</FeatureArtPieces>
+				<FeatureDummyNodes/>
+				<bGenerateRotations>0</bGenerateRotations>
+				<VarietyButton>,Art/Interface/Buttons/TerrainFeatures/Sandstorm_Button.dds</VarietyButton>
+			</FeatureVariety>
+		</FeatureArtInfo>
+		<!--FeatureArtInfo>
+			<Type>ART_DEF_FEATURE_VOID</Type>
+			<bAnimated>1</bAnimated>
+			<bRiverArt>0</bRiverArt>
+			<TileArtType>TILE_ART_TYPE_HALF_TILING</TileArtType>
+			<LightType>LIGHT_TYPE_SUN</LightType>
+			<fScale>1.0</fScale>
+			<fInterfaceScale>1.0</fInterfaceScale>
+			<Button>,Art/Interface/Buttons/Units/Transport.dds,Art/Interface/Buttons/FinalFrontier2_Atlas.dds,6,4</Button>
+			<FeatureVariety>
+				<FeatureArtPieces>
+					<FeatureArtPiece>
+						<ModelFile>Art/Terrain/Features/void/Ice01_01.nif</ModelFile>
+						<ModelFile>Art/Terrain/Features/void/Ice01_02.nif</ModelFile>
+						<ModelFile>Art/Terrain/Features/void/Ice01_03.nif</ModelFile>
+						<Connections>NW</Connections>
+					</FeatureArtPiece>
+					<FeatureArtPiece>
+						<ModelFile>Art/Terrain/Features/void/Ice02_01.nif</ModelFile>
+						<ModelFile>Art/Terrain/Features/void/Ice02_02.nif</ModelFile>
+						<ModelFile>Art/Terrain/Features/void/Ice02_03.nif</ModelFile>
+						<Connections>NE</Connections>
+					</FeatureArtPiece>
+					<FeatureArtPiece>
+						<ModelFile>Art/Terrain/Features/void/Ice03_01.nif</ModelFile>
+						<ModelFile>Art/Terrain/Features/void/Ice03_02.nif</ModelFile>
+						<ModelFile>Art/Terrain/Features/void/Ice03_03.nif</ModelFile>
+						<Connections>NW NE</Connections>
+					</FeatureArtPiece>
+					<FeatureArtPiece>
+						<ModelFile>Art/Terrain/Features/void/Ice04_01.nif</ModelFile>
+						<ModelFile>Art/Terrain/Features/void/Ice04_02.nif</ModelFile>
+						<ModelFile>Art/Terrain/Features/void/Ice04_03.nif</ModelFile>
+						<Connections>SE</Connections>
+					</FeatureArtPiece>
+					<FeatureArtPiece>
+						<ModelFile>Art/Terrain/Features/void/Ice05_01.nif</ModelFile>
+						<ModelFile>Art/Terrain/Features/void/Ice05_02.nif</ModelFile>
+						<ModelFile>Art/Terrain/Features/void/Ice05_03.nif</ModelFile>
+						<Connections>NW SE</Connections>
+					</FeatureArtPiece>
+					<FeatureArtPiece>
+						<ModelFile>Art/Terrain/Features/void/Ice06_01.nif</ModelFile>
+						<ModelFile>Art/Terrain/Features/void/Ice06_02.nif</ModelFile>
+						<ModelFile>Art/Terrain/Features/void/Ice06_03.nif</ModelFile>
+						<Connections>NE SE</Connections>
+					</FeatureArtPiece>
+					<FeatureArtPiece>
+						<ModelFile>Art/Terrain/Features/void/Ice07_01.nif</ModelFile>
+						<ModelFile>Art/Terrain/Features/void/Ice07_02.nif</ModelFile>
+						<ModelFile>Art/Terrain/Features/void/Ice07_03.nif</ModelFile>
+						<Connections>NW NE SE</Connections>
+					</FeatureArtPiece>
+					<FeatureArtPiece>
+						<ModelFile>Art/Terrain/Features/void/Ice08_01.nif</ModelFile>
+						<ModelFile>Art/Terrain/Features/void/Ice08_02.nif</ModelFile>
+						<ModelFile>Art/Terrain/Features/void/Ice08_03.nif</ModelFile>
+						<Connections>SW</Connections>
+					</FeatureArtPiece>
+					<FeatureArtPiece>
+						<ModelFile>Art/Terrain/Features/void/Ice09_01.nif</ModelFile>
+						<ModelFile>Art/Terrain/Features/void/Ice09_02.nif</ModelFile>
+						<ModelFile>Art/Terrain/Features/void/Ice09_03.nif</ModelFile>
+						<Connections>NW SW</Connections>
+					</FeatureArtPiece>
+					<FeatureArtPiece>
+						<ModelFile>Art/Terrain/Features/void/Ice10_01.nif</ModelFile>
+						<ModelFile>Art/Terrain/Features/void/Ice10_02.nif</ModelFile>
+						<ModelFile>Art/Terrain/Features/void/Ice10_03.nif</ModelFile>
+						<Connections>NE SW</Connections>
+					</FeatureArtPiece>
+					<FeatureArtPiece>
+						<ModelFile>Art/Terrain/Features/void/Ice11_01.nif</ModelFile>
+						<ModelFile>Art/Terrain/Features/void/Ice11_02.nif</ModelFile>
+						<ModelFile>Art/Terrain/Features/void/Ice11_03.nif</ModelFile>
+						<Connections>NW NE SW</Connections>
+					</FeatureArtPiece>
+					<FeatureArtPiece>
+						<ModelFile>Art/Terrain/Features/void/Ice12_01.nif</ModelFile>
+						<ModelFile>Art/Terrain/Features/void/Ice12_02.nif</ModelFile>
+						<ModelFile>Art/Terrain/Features/void/Ice12_03.nif</ModelFile>
+						<Connections>SE SW</Connections>
+					</FeatureArtPiece>
+					<FeatureArtPiece>
+						<ModelFile>Art/Terrain/Features/void/Ice13_01.nif</ModelFile>
+						<ModelFile>Art/Terrain/Features/void/Ice13_02.nif</ModelFile>
+						<ModelFile>Art/Terrain/Features/void/Ice13_03.nif</ModelFile>
+						<Connections>NW SE SW</Connections>
+					</FeatureArtPiece>
+					<FeatureArtPiece>
+						<ModelFile>Art/Terrain/Features/void/Ice14_01.nif</ModelFile>
+						<ModelFile>Art/Terrain/Features/void/Ice14_02.nif</ModelFile>
+						<ModelFile>Art/Terrain/Features/void/Ice14_03.nif</ModelFile>
+						<Connections>NE SE SW</Connections>
+					</FeatureArtPiece>
+					<FeatureArtPiece>
+						<ModelFile>Art/Terrain/Features/void/Ice15_01.nif</ModelFile>
+						<ModelFile>Art/Terrain/Features/void/Ice15_02.nif</ModelFile>
+						<ModelFile>Art/Terrain/Features/void/Ice15_03.nif</ModelFile>
+						<ModelFile>Art/Terrain/Features/void/Ice15_04.nif</ModelFile>
+						<ModelFile>Art/Terrain/Features/void/Ice15_05.nif</ModelFile>
+						<ModelFile>Art/Terrain/Features/void/Ice15_06.nif</ModelFile>
+						<ModelFile>Art/Terrain/Features/void/Ice15_07.nif</ModelFile>
+						<ModelFile>Art/Terrain/Features/void/Ice15_08.nif</ModelFile>
+						<Connections>NW NE SE SW</Connections>
+					</FeatureArtPiece>
+				</FeatureArtPieces>
+				<FeatureDummyNodes/>
+				<bGenerateRotations>0</bGenerateRotations>
+				<VarietyButton>,Art/Interface/Buttons/Units/Transport.dds,Art/Interface/Buttons/FinalFrontier2_Atlas.dds,6,4</VarietyButton>
+			</FeatureVariety>
+		</FeatureArtInfo>
+		<FeatureArtInfo>
+			<Type>ART_DEF_FEATURE_VOID2</Type>
+			<bAnimated>1</bAnimated>
+			<bRiverArt>0</bRiverArt>
+			<TileArtType>TILE_ART_TYPE_NONE</TileArtType>
+			<LightType>LIGHT_TYPE_SUN</LightType>
+			<fScale>0.2</fScale>
+			<fInterfaceScale>0.2</fInterfaceScale>
+			<Button>,Art/Interface/Buttons/Units/Transport.dds,Art/Interface/Buttons/FinalFrontier2_Atlas.dds,6,4</Button>
+			<FeatureVariety>
+				<FeatureArtPieces>
+					<FeatureArtPiece>
+						<ModelFile>Art/terrain/features/void/sandstorm.nif</ModelFile>
+						<Connections/>
+					</FeatureArtPiece>
+				</FeatureArtPieces>
+				<FeatureDummyNodes/>
+				<bGenerateRotations>0</bGenerateRotations>
+				<VarietyButton>,Art/Interface/Buttons/Units/Transport.dds,Art/Interface/Buttons/FinalFrontier2_Atlas.dds,6,4</VarietyButton>
+			</FeatureVariety>
+		</FeatureArtInfo>
+		<FeatureArtInfo>
+			<Type>ART_DEF_FEATURE_VOID3</Type>
+			<bAnimated>1</bAnimated>
+			<bRiverArt>0</bRiverArt>
+			<TileArtType>TILE_ART_TYPE_NONE</TileArtType>
+			<LightType>LIGHT_TYPE_SUN</LightType>
+			<fScale>1.0</fScale>
+			<fInterfaceScale>1.0</fInterfaceScale>
+			<Button>,Art/Interface/Buttons/Units/Transport.dds,Art/Interface/Buttons/FinalFrontier2_Atlas.dds,6,4</Button>
+			<FeatureVariety>
+				<FeatureArtPieces>
+					<FeatureArtPiece>
+						<ModelFile>Art/Terrain/Features/void3/Radiation.nif</ModelFile>
+						<Connections/>
+					</FeatureArtPiece>
+				</FeatureArtPieces>
+				<FeatureDummyNodes/>
+				<bGenerateRotations>0</bGenerateRotations>
+				<VarietyButton>,Art/Interface/Buttons/Units/Transport.dds,Art/Interface/Buttons/FinalFrontier2_Atlas.dds,6,4</VarietyButton>
+			</FeatureVariety>
+		</FeatureArtInfo>
+		<FeatureArtInfo>
+			<Type>ART_DEF_FEATURE_SOLAR_SYSTEM</Type>
+			<bAnimated>1</bAnimated>
+			<bRiverArt>0</bRiverArt>
+			<TileArtType>TILE_ART_TYPE_NONE</TileArtType>
+			<LightType>LIGHT_TYPE_NONE</LightType>
+			<fScale>0.2</fScale>
+			<fInterfaceScale>0.2</fInterfaceScale>
+			<Button>,Art/Interface/Buttons/Units/Transport.dds,Art/Interface/Buttons/FinalFrontier2_Atlas.dds,2,4</Button>
+			<FeatureVariety>
+				<FeatureArtPieces>
+					<FeatureArtPiece>
+						<ModelFile>Art/Terrain/Features/SolarSystem/SolarSystem.nif</ModelFile>
+						<Connections></Connections>
+					</FeatureArtPiece>
+				</FeatureArtPieces>
+				<FeatureDummyNodes>
+					<FeatureDummyNode>
+						<Tag>FEATURE_DUMMY_TAG_ORBIT_1</Tag>
+						<Name>OrbitRing_01</Name>
+					</FeatureDummyNode>
+					<FeatureDummyNode>
+						<Tag>FEATURE_DUMMY_TAG_ORBIT_2</Tag>
+						<Name>OrbitRing_02</Name>
+					</FeatureDummyNode>
+					<FeatureDummyNode>
+						<Tag>FEATURE_DUMMY_TAG_ORBIT_3</Tag>
+						<Name>OrbitRing_03</Name>
+					</FeatureDummyNode>
+					<FeatureDummyNode>
+						<Tag>FEATURE_DUMMY_TAG_ORBIT_4</Tag>
+						<Name>OrbitRing_04</Name>
+					</FeatureDummyNode>
+					<FeatureDummyNode>
+						<Tag>FEATURE_DUMMY_TAG_ORBIT_5</Tag>
+						<Name>OrbitRing_05</Name>
+					</FeatureDummyNode>
+					<FeatureDummyNode>
+						<Tag>FEATURE_DUMMY_TAG_ORBIT_6</Tag>
+						<Name>OrbitRing_06</Name>
+					</FeatureDummyNode>
+					<FeatureDummyNode>
+						<Tag>FEATURE_DUMMY_TAG_ORBIT_7</Tag>
+						<Name>OrbitRing_07</Name>
+					</FeatureDummyNode>
+					<FeatureDummyNode>
+						<Tag>FEATURE_DUMMY_TAG_ORBIT_8</Tag>
+						<Name>OrbitRing_08</Name>
+					</FeatureDummyNode>
+					<FeatureDummyNode>
+						<Tag>FEATURE_DUMMY_TAG_PLANET_1</Tag>
+						<Name>Planet_Dummy_1</Name>
+					</FeatureDummyNode>
+					<FeatureDummyNode>
+						<Tag>FEATURE_DUMMY_TAG_PLANET_2</Tag>
+						<Name>Planet_Dummy_02</Name>
+					</FeatureDummyNode>
+					<FeatureDummyNode>
+						<Tag>FEATURE_DUMMY_TAG_PLANET_3</Tag>
+						<Name>Planet_Dummy_03</Name>
+					</FeatureDummyNode>
+					<FeatureDummyNode>
+						<Tag>FEATURE_DUMMY_TAG_PLANET_4</Tag>
+						<Name>Planet_Dummy_04</Name>
+					</FeatureDummyNode>
+					<FeatureDummyNode>
+						<Tag>FEATURE_DUMMY_TAG_PLANET_5</Tag>
+						<Name>Planet_Dummy_05</Name>
+					</FeatureDummyNode>
+					<FeatureDummyNode>
+						<Tag>FEATURE_DUMMY_TAG_PLANET_6</Tag>
+						<Name>Planet_Dummy_06</Name>
+					</FeatureDummyNode>
+					<FeatureDummyNode>
+						<Tag>FEATURE_DUMMY_TAG_PLANET_7</Tag>
+						<Name>Planet_Dummy_07</Name>
+					</FeatureDummyNode>
+					<FeatureDummyNode>
+						<Tag>FEATURE_DUMMY_TAG_PLANET_8</Tag>
+						<Name>Planet_Dummy_08</Name>
+					</FeatureDummyNode>
+					<FeatureDummyNode>
+						<Tag>FEATURE_DUMMY_TAG_BUILDING_0</Tag>
+						<Name>Building_Dummy_0</Name>
+					</FeatureDummyNode>
+					<FeatureDummyNode>
+						<Tag>FEATURE_DUMMY_TAG_BUILDING_1</Tag>
+						<Name>Building_Dummy_1</Name>
+					</FeatureDummyNode>
+					<FeatureDummyNode>
+						<Tag>FEATURE_DUMMY_TAG_BUILDING_2</Tag>
+						<Name>Building_Dummy_02</Name>
+					</FeatureDummyNode>
+					<FeatureDummyNode>
+						<Tag>FEATURE_DUMMY_TAG_BUILDING_3</Tag>
+						<Name>Building_Dummy_03</Name>
+					</FeatureDummyNode>
+					<FeatureDummyNode>
+						<Tag>FEATURE_DUMMY_TAG_BUILDING_4</Tag>
+						<Name>Building_Dummy_04</Name>
+					</FeatureDummyNode>
+					<FeatureDummyNode>
+						<Tag>FEATURE_DUMMY_TAG_BUILDING_5</Tag>
+						<Name>Building_Dummy_05</Name>
+					</FeatureDummyNode>
+					<FeatureDummyNode>
+						<Tag>FEATURE_DUMMY_TAG_BUILDING_6</Tag>
+						<Name>Building_Dummy_06</Name>
+					</FeatureDummyNode>
+					<FeatureDummyNode>
+						<Tag>FEATURE_DUMMY_TAG_BUILDING_7</Tag>
+						<Name>Building_Dummy_07</Name>
+					</FeatureDummyNode>
+					<FeatureDummyNode>
+						<Tag>FEATURE_DUMMY_TAG_BUILDING_8</Tag>
+						<Name>Building_Dummy_08</Name>
+					</FeatureDummyNode>
+					<FeatureDummyNode>
+						<Tag>FEATURE_DUMMY_TAG_BUILDING_9</Tag>
+						<Name>Building_Dummy_09</Name>
+					</FeatureDummyNode>
+					<FeatureDummyNode>
+						<Tag>FEATURE_DUMMY_TAG_SUN</Tag>
+						<Name>Sun_Dummy</Name>
+					</FeatureDummyNode>
+					<FeatureDummyNode>
+						<Tag>FEATURE_MODEL_TAG_SUN</Tag>
+						<Name>Art/Terrain/Features/SolarSystem/Sun.nif</Name>
+					</FeatureDummyNode>
+					<FeatureDummyNode>
+						<Tag>FEATURE_MODEL_TAG_SUN_YELLOW</Tag>
+						<Name>Art/Terrain/Features/SolarSystem/Sun_Yellow.nif</Name>
+					</FeatureDummyNode>
+					<FeatureDummyNode>
+						<Tag>FEATURE_MODEL_TAG_SUN_ORANGE</Tag>
+						<Name>Art/Terrain/Features/SolarSystem/Sun_Orange.nif</Name>
+					</FeatureDummyNode>
+					<FeatureDummyNode>
+						<Tag>FEATURE_MODEL_TAG_SUN_WHITE</Tag>
+						<Name>Art/Terrain/Features/SolarSystem/Sun_White.nif</Name>
+					</FeatureDummyNode>
+					<FeatureDummyNode>
+						<Tag>FEATURE_MODEL_TAG_SUN_RED</Tag>
+						<Name>Art/Terrain/Features/SolarSystem/Sun_Red.nif</Name>
+					</FeatureDummyNode>
+					<FeatureDummyNode>
+						<Tag>FEATURE_MODEL_TAG_SUN_BLUE</Tag>
+						<Name>Art/Terrain/Features/SolarSystem/Sun_Blue.nif</Name>
+					</FeatureDummyNode>
+					<FeatureDummyNode>
+						<Tag>FEATURE_TEXTURE_TAG_BLUE_PLANET</Tag>
+						<Name>Art/Terrain/Features/SolarSystem/Blue_Planet.dds</Name>
+					</FeatureDummyNode>
+					<FeatureDummyNode>
+						<Tag>FEATURE_TEXTURE_TAG_GRAY_PLANET</Tag>
+						<Name>Art/Terrain/Features/SolarSystem/GrayPlanet.dds</Name>
+					</FeatureDummyNode>
+					<FeatureDummyNode>
+						<Tag>FEATURE_TEXTURE_TAG_GREEN_PLANET</Tag>
+						<Name>Art/Terrain/Features/SolarSystem/Green_Planet.dds</Name>
+					</FeatureDummyNode>
+					<FeatureDummyNode>
+						<Tag>FEATURE_TEXTURE_TAG_ORANGE_PLANET</Tag>
+						<Name>Art/Terrain/Features/SolarSystem/OrangePlanet.dds</Name>
+					</FeatureDummyNode>
+					<FeatureDummyNode>
+						<Tag>FEATURE_TEXTURE_TAG_RED_PLANET</Tag>
+						<Name>Art/Terrain/Features/SolarSystem/RedPlanet.dds</Name>
+					</FeatureDummyNode>
+					<FeatureDummyNode>
+						<Tag>FEATURE_TEXTURE_TAG_YELLOW_PLANET</Tag>
+						<Name>Art/Terrain/Features/SolarSystem/YellowPlanet.dds</Name>
+					</FeatureDummyNode>
+					<FeatureDummyNode>
+						<Tag>FEATURE_TEXTURE_TAG_WHITE_PLANET</Tag>
+						<Name>Art/Terrain/Features/SolarSystem/WhitePlanet.dds</Name>
+					</FeatureDummyNode>
+					<FeatureDummyNode>
+						<Tag>FEATURE_MODEL_TAG_LARGE_PLANET</Tag>
+						<Name>Art/Terrain/Features/SolarSystem/Planet_Large.nif</Name>
+					</FeatureDummyNode>
+					<FeatureDummyNode>
+						<Tag>FEATURE_MODEL_TAG_MEDIUM_PLANET</Tag>
+						<Name>Art/Terrain/Features/SolarSystem/Planet_Medium.nif</Name>
+					</FeatureDummyNode>
+					<FeatureDummyNode>
+						<Tag>FEATURE_MODEL_TAG_SMALL_PLANET</Tag>
+						<Name>Art/Terrain/Features/SolarSystem/Planet_Small.nif</Name>
+					</FeatureDummyNode>
+					<FeatureDummyNode>
+						<Tag>FEATURE_MODEL_TAG_LARGE_PLANET_GLOW</Tag>
+						<Name>Art/Terrain/Features/SolarSystem/Planet_Large_Glow.nif</Name>
+					</FeatureDummyNode>
+					<FeatureDummyNode>
+						<Tag>FEATURE_MODEL_TAG_MEDIUM_PLANET_GLOW</Tag>
+						<Name>Art/Terrain/Features/SolarSystem/Planet_Medium_Glow.nif</Name>
+					</FeatureDummyNode>
+					<FeatureDummyNode>
+						<Tag>FEATURE_MODEL_TAG_SMALL_PLANET_GLOW</Tag>
+						<Name>Art/Terrain/Features/SolarSystem/Planet_Small_Glow.nif</Name>
+					</FeatureDummyNode>
+					<FeatureDummyNode>
+						<Tag>FEATURE_MODEL_TAG_LARGE_PLANET_CLOUDS</Tag>
+						<Name>Art/Terrain/Features/SolarSystem/Planet_Large_Clouds.nif</Name>
+					</FeatureDummyNode>
+					<FeatureDummyNode>
+						<Tag>FEATURE_MODEL_TAG_MEDIUM_PLANET_CLOUDS</Tag>
+						<Name>Art/Terrain/Features/SolarSystem/Planet_Medium_Clouds.nif</Name>
+					</FeatureDummyNode>
+					<FeatureDummyNode>
+						<Tag>FEATURE_MODEL_TAG_SMALL_PLANET_CLOUDS</Tag>
+						<Name>Art/Terrain/Features/SolarSystem/Planet_Small_Clouds.nif</Name>
+					</FeatureDummyNode>
+					<FeatureDummyNode>
+						<Tag>FEATURE_MODEL_TAG_LARGE_PLANET_RINGS</Tag>
+						<Name>Art/Terrain/Features/SolarSystem/Planet_Large_Ring.nif</Name>
+					</FeatureDummyNode>
+					<FeatureDummyNode>
+						<Tag>FEATURE_MODEL_TAG_MEDIUM_PLANET_RINGS</Tag>
+						<Name>Art/Terrain/Features/SolarSystem/Planet_Medium_Ring.nif</Name>
+					</FeatureDummyNode>
+					<FeatureDummyNode>
+						<Tag>FEATURE_MODEL_TAG_SMALL_PLANET_RINGS</Tag>
+						<Name>Art/Terrain/Features/SolarSystem/Planet_Small_Ring.nif</Name>
+					</FeatureDummyNode>
+					<FeatureDummyNode>
+						<Tag>FEATURE_MODEL_TAG_LARGE_PLANET_MOON</Tag>
+						<Name>Art/Terrain/Features/SolarSystem/Planet_Large_Moon.nif</Name>
+					</FeatureDummyNode>
+					<FeatureDummyNode>
+						<Tag>FEATURE_MODEL_TAG_MEDIUM_PLANET_MOON</Tag>
+						<Name>Art/Terrain/Features/SolarSystem/Planet_Medium_Moon.nif</Name>
+					</FeatureDummyNode>
+					<FeatureDummyNode>
+						<Tag>FEATURE_MODEL_TAG_SMALL_PLANET_MOON</Tag>
+						<Name>Art/Terrain/Features/SolarSystem/Planet_Small_Moon.nif</Name>
+					</FeatureDummyNode>
+					<FeatureDummyNode>
+						<Tag>FEATURE_MODEL_TAG_LARGE_PLANET_POPULATION_1</Tag>
+						<Name>Art/Terrain/Features/SolarSystem/planet_large_population_level1.nif</Name>
+					</FeatureDummyNode>
+					<FeatureDummyNode>
+						<Tag>FEATURE_MODEL_TAG_LARGE_PLANET_POPULATION_2</Tag>
+						<Name>Art/Terrain/Features/SolarSystem/planet_large_population_level2.nif</Name>
+					</FeatureDummyNode>
+					<FeatureDummyNode>
+						<Tag>FEATURE_MODEL_TAG_LARGE_PLANET_POPULATION_3</Tag>
+						<Name>Art/Terrain/Features/SolarSystem/planet_large_population_level3.nif</Name>
+					</FeatureDummyNode>
+					<FeatureDummyNode>
+						<Tag>FEATURE_MODEL_TAG_MEDIUM_PLANET_POPULATION_1</Tag>
+						<Name>Art/Terrain/Features/SolarSystem/planet_medium_population_level1.nif</Name>
+					</FeatureDummyNode>
+					<FeatureDummyNode>
+						<Tag>FEATURE_MODEL_TAG_MEDIUM_PLANET_POPULATION_2</Tag>
+						<Name>Art/Terrain/Features/SolarSystem/planet_medium_population_level2.nif</Name>
+					</FeatureDummyNode>
+					<FeatureDummyNode>
+						<Tag>FEATURE_MODEL_TAG_MEDIUM_PLANET_POPULATION_3</Tag>
+						<Name>Art/Terrain/Features/SolarSystem/planet_medium_population_level3.nif</Name>
+					</FeatureDummyNode>
+					<FeatureDummyNode>
+						<Tag>FEATURE_MODEL_TAG_SMALL_PLANET_POPULATION_1</Tag>
+						<Name>Art/Terrain/Features/SolarSystem/planet_small_population_level1.nif</Name>
+					</FeatureDummyNode>
+					<FeatureDummyNode>
+						<Tag>FEATURE_MODEL_TAG_SMALL_PLANET_POPULATION_2</Tag>
+						<Name>Art/Terrain/Features/SolarSystem/planet_small_population_level2.nif</Name>
+					</FeatureDummyNode>
+					<FeatureDummyNode>
+						<Tag>FEATURE_MODEL_TAG_SMALL_PLANET_POPULATION_3</Tag>
+						<Name>Art/Terrain/Features/SolarSystem/planet_small_population_level3.nif</Name>
+					</FeatureDummyNode>
+					<FeatureDummyNode>
+						<Tag>FEATURE_MODEL_TAG_LARGE_PLANET_SELECTION</Tag>
+						<Name>Art/Terrain/Features/SolarSystem/selector_large.nif</Name>
+					</FeatureDummyNode>
+					<FeatureDummyNode>
+						<Tag>FEATURE_MODEL_TAG_MEDIUM_PLANET_SELECTION</Tag>
+						<Name>Art/Terrain/Features/SolarSystem/selector_medium.nif</Name>
+					</FeatureDummyNode>
+					<FeatureDummyNode>
+						<Tag>FEATURE_MODEL_TAG_SMALL_PLANET_SELECTION</Tag>
+						<Name>Art/Terrain/Features/SolarSystem/selector_small.nif</Name>
+					</FeatureDummyNode>
+					<FeatureDummyNode>
+						<Tag>FEATURE_MODEL_TAG_LARGE_PLANET_MAG_LEV_NETWORK</Tag>
+						<Name>Art/Terrain/Features/SolarSystem/Planet_Large_MagLev.nif</Name>
+					</FeatureDummyNode>
+					<FeatureDummyNode>
+						<Tag>FEATURE_MODEL_TAG_MEDIUM_PLANET_MAG_LEV_NETWORK</Tag>
+						<Name>Art/Terrain/Features/SolarSystem/Planet_Medium_MagLev.nif</Name>
+					</FeatureDummyNode>
+					<FeatureDummyNode>
+						<Tag>FEATURE_MODEL_TAG_SMALL_PLANET_MAG_LEV_NETWORK</Tag>
+						<Name>Art/Terrain/Features/SolarSystem/Planet_Small_MagLev.nif</Name>
+					</FeatureDummyNode>
+					<FeatureDummyNode>
+						<Tag>FEATURE_MODEL_TAG_LARGE_PLANET_COMMERCIAL_SATELLITES</Tag>
+						<Name>Art/Terrain/Features/SolarSystem/Planet_Large_Satellite.nif</Name>
+					</FeatureDummyNode>
+					<FeatureDummyNode>
+						<Tag>FEATURE_MODEL_TAG_MEDIUM_PLANET_COMMERCIAL_SATELLITES</Tag>
+						<Name>Art/Terrain/Features/SolarSystem/Planet_Medium_Satellite.nif</Name>
+					</FeatureDummyNode>
+					<FeatureDummyNode>
+						<Tag>FEATURE_MODEL_TAG_SMALL_PLANET_COMMERCIAL_SATELLITES</Tag>
+						<Name>Art/Terrain/Features/SolarSystem/Planet_Small_Satellite.nif</Name>
+					</FeatureDummyNode>
+					<FeatureDummyNode>
+						<Tag>FEATURE_MODEL_TAG_CAPITAL_SHIPYARD</Tag>
+						<Name>Art/Structures/Improvements/CapitalShipyard/CapitalShipyard.nif</Name>
+					</FeatureDummyNode>
+					<FeatureDummyNode>
+						<Tag>FEATURE_MODEL_TAG_SQUADRON_FACTORY</Tag>
+						<Name>Art/Structures/Improvements/SquadronFactory/SquadronFactory.nif</Name>
+					</FeatureDummyNode>
+					<FeatureDummyNode>
+						<Tag>FEATURE_MODEL_TAG_SQUADRON_DEFENSE_NETWORK</Tag>
+						<Name>Art/Structures/Improvements/SquadronDefense/SquadronDefense.nif</Name>
+					</FeatureDummyNode>
+					<FeatureDummyNode>
+						<Tag>FEATURE_MODEL_TAG_STAR_FORTRESS</Tag>
+						<Name>Art/Structures/Improvements/StarFortress/StarFortress.nif</Name>
+					</FeatureDummyNode>
+					<FeatureDummyNode>
+						<Tag>FEATURE_MODEL_TAG_ASTRAL_GATE_1</Tag>
+						<Name>Art/Structures/Improvements/AscendancyGate/AscendancyGate_01.nif</Name>
+					</FeatureDummyNode>
+					<FeatureDummyNode>
+						<Tag>FEATURE_MODEL_TAG_ASTRAL_GATE_2</Tag>
+						<Name>Art/Structures/Improvements/AscendancyGate/AscendancyGate_02.nif</Name>
+					</FeatureDummyNode>
+					<FeatureDummyNode>
+						<Tag>FEATURE_MODEL_TAG_ASTRAL_GATE_3</Tag>
+						<Name>Art/Structures/Improvements/AscendancyGate/AscendancyGate_03.nif</Name>
+					</FeatureDummyNode>
+					<FeatureDummyNode>
+						<Tag>FEATURE_MODEL_TAG_ASTRAL_GATE_4</Tag>
+						<Name>Art/Structures/Improvements/AscendancyGate/AscendancyGate_04.nif</Name>
+					</FeatureDummyNode>
+					<FeatureDummyNode>
+						<Tag>FEATURE_MODEL_TAG_ASTRAL_GATE_5</Tag>
+						<Name>Art/Structures/Improvements/AscendancyGate/AscendancyGate_05.nif</Name>
+					</FeatureDummyNode>
+				</FeatureDummyNodes>
+				<bGenerateRotations>0</bGenerateRotations>
+				<VarietyButton>Art/Interface/Buttons/TerrainFeatures/Oasis.dds</VarietyButton>
+			</FeatureVariety>
+		</FeatureArtInfo-->
+		<FeatureArtInfo>
+			<Type>ART_DEF_FEATURE_CRATER</Type>
+			<bAnimated>0</bAnimated>
+			<bRiverArt>0</bRiverArt>
+			<TileArtType>TILE_ART_TYPE_NONE</TileArtType>
+			<LightType>LIGHT_TYPE_SUN</LightType>
+			<fScale>1.1</fScale>
+			<fInterfaceScale>1.0</fInterfaceScale>
+			<Button>Art/Interface/Buttons/TerrainFeatures/Crater.dds</Button>
+			<FeatureVariety>
+				<FeatureArtPieces>
+					<FeatureArtPiece>
+						<ModelFile>Art/Terrain/Features/Crater/Crater.nif</ModelFile>
+						<Connections/>
+					</FeatureArtPiece>
+				</FeatureArtPieces>
+				<FeatureDummyNodes/>
+				<bGenerateRotations>0</bGenerateRotations>
+				<VarietyButton>Art/Interface/Buttons/TerrainFeatures/Crater.dds</VarietyButton>
+			</FeatureVariety>
+		</FeatureArtInfo>
+		<FeatureArtInfo>
+			<Type>ART_DEF_FEATURE_ICE2</Type>
+			<bAnimated>0</bAnimated>
+			<bRiverArt>0</bRiverArt>
+			<TileArtType>TILE_ART_TYPE_HALF_TILING</TileArtType>
+			<LightType>LIGHT_TYPE_SUN</LightType>
+			<fScale>1.0</fScale>
+			<fInterfaceScale>1.0</fInterfaceScale>
+			<Button>,Art/Interface/Buttons/TerrainFeatures/Ice.dds,Art/Interface/Buttons/Atlases/BaseTerrain_TerrainFeatures_Atlas.dds,4,3</Button>
+			<FeatureVariety>
+				<FeatureArtPieces>
+					<FeatureArtPiece>
+						<ModelFile>Art/Terrain/Features/IcePack2/Ice01_01.nif</ModelFile>
+						<ModelFile>Art/Terrain/Features/IcePack2/Ice01_02.nif</ModelFile>
+						<ModelFile>Art/Terrain/Features/IcePack2/Ice01_03.nif</ModelFile>
+						<Connections>NW</Connections>
+					</FeatureArtPiece>
+					<FeatureArtPiece>
+						<ModelFile>Art/Terrain/Features/IcePack2/Ice02_01.nif</ModelFile>
+						<ModelFile>Art/Terrain/Features/IcePack2/Ice02_02.nif</ModelFile>
+						<ModelFile>Art/Terrain/Features/IcePack2/Ice02_03.nif</ModelFile>
+						<Connections>NE</Connections>
+					</FeatureArtPiece>
+					<FeatureArtPiece>
+						<ModelFile>Art/Terrain/Features/IcePack2/Ice03_01.nif</ModelFile>
+						<ModelFile>Art/Terrain/Features/IcePack2/Ice03_02.nif</ModelFile>
+						<ModelFile>Art/Terrain/Features/IcePack2/Ice03_03.nif</ModelFile>
+						<Connections>NW NE</Connections>
+					</FeatureArtPiece>
+					<FeatureArtPiece>
+						<ModelFile>Art/Terrain/Features/IcePack2/Ice04_01.nif</ModelFile>
+						<ModelFile>Art/Terrain/Features/IcePack2/Ice04_02.nif</ModelFile>
+						<ModelFile>Art/Terrain/Features/IcePack2/Ice04_03.nif</ModelFile>
+						<Connections>SE</Connections>
+					</FeatureArtPiece>
+					<FeatureArtPiece>
+						<ModelFile>Art/Terrain/Features/IcePack2/Ice05_01.nif</ModelFile>
+						<ModelFile>Art/Terrain/Features/IcePack2/Ice05_02.nif</ModelFile>
+						<ModelFile>Art/Terrain/Features/IcePack2/Ice05_03.nif</ModelFile>
+						<Connections>NW SE</Connections>
+					</FeatureArtPiece>
+					<FeatureArtPiece>
+						<ModelFile>Art/Terrain/Features/IcePack2/Ice06_01.nif</ModelFile>
+						<ModelFile>Art/Terrain/Features/IcePack2/Ice06_02.nif</ModelFile>
+						<ModelFile>Art/Terrain/Features/IcePack2/Ice06_03.nif</ModelFile>
+						<Connections>NE SE</Connections>
+					</FeatureArtPiece>
+					<FeatureArtPiece>
+						<ModelFile>Art/Terrain/Features/IcePack2/Ice07_01.nif</ModelFile>
+						<ModelFile>Art/Terrain/Features/IcePack2/Ice07_02.nif</ModelFile>
+						<ModelFile>Art/Terrain/Features/IcePack2/Ice07_03.nif</ModelFile>
+						<Connections>NW NE SE</Connections>
+					</FeatureArtPiece>
+					<FeatureArtPiece>
+						<ModelFile>Art/Terrain/Features/IcePack2/Ice08_01.nif</ModelFile>
+						<ModelFile>Art/Terrain/Features/IcePack2/Ice08_02.nif</ModelFile>
+						<ModelFile>Art/Terrain/Features/IcePack2/Ice08_03.nif</ModelFile>
+						<Connections>SW</Connections>
+					</FeatureArtPiece>
+					<FeatureArtPiece>
+						<ModelFile>Art/Terrain/Features/IcePack2/Ice09_01.nif</ModelFile>
+						<ModelFile>Art/Terrain/Features/IcePack2/Ice09_02.nif</ModelFile>
+						<ModelFile>Art/Terrain/Features/IcePack2/Ice09_03.nif</ModelFile>
+						<Connections>NW SW</Connections>
+					</FeatureArtPiece>
+					<FeatureArtPiece>
+						<ModelFile>Art/Terrain/Features/IcePack2/Ice10_01.nif</ModelFile>
+						<ModelFile>Art/Terrain/Features/IcePack2/Ice10_02.nif</ModelFile>
+						<ModelFile>Art/Terrain/Features/IcePack2/Ice10_03.nif</ModelFile>
+						<Connections>NE SW</Connections>
+					</FeatureArtPiece>
+					<FeatureArtPiece>
+						<ModelFile>Art/Terrain/Features/IcePack2/Ice11_01.nif</ModelFile>
+						<ModelFile>Art/Terrain/Features/IcePack2/Ice11_02.nif</ModelFile>
+						<ModelFile>Art/Terrain/Features/IcePack2/Ice11_03.nif</ModelFile>
+						<Connections>NW NE SW</Connections>
+					</FeatureArtPiece>
+					<FeatureArtPiece>
+						<ModelFile>Art/Terrain/Features/IcePack2/Ice12_01.nif</ModelFile>
+						<ModelFile>Art/Terrain/Features/IcePack2/Ice12_02.nif</ModelFile>
+						<ModelFile>Art/Terrain/Features/IcePack2/Ice12_03.nif</ModelFile>
+						<Connections>SE SW</Connections>
+					</FeatureArtPiece>
+					<FeatureArtPiece>
+						<ModelFile>Art/Terrain/Features/IcePack2/Ice13_01.nif</ModelFile>
+						<ModelFile>Art/Terrain/Features/IcePack2/Ice13_02.nif</ModelFile>
+						<ModelFile>Art/Terrain/Features/IcePack2/Ice13_03.nif</ModelFile>
+						<Connections>NW SE SW</Connections>
+					</FeatureArtPiece>
+					<FeatureArtPiece>
+						<ModelFile>Art/Terrain/Features/IcePack2/Ice14_01.nif</ModelFile>
+						<ModelFile>Art/Terrain/Features/IcePack2/Ice14_02.nif</ModelFile>
+						<ModelFile>Art/Terrain/Features/IcePack2/Ice14_03.nif</ModelFile>
+						<Connections>NE SE SW</Connections>
+					</FeatureArtPiece>
+					<FeatureArtPiece>
+						<ModelFile>Art/Terrain/Features/IcePack2/Ice15_01.nif</ModelFile>
+						<ModelFile>Art/Terrain/Features/IcePack2/Ice15_02.nif</ModelFile>
+						<ModelFile>Art/Terrain/Features/IcePack2/Ice15_03.nif</ModelFile>
+						<ModelFile>Art/Terrain/Features/IcePack2/Ice15_04.nif</ModelFile>
+						<ModelFile>Art/Terrain/Features/IcePack2/Ice15_05.nif</ModelFile>
+						<ModelFile>Art/Terrain/Features/IcePack2/Ice15_06.nif</ModelFile>
+						<ModelFile>Art/Terrain/Features/IcePack2/Ice15_07.nif</ModelFile>
+						<ModelFile>Art/Terrain/Features/IcePack2/Ice15_08.nif</ModelFile>
+						<Connections>NW NE SE SW</Connections>
+					</FeatureArtPiece>
+				</FeatureArtPieces>
+				<FeatureDummyNodes/>
+				<bGenerateRotations>0</bGenerateRotations>
+				<VarietyButton>Art/Interface/Buttons/TerrainFeatures/Ice.dds</VarietyButton>
+			</FeatureVariety>
+		</FeatureArtInfo>
+		<FeatureArtInfo>
+			<Type>ART_DEF_FEATURE_AUYANTEPUI</Type>
+			<bAnimated>0</bAnimated>
+			<bRiverArt>0</bRiverArt>
+			<TileArtType>TILE_ART_TYPE_NONE</TileArtType>
+			<LightType>LIGHT_TYPE_SUN</LightType>
+			<fScale>1.5</fScale>
+			<fInterfaceScale>1.0</fInterfaceScale>
+			<Button>Art/Natural Wonders/Auyantepui/Button_Auyantepui.dds</Button>
+			<FeatureVariety>
+				<FeatureArtPieces>
+					<FeatureArtPiece>
+						<ModelFile>Art/Natural Wonders/Auyantepui/tepui_autana.nif</ModelFile>
+						<Connections></Connections>
+					</FeatureArtPiece>
+				</FeatureArtPieces>
+				<FeatureDummyNodes/>
+				<bGenerateRotations>0</bGenerateRotations>
+				<VarietyButton>Art/Natural Wonders/Auyantepui/Button_Auyantepui.dds</VarietyButton>
+			</FeatureVariety>
+		</FeatureArtInfo>
+		<FeatureArtInfo>
+			<Type>ART_DEF_FEATURE_GREAT_BARRIER</Type>
+			<bAnimated>0</bAnimated>
+			<bRiverArt>0</bRiverArt>
+			<TileArtType>TILE_ART_TYPE_HALF_TILING</TileArtType>
+			<LightType>LIGHT_TYPE_SUN</LightType>
+			<fScale>1.2</fScale>
+			<fInterfaceScale>1.0</fInterfaceScale>
+			<Button>Art/Natural Wonders/Great Barrier/Coral.dds</Button>
+			<FeatureVariety>
+				<FeatureArtPieces>
+					<FeatureArtPiece>
+						<ModelFile>Art/Natural Wonders/Great Barrier/fungus01_01.nif</ModelFile>
+						<Connections>NW</Connections>
+					</FeatureArtPiece>
+					<FeatureArtPiece>
+						<ModelFile>Art/Natural Wonders/Great Barrier/fungus02_01.nif</ModelFile>
+						<Connections>NE</Connections>
+					</FeatureArtPiece>
+					<FeatureArtPiece>
+						<ModelFile>Art/Natural Wonders/Great Barrier/fungus03_01.nif</ModelFile>
+						<Connections>NW NE</Connections>
+					</FeatureArtPiece>
+					<FeatureArtPiece>
+						<ModelFile>Art/Natural Wonders/Great Barrier/fungus04_01.nif</ModelFile>
+						<Connections>SE</Connections>
+					</FeatureArtPiece>
+					<FeatureArtPiece>
+						<ModelFile>Art/Natural Wonders/Great Barrier/fungus05_01.nif</ModelFile>
+						<Connections>NW SE</Connections>
+					</FeatureArtPiece>
+					<FeatureArtPiece>
+						<ModelFile>Art/Natural Wonders/Great Barrier/fungus06_01.nif</ModelFile>
+						<Connections>NE SE</Connections>
+					</FeatureArtPiece>
+					<FeatureArtPiece>
+						<ModelFile>Art/Natural Wonders/Great Barrier/fungus07_01.nif</ModelFile>
+						<Connections>NW NE SE</Connections>
+					</FeatureArtPiece>
+					<FeatureArtPiece>
+						<ModelFile>Art/Natural Wonders/Great Barrier/fungus08_01.nif</ModelFile>
+						<Connections>SW</Connections>
+					</FeatureArtPiece>
+					<FeatureArtPiece>
+						<ModelFile>Art/Natural Wonders/Great Barrier/fungus09_01.nif</ModelFile>
+						<Connections>NW SW</Connections>
+					</FeatureArtPiece>
+					<FeatureArtPiece>
+						<ModelFile>Art/Natural Wonders/Great Barrier/fungus10_01.nif</ModelFile>
+						<Connections>NE SW</Connections>
+					</FeatureArtPiece>
+					<FeatureArtPiece>
+						<ModelFile>Art/Natural Wonders/Great Barrier/fungus11_01.nif</ModelFile>
+						<Connections>NW NE SW</Connections>
+					</FeatureArtPiece>
+					<FeatureArtPiece>
+						<ModelFile>Art/Natural Wonders/Great Barrier/fungus12_01.nif</ModelFile>
+						<Connections>SE SW</Connections>
+					</FeatureArtPiece>
+					<FeatureArtPiece>
+						<ModelFile>Art/Natural Wonders/Great Barrier/fungus13_01.nif</ModelFile>
+						<Connections>NW SE SW</Connections>
+					</FeatureArtPiece>
+					<FeatureArtPiece>
+						<ModelFile>Art/Natural Wonders/Great Barrier/fungus14_01.nif</ModelFile>
+						<Connections>NE SE SW</Connections>
+					</FeatureArtPiece>
+					<FeatureArtPiece>
+						<ModelFile>Art/Natural Wonders/Great Barrier/fungus15_01.nif</ModelFile>
+						<Connections>NW NE SE SW</Connections>
+					</FeatureArtPiece>
+				</FeatureArtPieces>
+				<FeatureDummyNodes/>
+				<bGenerateRotations>0</bGenerateRotations>
+				<VarietyButton>Art/Interface/Buttons/TerrainFeatures/coralreef.dds</VarietyButton>
+			</FeatureVariety>
+		</FeatureArtInfo>
+		<FeatureArtInfo>
+			<Type>ART_DEF_FEATURE_DEAD_SEA</Type>
+			<bAnimated>0</bAnimated>
+			<bRiverArt>0</bRiverArt>
+			<TileArtType>TILE_ART_TYPE_NONE</TileArtType>
+			<LightType>LIGHT_TYPE_SUN</LightType>
+			<fScale>2.5</fScale>
+			<fInterfaceScale>1.0</fInterfaceScale>
+			<Button>Art/Natural Wonders/Dead_Sea/Button.dds</Button>
+			<FeatureVariety>
+				<FeatureArtPieces>
+					<FeatureArtPiece>
+						<ModelFile>Art/Natural Wonders/Dead_Sea/mrtvemore.nif</ModelFile>
+						<Connections></Connections>
+					</FeatureArtPiece>
+				</FeatureArtPieces>
+				<FeatureDummyNodes/>
+				<bGenerateRotations>0</bGenerateRotations>
+				<VarietyButton>Art/Natural Wonders/Dead_Sea/Button.dds</VarietyButton>
+			</FeatureVariety>
+		</FeatureArtInfo>
+		<FeatureArtInfo>
+			<Type>ART_DEF_FEATURE_KILIMANJARO</Type>
+			<bAnimated>0</bAnimated>
+			<bRiverArt>0</bRiverArt>
+			<TileArtType>TILE_ART_TYPE_NONE</TileArtType>
+			<LightType>LIGHT_TYPE_SUN</LightType>
+			<fScale>8</fScale>
+			<fInterfaceScale>1.0</fInterfaceScale>
+			<Button>Art/Natural Wonders/Kilimanjaro/button.dds</Button>
+			<FeatureVariety>
+				<FeatureArtPieces>
+					<FeatureArtPiece>
+						<ModelFile>Art/Natural Wonders/Kilimanjaro/Kilimanjaro.nif</ModelFile>
+						<Connections></Connections>
+					</FeatureArtPiece>
+				</FeatureArtPieces>
+				<FeatureDummyNodes/>
+				<bGenerateRotations>0</bGenerateRotations>
+				<VarietyButton>Art/Natural Wonders/Kilimanjaro/button.dds</VarietyButton>
+			</FeatureVariety>
+		</FeatureArtInfo>
+		<FeatureArtInfo>
+			<Type>ART_DEF_FEATURE_EVEREST</Type>
+			<bAnimated>0</bAnimated>
+			<bRiverArt>0</bRiverArt>
+			<TileArtType>TILE_ART_TYPE_NONE</TileArtType>
+			<LightType>LIGHT_TYPE_SUN</LightType>
+			<fScale>5</fScale>
+			<fInterfaceScale>1.0</fInterfaceScale>
+			<Button>Art/Natural Wonders/Everest/button.dds</Button>
+			<FeatureVariety>
+				<FeatureArtPieces>
+					<FeatureArtPiece>
+						<ModelFile>Art/Natural Wonders/Everest/Everest04.nif</ModelFile>
+						<Connections></Connections>
+					</FeatureArtPiece>
+				</FeatureArtPieces>
+				<FeatureDummyNodes/>
+				<bGenerateRotations>1</bGenerateRotations>
+				<VarietyButton>Art/Natural Wonders/Everest/button.dds</VarietyButton>
+			</FeatureVariety>
+		</FeatureArtInfo>
+		<FeatureArtInfo>
+			<Type>ART_DEF_FEATURE_FUJI</Type>
+			<bAnimated>0</bAnimated>
+			<bRiverArt>0</bRiverArt>
+			<TileArtType>TILE_ART_TYPE_NONE</TileArtType>
+			<LightType>LIGHT_TYPE_SUN</LightType>
+			<fScale>6</fScale>
+			<fInterfaceScale>1.0</fInterfaceScale>
+			<Button>Art/Natural Wonders/Fuji/button.dds</Button>
+			<FeatureVariety>
+				<FeatureArtPieces>
+					<FeatureArtPiece>
+						<ModelFile>Art/Natural Wonders/Fuji/Fuji.nif</ModelFile>
+						<Connections></Connections>
+					</FeatureArtPiece>
+				</FeatureArtPieces>
+				<FeatureDummyNodes/>
+				<bGenerateRotations>0</bGenerateRotations>
+				<VarietyButton>Art/Natural Wonders/Fuji/button.dds</VarietyButton>
+			</FeatureVariety>
+		</FeatureArtInfo>
+		<FeatureArtInfo>
+			<Type>ART_DEF_FEATURE_NGORONGORO_CRATER</Type>
+			<bAnimated>1</bAnimated>
+			<bRiverArt>0</bRiverArt>
+			<TileArtType>TILE_ART_TYPE_NONE</TileArtType>
+			<LightType>LIGHT_TYPE_SUN</LightType>
+			<fScale>1.2</fScale>
+			<fInterfaceScale>1.0</fInterfaceScale>
+			<Button>Art/Natural Wonders/Ngorongoro/button.dds</Button>
+			<FeatureVariety>
+				<FeatureArtPieces>
+					<FeatureArtPiece>
+						<ModelFile>Art/Natural Wonders/Ngorongoro/ngorongoro.nif</ModelFile>
+						<Connections></Connections>
+					</FeatureArtPiece>
+				</FeatureArtPieces>
+				<FeatureDummyNodes/>
+				<bGenerateRotations>0</bGenerateRotations>
+				<VarietyButton>Art/Natural Wonders/Ngorongoro/button.dds</VarietyButton>
+			</FeatureVariety>
+		</FeatureArtInfo>
+		<FeatureArtInfo>
+			<Type>ART_DEF_FEATURE_AURORA</Type>
+			<bAnimated>1</bAnimated>
+			<bRiverArt>0</bRiverArt>
+			<TileArtType>TILE_ART_TYPE_NONE</TileArtType>
+			<LightType>LIGHT_TYPE_SUN</LightType>
+			<fScale>25</fScale>
+			<fInterfaceScale>1.0</fInterfaceScale>
+			<Button>Art/Natural Wonders/Aurora/button.dds</Button>
+			<FeatureVariety>
+				<FeatureArtPieces>
+					<FeatureArtPiece>
+						<ModelFile>Art/Natural Wonders/Aurora/aurora.nif</ModelFile>
+						<Connections></Connections>
+					</FeatureArtPiece>
+				</FeatureArtPieces>
+				<FeatureDummyNodes/>
+				<bGenerateRotations>0</bGenerateRotations>
+				<VarietyButton>Art/Natural Wonders/Aurora/button.dds</VarietyButton>
+			</FeatureVariety>
+		</FeatureArtInfo>
+		<FeatureArtInfo>
+			<Type>ART_DEF_FEATURE_BARRINGER_CRATER</Type>
+			<bAnimated>0</bAnimated>
+			<bRiverArt>0</bRiverArt>
+			<TileArtType>TILE_ART_TYPE_NONE</TileArtType>
+			<LightType>LIGHT_TYPE_SUN</LightType>
+			<fScale>1.5</fScale>
+			<fInterfaceScale>1.0</fInterfaceScale>
+			<Button>Art/Natural Wonders/Barringer/button.dds</Button>
+			<FeatureVariety>
+				<FeatureArtPieces>
+					<FeatureArtPiece>
+						<ModelFile>Art/Natural Wonders/Barringer/BarringerCrater.nif</ModelFile>
+						<Connections></Connections>
+					</FeatureArtPiece>
+				</FeatureArtPieces>
+				<FeatureDummyNodes/>
+				<bGenerateRotations>0</bGenerateRotations>
+				<VarietyButton>Art/Natural Wonders/Barringer/button.dds</VarietyButton>
+			</FeatureVariety>
+		</FeatureArtInfo>
+		<FeatureArtInfo>
+			<Type>ART_DEF_FEATURE_SINAI</Type>
+			<bAnimated>0</bAnimated>
+			<bRiverArt>0</bRiverArt>
+			<TileArtType>TILE_ART_TYPE_NONE</TileArtType>
+			<LightType>LIGHT_TYPE_SUN</LightType>
+			<fScale>4.5</fScale>
+			<fInterfaceScale>1.0</fInterfaceScale>
+			<Button>Art/Natural Wonders/Sinai/Sinai.dds</Button>
+			<FeatureVariety>
+				<FeatureArtPieces>
+					<FeatureArtPiece>
+						<ModelFile>Art/Natural Wonders/Sinai/pousthora.nif</ModelFile-->
+						<Connections></Connections>
+					</FeatureArtPiece>
+				</FeatureArtPieces>
+				<FeatureDummyNodes/>
+				<bGenerateRotations>0</bGenerateRotations>
+				<VarietyButton>Art/Natural Wonders/Sinai/Sinai.dds</VarietyButton>
+			</FeatureVariety>
+		</FeatureArtInfo>
+		<FeatureArtInfo>
+			<Type>ART_DEF_FEATURE_ULURU</Type>
+			<bAnimated>0</bAnimated>
+			<bRiverArt>0</bRiverArt>
+			<TileArtType>TILE_ART_TYPE_NONE</TileArtType>
+			<LightType>LIGHT_TYPE_SUN</LightType>
+			<fScale>4</fScale>
+			<fInterfaceScale>1.0</fInterfaceScale>
+			<Button>Art/Natural Wonders/uluru/button.dds</Button>
+			<FeatureVariety>
+				<FeatureArtPieces>
+					<FeatureArtPiece>
+						<ModelFile>Art/Natural Wonders/Uluru/Uluru.nif</ModelFile>
+						<Connections></Connections>
+					</FeatureArtPiece>
+				</FeatureArtPieces>
+				<FeatureDummyNodes/>
+				<bGenerateRotations>0</bGenerateRotations>
+				<VarietyButton>Art/Natural Wonders/uluru/button.dds</VarietyButton>
+			</FeatureVariety>
+		</FeatureArtInfo>
+		<FeatureArtInfo>
+			<Type>ART_DEF_FEATURE_PRAVCICKA_BRANA</Type>
+			<bAnimated>0</bAnimated>
+			<bRiverArt>0</bRiverArt>
+			<TileArtType>TILE_ART_TYPE_NONE</TileArtType>
+			<LightType>LIGHT_TYPE_SUN</LightType>
+			<fScale>4</fScale>
+			<fInterfaceScale>1.0</fInterfaceScale>
+			<Button>Art/Natural Wonders/Pravcicka Brana/Pravcicka.dds</Button>
+			<FeatureVariety>
+				<FeatureArtPieces>
+					<FeatureArtPiece>
+						<ModelFile>Art/Natural Wonders/Pravcicka Brana/Brana.nif</ModelFile>
+						<Connections></Connections>
+					</FeatureArtPiece>
+				</FeatureArtPieces>
+				<FeatureDummyNodes/>
+				<bGenerateRotations>0</bGenerateRotations>
+				<VarietyButton>Art/Natural Wonders/Pravcicka Brana/Pravcicka.dds</VarietyButton>
+			</FeatureVariety>
+		</FeatureArtInfo>
+		<FeatureArtInfo>
+			<Type>ART_DEF_FEATURE_PAMUKKALE</Type>
+			<bAnimated>0</bAnimated>
+			<bRiverArt>0</bRiverArt>
+			<TileArtType>TILE_ART_TYPE_NONE</TileArtType>
+			<LightType>LIGHT_TYPE_SUN</LightType>
+			<fScale>3.4</fScale>
+			<fInterfaceScale>1.0</fInterfaceScale>
+			<Button>Art/Natural Wonders/Pamukkale/button.dds</Button>
+			<FeatureVariety>
+				<FeatureArtPieces>
+					<FeatureArtPiece>
+						<ModelFile>Art/Natural Wonders/Pamukkale/pamukkale.nif</ModelFile>
+						<Connections></Connections>
+					</FeatureArtPiece>
+				</FeatureArtPieces>
+				<FeatureDummyNodes/>
+				<bGenerateRotations>0</bGenerateRotations>
+				<VarietyButton>Art/Natural Wonders/Pamukkale/button.dds</VarietyButton>
+			</FeatureVariety>
+		</FeatureArtInfo>
+		<FeatureArtInfo>
+			<Type>ART_DEF_FEATURE_SUGARLOAF</Type>
+			<bAnimated>0</bAnimated>
+			<bRiverArt>0</bRiverArt>
+			<TileArtType>TILE_ART_TYPE_NONE</TileArtType>
+			<LightType>LIGHT_TYPE_SUN</LightType>
+			<fScale>0.0025</fScale>
+			<fInterfaceScale>1.0</fInterfaceScale>
+			<Button>Art/Natural Wonders/Sugarloaf Mountain/button.dds</Button>
+			<FeatureVariety>
+				<FeatureArtPieces>
+					<FeatureArtPiece>
+						<ModelFile>Art/Natural Wonders/Sugarloaf Mountain/Sugarloaf.nif</ModelFile>
+						<Connections></Connections>
+					</FeatureArtPiece>
+				</FeatureArtPieces>
+				<FeatureDummyNodes/>
+				<bGenerateRotations>0</bGenerateRotations>
+				<VarietyButton>Art/Natural Wonders/Sugarloaf Mountain/button.dds</VarietyButton>
+			</FeatureVariety>
+		</FeatureArtInfo>
+		<FeatureArtInfo>
+			<Type>ART_DEF_FEATURE_VICTORIA_FALLS</Type>
+			<bAnimated>1</bAnimated>
+			<bRiverArt>0</bRiverArt>
+			<TileArtType>TILE_ART_TYPE_NONE</TileArtType>
+			<LightType>LIGHT_TYPE_SUN</LightType>
+			<fScale>1.4</fScale>
+			<fInterfaceScale>1.0</fInterfaceScale>
+			<Button>Art/Natural Wonders/Victoria_Falls/button.dds</Button>
+			<FeatureVariety>
+				<FeatureArtPieces>
+					<FeatureArtPiece>
+						<ModelFile>Art/Natural Wonders/Victoria_Falls/falls03.nif</ModelFile>
+						<Connections></Connections>
+					</FeatureArtPiece>
+				</FeatureArtPieces>
+				<FeatureDummyNodes/>
+				<bGenerateRotations>0</bGenerateRotations>
+				<VarietyButton>Art/Natural Wonders/Victoria_Falls/button.dds</VarietyButton>
+			</FeatureVariety>
+		</FeatureArtInfo>
+		<FeatureArtInfo>
+			<Type>ART_DEF_FEATURE_SOPKA</Type>
+			<bAnimated>1</bAnimated>
+			<bRiverArt>0</bRiverArt>
+			<TileArtType>TILE_ART_TYPE_NONE</TileArtType>
+			<LightType>LIGHT_TYPE_SUN</LightType>
+			<fScale>5</fScale>
+			<fInterfaceScale>1.0</fInterfaceScale>
+			<Button>Art/Natural Wonders/sopka/button.dds</Button>
+			<FeatureVariety>
+				<FeatureArtPieces>
+					<FeatureArtPiece>
+						<ModelFile>Art/Natural Wonders/sopka/sopka3new.nif</ModelFile>
+						<Connections></Connections>
+					</FeatureArtPiece>
+				</FeatureArtPieces>
+				<FeatureDummyNodes/>
+				<bGenerateRotations>0</bGenerateRotations>
+				<VarietyButton>Art/Natural Wonders/sopka/button.dds</VarietyButton>
+			</FeatureVariety>
+		</FeatureArtInfo>
+		<FeatureArtInfo>
+			<Type>ART_DEF_FEATURE_DEVILS_TABLE</Type>
+			<bAnimated>0</bAnimated>
+			<bRiverArt>0</bRiverArt>
+			<TileArtType>TILE_ART_TYPE_NONE</TileArtType>
+			<LightType>LIGHT_TYPE_SUN</LightType>
+			<fScale>0.2</fScale>
+			<fInterfaceScale>1.0</fInterfaceScale>
+			<Button>Art/Natural Wonders/Devil's Table/button.dds</Button>
+			<FeatureVariety>
+				<FeatureArtPieces>
+					<FeatureArtPiece>
+						<ModelFile>Art/Natural Wonders/Devil's Table/table.nif</ModelFile>
+						<Connections></Connections>
+					</FeatureArtPiece>
+				</FeatureArtPieces>
+				<FeatureDummyNodes/>
+				<bGenerateRotations>0</bGenerateRotations>
+				<VarietyButton>Art/Natural Wonders/Devil's Table/button.dds</VarietyButton>
+			</FeatureVariety>
+		</FeatureArtInfo>
+		<FeatureArtInfo>
+			<Type>ART_DEF_FEATURE_NUKUORO</Type>
+			<bAnimated>0</bAnimated>
+			<bRiverArt>0</bRiverArt>
+			<TileArtType>TILE_ART_TYPE_NONE</TileArtType>
+			<LightType>LIGHT_TYPE_SUN</LightType>
+			<fScale>1.5</fScale>
+			<fInterfaceScale>1.0</fInterfaceScale>
+			<Button>Art/Natural Wonders/Nukuoro/button.dds</Button>
+			<FeatureVariety>
+				<FeatureArtPieces>
+					<FeatureArtPiece>
+						<ModelFile>Art/Natural Wonders/Nukuoro/atolus.nif</ModelFile>
+						<Connections></Connections>
+					</FeatureArtPiece>
+				</FeatureArtPieces>
+				<FeatureDummyNodes/>
+				<bGenerateRotations>0</bGenerateRotations>
+				<VarietyButton>Art/Natural Wonders/Nukuoro/button.dds</VarietyButton>
+			</FeatureVariety>
+		</FeatureArtInfo>
+		<FeatureArtInfo>
+			<Type>ART_DEF_FEATURE_BAIKAL</Type>
+			<bAnimated>0</bAnimated>
+			<bRiverArt>0</bRiverArt>
+			<TileArtType>TILE_ART_TYPE_NONE</TileArtType>
+			<LightType>LIGHT_TYPE_SUN</LightType>
+			<fScale>4.0</fScale>
+			<fInterfaceScale>1.0</fInterfaceScale>
+			<Button>Art/Natural Wonders/Baikal/Baikal.dds</Button>
+			<FeatureVariety>
+				<FeatureArtPieces>
+					<FeatureArtPiece>
+						<ModelFile>Art/Natural Wonders/Baikal/Bajkal4.nif</ModelFile>
+						<Connections></Connections>
+					</FeatureArtPiece>
+				</FeatureArtPieces>
+				<FeatureDummyNodes/>
+				<bGenerateRotations>0</bGenerateRotations>
+				<VarietyButton>Art/Natural Wonders/Baikal/Baikal.dds</VarietyButton>
+			</FeatureVariety>
+		</FeatureArtInfo>
+		<FeatureArtInfo>
+			<Type>ART_DEF_FEATURE_BASALT_ORGAN</Type>
+			<bAnimated>0</bAnimated>
+			<bRiverArt>0</bRiverArt>
+			<TileArtType>TILE_ART_TYPE_NONE</TileArtType>
+			<LightType>LIGHT_TYPE_SUN</LightType>
+			<fScale>2</fScale>
+			<fInterfaceScale>1.0</fInterfaceScale>
+			<Button>Art/Natural Wonders/Basalt/Basalt.dds</Button>
+			<FeatureVariety>
+				<FeatureArtPieces>
+					<FeatureArtPiece>
+						<ModelFile>Art/Natural Wonders/Basalt/varhany.nif</ModelFile>
+						<Connections></Connections>
+					</FeatureArtPiece>
+				</FeatureArtPieces>
+				<FeatureDummyNodes/>
+				<bGenerateRotations>0</bGenerateRotations>
+				<VarietyButton>Art/Natural Wonders/Basalt/Basalt.dds</VarietyButton>
+			</FeatureVariety>
+		</FeatureArtInfo>
+		<FeatureArtInfo>
+			<Type>ART_DEF_FEATURE_KRAKATOA</Type>
+			<bAnimated>1</bAnimated>
+			<bRiverArt>0</bRiverArt>
+			<TileArtType>TILE_ART_TYPE_NONE</TileArtType>
+			<LightType>LIGHT_TYPE_SUN</LightType>
+			<fScale>1.8</fScale>
+			<fInterfaceScale>1.0</fInterfaceScale>
+			<Button>Art/Natural Wonders/Krakatoa/Krakatoa.dds</Button>
+			<FeatureVariety>
+				<FeatureArtPieces>
+					<FeatureArtPiece>
+						<ModelFile>Art/Natural Wonders/Krakatoa/sopka7.nif</ModelFile>
+						<Connections></Connections>
+					</FeatureArtPiece>
+				</FeatureArtPieces>
+				<FeatureDummyNodes/>
+				<bGenerateRotations>0</bGenerateRotations>
+				<VarietyButton>Art/Natural Wonders/Krakatoa/Krakatoa.dds</VarietyButton>
+			</FeatureVariety>
+		</FeatureArtInfo>
+		<FeatureArtInfo>
+			<Type>ART_DEF_FEATURE_SHARK_BAY</Type>
+			<bAnimated>1</bAnimated>
+			<bRiverArt>0</bRiverArt>
+			<TileArtType>TILE_ART_TYPE_NONE</TileArtType>
+			<LightType>LIGHT_TYPE_SUN</LightType>
+			<fScale>2</fScale>
+			<fInterfaceScale>1.0</fInterfaceScale>
+			<Button>Art/Natural Wonders/Shark Bay/button.dds</Button>
+			<FeatureVariety>
+				<FeatureArtPieces>
+					<FeatureArtPiece>
+						<ModelFile>Art/Natural Wonders/Shark Bay/shark_bay.nif</ModelFile>
+						<Connections></Connections>
+					</FeatureArtPiece>
+				</FeatureArtPieces>
+				<FeatureDummyNodes/>
+				<bGenerateRotations>0</bGenerateRotations>
+				<VarietyButton>Art/Natural Wonders/Shark Bay/button.dds</VarietyButton>
+			</FeatureVariety>
+		</FeatureArtInfo>
+		<FeatureArtInfo>
+			<Type>ART_DEF_FEATURE_WHITE_DESERT</Type>
+			<bAnimated>0</bAnimated>
+			<bRiverArt>0</bRiverArt>
+			<TileArtType>TILE_ART_TYPE_NONE</TileArtType>
+			<LightType>LIGHT_TYPE_SUN</LightType>
+			<fScale>1.5</fScale>
+			<fInterfaceScale>1.0</fInterfaceScale>
+			<Button>Art/Natural Wonders/WHITE_DESERT/Button_WHITE_DESERT.dds</Button>
+			<FeatureVariety>
+				<FeatureArtPieces>
+					<FeatureArtPiece>
+						<ModelFile>Art/Natural Wonders/WHITE_DESERT/white_desert3.nif</ModelFile>
+						<Connections></Connections>
+					</FeatureArtPiece>
+				</FeatureArtPieces>
+				<FeatureDummyNodes/>
+				<bGenerateRotations>0</bGenerateRotations>
+				<VarietyButton>Art/Natural Wonders/WHITE_DESERT/Button_WHITE_DESERT.dds</VarietyButton>
+			</FeatureVariety>
+		</FeatureArtInfo>
+		<FeatureArtInfo>
+			<Type>ART_DEF_FEATURE_ZHANGYE</Type>
+			<bAnimated>0</bAnimated>
+			<bRiverArt>0</bRiverArt>
+			<TileArtType>TILE_ART_TYPE_NONE</TileArtType>
+			<LightType>LIGHT_TYPE_SUN</LightType>
+			<fScale>2.5</fScale>
+			<fInterfaceScale>1.0</fInterfaceScale>
+			<Button>Art/Natural Wonders/ZHANGYE/Button_ZHANGYE.dds</Button>
+			<FeatureVariety>
+				<FeatureArtPieces>
+					<FeatureArtPiece>
+						<ModelFile>Art/Natural Wonders/ZHANGYE/Rainbow Mountains.nif</ModelFile>
+						<Connections></Connections>
+					</FeatureArtPiece>
+				</FeatureArtPieces>
+				<FeatureDummyNodes/>
+				<bGenerateRotations>0</bGenerateRotations>
+				<VarietyButton>Art/Natural Wonders/ZHANGYE/Button_ZHANGYE.dds</VarietyButton>
+			</FeatureVariety>
+		</FeatureArtInfo>
+		<FeatureArtInfo>
+			<Type>ART_DEF_FEATURE_GRAND_CANYON</Type>
+			<bAnimated>0</bAnimated>
+			<bRiverArt>0</bRiverArt>
+			<TileArtType>TILE_ART_TYPE_NONE</TileArtType>
+			<LightType>LIGHT_TYPE_SUN</LightType>
+			<fScale>25.5</fScale>
+			<fInterfaceScale>1.0</fInterfaceScale>
+			<Button>Art/Natural Wonders/GRAND_CANYON/Button_GRAND_CANYON.dds</Button>
+			<FeatureVariety>
+				<FeatureArtPieces>
+					<FeatureArtPiece>
+						<ModelFile>Art/Natural Wonders/GRAND_CANYON/canyon.nif</ModelFile>
+						<Connections></Connections>
+					</FeatureArtPiece>
+				</FeatureArtPieces>
+				<FeatureDummyNodes/>
+				<bGenerateRotations>0</bGenerateRotations>
+				<VarietyButton>Art/Natural Wonders/GRAND_CANYON/Button_GRAND_CANYON.dds</VarietyButton>
+			</FeatureVariety>
+		</FeatureArtInfo>
+		<FeatureArtInfo>
+			<Type>ART_DEF_FEATURE_VOLCANO_ACTIVE</Type>
+			<bAnimated>1</bAnimated>
+			<bRiverArt>0</bRiverArt>
+			<TileArtType>TILE_ART_TYPE_NONE</TileArtType>
+			<LightType>LIGHT_TYPE_SUN</LightType>
+			<fScale>1.0</fScale>
+			<fInterfaceScale>1.0</fInterfaceScale>
+			<Button>Art/Interface/Buttons/TerrainFeatures/Volcano.dds</Button>
+			<FeatureVariety>
+				<FeatureArtPieces>
+					<FeatureArtPiece>
+						<ModelFile>Art/Terrain/Features/Volcano2/Volcano_old.nif</ModelFile>
+						<Connections/>
+					</FeatureArtPiece>
+				</FeatureArtPieces>
+				<FeatureDummyNodes/>
+				<bGenerateRotations>0</bGenerateRotations>
+				<VarietyButton>Art/Interface/Buttons/TerrainFeatures/Volcano.dds</VarietyButton>
+			</FeatureVariety>
+		</FeatureArtInfo>
+		<FeatureArtInfo>
+			<Type>ART_DEF_FEATURE_VOLCANO_DORMANT</Type>
+			<bAnimated>1</bAnimated>
+			<bRiverArt>0</bRiverArt>
+			<TileArtType>TILE_ART_TYPE_NONE</TileArtType>
+			<LightType>LIGHT_TYPE_SUN</LightType>
+			<fScale>1.2</fScale>
+			<fInterfaceScale>1.2</fInterfaceScale>
+			<Button>Art/Interface/Buttons/TerrainFeatures/Volcano2.dds</Button>
+			<FeatureVariety>
+				<FeatureArtPieces>
+					<FeatureArtPiece>
+						<ModelFile>Art/Terrain/Features/Volcano2/volcano_old_dormant.nif</ModelFile>
+						<Connections/>
+					</FeatureArtPiece>
+				</FeatureArtPieces>
+				<FeatureDummyNodes/>
+				<bGenerateRotations>0</bGenerateRotations>
+				<VarietyButton>Art/Interface/Buttons/TerrainFeatures/Volcano2.dds</VarietyButton>
+			</FeatureVariety>
+		</FeatureArtInfo>
+		<FeatureArtInfo>
+			<Type>ART_DEF_FEATURE_FOREST_BURNT</Type>
+			<bAnimated>0</bAnimated>
+			<bRiverArt>0</bRiverArt>
+			<TileArtType>TILE_ART_TYPE_TREES</TileArtType>
+			<LightType>LIGHT_TYPE_SUN</LightType>
+			<fScale>1.0</fScale>
+			<fInterfaceScale>1.0</fInterfaceScale>
+			<Button>, ,Art/Interface/Buttons/Atlases/CoM_Terrain.dds,1,5</Button>
+			<FeatureVariety>
+				<FeatureArtPieces>
+					<FeatureArtPiece>
+						<ModelFile>Art/Terrain/Features/Forest_Burnt/Burnt_Forest_NE.nif</ModelFile>
+						<Connections>NE</Connections>
+					</FeatureArtPiece>
+					<FeatureArtPiece>
+						<ModelFile>Art/Terrain/Features/Forest_Burnt/Burnt_Forest_NE_NW.nif</ModelFile>
+						<Connections>NE NW</Connections>
+					</FeatureArtPiece>
+					<FeatureArtPiece>
+						<ModelFile>Art/Terrain/Features/Forest_Burnt/Burnt_Forest_NE_SE.nif</ModelFile>
+						<Connections>NE SE</Connections>
+					</FeatureArtPiece>
+					<FeatureArtPiece>
+						<ModelFile>Art/Terrain/Features/Forest_Burnt/Burnt_Forest_NE_SE_SW.nif</ModelFile>
+						<Connections>NE SE SW</Connections>
+					</FeatureArtPiece>
+					<FeatureArtPiece>
+						<ModelFile>Art/Terrain/Features/Forest_Burnt/Burnt_Forest_NE_SW.nif</ModelFile>
+						<Connections>NE SW</Connections>
+					</FeatureArtPiece>
+					<FeatureArtPiece>
+						<ModelFile>Art/Terrain/Features/Forest_Burnt/Burnt_Forest_NW.nif</ModelFile>
+						<Connections>NW</Connections>
+					</FeatureArtPiece>
+					<FeatureArtPiece>
+						<ModelFile>Art/Terrain/Features/Forest_Burnt/Burnt_Forest_NW_NE_SE.nif</ModelFile>
+						<Connections>NW NE SE</Connections>
+					</FeatureArtPiece>
+					<FeatureArtPiece>
+						<ModelFile>Art/Terrain/Features/Forest_Burnt/Burnt_Forest_NW_NE_SW.nif</ModelFile>
+						<Connections>NW NE SW</Connections>
+					</FeatureArtPiece>
+					<FeatureArtPiece>
+						<ModelFile>Art/Terrain/Features/Forest_Burnt/Burnt_Forest_NW_NE_SE_SW.nif</ModelFile>
+						<Connections>NW NE SE SW</Connections>
+					</FeatureArtPiece>
+					<FeatureArtPiece>
+						<ModelFile>Art/Terrain/Features/Forest_Burnt/Burnt_Forest_NW_SE.nif</ModelFile>
+						<Connections>NW SE</Connections>
+					</FeatureArtPiece>
+					<FeatureArtPiece>
+						<ModelFile>Art/Terrain/Features/Forest_Burnt/Burnt_Forest_NW_SE_SW.nif</ModelFile>
+						<Connections>NW SE SW</Connections>
+					</FeatureArtPiece>
+					<FeatureArtPiece>
+						<ModelFile>Art/Terrain/Features/Forest_Burnt/Burnt_Forest_NW_SW.nif</ModelFile>
+						<Connections>NW SW</Connections>
+					</FeatureArtPiece>
+					<FeatureArtPiece>
+						<ModelFile>Art/Terrain/Features/Forest_Burnt/Burnt_Forest_SE.nif</ModelFile>
+						<Connections>SE</Connections>
+					</FeatureArtPiece>
+					<FeatureArtPiece>
+						<ModelFile>Art/Terrain/Features/Forest_Burnt/Burnt_Forest_SE_SW.nif</ModelFile>
+						<Connections>SE SW</Connections>
+					</FeatureArtPiece>
+					<FeatureArtPiece>
+						<ModelFile>Art/Terrain/Features/Forest_Burnt/Burnt_Forest_SW.nif</ModelFile>
+						<Connections>SW</Connections>
+					</FeatureArtPiece>
+				</FeatureArtPieces>
+				<FeatureDummyNodes/>
+				<bGenerateRotations>0</bGenerateRotations>
+				<VarietyButton>, ,Art/Interface/Buttons/Atlases/CoM_Terrain.dds,1,5</VarietyButton>
+			</FeatureVariety>
+		</FeatureArtInfo>
+		<FeatureArtInfo>
+			<Type>ART_DEF_FEATURE_JUNGLE_BURNT</Type>
+			<bAnimated>0</bAnimated>
+			<bRiverArt>0</bRiverArt>
+			<TileArtType>TILE_ART_TYPE_TREES</TileArtType>
+			<LightType>LIGHT_TYPE_SUN</LightType>
+			<fScale>1.0</fScale>
+			<fInterfaceScale>1.0</fInterfaceScale>
+			<Button>, ,Art/Interface/Buttons/Atlases/CoM_Terrain.dds,2,5</Button>
+			<FeatureVariety>
+				<FeatureArtPieces>
+					<FeatureArtPiece>
+						<ModelFile>Art/Terrain/Features/Forest_Burnt/Burnt_Forest_NE.nif</ModelFile>
+						<Connections>NE</Connections>
+					</FeatureArtPiece>
+					<FeatureArtPiece>
+						<ModelFile>Art/Terrain/Features/Forest_Burnt/Burnt_Forest_NE_NW.nif</ModelFile>
+						<Connections>NE NW</Connections>
+					</FeatureArtPiece>
+					<FeatureArtPiece>
+						<ModelFile>Art/Terrain/Features/Forest_Burnt/Burnt_Forest_NE_SE.nif</ModelFile>
+						<Connections>NE SE</Connections>
+					</FeatureArtPiece>
+					<FeatureArtPiece>
+						<ModelFile>Art/Terrain/Features/Forest_Burnt/Burnt_Forest_NE_SE_SW.nif</ModelFile>
+						<Connections>NE SE SW</Connections>
+					</FeatureArtPiece>
+					<FeatureArtPiece>
+						<ModelFile>Art/Terrain/Features/Forest_Burnt/Burnt_Forest_NE_SW.nif</ModelFile>
+						<Connections>NE SW</Connections>
+					</FeatureArtPiece>
+					<FeatureArtPiece>
+						<ModelFile>Art/Terrain/Features/Forest_Burnt/Burnt_Forest_NW.nif</ModelFile>
+						<Connections>NW</Connections>
+					</FeatureArtPiece>
+					<FeatureArtPiece>
+						<ModelFile>Art/Terrain/Features/Forest_Burnt/Burnt_Forest_NW_NE_SE.nif</ModelFile>
+						<Connections>NW NE SE</Connections>
+					</FeatureArtPiece>
+					<FeatureArtPiece>
+						<ModelFile>Art/Terrain/Features/Forest_Burnt/Burnt_Forest_NW_NE_SW.nif</ModelFile>
+						<Connections>NW NE SW</Connections>
+					</FeatureArtPiece>
+					<FeatureArtPiece>
+						<ModelFile>Art/Terrain/Features/Forest_Burnt/Burnt_Forest_NW_NE_SE_SW.nif</ModelFile>
+						<Connections>NW NE SE SW</Connections>
+					</FeatureArtPiece>
+					<FeatureArtPiece>
+						<ModelFile>Art/Terrain/Features/Forest_Burnt/Burnt_Forest_NW_SE.nif</ModelFile>
+						<Connections>NW SE</Connections>
+					</FeatureArtPiece>
+					<FeatureArtPiece>
+						<ModelFile>Art/Terrain/Features/Forest_Burnt/Burnt_Forest_NW_SE_SW.nif</ModelFile>
+						<Connections>NW SE SW</Connections>
+					</FeatureArtPiece>
+					<FeatureArtPiece>
+						<ModelFile>Art/Terrain/Features/Forest_Burnt/Burnt_Forest_NW_SW.nif</ModelFile>
+						<Connections>NW SW</Connections>
+					</FeatureArtPiece>
+					<FeatureArtPiece>
+						<ModelFile>Art/Terrain/Features/Forest_Burnt/Burnt_Forest_SE.nif</ModelFile>
+						<Connections>SE</Connections>
+					</FeatureArtPiece>
+					<FeatureArtPiece>
+						<ModelFile>Art/Terrain/Features/Forest_Burnt/Burnt_Forest_SE_SW.nif</ModelFile>
+						<Connections>SE SW</Connections>
+					</FeatureArtPiece>
+					<FeatureArtPiece>
+						<ModelFile>Art/Terrain/Features/Forest_Burnt/Burnt_Forest_SW.nif</ModelFile>
+						<Connections>SW</Connections>
+					</FeatureArtPiece>
+				</FeatureArtPieces>
+				<FeatureDummyNodes/>
+				<bGenerateRotations>0</bGenerateRotations>
+				<VarietyButton>, ,Art/Interface/Buttons/Atlases/CoM_Terrain.dds,2,5</VarietyButton>
+			</FeatureVariety>
+		</FeatureArtInfo>
+		<FeatureArtInfo>
+			<Type>ART_DEF_FEATURE_SAVANNA_BURNT</Type>
+			<bAnimated>0</bAnimated>
+			<bRiverArt>0</bRiverArt>
+			<TileArtType>TILE_ART_TYPE_TREES</TileArtType>
+			<LightType>LIGHT_TYPE_SUN</LightType>
+			<fScale>1.0</fScale>
+			<fInterfaceScale>1.0</fInterfaceScale>
+			<Button>, ,Art/Interface/Buttons/Atlases/CoM_Terrain.dds,3,5</Button>
+			<FeatureVariety>
+				<FeatureArtPieces>
+					<FeatureArtPiece>
+						<ModelFile>Art/Terrain/Features/Forest_Burnt/Burnt_Forest_NE.nif</ModelFile>
+						<Connections>NE</Connections>
+					</FeatureArtPiece>
+					<FeatureArtPiece>
+						<ModelFile>Art/Terrain/Features/Forest_Burnt/Burnt_Forest_NE_NW.nif</ModelFile>
+						<Connections>NE NW</Connections>
+					</FeatureArtPiece>
+					<FeatureArtPiece>
+						<ModelFile>Art/Terrain/Features/Forest_Burnt/Burnt_Forest_NE_SE.nif</ModelFile>
+						<Connections>NE SE</Connections>
+					</FeatureArtPiece>
+					<FeatureArtPiece>
+						<ModelFile>Art/Terrain/Features/Forest_Burnt/Burnt_Forest_NE_SE_SW.nif</ModelFile>
+						<Connections>NE SE SW</Connections>
+					</FeatureArtPiece>
+					<FeatureArtPiece>
+						<ModelFile>Art/Terrain/Features/Forest_Burnt/Burnt_Forest_NE_SW.nif</ModelFile>
+						<Connections>NE SW</Connections>
+					</FeatureArtPiece>
+					<FeatureArtPiece>
+						<ModelFile>Art/Terrain/Features/Forest_Burnt/Burnt_Forest_NW.nif</ModelFile>
+						<Connections>NW</Connections>
+					</FeatureArtPiece>
+					<FeatureArtPiece>
+						<ModelFile>Art/Terrain/Features/Forest_Burnt/Burnt_Forest_NW_NE_SE.nif</ModelFile>
+						<Connections>NW NE SE</Connections>
+					</FeatureArtPiece>
+					<FeatureArtPiece>
+						<ModelFile>Art/Terrain/Features/Forest_Burnt/Burnt_Forest_NW_NE_SW.nif</ModelFile>
+						<Connections>NW NE SW</Connections>
+					</FeatureArtPiece>
+					<FeatureArtPiece>
+						<ModelFile>Art/Terrain/Features/Forest_Burnt/Burnt_Forest_NW_NE_SE_SW.nif</ModelFile>
+						<Connections>NW NE SE SW</Connections>
+					</FeatureArtPiece>
+					<FeatureArtPiece>
+						<ModelFile>Art/Terrain/Features/Forest_Burnt/Burnt_Forest_NW_SE.nif</ModelFile>
+						<Connections>NW SE</Connections>
+					</FeatureArtPiece>
+					<FeatureArtPiece>
+						<ModelFile>Art/Terrain/Features/Forest_Burnt/Burnt_Forest_NW_SE_SW.nif</ModelFile>
+						<Connections>NW SE SW</Connections>
+					</FeatureArtPiece>
+					<FeatureArtPiece>
+						<ModelFile>Art/Terrain/Features/Forest_Burnt/Burnt_Forest_NW_SW.nif</ModelFile>
+						<Connections>NW SW</Connections>
+					</FeatureArtPiece>
+					<FeatureArtPiece>
+						<ModelFile>Art/Terrain/Features/Forest_Burnt/Burnt_Forest_SE.nif</ModelFile>
+						<Connections>SE</Connections>
+					</FeatureArtPiece>
+					<FeatureArtPiece>
+						<ModelFile>Art/Terrain/Features/Forest_Burnt/Burnt_Forest_SE_SW.nif</ModelFile>
+						<Connections>SE SW</Connections>
+					</FeatureArtPiece>
+					<FeatureArtPiece>
+						<ModelFile>Art/Terrain/Features/Forest_Burnt/Burnt_Forest_SW.nif</ModelFile>
+						<Connections>SW</Connections>
+					</FeatureArtPiece>
+				</FeatureArtPieces>
+				<FeatureDummyNodes/>
+				<bGenerateRotations>0</bGenerateRotations>
+				<VarietyButton>, ,Art/Interface/Buttons/Atlases/CoM_Terrain.dds,3,5</VarietyButton>
+			</FeatureVariety>
+		</FeatureArtInfo>
+	</FeatureArtInfos>
+</Civ4ArtDefines>

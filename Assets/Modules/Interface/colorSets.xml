@@ -1,0 +1,13 @@
+<?xml version='1.0'?>
+<root>
+    <color g="93" a="217" r="69" b="156">Default</color>
+    <color g="0" a="155" r="0" b="0">Black</color>
+    <color g="182" a="255" r="42" b="190">Cerulean</color>
+    <color g="93" a="250" r="93" b="93">Coal</color>
+    <color g="37" a="217" r="71" b="3">Dark Red</color>
+    <color g="125" a="225" r="44" b="70">Forest</color>
+    <color g="0" a="225" r="92" b="92">Purple</color>
+    <color g="0" a="225" r="255" b="0">Red</color>
+    <color g="192" a="225" r="192" b="192">Silver</color>
+    <color g="0" a="255" r="0" b="0">Custom</color>
+</root>

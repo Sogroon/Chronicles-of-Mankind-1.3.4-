@@ -1,0 +1,16 @@
+<?xml version="1.0"?>
+<!-- Sid Meier's Civilization 4 Beyond the Sword -->
+<!-- Modified by the Civ Gold Team -->
+<!-- -->
+<Civ4ArtDefines xmlns="x-schema:Pachacuti_CIV4ArtDefinesSchema.xml">
+	<LeaderheadArtInfos>
+		<LeaderheadArtInfo>
+			<Type>ART_DEF_LEADER_PACHACUTI</Type>
+			<Button>art/Pachacuti/pachacuti.dds</Button>
+			<NIF>art/Pachacuti/pachacuti.nif</NIF>
+			<KFM>art/Pachacuti/Justinian.kfm</KFM>
+			<NoShaderNIF>art/Pachacuti/pachacuti.nif</NoShaderNIF>
+			<BackgroundKFM>art/Pachacuti/Justinian_Background.kfm</BackgroundKFM>
+		</LeaderheadArtInfo>
+	</LeaderheadArtInfos>
+</Civ4ArtDefines>

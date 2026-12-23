@@ -1,0 +1,153 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Civ4GameText>
+
+<!-- Egypt -->
+
+    <TEXT>
+        <Tag>TXT_KEY_GREAT_PHARAOH_01</Tag>
+        <English>Djoser</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_GREAT_PHARAOH_02</Tag>
+        <English>Sneferu</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_GREAT_PHARAOH_03</Tag>
+        <English>Khufu</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_GREAT_PHARAOH_04</Tag>
+        <English>Djedefre</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_GREAT_PHARAOH_05</Tag>
+        <English>Khafre</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_GREAT_PHARAOH_06</Tag>
+        <English>Menkaure</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_GREAT_PHARAOH_07</Tag>
+        <English>Thutmose</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_GREAT_PHARAOH_08</Tag>
+        <English>Amenhotep</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_GREAT_PHARAOH_09</Tag>
+        <English>Tutankhamun</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_GREAT_PHARAOH_10</Tag>
+        <English>Akhenaten</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_GREAT_PHARAOH_11</Tag>
+        <English>Nyuserre</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_GREAT_PHARAOH_12</Tag>
+        <English>Djedkare</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_GREAT_PHARAOH_13</Tag>
+        <English>Unas</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_GREAT_PHARAOH_14</Tag>
+        <English>Meryre</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_GREAT_PHARAOH_15</Tag>
+        <English>Wahankh</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_GREAT_PHARAOH_16</Tag>
+        <English>Nebhepetre</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_GREAT_PHARAOH_17</Tag>
+        <English>Sankhkare</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_GREAT_PHARAOH_18</Tag>
+        <English>Sehetepibre</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_GREAT_PHARAOH_19</Tag>
+        <English>Kheperkare</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_GREAT_PHARAOH_20</Tag>
+        <English>Nubkaure</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_GREAT_PHARAOH_21</Tag>
+        <English>Khakheperre</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_GREAT_PHARAOH_22</Tag>
+        <English>Nimaatre</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_GREAT_PHARAOH_23</Tag>
+        <English>Merneferre</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_GREAT_PHARAOH_24</Tag>
+        <English>Sekhaenre</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_GREAT_PHARAOH_25</Tag>
+        <English>Maaibre</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_GREAT_PHARAOH_26</Tag>
+        <English>Seuserenre</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_GREAT_PHARAOH_27</Tag>
+        <English>Sewadjenre</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_GREAT_PHARAOH_28</Tag>
+        <English>Nebpehtire</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_GREAT_PHARAOH_29</Tag>
+        <English>Aakheperkare</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_GREAT_PHARAOH_30</Tag>
+        <English>Maatkare</English>
+    </TEXT>
+
+    <TEXT>
+        <Tag>TXT_KEY_UNIT_GREAT_PHARAOH</Tag>
+        <English>Pharaoh</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_UNIT_GREAT_PHARAOH_PEDIA</Tag>
+        <English>Pharaoh is the common title now used for the monarchs of ancient Egypt from the First Dynasty (c. 3150 BCE) until the annexation of Egypt by the Roman Empire in 30 BCE, although the term "pharaoh" was not used contemporaneously for a ruler until Merneptah, c. 1210 BCE, during the Nineteenth dynasty, "king" being the term used most frequently until the middle of the Eighteenth Dynasty. In the early dynasties, ancient Egyptian kings used to have up to three titles: the Horus, the Sedge and Bee (nswt-bjtj), and the Two Ladies or Nebty (nbtj) name. The Golden Horus as well as the nomen and prenomen titles were added later.
+
+In Egyptian society, religion was central to everyday life. One of the roles of the pharaoh was as an intermediary between the deities and the people. The pharaoh thus deputised for the deities in a role that was both as civil and religious administrator. The pharaoh owned all of the land in Egypt, enacted laws, collected taxes, and defended Egypt from invaders as the commander-in-chief of the army. Religiously, the pharaoh officiated over religious ceremonies and chose the sites of new temples. The pharaoh was responsible for maintaining Maat, or cosmic order, balance, and justice, and part of this included going to war when necessary to defend the country or attacking others when it was believed that this would contribute to Maat, such as to obtain resources.
+
+During the early days prior to the unification of Upper and Lower Egypt, the Deshret or the "Red Crown", was a representation of the kingdom of Lower Egypt, while the Hedjet, the "White Crown", was worn by the kings of the kingdom of Upper Egypt. After the unification of both kingdoms into one united Egypt, the Pschent, the combination of both the red and white crowns was the official crown of kings. With time new headdresses were introduced during different dynasties such as the Khat, Nemes, Atef, Hemhem crown, and Khepresh. At times, a combination of these headdresses or crowns worn together was depicted. </English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_UNIT_GREAT_PHARAOH_STRATEGY</Tag>
+        <English>A Pharaoh can do everything that a Great General can do and in addition it also has most of the abilities of a Great Prophet.</English>
+    </TEXT>
+
+
+
+<!--
+    <TEXT>
+        <Tag>TXT_KEY_GREAT_PERSON_ _____</Tag>
+        <English>_________</English>
+    </TEXT>
+
+-->
+</Civ4GameText>

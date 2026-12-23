@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+<!-- Sid Meier's Civilization 4 -->
+<!-- Copyright Firaxis Games 2005 -->
+<!-- Joan of Arc v1.0 by bmarnz -->
+<!-- Game Text Infos -->
+<Civ4GameText xmlns="http://www.firaxis.com">
+<!-- ##### Pol Pot Game Info - Begin ##### -->
+	<TEXT>
+		<Tag>TXT_KEY_LEADER_CIXI</Tag>
+		<English>Cixi</English>
+		<French>Cixi</French>
+		<German>Cixi</German>
+		<Italian>Cixi</Italian>
+		<Spanish>Cixi</Spanish>
+		<Russian>Cixi</Russian>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_LEADER_CIXI_PEDIA</Tag>
+		<English>[H1]Dowager Cixi [\H1][NEWLINE][BOLD]Empress of China [\BOLD][NEWLINE][BOLD]Lived: [\BOLD] 1835 - 1908 [NEWLINE][PARAGRAPH:2][BOLD]Background:[\BOLD][NEWLINE][TAB] While seeking China's "self-strengthening" through weak and regionalized industrial and military growth, she opposed attempts at political modernization, staging a coup d'etat (September 21, 1898) against the political influence of the Guangxu Emperor to end the Hundred Days' Reform. She opposed the creation of a national army or navy. Cixi's contribution to the self-strengthening movement, though, could be frustratingly two-sided. Whilst she supported economic and military modernization, approving the construction of railways and factories and encouraging use of Western weapons and tactics, she was capable of holding back the programme through relatively simple acts. For her 60th birthday in 1895, Cixi relocated the astronomical sum of 30 million taels of silver, which had been earmarked for the construction of ten new warships, to pay for her birthday party. The Chinese Navy had recently lost most of its modern warships in the 1894 First Sino-Japanese War, and urgently needed the money to rebuild a high-tech fleet. However, instead of using the money to safeguard China's military security, Cixi instead chose to use the money for a party.
+In 1900, Cixi's support of the self-strengthening movement was again called into question when the Boxer Rebellion broke out in northern China. Eager to preserve traditional Chinese values, Cixi threw in her lot with the rebels, making an official announcement of her support for the movement. When the Westerners responded by dispatching the Eight-Nation Alliance, the Chinese military, badly underdeveloped due to Cixi's habit of filching military funds, was unable to prevent the high-tech Allied army from marching on Peking and seizing the Forbidden City. Determined to prevent another Chinese rebellion, the Western powers inposed a humiliating treaty on China, and Cixi, with no military forces capable of protecting even her own palace, was forced to sign. The treaty demanded the presence of an international military force in China and the payment of almost $333 million in reparations.
+</English>
+		<French>[H1]Dowager Cixi [\H1][NEWLINE][BOLD]Empress of China [\BOLD][NEWLINE][BOLD]Lived: [\BOLD] 1835 - 1908 [NEWLINE][PARAGRAPH:2][BOLD]Background:[\BOLD][NEWLINE][TAB] While seeking China's "self-strengthening" through weak and regionalized industrial and military growth, she opposed attempts at political modernization, staging a coup d'etat (September 21, 1898) against the political influence of the Guangxu Emperor to end the Hundred Days' Reform. She opposed the creation of a national army or navy. Cixi's contribution to the self-strengthening movement, though, could be frustratingly two-sided. Whilst she supported economic and military modernization, approving the construction of railways and factories and encouraging use of Western weapons and tactics, she was capable of holding back the programme through relatively simple acts. For her 60th birthday in 1895, Cixi relocated the astronomical sum of 30 million taels of silver, which had been earmarked for the construction of ten new warships, to pay for her birthday party. The Chinese Navy had recently lost most of its modern warships in the 1894 First Sino-Japanese War, and urgently needed the money to rebuild a high-tech fleet. However, instead of using the money to safeguard China's military security, Cixi instead chose to use the money for a party.
+In 1900, Cixi's support of the self-strengthening movement was again called into question when the Boxer Rebellion broke out in northern China. Eager to preserve traditional Chinese values, Cixi threw in her lot with the rebels, making an official announcement of her support for the movement. When the Westerners responded by dispatching the Eight-Nation Alliance, the Chinese military, badly underdeveloped due to Cixi's habit of filching military funds, was unable to prevent the high-tech Allied army from marching on Peking and seizing the Forbidden City. Determined to prevent another Chinese rebellion, the Western powers inposed a humiliating treaty on China, and Cixi, with no military forces capable of protecting even her own palace, was forced to sign. The treaty demanded the presence of an international military force in China and the payment of almost $333 million in reparations.
+</French>
+		<German>[H1]Dowager Cixi [\H1][NEWLINE][BOLD]Empress of China [\BOLD][NEWLINE][BOLD]Lived: [\BOLD] 1835 - 1908 [NEWLINE][PARAGRAPH:2][BOLD]Background:[\BOLD][NEWLINE][TAB] While seeking China's "self-strengthening" through weak and regionalized industrial and military growth, she opposed attempts at political modernization, staging a coup d'etat (September 21, 1898) against the political influence of the Guangxu Emperor to end the Hundred Days' Reform. She opposed the creation of a national army or navy. Cixi's contribution to the self-strengthening movement, though, could be frustratingly two-sided. Whilst she supported economic and military modernization, approving the construction of railways and factories and encouraging use of Western weapons and tactics, she was capable of holding back the programme through relatively simple acts. For her 60th birthday in 1895, Cixi relocated the astronomical sum of 30 million taels of silver, which had been earmarked for the construction of ten new warships, to pay for her birthday party. The Chinese Navy had recently lost most of its modern warships in the 1894 First Sino-Japanese War, and urgently needed the money to rebuild a high-tech fleet. However, instead of using the money to safeguard China's military security, Cixi instead chose to use the money for a party.
+In 1900, Cixi's support of the self-strengthening movement was again called into question when the Boxer Rebellion broke out in northern China. Eager to preserve traditional Chinese values, Cixi threw in her lot with the rebels, making an official announcement of her support for the movement. When the Westerners responded by dispatching the Eight-Nation Alliance, the Chinese military, badly underdeveloped due to Cixi's habit of filching military funds, was unable to prevent the high-tech Allied army from marching on Peking and seizing the Forbidden City. Determined to prevent another Chinese rebellion, the Western powers inposed a humiliating treaty on China, and Cixi, with no military forces capable of protecting even her own palace, was forced to sign. The treaty demanded the presence of an international military force in China and the payment of almost $333 million in reparations.
+</German>
+		<Italian>[H1]Dowager Cixi [\H1][NEWLINE][BOLD]Empress of China [\BOLD][NEWLINE][BOLD]Lived: [\BOLD] 1835 - 1908 [NEWLINE][PARAGRAPH:2][BOLD]Background:[\BOLD][NEWLINE][TAB] While seeking China's "self-strengthening" through weak and regionalized industrial and military growth, she opposed attempts at political modernization, staging a coup d'etat (September 21, 1898) against the political influence of the Guangxu Emperor to end the Hundred Days' Reform. She opposed the creation of a national army or navy. Cixi's contribution to the self-strengthening movement, though, could be frustratingly two-sided. Whilst she supported economic and military modernization, approving the construction of railways and factories and encouraging use of Western weapons and tactics, she was capable of holding back the programme through relatively simple acts. For her 60th birthday in 1895, Cixi relocated the astronomical sum of 30 million taels of silver, which had been earmarked for the construction of ten new warships, to pay for her birthday party. The Chinese Navy had recently lost most of its modern warships in the 1894 First Sino-Japanese War, and urgently needed the money to rebuild a high-tech fleet. However, instead of using the money to safeguard China's military security, Cixi instead chose to use the money for a party.
+In 1900, Cixi's support of the self-strengthening movement was again called into question when the Boxer Rebellion broke out in northern China. Eager to preserve traditional Chinese values, Cixi threw in her lot with the rebels, making an official announcement of her support for the movement. When the Westerners responded by dispatching the Eight-Nation Alliance, the Chinese military, badly underdeveloped due to Cixi's habit of filching military funds, was unable to prevent the high-tech Allied army from marching on Peking and seizing the Forbidden City. Determined to prevent another Chinese rebellion, the Western powers inposed a humiliating treaty on China, and Cixi, with no military forces capable of protecting even her own palace, was forced to sign. The treaty demanded the presence of an international military force in China and the payment of almost $333 million in reparations.
+</Italian>
+		<Spanish>[H1]Dowager Cixi [\H1][NEWLINE][BOLD]Empress of China [\BOLD][NEWLINE][BOLD]Lived: [\BOLD] 1835 - 1908 [NEWLINE][PARAGRAPH:2][BOLD]Background:[\BOLD][NEWLINE][TAB] While seeking China's "self-strengthening" through weak and regionalized industrial and military growth, she opposed attempts at political modernization, staging a coup d'etat (September 21, 1898) against the political influence of the Guangxu Emperor to end the Hundred Days' Reform. She opposed the creation of a national army or navy. Cixi's contribution to the self-strengthening movement, though, could be frustratingly two-sided. Whilst she supported economic and military modernization, approving the construction of railways and factories and encouraging use of Western weapons and tactics, she was capable of holding back the programme through relatively simple acts. For her 60th birthday in 1895, Cixi relocated the astronomical sum of 30 million taels of silver, which had been earmarked for the construction of ten new warships, to pay for her birthday party. The Chinese Navy had recently lost most of its modern warships in the 1894 First Sino-Japanese War, and urgently needed the money to rebuild a high-tech fleet. However, instead of using the money to safeguard China's military security, Cixi instead chose to use the money for a party.
+In 1900, Cixi's support of the self-strengthening movement was again called into question when the Boxer Rebellion broke out in northern China. Eager to preserve traditional Chinese values, Cixi threw in her lot with the rebels, making an official announcement of her support for the movement. When the Westerners responded by dispatching the Eight-Nation Alliance, the Chinese military, badly underdeveloped due to Cixi's habit of filching military funds, was unable to prevent the high-tech Allied army from marching on Peking and seizing the Forbidden City. Determined to prevent another Chinese rebellion, the Western powers inposed a humiliating treaty on China, and Cixi, with no military forces capable of protecting even her own palace, was forced to sign. The treaty demanded the presence of an international military force in China and the payment of almost $333 million in reparations.
+</Spanish>
+		<Russian>[H1]Dowager Cixi [\H1][NEWLINE][BOLD]Empress of China [\BOLD][NEWLINE][BOLD]Lived: [\BOLD] 1835 - 1908 [NEWLINE][PARAGRAPH:2][BOLD]Background:[\BOLD][NEWLINE][TAB] While seeking China's "self-strengthening" through weak and regionalized industrial and military growth, she opposed attempts at political modernization, staging a coup d'etat (September 21, 1898) against the political influence of the Guangxu Emperor to end the Hundred Days' Reform. She opposed the creation of a national army or navy. Cixi's contribution to the self-strengthening movement, though, could be frustratingly two-sided. Whilst she supported economic and military modernization, approving the construction of railways and factories and encouraging use of Western weapons and tactics, she was capable of holding back the programme through relatively simple acts. For her 60th birthday in 1895, Cixi relocated the astronomical sum of 30 million taels of silver, which had been earmarked for the construction of ten new warships, to pay for her birthday party. The Chinese Navy had recently lost most of its modern warships in the 1894 First Sino-Japanese War, and urgently needed the money to rebuild a high-tech fleet. However, instead of using the money to safeguard China's military security, Cixi instead chose to use the money for a party.
+In 1900, Cixi's support of the self-strengthening movement was again called into question when the Boxer Rebellion broke out in northern China. Eager to preserve traditional Chinese values, Cixi threw in her lot with the rebels, making an official announcement of her support for the movement. When the Westerners responded by dispatching the Eight-Nation Alliance, the Chinese military, badly underdeveloped due to Cixi's habit of filching military funds, was unable to prevent the high-tech Allied army from marching on Peking and seizing the Forbidden City. Determined to prevent another Chinese rebellion, the Western powers inposed a humiliating treaty on China, and Cixi, with no military forces capable of protecting even her own palace, was forced to sign. The treaty demanded the presence of an international military force in China and the payment of almost $333 million in reparations.
+</Russian>
+	</TEXT>
+	<TEXT>
+		<Tag>AI_DIPLO_FIRST_CONTACT_LEADER_CIXI_1</Tag>
+		<English>My great empire seeks trade and glory.  If you bring us your wealth, we will trade our legendary goods, and if you bring us war you will die like the many foreign devils which have came here before.</English>
+		<French>My great empire seeks trade and glory.  If you bring us your wealth, we will trade our legendary goods, and if you bring us war you will die like the many foreign devils which have came here before.</French>
+		<German>My great empire seeks trade and glory.  If you bring us your wealth, we will trade our legendary goods, and if you bring us war you will die like the many foreign devils which have came here before.</German>
+		<Italian>My great empire seeks trade and glory.  If you bring us your wealth, we will trade our legendary goods, and if you bring us war you will die like the many foreign devils which have came here before.</Italian>
+		<Spanish>My great empire seeks trade and glory.  If you bring us your wealth, we will trade our legendary goods, and if you bring us war you will die like the many foreign devils which have came here before.</Spanish>
+	</TEXT>
+	<TEXT>
+		<Tag>AI_DIPLO_REFUSE_TO_TALK_LEADER_CIXI_1</Tag>
+		<English>No! I absolutely refuse to speak with you!</English>
+		<French>Non !</French>
+		<German>Nein!</German>
+		<Italian>No!</Italian>
+		<Spanish>¡No!</Spanish>
+	</TEXT>
+	<TEXT>
+		<Tag>AI_DIPLO_NO_PEACE_LEADER_CIXI_1</Tag>
+		<English>Certainly not. The war will continue until I decide it is time to resume peace, or you are conquered!</English>
+		<French>Certainement pas. La guerre continuera jusqu'à la victoire totale.</French>
+		<German>Auf keinen Fall! Der Krieg wird so lange fortgeführt, bis wir den vollständigen Sieg erzielt haben!</German>
+		<Italian>Certo che no. La guerra continuerà fino a quando non avremo ottenuto una vittoria totale.</Italian>
+		<Spanish>Por supuesto que no. La guerra seguirá hasta que hayamos logrado la victoria total.</Spanish>
+	</TEXT>
+	<TEXT>
+		<Tag>AI_DIPLO_GREETINGS_ATT_FR_LEADER_CIXI_1</Tag>
+		<English>Welcome, [CT_NAME]. I can always spare a few moments to converse with friends and allies.</English>
+		<French>Bienvenue, [CT_NAME]. Je suis toujours disponible pour discuter avec mes amis et alliés.</French>
+		<German>Willkommen, [CT_NAME]. Für Freunde und Verbündete habe ich doch immer ein paar Minuten Zeit.</German>
+		<Italian>Benvenuto, [CT_NAME]. Ho sempre un momento da dedicare ad amici e alleati.</Italian>
+		<Spanish>Saludos, [CT_NAME]. Siempre tengo un momento libre para charlar con amigos y aliados como vos.</Spanish>
+	</TEXT>
+	<TEXT>
+		<Tag>AI_DIPLO_GREETINGS_ATT_FUR_LEADER_CIXI_1</Tag>
+		<English>I'm listening.</English>
+		<French>Je vous écoute.</French>
+		<German>Ich höre!</German>
+		<Italian>Sto ascoltando.</Italian>
+		<Spanish>Os escuchamos.</Spanish>
+	</TEXT>
+	<TEXT>
+		<Tag>AI_DIPLO_DEMAND_TRIBUTE_POWER_WEAKER_CIXI_1</Tag>
+		<English>Can you spare us this, [CT_NAME]? I would be extremely grateful for your assistance.</English>
+		<French>Pouvez-vous nous donner ceci, [CT_NAME] ? Je vous serais extrêmement reconnaissant de votre aide.</French>
+		<German>Könnt Ihr das hier erübrigen, [CT_NAME]? Ich wäre Euch wirklich außerordentlich verbunden.</German>
+		<Italian>Puoi darci ciò che chiediamo, [CT_NAME]? Sarei molto riconoscente per la tua assistenza.</Italian>
+		<Spanish>¿Podrías darnos esto, [CT_NAME]? Os estaríamos tremendamente agradecidos por vuestra ayuda.</Spanish>
+	</TEXT>
+	<TEXT>
+		<Tag>AI_DIPLO_DEMAND_TRIBUTE_POWER_EQUAL_CIXI_1</Tag>
+		<English>Peace has its benefits, [CT_NAME], and these benefits can be attained at this small price.</English>
+		<French>Peace has its benefits, [CT_NAME], and these benefits can be attained at this small price.</French>
+		<German>Peace has its benefits, [CT_NAME], and these benefits can be attained at this small price.</German>
+		<Italian>Peace has its benefits, [CT_NAME], and these benefits can be attained at this small price.</Italian>
+		<Spanish>Peace has its benefits, [CT_NAME], and these benefits can be attained at this small price.</Spanish>
+	</TEXT>
+	<TEXT>
+		<Tag>AI_DIPLO_DEMAND_TRIBUTE_POWER_STRONGER_CIXI_1</Tag>
+		<English>Beware the [OUR_EMPIRE]; we receive our silver one way or another.</English>
+		<French>Beware the [OUR_EMPIRE]; we receive our silver one way or another.</French>
+		<German>Beware the [OUR_EMPIRE]; we receive our silver one way or another.</German>
+		<Italian>Beware the [OUR_EMPIRE]; we receive our silver one way or another.</Italian>
+		<Spanish>Beware the [OUR_EMPIRE]; we receive our silver one way or another.</Spanish>
+	</TEXT>
+</Civ4GameText>

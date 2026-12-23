@@ -1,0 +1,16 @@
+<?xml version="1.0"?>
+<!-- Sid Meier's Civilization 4 Beyond the Sword -->
+<!-- Modified by the Civ Gold Team -->
+<!-- -->
+<Civ4ArtDefines xmlns="x-schema:Hselassie_CIV4ArtDefinesSchema.xml">
+	<LeaderheadArtInfos>
+		<LeaderheadArtInfo>
+			<Type>ART_DEF_LEADER_MASINISSA</Type>
+			<Button>Art/LeaderHeads/Masinissa/Button_Masinissa.dds</Button>
+			<NIF>Art/LeaderHeads/Masinissa/augustus_caesar.nif</NIF>
+			<KFM>Art/LeaderHeads/Masinissa/augustus_caesar.kfm</KFM>
+			<NoShaderNIF>Art/LeaderHeads/Masinissa/augustus_caesar.nif</NoShaderNIF>
+			<BackgroundKFM>Art/LeaderHeads/Masinissa/Atotoztli_BG.kfm</BackgroundKFM>
+		</LeaderheadArtInfo>
+	</LeaderheadArtInfos>
+</Civ4ArtDefines>

@@ -1,0 +1,2458 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Civ4GameText>
+    <TEXT>
+        <Tag>TXT_KEY_MISSION_ABOMBARD</Tag>
+        <English>Archer Bombard</English>
+        <French>Bombard. d'archer</French>
+        <German>Pfeilhagel</German>
+        <Italian>Lancio di frecce a raffica</Italian>
+        <Polish>Atak łuczniczy</Polish>
+        <Spanish>Bombardeo de Arqueros</Spanish>
+        <Russian>Дистанционный обстрел</Russian>
+        <Korean>궁병 포격</Korean>
+        <Czech>Ostřelování</Czech>
+        <Brazilian>Bombardeio de Flechas</Brazilian>
+        <Greek>Τοξότης Βομβαρδιστικό</Greek>
+        <Portuguese>Bombardeio de Flechas</Portuguese>
+        <Danish>Byeskydnings bombardement</Danish>
+        <ChineseSimp>箭矢轰炸</ChineseSimp>
+        <Turkish>Okçu Bombardımanı</Turkish>
+        <Ukrainian>Обстріл з луку</Ukrainian>
+        <Arabic>رامي سهام القنابل</Arabic>
+        <Hungarian>Íjász bombázás</Hungarian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_MISSION_ABOMBARD_HELP</Tag>
+        <English>Select an archer unit, select the archer bombard mission and then select the enemy unit to fire at.</English>
+        <French>Sélectionner une unité de tir à l'arc, pour l'action de bombardement d'archer, et sélectionner ensuite la case où se trouve l'ennemi à attaquer.</French>
+        <German>Wähle eine Bogenschützeneinheit, wähle Pfeilhagel und anschließend die feindliche Einheit, die beschossen werden soll.</German>
+        <Italian>Seleziona una unità arciere, seleziona la missione "Lancio di frecce a raffica" e infine selezione l'unità nemica da colpire.</Italian>
+        <Polish>Wybierz jednostkę łuczniczá, wybierz zdolnoäâ atak łuczniczy i wskaë jednostkę wroga do ostrzału.</Polish>
+        <Russian>Выберите отряд лучников, выберите задание "дистанционный обстрел", затем нацельтесь на вражеского юнита.</Russian>
+        <Korean>궁병 유닛을 선택, 궁병 포격 임무를 선택하여 발포할 적유닛을 선택한다.</Korean>
+        <Czech>Vyberte střeleckou jednotku, vyberte příkaz ostřelování a pak vyberte nepřítele, na kterého jednotka vystřelí.</Czech>
+        <Spanish>Seleccione una unidad de arquero, seleccione a la misión bombarda de arquero y luego seleccione la unidad enemiga a disparar.</Spanish>
+        <Brazilian>Selecione uma unidade Arqueiro, selecione a missão Bombardeio de Flechas e em seguida, selecione a unidade inimiga para disparar.</Brazilian>
+        <Portuguese>Selecione uma unidade Arqueiro, selecione a missão Bombardeio de Flechas e em seguida, selecione a unidade inimiga para disparar.</Portuguese>
+        <ChineseSimp>选择一个弓箭手,选择箭矢轰炸然后对指定敌方单位开火</ChineseSimp>
+        <Ukrainian>Оберіть підрозділ з луком, оберіть завдання "Обстріл з луку", а потім оберіть ворожий загін, який треба обстрілювати.</Ukrainian>
+        <Turkish>Bir okçu birimi seçin, okçu bombardımanı görevini seçin ve daha sonra ateş etmek için düşman birimini seçin.</Turkish>
+        <Arabic>حدد وحدة رامي سهام، حدد مهمة رامي سهام القنابل ومن ثم حدد وحدة العدو لكي يطلق النار عليه.</Arabic>
+        <Hungarian>Válassz ki egy íjász egységet, válaszd ki az íjász bombázás küldetést, majd válaszd ki az ellenséges egységet akire tüzelni akarsz.</Hungarian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_MISSION_AIRBOMB</Tag>
+        <English>Air Bomb</English>
+        <French>Bombardement aérien</French>
+        <German>Luftangriff</German>
+        <Italian>Bombardamento aereo</Italian>
+        <Spanish>Bombardeo aéreo</Spanish>
+        <Finnish>Pommita</Finnish>
+        <Hungarian>Bombázás</Hungarian>
+        <Polish>Nalot</Polish>
+        <Russian>Авиабомбардировка</Russian>
+        <Japanese>戦略爆撃</Japanese>
+        <Korean>공중 폭격</Korean>
+        <ChineseSimp>空中轰炸</ChineseSimp>
+        <Czech>Shoz bomb</Czech>
+        <Portuguese>Bombardeio Aéreo</Portuguese>
+        <Brazilian>Bombardeio Aéreo</Brazilian>
+        <Catalan>Bombardeig aeri</Catalan>
+        <Greek>Βόμβα Αέρος</Greek>
+        <Turkish>Hava Bombası</Turkish>
+        <Dutch>Luchtbom</Dutch>
+        <Ukrainian>Авіабомбування</Ukrainian>
+        <Arabic>قنبلة جوية</Arabic>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_MISSION_AIRBOMB1</Tag>
+        <English>Airbomb Defenses</English>
+        <French>Bombardement des défenses</French>
+        <German>Luftangriff auf Verteidigungen</German>
+        <Italian>Bombarda difese</Italian>
+        <Spanish>Bombardear defensas</Spanish>
+        <Polish>Obrona przed bombardowaniem</Polish>
+        <Russian>Бомбить укрепления</Russian>
+        <Korean>방어물 공중폭격</Korean>
+        <Czech>Bombardovat opevnění</Czech>
+        <Brazilian>Bombardeio de Defesas</Brazilian>
+        <Portuguese>Bombardeio de Defesas</Portuguese>
+        <ChineseSimp>轰炸防御</ChineseSimp>
+        <Ukrainian>Бомбардування захисту</Ukrainian>
+        <Turkish>Hava Bombası Savunmaları</Turkish>
+        <Arabic>دفاعات القنابل الجوية</Arabic>
+        <Hungarian>Védelem bombázása</Hungarian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_MISSION_AIRBOMB1_HELP</Tag>
+        <English>Select an air unit that can airbomb, select the airbomb defense mission, then click on the target city to reduce defense, or target improvement to destroy it.</English>
+        <French>Sélectionnez une unité aérienne capable de bombarder, puis la mission de bombardement de défenses. Cliquez ensuite sur la cible pour réduire son pourcentage de défense ou ciblez une amélioration de terrain pour la détruire.</French>
+        <German>Wähle eine Lufteinheit, die Luftangriffe durchführen kann, aktiviere den Auftrag "Luftangriff auf Verteidigungen" und klicken Sie dann auf die Zielstadt, um deren Verteidigung zu schwächen, oder auf eine Modernisierung, um diese zu zerstören.</German>
+        <Italian>Seleziona un'unità aerea in grado di bombardare, quindi "Bombarda difese" e poi clicca sulla città bersaglio per ridurne le difese, oppure sul miglioramento bersaglio per distruggerlo.</Italian>
+        <Spanish>Se elige una unidad que pueda realizar bombardeos aéreos, la misión de bombardear defensas y se hace clic en la ciudad objetivo (para reducir su defensa) o en la mejora objetivo (para destruirla).</Spanish>
+        <Polish>Wybierz jednostkę powietrzná, która moëe wykonaâ bombardowanie, wybierz misję bombardowania umocnień, a następnie kliknij na mieäcie aby zredukowaâ jego obronę lub na udoskonaleniu aby je zniszczyâ.</Polish>
+        <Russian>Выберите юнит, способный осуществить авиабомбардировку, выберите задание "Бомбить укрепления", затем нацельтесь на город, чтобы понизить процент его защиты, или на улучшение местности, чтобы разрушить его.</Russian>
+        <Korean>공중 유닛을 선택한 후, 방어물 공중폭격 임무를 선택하여, 방어를 낮출 도시나 파괴할 자원시설이 있는 타일을 클릭합니다.</Korean>
+        <Czech>Vyberte vzdušnou jednotku, která může bombardovat, vyberte příkaz bombardování opevnění, poté klikněte na město, ve kterém snížíte obranu, nebo na cílové vylepšení, které bude zničeno.</Czech>
+        <Brazilian>Selecione uma unidade aérea que possa bombardear, selecione a missão Bombardeio de Defesas, em seguida, clique sobre a cidade de destino para reduzir a defesa, ou mire em uma melhoria para destruí-la.</Brazilian>
+        <Portuguese>Selecione uma unidade aérea que possa bombardear, selecione a missão Bombardeio de Defesas, em seguida, clique sobre a cidade de destino para reduzir a defesa, ou mire em uma melhoria para destruí-la.</Portuguese>
+        <ChineseSimp>选中一个可以空中轰炸的单位,选择空中轰炸防御设施任务,然后点击目标城市以削弱其城防,或者点击目标设施以摧毁之.</ChineseSimp>
+        <Ukrainian>Оберіть повітряний підрозділ, якому доступне авіабомбування, оберіть завдання "Бомбардування захисту", потім натисніть на цільове місто для зменшення захисту, або на поліпшення для його знищення.</Ukrainian>
+        <Turkish>Hava bombardımanı yapabilen, hava bombası savunma misyonunu seçecek bir hava birimi seçin, ardından savunmayı azaltmak için hedef şehre tıklayın veya yok etmek için bir geliştirmeyi hedefleyin.</Turkish>
+        <Arabic>حدد الوحدة الجوية التي يمكنها حمل القنبلة الجوية، حدد مهمة دفاع القنبلة الجوية، ومن ثم إضغط علي المدينة المستهدفة لكي تُقلل الدفاعات، أو أستهدف التحسينات لكي تدمرها.</Arabic>
+        <Hungarian>Válassz ki egy olyan légi egységet, amely bombázhat, válaszd ki a védelem bombázása küldetést, majd kattints a célvárosra, hogy csökkentsd annak védelmet, vagy kattints egy fejlesztésre, hogy elpusztítsd azt.</Hungarian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_MISSION_AIRBOMB2</Tag>
+        <English>Airbomb Buildings</English>
+        <French>Bombardement des bâtiments</French>
+        <German>Luftangriff auf Gebäude</German>
+        <Italian>Bombarda edifici</Italian>
+        <Spanish>Bombardear edificios</Spanish>
+        <Polish>Bombardowanie budynków</Polish>
+        <Russian>Бомбить здания</Russian>
+        <Korean>건물 공중폭격</Korean>
+        <Czech>Bombardovat budovy</Czech>
+        <Brazilian>Bombardeio de Edifícios</Brazilian>
+        <Portuguese>Bombardeio de Edifícios</Portuguese>
+        <ChineseSimp>空袭建筑</ChineseSimp>
+        <Ukrainian>Бомбардування будівель</Ukrainian>
+        <Turkish>Hava Savunması Binaları</Turkish>
+        <Arabic>مباني القنابل الجوية</Arabic>
+        <Hungarian>Épületek bombázása</Hungarian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_MISSION_AIRBOMB2_HELP</Tag>
+        <English>Select an air unit that can airbomb, select the airbomb building mission, then click on the target city to attempt to destroy one civil building.</English>
+        <French>Sélectionnez une unité aérienne capable de bombarder, puis la mission de bombardement de bâtiments civils. Cliquez ensuite sur la cible pour tenter de détruire un bâtiment civil.</French>
+        <German>Wähle eine Lufteinheit, die Luftangriffe durchführen kann, wähle den Auftrag "Luftangriff auf Gebäude" und klicke dann auf die Zielstadt, um zu versuchen, dort ein ziviles Gebäude zu zerstören.</German>
+        <Italian>Seleziona un'unità aerea in grado di bombardare, quindi "Bombarda edifici", poi clicca sulla città bersaglio per cercare di distruggere un edificio civile.</Italian>
+        <Spanish>Se elige una unidad que pueda realizar bombardeos aéreos, la misión de bombardear edificios civiles y se hace clic en la ciudad objetivo para intentar destruir un edificio civil.</Spanish>
+        <Polish>Wybierz jednostkę powietrzná, która moëe wykonaâ bombardowanie, wybierz misję bombardowania budynku, a następnie kliknij na mieäcie aby zniszczyâ w nim jeden budynek cywilny.</Polish>
+        <Russian>Выберите юнит, способный осуществить авиабомбардировку, выберите задание "Бомбить здания", затем нацельтесь на город, чтобы попытаться уничтожить одну из гражданских построек.</Russian>
+        <Korean>공중 유닛을 선택한 후, 건물 공중폭격 임무를 선택하여, 건물을 파괴할 대상 도시를 클릭합니다.</Korean>
+        <Czech>Vyberte jednotku, která může bombardovat, vyberte příkaz bombardování budov, poté klikněte na cílové město, ve kterém se pokusíte zničit civilní budovu.</Czech>
+        <Brazilian>Selecione uma unidade aérea que possa bombardear, selecione a missão Bombardeio de Edifício, em seguida, clique na cidade destino para tentar destruir um edifício civil.</Brazilian>
+        <Portuguese>Selecione uma unidade aérea que possa bombardear, selecione a missão Bombardeio de Edifício, em seguida, clique na cidade destino para tentar destruir um edifício civil.</Portuguese>
+        <ChineseSimp>选中一个可以空袭的单位,选择空袭建筑任务,然后点击目标城市以摧毁其民用建筑.</ChineseSimp>
+        <Ukrainian>Оберіть повітряний підрозділ, якому доступне авіабомбування, оберіть завдання "Бомбардування будівель", потім натисніть на цільове місто, щоб спробувати знищити одну з цивільних будівель.</Ukrainian>
+        <Turkish>Hava bombası yapabilen, hava taşıtı inşa etme görevini seçebilen bir hava birimi seçin, ardından bir sivil binayı yok etmeye çalışmak için hedef şehri tıklayın.</Turkish>
+        <Hungarian>Válassz ki egy olyan légi egységet, amely bombázhat, válaszd ki az épületek bombázása küldetést, majd kattints a célvárosra, hogy lebombázz egy civil épületet.</Hungarian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_MISSION_AIRBOMB3</Tag>
+        <English>Airbomb Factories</English>
+        <French>Bombardement d'usines</French>
+        <German>Luftangriff auf Fabriken</German>
+        <Italian>Bombarda fabbriche</Italian>
+        <Spanish>Bombardear fábricas</Spanish>
+        <Polish>Bombardowanie fabryk</Polish>
+        <Russian>Бомбить заводы</Russian>
+        <Korean>생산시설 공중폭격</Korean>
+        <Czech>Bombardovat továrny</Czech>
+        <Brazilian>Bombardeio de Fábricas</Brazilian>
+        <Portuguese>Bombardeio de Fábricas</Portuguese>
+        <ChineseSimp>空袭工厂</ChineseSimp>
+        <Ukrainian>Бомбардування заводів</Ukrainian>
+        <Turkish>Hava Bombası Fabrikaları</Turkish>
+        <Arabic>مصانع القنابل الجوية</Arabic>
+        <Hungarian>Gyárak bombázása</Hungarian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_MISSION_AIRBOMB3_HELP</Tag>
+        <English>Select an air unit that can airbomb, select the airbomb production mission, then click on the target city to attempt to destroy one factory.</English>
+        <French>Sélectionnez une unité aérienne capable de bombarder, puis la mission de bombardement d'infrastructure de production. Cliquez ensuite sur la cible pour tenter de détruire une usine.</French>
+        <German>Wähle eine Lufteinheit, die Luftangriffe durchführen kann, aktiviere den Auftrag "Luftangriff auf Produktion" und klicke dann auf die Zielstadt, um zu versuchen, dort eine Fabrik zu zerstören.</German>
+        <Italian>Seleziona un'unità aerea in grado di bombardare, quindi "Bombarda produzione", poi clicca sulla città bersaglio per cercare di distruggere una fabbrica.</Italian>
+        <Spanish>Se elige una unidad que pueda realizar bombardeos aéreos, la misión de bombardear fábricas y se hace clic en la ciudad objetivo para intentar destruir una fábrica.</Spanish>
+        <Polish>Wybierz jednostkę powietrzná, która moëe wykonaâ bombardowanie, wybierz misję bombardowania fabryki, a następnie kliknij na mieäcie aby zniszczyâ w nim jeden budynek produkcyjny.</Polish>
+        <Russian>Выберите юнит, способный осуществить авиабомбардировку, выберите задание "Бомбить заводы", затем нацельтесь на город, чтобы попытаться уничтожить одно из его промышленных предприятий.</Russian>
+        <Korean>공중 유닛을 선택한 후, 생산시설 공중폭격 임무를 선택하여, 생산시설을 파괴할 대상 도시를 클릭합니다.</Korean>
+        <Czech>Vyberte vzdušnou jednotku, která může bombardovat, vyberte příkaz bombardování továren, poté klikněte na město, ve kterém se pokusíte zničit jednu továrnu.</Czech>
+        <Brazilian>Selecione uma unidade aérea que possa bombardear, selecione a missão Bombardeio de Fábricas, em seguida, clique na cidade destino para tentar destruir uma fábrica.</Brazilian>
+        <Portuguese>Selecione uma unidade aérea que possa bombardear, selecione a missão Bombardeio de Fábricas, em seguida, clique na cidade destino para tentar destruir uma fábrica.</Portuguese>
+        <ChineseSimp>选中一个可以空袭的单位,选择空袭生产设施任务,然后点击目标城市以摧毁一座工厂.</ChineseSimp>
+        <Ukrainian>Оберіть повітряний підрозділ, якому доступне авіабомбування, оберіть завдання "Бомбардування заводів", потім натисніть на цільове місто, щоб спробувати знищити один з заводів.</Ukrainian>
+        <Turkish>Hava bombası yapabilen, hava bombası üretim görevini seçen bir hava birimi seçin, ardından bir fabrikayı yok etmeye çalışmak için hedef şehri tıklayın.</Turkish>
+        <Hungarian>Válassz ki egy olyan légi egységet, amely bombázhat, válaszd ki a gyárak bombázása küldetést, majd kattints a célvárosra, hogy lebombázz egy termelő épületet. </Hungarian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_MISSION_AIRBOMB4</Tag>
+        <English>Port Airbomb</English>
+        <French>Bombardement du port</French>
+        <German>Luftangriff auf Häfen</German>
+        <Italian>Bombarda porto</Italian>
+        <Polish>Bombardowanie portu</Polish>
+        <Russian>Бомбить порт</Russian>
+        <Korean>항구 공중폭격</Korean>
+        <Czech>Bombardovat přístav</Czech>
+        <Spanish>Bombarda aire de puerto</Spanish>
+        <Brazilian>Bombardeio de Porto</Brazilian>
+        <Portuguese>Bombardeio de Porto</Portuguese>
+        <ChineseSimp>空袭港口</ChineseSimp>
+        <Ukrainian>Бомбардування портів</Ukrainian>
+        <Turkish>Liman Hava Bombası</Turkish>
+        <Arabic>ميناء القنابل الجوية</Arabic>
+        <Hungarian>Kikötő bombázása</Hungarian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_MISSION_AIRBOMB4_HELP</Tag>
+        <English>Select an air unit that can airbomb, select the port airbomb mission, then click on the target city to damage and attempt to sink a ship.</English>
+        <French>Sélectionnez une unité aérienne capable de bombarder, puis la mission de bombardement du port. Cliquez ensuite sur la ville ciblée  et essayer de couler un navire.</French>
+        <German>Wähle eine Lufteinheit, die Luftangriffe durchführen kann, aktiviere den Auftrag "Luftangriff auf Häfen" und klicke dann auf die Zielstadt, um zu versuchen, dort ein Schiff zu beschädigen oder zu versenken.</German>
+        <Italian>Seleziona un'unità aerea in grado di bombardare, quindi "Bombarda porto", poi clicca sulla città bersaglio per cercare di danneggiare o affondare una nave.</Italian>
+        <Polish>Wybierz jednostkę powietrzná, która moëe wykonaâ bombardowanie, wybierz misję bombardowania portu, a następnie kliknij na mieäcie aby uszkodziâ lub zatopiâ znajdujácy się w nim statek.</Polish>
+        <Russian>Выберите юнит, способный осуществить авиабомбардировку, выберите задание "Бомбить порт", затем нацельтесь на город, чтобы нанести удар по стоящему в нем кораблю.</Russian>
+        <Korean>공중 유닛을 선택한 후, 항구 공중폭격 임무를 선택하여, 침몰 또는 피해를 줄 선박이 있는 대상 도시를 클릭합니다.</Korean>
+        <Czech>Vyberte jednotku, která může bombardovat, vyberte příkaz bombardování přístavu, poté klikněte na na cílové město, ve kterém se pokusíte potopit loď.</Czech>
+        <Spanish>Seleccione una unidad de aire que puede bombadar, seleccione a la misión de bombarda de puerto, luego haga clic en la ciudad de destino para dañar e intente hundir un barco.</Spanish>
+        <Brazilian>Selecione uma unidade aérea que possa bombardear, selecione a missão Bombardeio de Porto, então clique na cidade destino para danificar e tentar afundar um navio.</Brazilian>
+        <Portuguese>Selecione uma unidade aérea que possa bombardear, selecione a missão Bombardeio de Porto, então clique na cidade destino para danificar e tentar afundar um navio.</Portuguese>
+        <ChineseSimp>选中一个可以空袭的单位,选择空袭港口任务,然后点击目标城市以试图损毁或击沉船只.</ChineseSimp>
+        <Ukrainian>Оберіть повітряний підрозділ, якому доступне авіабомбування, оберіть завдання "Бомбардування портів", потім натисніть на цільове місто, щоб пошкодити чи спробувати потопити корабель.</Ukrainian>
+        <Hungarian>Válassz ki egy olyan légi egységet, amely bombázhat, válaszd ki a kikötő bombázása küldetést, majd kattints a megrongálandó célvárosra, hogy megpróbálj elszüllyeszteni egy hajót.</Hungarian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_MISSION_AIRBOMB5</Tag>
+        <English>Strategic Airbomb</English>
+        <French>Bombardement stratégique</French>
+        <German>Strategischer Luftangriff</German>
+        <Italian>Bombardamento strategico</Italian>
+        <Polish>Bombardowanie strategiczne</Polish>
+        <Russian>Стратегическая бомбардировка</Russian>
+        <Korean>전략적 공중폭격</Korean>
+        <Czech>Strategické bombardování</Czech>
+        <Spanish>Bombarda aire estratégico</Spanish>
+        <Brazilian>Bombardeio Aéreo Estratégico</Brazilian>
+        <Bulgarian>Стратегическа бомбардировка</Bulgarian>
+        <Portuguese>Bombardeio Aéreo Estratégico</Portuguese>
+        <ChineseSimp>战略轰炸</ChineseSimp>
+        <Dutch>Strategische luchtbom</Dutch>
+        <Ukrainian>Стратегічне бомбардування</Ukrainian>
+        <Turkish>Stratejik Hava Bombası</Turkish>
+        <Arabic>القنبلة الجوية الإستراتيجية</Arabic>
+        <Hungarian>Stratégiai bombázás</Hungarian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_MISSION_AIRBOMB5_HELP</Tag>
+        <English>Select an air unit that can airbomb, select the strategic airbomb mission, then click on the target city to damage the current production project.</English>
+        <French>Sélectionnez une unité aérienne capable de bombarder, puis la mission de bombardement stratégique. Cliquez ensuite sur la ville ciblée pour tenter de détruire son projet de construction actuel.</French>
+        <German>Wähle eine Lufteinheit, die Luftangriffe durchführen kann, aktiviere den Auftrag "Strategischer Luftangriff" und klicke dann auf die Zielstadt, um dort die aktuelle Produktion zu beschädigen.</German>
+        <Italian>Seleziona un'unità aerea in grado di bombardare, quindi "Bombardamento strategico", poi clicca sulla città bersaglio per danneggiare la produzione in corso.</Italian>
+        <Polish>Wybierz jednostkę powietrzná, która moëe wykonaâ bombardowanie, wybierz misję bombardowania strategicznego, a następnie kliknij na mieäcie aby uszkodziâ jego aktualná produkcję.</Polish>
+        <Russian>Выберите юнит, способный осуществить авиабомбардировку, выберите задание "Стратегическая бомбардировка", затем нацельтесь на город, чтобы нанести ущерб текущему производственному проекту.</Russian>
+        <Korean>공중 유닛을 선택한 후, 전략적 공중폭격 임무를 선택하여, 생산 프로젝트에 피해를 줄 대상 도시를 클릭합니다.</Korean>
+        <Czech>Vyberte vzdušnou jednotku, která může bombardovat, vyber příkaz strategického bombardování, poté klikněte na cílové město, ve kterém poškodíte současný výrobní projekt.</Czech>
+        <Spanish>Seleccione una unidad de aire que puede hacer un bombardeo aéreo, seleccione a la misión estratégica de bombardeo aéreo, luego haga clic en la ciudad de destino para dañar el actual proyecto en producción.</Spanish>
+        <Brazilian>Selecione uma unidade aérea que possa bombardear, selecione a missão Bombardeio Aéreo Estratégico, em seguida, clique na cidade destino para danificar o atual projeto de produção.</Brazilian>
+        <Portuguese>Selecione uma unidade aérea que possa bombardear, selecione a missão Bombardeio Aéreo Estratégico, em seguida, clique na cidade destino para danificar o atual projeto de produção.</Portuguese>
+        <ChineseSimp>选中一个可以空袭的单位,选择战略轰炸任务,然后点击目标城市损毁其当前生产项目.</ChineseSimp>
+        <Ukrainian>Оберіть повітряний підрозділ, якому доступне авіабомбування, оберіть завдання "Стратегічне бомбардування", потім натисніть на цільове місто, щоб пошкодити поточне виробництво.</Ukrainian>
+        <Hungarian>Válassz ki egy olyan légi egységet, amely bombázhat, válaszd ki a stratégiai bombázás küldetést, majd kattints a célvárosra, hogy megrongáld az aktuális építési projektet.</Hungarian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_MISSION_AIRBOMB_HELP</Tag>
+        <English>Destroys city fortifications and tile improvements.</English>
+        <French>Détruire les fortifications de la ville et les aménagements des cases.</French>
+        <German>Zerstört Befestigungen und Modernisierungen.</German>
+        <Italian>Distrugge le fortificazioni delle città e i miglioramenti delle caselle.</Italian>
+        <Spanish>Destruye fortificaciones de ciudades y mejoras de casillas.</Spanish>
+        <Finnish>Tuhoaa kaupungin linnoituksia ja ruudun oheisrakenteita.</Finnish>
+        <Hungarian>Lerombolja városok védelmi erõsítését és a mezõk fejlesztéseit.</Hungarian>
+        <Polish>Niszczy fortyfikacje miejskie i ulepszenia.</Polish>
+        <Russian>Уничтожит укрепления города и улучшения территории.</Russian>
+        <Japanese>都市の防備と資源活用施設を破壊します。</Japanese>
+        <Korean>도시 방어태세와 자원 활용 시설을 파괴합니다.</Korean>
+        <ChineseSimp>摧毁城防工事及地块上的设施。</ChineseSimp>
+        <Czech>Ničí městská opevnění a vylepšení polí.</Czech>
+        <Portuguese>Destrói fortificações da cidade e melhorias do terreno.</Portuguese>
+        <Brazilian>Destrói fortificações da cidade e melhorias do terreno.</Brazilian>
+        <Catalan>Destrueix les fortificacions de les ciutats i les millores de les caselles.</Catalan>
+        <Ukrainian>Знищення міських укріплень та поліпшень клітин.</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_MISSION_AIRLIFT</Tag>
+        <English>Airlift</English>
+        <French>Transport aérien</French>
+        <German>Lufttransport</German>
+        <Italian>Trasporto aereo</Italian>
+        <Spanish>Aerotransportar</Spanish>
+        <Finnish>Ilmasilta</Finnish>
+        <Hungarian>Légi szállítás</Hungarian>
+        <Polish>Transport powietrzny</Polish>
+        <Russian>Воздушная перевозка</Russian>
+        <Japanese>空輸</Japanese>
+        <Korean>공중 보급</Korean>
+        <ChineseSimp>空运</ChineseSimp>
+        <Czech>Letecký transport</Czech>
+        <Portuguese>Transporte Aéreo</Portuguese>
+        <Brazilian>Transporte Aéreo</Brazilian>
+        <Catalan>Aerotransporta't</Catalan>
+        <Ukrainian>Авіатранспортування</Ukrainian>
+        <Arabic>النقل الجوي</Arabic>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_MISSION_AIRLIFT_HELP</Tag>
+        <English>Airlifts the unit to another city.</English>
+        <French>Transport aérien de l'unité vers une autre ville.</French>
+        <German>Fliegt die Einheit in eine andere Stadt.</German>
+        <Italian>L'unità viene trasportata in aereo verso un'altra città.</Italian>
+        <Spanish>Para aerotransportar a la unidad a otra ciudad.</Spanish>
+        <Finnish>Siirtää yksikön toiseen kaupunkiin.</Finnish>
+        <Hungarian>Légi úton az egységet egy másik városba szállítja.</Hungarian>
+        <Polish>Most powietrzny do innego miasta.</Polish>
+        <Russian>Перебросить отряд по воздуху в другой город.</Russian>
+        <Japanese>ユニットを他の都市に空輸します。</Japanese>
+        <Korean>유닛을 다른 도시로 공중수송 합니다.</Korean>
+        <ChineseSimp>将该单位空运至另一个城市。</ChineseSimp>
+        <Czech>Letecky přepraví jednotku do jiného města.</Czech>
+        <Portuguese>Fazer Transporte Aéreo da unidade para outra cidade.</Portuguese>
+        <Brazilian>Fazer Transporte Aéreo da unidade para outra cidade.</Brazilian>
+        <Catalan>Aerotransporta la unitat a una altra ciutat.</Catalan>
+        <Ukrainian>Авіатранспортування підрозділу в інше місто.</Ukrainian>
+        <Arabic>أنقل جوياً الوحدة إلي مدينة أخري.</Arabic>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_MISSION_ASSASSIN</Tag>
+        <English>Assassinate Unit</English>
+        <French>Assassiner unité</French>
+        <German>Einheit ermorden</German>
+        <Italian>Assassinio</Italian>
+        <Spanish>Asesinar Unidad</Spanish>
+        <Polish>Skrytobójstwo</Polish>
+        <Russian>Отравить отряд</Russian>
+        <Korean>유닛을 암살합니다.</Korean>
+        <Czech>Zavraždit jednotku</Czech>
+        <Brazilian>Assassinar Unidade</Brazilian>
+        <Bulgarian>Убий единица</Bulgarian>
+        <Portuguese>Assassinar Unidade</Portuguese>
+        <ChineseSimp>刺客单位</ChineseSimp>
+        <Greek>Δολοφόνησε Μονάδα</Greek>
+        <Dutch>Vermoord eenheid</Dutch>
+        <Ukrainian>Вбити підрозділ</Ukrainian>
+        <Turkish>Birime Süikast Yap</Turkish>
+        <Arabic>أغتيال الوحدة</Arabic>
+        <Hungarian>Egység meggyilkolása</Hungarian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_MISSION_BOMBARD</Tag>
+        <English>Bombard</English>
+        <French>Bombardement</French>
+        <German>Bombardement</German>
+        <Italian>Bombarda</Italian>
+        <Spanish>Cañonear</Spanish>
+        <Finnish>Pommita</Finnish>
+        <Hungarian>Ágyúzás</Hungarian>
+        <Polish>Bombardowanie</Polish>
+        <Russian>Бомбардировать</Russian>
+        <Japanese>砲撃</Japanese>
+        <Korean>포격</Korean>
+        <ChineseSimp>轰炸</ChineseSimp>
+        <Czech>Bombardovat</Czech>
+        <Portuguese>Bombardear</Portuguese>
+        <Brazilian>Bombardear</Brazilian>
+        <Catalan>Bombardeja</Catalan>
+        <Bulgarian>Бомбардирай</Bulgarian>
+        <Danish>Bombardér</Danish>
+        <Turkish>Bombardıman</Turkish>
+        <Dutch>Bombardeer</Dutch>
+        <Ukrainian>Бомбардувати</Ukrainian>
+        <Arabic>قصف</Arabic>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_MISSION_BOMBARD_HELP</Tag>
+        <English>Destroys fortifications and reduces the cities defensive bonus.</English>
+        <French>Détruire les fortifications de la ville et réduire ses bonus de défense.</French>
+        <German>Zerstört Befestigungen und senkt den Defensivbonus einer Stadt.</German>
+        <Italian>Distrugge le fortificazioni e riduce i bonus difensivi delle città.</Italian>
+        <Spanish>Destruye las fortificaciones y reduce la bonificación defensiva de las ciudades.</Spanish>
+        <Finnish>Tuhoaa linnoitukset ja vähentää kaupungin puolustusbonusta.</Finnish>
+        <Hungarian>Lerombolja az erõdítményeket és csökkenti a városok védelmi bónuszát.</Hungarian>
+        <Polish>Niszczy fortyfikacje i odbiera premię obronná miastu.</Polish>
+        <Russian>Уничтожит укрепления и уменьшит защитный бонус города.</Russian>
+        <Japanese>都市の防備を破壊し、防御ボーナスを減らします。</Japanese>
+        <Korean>방어태세를 파괴하고 도시 방어 보너스를 낮춥니다.</Korean>
+        <ChineseSimp>摧毁城防工事减弱城防加成。</ChineseSimp>
+        <Czech>Poničí opevnění a sníží obranný bonus města.</Czech>
+        <Portuguese>Destrói fortificações e reduz bônus de defesa das cidades.</Portuguese>
+        <Brazilian>Destrói fortificações e reduz bônus de defesa das cidades.</Brazilian>
+        <Catalan>Destrueix les fortificacions i redueix la bonificació defensiva de les ciutats.</Catalan>
+        <Dutch>Vernietigt versterkingen en verlaagt de verdedigingsbonus van de stad.</Dutch>
+        <Ukrainian>Знищує укріплення та зменшує оборонний бонус міста.</Ukrainian>
+        <Turkish>Tahkimatı yok eder ve kentlerin savunma bonusunu düşürür.</Turkish>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_MISSION_BRIBE</Tag>
+        <English>Bribe Unit</English>
+        <French>Corrompre unité</French>
+        <German>Einheit bestechen</German>
+        <Italian>Corruzione</Italian>
+        <Spanish>Sobornar Unidadt</Spanish>
+        <Polish>Przekup jednostkę</Polish>
+        <Hungarian>Egység megvesztegetése</Hungarian>
+        <Russian>Подкупить отряд</Russian>
+        <Japanese>ユニット買収</Japanese>
+        <Korean>유닛을 매수합니다.</Korean>
+        <ChineseSimp>贿赂单位</ChineseSimp>
+        <Czech>Podplatit jednotku</Czech>
+        <Brazilian>Subornar Unidade</Brazilian>
+        <Bulgarian>Подкупи единица</Bulgarian>
+        <Portuguese>Subornar Unidade</Portuguese>
+        <Greek>Μονάδα Δωροδοκίας</Greek>
+        <Dutch>Koop eenheid om</Dutch>
+        <Ukrainian>Підкупити підрозділ</Ukrainian>
+        <Turkish>Birime Rüşvet Ver</Turkish>
+        <Arabic>أرشي الوحدة</Arabic>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_MISSION_BRIBE_BARBARIAN</Tag>
+        <English>[COLOR_HIGHLIGHT_TEXT]Bribe Barbarian Unit[COLOR_REVERT]</English>
+        <Polish>[COLOR_HIGHLIGHT_TEXT]Przekup Jednostkę Barbarzyńców[COLOR_REVERT]</Polish>
+        <French>[COLOR_HIGHLIGHT_TEXT]Soudoyer l'unité barbare[COLOR_REVERT]</French>
+        <Czech>[COLOR_HIGHLIGHT_TEXT]Podplatit jednotku barbarů[COLOR_REVERT]</Czech>
+        <Spanish>[COLOR_HIGHLIGHT_TEXT]Soborno la unidad bárbara[COLOR_REVERT]</Spanish>
+        <Brazilian>[COLOR_HIGHLIGHT_TEXT]Subornar Unidade Bárbara[COLOR_REVERT]</Brazilian>
+        <German>[COLOR_HIGHLIGHT_TEXT]Barbareneinheit bestechen[COLOR_REVERT]</German>
+        <Portuguese>[COLOR_HIGHLIGHT_TEXT]Subornar Unidade Bárbara[COLOR_REVERT]</Portuguese>
+        <ChineseSimp>[COLOR_HIGHLIGHT_TEXT]收买野蛮人单位[COLOR_REVERT]</ChineseSimp>
+        <Korean>[COLOR_HIGHLIGHT_TEXT]야만인을 매수[COLOR_REVERT]</Korean>
+        <Italian>[COLOR_HIGHLIGHT_TEXT]Corrompi unità barbarica[COLOR_REVERT]</Italian>
+        <Russian>[COLOR_HIGHLIGHT_TEXT]Подкупить варварский юнит[COLOR_REVERT]</Russian>
+        <Ukrainian>[COLOR_HIGHLIGHT_TEXT]Підкупити варварський підрозділ[COLOR_REVERT]</Ukrainian>
+        <Turkish>[COLOR_HIGHLIGHT_TEXT]Barbar Birimine Rüşvet Ver[COLOR_REVERT]</Turkish>
+        <Hungarian>[COLOR_HIGHLIGHT_TEXT]Barbár egység megvesztegetése[COLOR_REVERT]</Hungarian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_MISSION_BRIBE_BARBARIAN_HELP</Tag>
+        <English>Bribe the Barbarian Unit to Return Home.</English>
+        <Polish>Przekup jednostkę barbarzyńców by wróciła do domu.</Polish>
+        <French>Soudoyer l'unité barbare pour qu'elle retourne chez elle.</French>
+        <Czech>Podplatí jednotku barbarů k návratu domů</Czech>
+        <Spanish>Sobornar a la unidad bárbara para volver a casa.</Spanish>
+        <Brazilian>Subornar a Unidade Bárbara para que volte para casa.</Brazilian>
+        <German>Die Barbareneinheit bestechen, sodass diese nach Hause zurückkehrt.</German>
+        <Portuguese>Subornar a Unidade Bárbara para que volte para casa.</Portuguese>
+        <ChineseSimp>收买野蛮人单位让他们返回出发地</ChineseSimp>
+        <Greek>Δωροδοκίστε την μονάδα Βαρβάρων για να γυρίσουν πίσω.</Greek>
+        <Korean>야만인들을 돌려보내기 위해 뇌물로 매수하세요</Korean>
+        <Italian>Corrompi l'unità barbarica per farla tornare al villaggio.</Italian>
+        <Russian>Подкупить варварский юнит для возврата домой.</Russian>
+        <Ukrainian>Підкупити варварський підрозділ, щоб він повернувся додому.</Ukrainian>
+        <Turkish>Barbar Birimini Eve Dönmesi için Rüşvet Ver.</Turkish>
+        <Hungarian>Megvesztegeti a barbár egységet, hogy térjen haza.</Hungarian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_MISSION_BUILD_CITY</Tag>
+        <English>Build City</English>
+        <French>Fonder une ville</French>
+        <German>Stadt gründen</German>
+        <Italian>Costruisci città</Italian>
+        <Spanish>Construir ciudad</Spanish>
+        <Finnish>Perusta kaupunki</Finnish>
+        <Hungarian>Város alapítása</Hungarian>
+        <Polish>Zbuduj Miasto</Polish>
+        <Russian>Построить город</Russian>
+        <Japanese>都市を建設</Japanese>
+        <Korean>도시 건설</Korean>
+        <ChineseSimp>建立城市</ChineseSimp>
+        <Czech>Postavit město</Czech>
+        <Portuguese>Construir Cidade</Portuguese>
+        <Brazilian>Construir Cidade</Brazilian>
+        <Catalan>Funda una ciutat</Catalan>
+        <Greek>Χτίστε Πόλη</Greek>
+        <Dutch>Stad bouwen</Dutch>
+        <Ukrainian>Побудувати місто</Ukrainian>
+        <Turkish>Şehir Kur</Turkish>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_MISSION_BUILD_CITY_HELP</Tag>
+        <English>This order causes the [COLOR_UNIT_TEXT]Settler[COLOR_REVERT] to build a city in its current location. The [COLOR_UNIT_TEXT]Settler[COLOR_REVERT] is consumed in the process.</English>
+        <French>Ordonne au [COLOR_UNIT_TEXT]colon[COLOR_REVERT] de s'installer et de fonder une ville. Le [COLOR_UNIT_TEXT]colon[COLOR_REVERT] s'autodétruit dans l'opération.</French>
+        <German>Dieser Auftrag lässt den [COLOR_UNIT_TEXT]Siedler[COLOR_REVERT] an seinem aktuellen Standort eine Stadt gründen. Der [COLOR_UNIT_TEXT]Siedler[COLOR_REVERT] wird dabei aufgebraucht.</German>
+        <Italian>Con questo comando, si ordina al [COLOR_UNIT_TEXT]colono[COLOR_REVERT] di costruire una città nel punto in cui si trova. Il [COLOR_UNIT_TEXT]colono[COLOR_REVERT] viene sacrificato durante il procedimento.</Italian>
+        <Spanish>Esta orden hace que el [COLOR_UNIT_TEXT]Colono[COLOR_REVERT] construya una ciudad en el lugar en que se encuentre. El [COLOR_UNIT_TEXT]Colono[COLOR_REVERT] se consumirá en el proceso.</Spanish>
+        <Finnish>[COLOR_UNIT_TEXT]Uudisasukas[COLOR_REVERT] perustaa kaupungin nykyiseen kohtaan. Yksikkö poistuu samalla.</Finnish>
+        <Hungarian>Ezzel a paranccsal a [COLOR_UNIT_TEXT]Telepes[COLOR_REVERT] várost alapít ezen a helyen. A [COLOR_UNIT_TEXT]Telepes[COLOR_REVERT] városlakóvá válik ezzel a lépéssel.</Hungarian>
+        <Polish>Ten rozkaz spowoduje, ëe[COLOR_UNIT_TEXT] Osadnik[COLOR_REVERT] załoëy miasto w miejscu w którym się znajduje. Jednostka[COLOR_UNIT_TEXT] Osadnik[COLOR_REVERT] zostanie zlikwidowana.</Polish>
+        <Russian>[COLOR_UNIT_TEXT]Поселенец[COLOR_REVERT] построит город на клетке, на которой сейчас находится. [COLOR_UNIT_TEXT]Поселенец[COLOR_REVERT] будет израсходован во время этого процесса.</Russian>
+        <Japanese>[COLOR_UNIT_TEXT]開拓者[COLOR_REVERT]が今いる場所に都市を建設します。ただし、その[COLOR_UNIT_TEXT]開拓者[COLOR_REVERT]ユニットは失われます。</Japanese>
+        <Korean>[COLOR_UNIT_TEXT]개척자[COLOR_REVERT]가 현재 위치에 도시를 건설합니다. 이 과정에서 [COLOR_UNIT_TEXT]개척자[COLOR_REVERT]는 소모됩니다.</Korean>
+        <ChineseSimp>该命令将允许[COLOR_UNIT_TEXT]移民[COLOR_REVERT]在当前位置建造一座城市,同时该[COLOR_UNIT_TEXT]移民[COLOR_REVERT]将被消耗掉.</ChineseSimp>
+        <Czech>Tento příkaz nechá [COLOR_UNIT_TEXT]osadníka[COLOR_REVERT] postavit město na současné pozici. [COLOR_UNIT_TEXT]Osadník[COLOR_REVERT] bude v průběhu spotřebován.</Czech>
+        <Portuguese>Ordenar ao [COLOR_UNIT_TEXT]Colono[COLOR_REVERT] fundar uma cidade no local atual. O [COLOR_UNIT_TEXT]Colono[COLOR_REVERT] será consumido no processo.</Portuguese>
+        <Brazilian>Ordenar ao [COLOR_UNIT_TEXT]Colono[COLOR_REVERT] fundar uma cidade no local atual. O [COLOR_UNIT_TEXT]Colono[COLOR_REVERT] será consumido no processo.</Brazilian>
+        <Catalan>Fa que el [COLOR_UNIT_TEXT]colon[COLOR_REVERT] fundi una ciutat a la casella on es trobi. El [COLOR_UNIT_TEXT]colon[COLOR_REVERT] desapareixerà durant el procés.</Catalan>
+        <Ukrainian>Цей наказ змусить [COLOR_UNIT_TEXT]Поселенця[COLOR_REVERT] побудувати місто в його поточному місцезнаходженні. [COLOR_UNIT_TEXT]Поселенець[COLOR_REVERT] при цьому втрачається.</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_MISSION_BUILD_IMPROVEMENT</Tag>
+        <English>Build Improvement</English>
+        <French>Construire aménagement</French>
+        <German>Modernisierung errichten</German>
+        <Italian>Costruire miglioramento</Italian>
+        <Spanish>Construir mejora</Spanish>
+        <Finnish>Rakenna oheisrakenne</Finnish>
+        <Hungarian>Fejlesztés építése</Hungarian>
+        <Polish>Buduj ulepszenia</Polish>
+        <Russian>Строить улучшение</Russian>
+        <Japanese>資源活用施設を建設</Japanese>
+        <Korean>자원 활용 시설을 건설</Korean>
+        <ChineseSimp>修建区域设施</ChineseSimp>
+        <Czech>Postavit vylepšení</Czech>
+        <Portuguese>Construir Melhoria</Portuguese>
+        <Brazilian>Construir Melhoria</Brazilian>
+        <Catalan>Construeix una millora</Catalan>
+        <Greek>Χτίστε Βελτίωση</Greek>
+        <Turkish>Geliştirme Yap</Turkish>
+        <Dutch>Verbetering bouwen</Dutch>
+        <Ukrainian>Будувати покращення</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_MISSION_BUTCHER</Tag>
+        <English>Butcher Animal</English>
+        <French>Abattre l'animal</French>
+        <Italian>Macella l'animale</Italian>
+        <Polish>Zabij zwierzę</Polish>
+        <Czech>Porazit zvíře</Czech>
+        <Spanish>Mata el animal</Spanish>
+        <Brazilian>Retalhar Animal</Brazilian>
+        <German>Tier schlachten</German>
+        <Korean>동물 도축하기</Korean>
+        <Portuguese>Retalhar Animal</Portuguese>
+        <ChineseSimp>屠宰动物</ChineseSimp>
+        <Russian>Разделать животное</Russian>
+        <Ukrainian>Забити тварину</Ukrainian>
+        <Turkish>Hayvanı Kes</Turkish>
+        <Hungarian>Állat levágása</Hungarian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_MISSION_BUTCHER_HELP</Tag>
+        <English>Butchers a subdued animal, gives more resources in friendly territory and even more in city.</English>
+        <French>Abattre un animal apprivoisé donne davantage de ressources en territoire ami, et encore plus dans la ville.</French>
+        <Italian>macella un animale addomesticato: da più risorse se in territorio amico, e ancora di più nelle città.</Italian>
+        <Polish>Zabijanie oswojonych zwierzát, daje więcej surowców na swoim terytorium i jeszcze więcej w mieäcie.</Polish>
+        <Czech>Porazí podmaněné zvíře, dá více surovin na spřáteleném území, nejvíce však ve městech.</Czech>
+        <Spanish>Mata un animal, da más recursos en territorio amistoso y aún más en la ciudad.</Spanish>
+        <Brazilian>Retalhar um animal subjugado, dá mais recursos em território amigável e ainda mais na cidade.</Brazilian>
+        <German>Schlachtet ein überwältigtes Tier. Ergibt mehr Ressourcen in befreundetem Gebiet und noch mehr in einer Stadt.</German>
+        <Portuguese>Retalhar um animal subjugado, dá mais recursos em território amigável e ainda mais na cidade.</Portuguese>
+        <ChineseSimp>屠宰捕获的动物,在友好领土可得到较多资源,在城市里则更多.</ChineseSimp>
+        <Korean>푸줏간 주인은 진압된 동물과 우호적인 지역에 더 많은 자원을 도시에 제공합니다</Korean>
+        <Russian>Разделывает животное, давая больше ресурсов на дружественной территории и еще больше - в городе</Russian>
+        <Ukrainian>М'ясники заб'ють тварину, що отримати більше ресурсів на дружній території, а також у місті.</Ukrainian>
+        <Turkish>Düşmüş hayvanı kesmek, dost bölgede daha fazla kaynak ve daha fazla şehir verir.</Turkish>
+        <Hungarian>Egy elfogott állat levágása több erőforrást biztosít a barátságos területeken és még többet városban.</Hungarian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_MISSION_CLAIM_TERRITORY</Tag>
+        <English>Claim territory</English>
+        <French>Revendiquer le territoire</French>
+        <German>Gebiet beanspruchen</German>
+        <Polish>Przejmij terytorium</Polish>
+        <Korean>영토 주장</Korean>
+        <Czech>Zabrat území</Czech>
+        <Spanish>Reclamar territorio</Spanish>
+        <Brazilian>Reivindicar Território</Brazilian>
+        <Portuguese>Reivindicar Território</Portuguese>
+        <ChineseSimp>主张领土</ChineseSimp>
+        <Greek>Διακδ</Greek>
+        <Italian>Reclama territorio</Italian>
+        <Dutch>Territorium opeisen</Dutch>
+        <Russian>Потребовать территорию</Russian>
+        <Ukrainian>Претендувати на територію</Ukrainian>
+        <Turkish>Bölgeyi Al</Turkish>
+        <Hungarian>Terület követelése</Hungarian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_MISSION_CLAIM_TERRITORY_CIV_SUCCESS</Tag>
+        <English>%s1_civ_adjective units occupied a part of your territory!</English>
+        <French>Des unités %s1_civ_adjective occupent une partie de votre territoire!</French>
+        <German>%s1_civ_adjective Einheiten haben einen Teil deines Gebiets besetzt!</German>
+        <Polish>Jednostki z %s1_civ_adjective okupujá częäâ Twojego terytorium!</Polish>
+        <Czech>%s1_civ_adjective jednotka zabrala část tvého území!</Czech>
+        <Spanish> Unidades de %s1_civ_adjective ocuparon una parte de su territorio.</Spanish>
+        <Brazilian>Unidades %s1_civ_adjective ocuparam uma parte do seu território!</Brazilian>
+        <Portuguese>Unidades %s1_civ_adjective ocuparam uma parte do seu território!</Portuguese>
+        <ChineseSimp>%s1_civ_adjective的单位占领了你的一部分领土!</ChineseSimp>
+        <Italian>Unità %s1_civ_adjective occupano parte del tuo territorio!</Italian>
+        <Korean>%s1_civ_adjective 유닛이 당신의 영토 일부를 점거했습니다!</Korean>
+        <Russian>%s1_civ_adjective войска оккупировали часть вашей территории!</Russian>
+        <Ukrainian>%s1_civ_adjective підрозділи зайняли частину вашої території!</Ukrainian>
+        <Hungarian>%s1_civ_adjective egységek elfoglalták területed egy részét!</Hungarian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_MISSION_CLAIM_TERRITORY_CIV_SUCCESS_NEAR</Tag>
+        <English>%s1_civ_adjective units occupied a part of your territory near %s2_city</English>
+        <French>Des unités %s1_civ_adjective occupent une partie de votre territoire près de %s2_city</French>
+        <German>%s1_civ_adjective Einheiten haben einen Teil deines Gebiets besetzt in der Nähe von %s2_city</German>
+        <Polish>Jednostki z %s1_civ_adjective okupujá częäâ Twojego terytorium blisko miasta %s2_city</Polish>
+        <Czech>%s1_civ_adjective jednotka zabrala část tvého území poblíž %s2_city</Czech>
+        <Spanish>Unidades de %s1_civ_adjective ocuparon una parte de su territorio cerca de %s2_city</Spanish>
+        <Brazilian>Unidades %s1_civ_adjective ocuparam uma parte do seu território próxima a %s2_city</Brazilian>
+        <Portuguese>Unidades %s1_civ_adjective ocuparam uma parte do seu território próxima a %s2_city</Portuguese>
+        <ChineseSimp>%s1_civ_adjective 的单位占领了你 %s2_city 附近的一部分领土.</ChineseSimp>
+        <Italian>Unità %s1_civ_adjective occupano parte del tuo territorio vicino a %s2_city</Italian>
+        <Korean>%s1_civ_adjective 유닛이 %s2_city 가까이에 있는 당신의 영토 일부를 점거했습니다!</Korean>
+        <Russian>%s1_civ_adjective войска оккупировали часть вашей территории возле %s2_city</Russian>
+        <Ukrainian>%s1_civ_adjective підрозділи зайняли частину вашої території біля %s2_city</Ukrainian>
+        <Hungarian>%s1_civ_adjective egységek elfoglalták területed egy részét %s2_city közelében</Hungarian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_MISSION_CLAIM_TERRITORY_HELP</Tag>
+        <English>The unit will occupy the tile it is on and adjoin it to your empire. Effects will be visible next turn.</English>
+        <French>L'unité va occuper la case sur laquelle elle se trouve et la revendiquer pour qu'elle rejoigne votre empire. Les effets seront visibles au tour suivant.</French>
+        <German>Die Einheit wird das Geländefeld besetzen und es in dein Imperium eingliedern. Die Auswirkungen werden in der nächsten Runde sichtbar.</German>
+        <Polish>Jendostka będzie okupywaâ pole na którym stoi i przyłáczy go do Twgo imperium. Efekty będá widoczne w następnej turze.</Polish>
+        <Czech>Jednotka obsadí pole, na kterém je a připojí jej k tvé říši. Projeví se až příští kolo.</Czech>
+        <Spanish>La unidad va a ocupar la casilla en que está y lo adjunto a su imperio. Los efectos serán visibles al siguiente turno.</Spanish>
+        <Brazilian>A unidade ocupará o terreno e o anexará ao seu império. Os efeitos serão visíveis no próximo turno.</Brazilian>
+        <Portuguese>A unidade ocupará o terreno e o anexará ao seu império. Os efeitos serão visíveis no próximo turno.</Portuguese>
+        <ChineseSimp>该单位将占领其所在的格子并使之加入你的帝国.效果将在下一回合显示.</ChineseSimp>
+        <Korean>이 유닛이 위치한, 제국에 인접한 타일을 제국이 차지합니다. 효과는 다음 차례에 될 것입니다.</Korean>
+        <Russian>Юнит займет тайл, на котором он находится и присоединит его к вашей империи. Эффекты будут видны на следующий ход.</Russian>
+        <Ukrainian>Підрозділ, який займає клітину, приєднає її до вашої імперії. Ефект буде видно на наступному ході.</Ukrainian>
+        <Italian>L'unità occuperà la casella su cui si trova e l'annetterà al tuo impero. Gli effetti saranno visibili dall'inizio del prossimo turno.</Italian>
+        <Hungarian>Az egység elfoglalja azt a területet amelyen van és a birodalmadhoz csatolja. A hatások a következő körben lesznek láthatóak.</Hungarian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_MISSION_CONDUCT_TRADE_MISSION</Tag>
+        <English>Conduct Trade Mission</English>
+        <French>Mission commerciale</French>
+        <German>Handelsvertretung einrichten</German>
+        <Italian>Esegui una missione commerciale</Italian>
+        <Spanish>Realizar misión comercial</Spanish>
+        <Finnish>Kaupankäynti</Finnish>
+        <Hungarian>Nagy üzlet megkötése</Hungarian>
+        <Polish>Podejmij misję handlowá</Polish>
+        <Russian>Организовать торговую миссию</Russian>
+        <Japanese>通商任務を遂行</Japanese>
+        <Korean>통상 임무를 수행</Korean>
+        <ChineseSimp>拓展贸易事业</ChineseSimp>
+        <Czech>Provést obchodní misi</Czech>
+        <Portuguese>Conduzir Missão Comercial</Portuguese>
+        <Brazilian>Conduzir Missão Comercial</Brazilian>
+        <Catalan>Duu a terme una expedició comercial</Catalan>
+        <Dutch>Voer handelsmissie uit</Dutch>
+        <Ukrainian>Провести торгову місію</Ukrainian>
+        <Turkish>Ticaret Misyonunu Gerçekleştir</Turkish>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_MISSION_CONDUCT_TRADE_MISSION_HELP</Tag>
+        <English>This order will have the Great Merchant conduct a trade mission with a foreign city. The amount of gold created is relative to the size of the city and its distance from your capital. It consumes the Great Person.</English>
+        <French>Ordonner au marchand illustre d'établir une liaison commerciale avec une autre ville. La quantité d'or générée dépend de la taille de la ville et de son éloignement de votre capitale. Ceci détruit le personnage illustre.</French>
+        <German>Dieser Auftrag lässt den Großen Händler in einer anderen Stadt eine Handelsvertretung einrichten. Die erzeugte Goldmenge ist von der Größe der Stadt und deren Entfernung von deiner Hauptstadt abhängig. Die Große Persönlichkeit wird aufgebraucht.</German>
+        <Italian>Ordina a un Grande Mercante di eseguire una missione commerciale in una città straniera. Il quantitativo d'oro generato è relativo alla dimensione della città e alla distanza dalla tua capitale. L'unità viene sacrificata nel procedimento.</Italian>
+        <Spanish>Esta orden hace que el gran mercader lleve a cabo una misión comercial en una ciudad extranjera. La cantidad de oro que se genera va en relación al tamaño de la ciudad y la distancia que la separe de la capital. El gran mercader se sacrifica, consumiéndose en el proceso.</Spanish>
+        <Finnish>Määrää suuren kauppamiehen käymään kauppaa ulkomaisen kaupungin kanssa. Kullan määrä on suhteessa kaupungin kokoon ja etäisyyteen pääkaupungista. Käsky poistaa suurmiehen.</Finnish>
+        <Hungarian>Ezzel a lépéssel a Nagy Kereskedõ megköt egy Nagy üzletet egy idegen városban. Az üzletbõl származó pénz nagysága függ a város nagyságától és fõvárosodtól való távolságától. A Kereskedõ ezt követõen nyugdíjba vonul.</Hungarian>
+        <Polish>Ten rozkaz spowoduje ëe Wielki Kupiec podejmię się misji handlowej w obcym mieäcie. Iloäâ zdobytego złota zaleëy od wielkoäci miasta oraz jego odległoäci od stolicy</Polish>
+        <Russian>Приказ Великому Торговцу заключить торговый контракт с иностранным городом. Это принесет в вашу казну значительную сумму, которая зависит от размера города и удаленности от вашей столицы. Это приведет к потере Великого Человека.</Russian>
+        <Japanese>大商人を他文明の都市に派遣して通商任務を遂行させます。生み出されるゴールドの額はその都市の大きさと遠さに比例します。ただし、任務を果たした偉人ユニットは失われます。</Japanese>
+        <Korean>위대한 상인이 외국 도시와 특수무역을 거행합니다. 무역에서 얻는 골드의 양은 외국 도시의 규모 및 외국 도시와 플레이어 수도와의 거리에 따라 달라집니다. 이 과정에서 해당 위인은 소모됩니다.</Korean>
+        <ChineseSimp>这项命令将使大商业家在外国城市开展贸易活动.收获得金钱的数目取决于城市规模和离你的首都的距离。这将消耗掉伟人.</ChineseSimp>
+        <Czech>Tento příkaz nechá Velkého obchodníka provést obchodní misi v cizím městě. Množství získaných zlatých závisí na velikosti města a jeho vzdálenosti od tvého hlavního města. Velká osobnost bude spotřebována.</Czech>
+        <Portuguese>Esta ordem fará o Grande Comerciante realizar uma missão comercial com uma cidade estrangeira. A quantidade de ouro criado é relativa ao tamanho da cidade e sua distância da sua capital. A Grande Pessoa será consumida.</Portuguese>
+        <Brazilian>Esta ordem fará o Grande Comerciante realizar uma missão comercial com uma cidade estrangeira. A quantidade de ouro criado é relativa ao tamanho da cidade e sua distância da sua capital. A Grande Pessoa será consumida.</Brazilian>
+        <Catalan>Ordena al gran mercader que dugui a terme una expedició comercial a una ciutat de l'estranger. La quantitat d'or que genera depèn de la grandària de la ciutat i de la distància que la separi de la teva capital. El gran mercader desapareixerà durant el procés.</Catalan>
+        <Ukrainian>Цей наказ змусить Великого торговця провести торгову місію в іноземному місті. Кількість отриманого золота залежить від розміру міста і відстані від вашої столиці. Це знищить Велику людину.</Ukrainian>
+        <Turkish>Bu emir, Büyük Tüccar'ın yabancı bir şehirle ticaret misyonu yürütmesini sağlar. Yaratılan altın miktarı kentin büyüklüğüne ve başkentinize olan uzaklığına göredir. Büyük İnsanı tüketir.</Turkish>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_MISSION_CONSTRUCT</Tag>
+        <English>Construct</English>
+        <French>Construire</French>
+        <German>Bauen</German>
+        <Italian>Costruire</Italian>
+        <Spanish>Erigir</Spanish>
+        <Finnish>Rakenna</Finnish>
+        <Hungarian>Építés</Hungarian>
+        <Polish>Zbuduj</Polish>
+        <Russian>Построить:</Russian>
+        <Japanese>建設</Japanese>
+        <Korean>건설</Korean>
+        <ChineseSimp>建造</ChineseSimp>
+        <Czech>Postavit</Czech>
+        <Portuguese>Construir</Portuguese>
+        <Brazilian>Construir</Brazilian>
+        <Catalan>Construeix</Catalan>
+        <Greek>Κατασκεύασε</Greek>
+        <Dutch>Bouw</Dutch>
+        <Ukrainian>Побудувати</Ukrainian>
+        <Turkish>İnşaa Et</Turkish>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_MISSION_CONSTRUCT_HELP</Tag>
+        <English>This will have the Great Person create their special building. It consumes the Great Person.</English>
+        <French>Ordonner au personnage illustre de construire son édifice spécial. Le personnage illustre est alors détruit.</French>
+        <German>Dies lässt die Große Persönlichkeit ihr Spezialgebäude errichtet. Die Große Persönlichkeit wird dabei aufgebraucht.</German>
+        <Italian>Con questo comando, ordini a un Grande Personaggio di creare un edificio speciale. L'unità viene sacrificata nel procedimento.</Italian>
+        <Spanish>Hace que el gran personaje cree su edificio especial, consumiéndose en el proceso.</Spanish>
+        <Finnish>Määrää suurmiehen rakentamaan erityisen rakennuksensa ja poistaa suurmiehen.</Finnish>
+        <Hungarian>Ezzel a lépéssel a Haza Nagyja megalkotja különleges épületét, majd befejezi pályafutását.</Hungarian>
+        <Polish>Wielki Człowiek tworzy specjalny budynek, ten rozkaz zlikwiduje jednostkę.</Polish>
+        <Russian>Приказ Великому человеку построить специальное здание. Это приведет к потере Великого человека.</Russian>
+        <Japanese>偉人ユニットを消費して、特別な建物を建設します。</Japanese>
+        <Korean>위인이 특수한 건물을 건설합니다. 이 과정에서 해당 위인은 소모됩니다.</Korean>
+        <ChineseSimp>这将会让伟人创建他们的特殊建筑,不过该伟人将被消耗掉.</ChineseSimp>
+        <Czech>Velká osobnost postaví svoji specifickou budovu, u čehož bude spotřebována.</Czech>
+        <Portuguese>Isto fará a Grande Pessoa criar sua construção especial. A Grande Pessoa será consumida.</Portuguese>
+        <Brazilian>Isto fará a Grande Pessoa criar sua construção especial. A Grande Pessoa será consumida.</Brazilian>
+        <Catalan>Fa que el gran personatge construeixi un edifici especial mentre es consumeix en el procés.</Catalan>
+        <Ukrainian>Це змусить Велику людину створити свою особливу будівлю. Це знищить Велику людину.</Ukrainian>
+        <Turkish>Bu, Büyük İnsanın özel binasını yaratmasını sağlar. Büyük Kişiyi tüketir.</Turkish>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_MISSION_CREATE_GREAT_WORK</Tag>
+        <English>Create Great Work</English>
+        <French>Créer un chef d'oeuvre</French>
+        <German>Großes Kunstwerk schaffen</German>
+        <Italian>Crea una Grande Opera</Italian>
+        <Spanish>Crear gran obra</Spanish>
+        <Finnish>Tee suurtyö</Finnish>
+        <Hungarian>Mestermunka létrehozása</Hungarian>
+        <Polish>Stwórz Wielkie Dzieło</Polish>
+        <Russian>Создать Великий Труд</Russian>
+        <Japanese>大作を製作</Japanese>
+        <Korean>위대한 작품을 제작</Korean>
+        <ChineseSimp>创作艺术杰作</ChineseSimp>
+        <Czech>Vytvořit velké dílo</Czech>
+        <Portuguese>Criar Grande Obra</Portuguese>
+        <Brazilian>Criar Grande Obra</Brazilian>
+        <Catalan>Crea una obra mestra</Catalan>
+        <Ukrainian>Створити Велику роботу</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_MISSION_CREATE_GREAT_WORK_HELP</Tag>
+        <English>This order will have the Great Artist create a Great Work in the city they are currently in. It consumes the Great Person.</English>
+        <French>Ordonner à l'artiste illustre de créer un chef d'oeuvre dans la ville où il se trouve. Ceci détruit le personnage illustre.</French>
+        <German>Dieser Auftrag lässt den Großen Künstler in der Stadt, in der er sich gerade befindet, ein Großes Kunstwerk erschaffen. Die Große Persönlichkeit wird dabei aufgrbraucht.</German>
+        <Italian>Ordina a un Grande Artista di creare una Grande Opera nella città in cui si trova. L'unità viene sacrificata nel procedimento.</Italian>
+        <Spanish>Esta orden hace que el gran artista cree una gran obra en la ciudad en la que se encuentre, consumiéndose en el proceso.</Spanish>
+        <Finnish>Määrää suuren taiteilijan tekemään suurtyönsä kaupungissa ja poistaa suurmiehen.</Finnish>
+        <Hungarian>Ezzel a lépéssel a Nagy Mûvész megalkotja mestermûvét a városban, ahol éppen van. A nagy alkotást megérdemelt nyugállományba vonulás követi.</Hungarian>
+        <Polish>Nakazuje wykonanie wielkiego dzieła artystycznego w danym mieäcie.</Polish>
+        <Russian>Приказ Великому Артисту создать Великое Произведение Искусства в городе. Это приведет к потере Великого Человека.</Russian>
+        <Japanese>逗留している都市で大芸術家が世紀の傑作を生み出します。ただし、その偉人ユニットは失われます。</Japanese>
+        <Korean>위대한 예술가가 도시에 걸작을 창조합니다. 이 과정에서 해당 위인은 소모됩니다.</Korean>
+        <ChineseSimp>这项命令将使大艺术家在其所在的这座城市创造一件艺术杰作.这将消耗掉伟人.</ChineseSimp>
+        <Czech>Tento příkaz nechá velkého umělce vytvořit ve městě, ve kterém se nachází, velké dílo. Tato akce velkou osobnost spotřebuje.</Czech>
+        <Portuguese>Esta ordem fará o Grande Artista criar uma Grande Obra na cidade em que ele está atualmente. A Grande Pessoa será consumida.</Portuguese>
+        <Brazilian>Esta ordem fará o Grande Artista criar uma Grande Obra na cidade em que ele está atualmente. A Grande Pessoa será consumida.</Brazilian>
+        <Catalan>Ordena al gran artista que creï una obra mestra a la ciutat on es troba mentre es consumeix en el procés.</Catalan>
+        <Ukrainian>Цей наказ змусить Великого художника створити Велику роботу в місті, якому він зараз знаходиться. Це знищить Велику людину.</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_MISSION_DESTROY</Tag>
+        <English>Destroy Production</English>
+        <French>Saboter la production</French>
+        <German>Produktion zerstören</German>
+        <Italian>Distruggi produzione</Italian>
+        <Spanish>Destruir producción</Spanish>
+        <Finnish>Tuhoa rakentaminen</Finnish>
+        <Hungarian>Fejlesztés elpusztítása</Hungarian>
+        <Polish>Zniszcz produkcję</Polish>
+        <Russian>Уничтожить производство</Russian>
+        <Japanese>生産物を破壊</Japanese>
+        <Korean>생산물 파괴</Korean>
+        <ChineseSimp>破坏生产</ChineseSimp>
+        <Portuguese>Destruir Produção</Portuguese>
+        <Czech>Poškodit výrobu</Czech>
+        <Brazilian>Destruir Produção</Brazilian>
+        <Catalan>Destruir la producció</Catalan>
+        <Dutch>Productie vernietigen</Dutch>
+        <Ukrainian>Знищити виробництво</Ukrainian>
+        <Turkish>Üretimi Yok Et</Turkish>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_MISSION_DESTROY_HELP</Tag>
+        <English>The [COLOR_UNIT_TEXT]Spy[COLOR_REVERT] will attempt to destroy the city's current production.</English>
+        <French>L'[COLOR_UNIT_TEXT]espion[COLOR_REVERT] tentera de saboter la production en cours de la ville.</French>
+        <German>Der [COLOR_UNIT_TEXT]Spion[COLOR_REVERT] versucht, die aktuelle Produktion der Stadt zu zerstören.</German>
+        <Italian>La [COLOR_UNIT_TEXT]spia[COLOR_REVERT] tenterà di distruggere la produzione attuale della città.</Italian>
+        <Spanish>El [COLOR_UNIT_TEXT]Espía[COLOR_REVERT] intentará destruir la producción que haya en ese momento en la ciudad.</Spanish>
+        <Finnish>[COLOR_UNIT_TEXT]Vakooja[COLOR_REVERT] yrittää tuhota kaupungin tuotantoa.</Finnish>
+        <Hungarian>A [COLOR_UNIT_TEXT]Kém[COLOR_REVERT] megpróbálja tönkretenni a városban éppen zajló munkálatot.</Hungarian>
+        <Polish>[COLOR_UNIT_TEXT]Szpieg[COLOR_REVERT] bedzie próbował sabotowaâ aktualná produkcję w mieäcie.</Polish>
+        <Russian>[COLOR_UNIT_TEXT]Шпион[COLOR_REVERT] попробует сорвать в городе текущее производство.</Russian>
+        <Japanese>[COLOR_UNIT_TEXT]スパイ[COLOR_REVERT]ユニットが、都市で現在進行中の生産アイテムを破壊しようと試みます。</Japanese>
+        <Korean>[COLOR_UNIT_TEXT]스파이[COLOR_REVERT]가 현재 도시의 생산물을 파괴합니다.</Korean>
+        <ChineseSimp>[COLOR_UNIT_TEXT]间谍[COLOR_REVERT]将尝试破坏目前城市的生产项目。</ChineseSimp>
+        <Portuguese>O [COLOR_UNIT_TEXT]Espião[COLOR_REVERT] tentará destruir a atual produção da cidade.</Portuguese>
+        <Czech>[COLOR_UNIT_TEXT]Špeh[COLOR_REVERT] se pokusí poškodit současnou výrobu ve městě.</Czech>
+        <Brazilian>O [COLOR_UNIT_TEXT]Espião[COLOR_REVERT] tentará destruir a atual produção da cidade.</Brazilian>
+        <Catalan>L'[COLOR_UNIT_TEXT]espia[COLOR_REVERT] intentarà destruir la producció que hi hagi en marxa a la ciutat.</Catalan>
+        <Ukrainian>[COLOR_UNIT_TEXT]Шпигун[COLOR_REVERT] намагатиметься знищити поточне виробництво в місті.</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_MISSION_DISCOVER_TECH</Tag>
+        <English>Discover Technology</English>
+        <French>Découvrir une technologie</French>
+        <German>Technologie entdecken</German>
+        <Italian>Scopri tecnologia</Italian>
+        <Spanish>Descubrir tecnología</Spanish>
+        <Finnish>Tutki teknologiaa</Finnish>
+        <Hungarian>Felfedezés</Hungarian>
+        <Polish>Odkryj technologię</Polish>
+        <Russian>Исследовать технологию:</Russian>
+        <Japanese>テクノロジーを獲得</Japanese>
+        <Korean>기술 발견</Korean>
+        <ChineseSimp>发现科技</ChineseSimp>
+        <Portuguese>Descobrir Tecnologia</Portuguese>
+        <Czech>Objevit technologii</Czech>
+        <Brazilian>Descobrir Tecnologia</Brazilian>
+        <Catalan>Descobreix una tecnologia</Catalan>
+        <Dutch>Ontdek technologie</Dutch>
+        <Ukrainian>Відкрити технологію</Ukrainian>
+        <Turkish>Teknolojiyi Keşfet</Turkish>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_MISSION_DISCOVER_TECH_HELP</Tag>
+        <English>This will have the Great Person help research a technology. It consumes the Great Person.</English>
+        <French>Ordonner au personnage illustre de découvrir automatiquement une nouvelle technologie. Le personnage illustre est alors détruit.</French>
+        <German>Die lässt die Große Persönlichkeit an der erfotschong einer Technologie mithelfen. Die Große Persönlichkeit wird dabei aufgebraucht.</German>
+        <Italian>Con questo comando, un Grande Personaggio scopre automaticamente una tecnologia. L'unità viene sacrificata nel procedimento.</Italian>
+        <Spanish>Hace que el gran personaje descubra automáticamente una tecnología, consumiéndose en el proceso.</Spanish>
+        <Finnish>Määrää suurmiehen auttamaan teknologioiden tutkimisessa ja poistaa suurmiehen.</Finnish>
+        <Hungarian>A Hazy Nagyja hozzájárul egy ismeret kikutatásához, majd befejezi pályafutását.</Hungarian>
+        <Polish>Wielki Człowiek pomoëe w pracach naukowych, ten rozkaz zlikwiduje jednostkę.</Polish>
+        <Russian>Приказ Великому человеку помочь изучить технологию. Это приведет к потере Великого Человека.</Russian>
+        <Japanese>偉人ユニットを消費して、新テクノロジーを獲得します。</Japanese>
+        <Korean>위인이 기술 연구를 돕습니다. 이 과정에서 해당 위인은 소모됩니다.</Korean>
+        <ChineseSimp>这将会让伟人帮助研究一项科技，不过该伟人将被消耗掉。</ChineseSimp>
+        <Portuguese>Isso fará a Grande Pessoa ajudar a pesquisar a tecnologia. A Grande Pessoa será consumida.</Portuguese>
+        <Czech>Velká osobnost pomůže vyzkoumat technologii. Tento proces ji spotřebuje.</Czech>
+        <Brazilian>Isso fará a Grande Pessoa ajudar a pesquisar a tecnologia. A Grande Pessoa será consumida.</Brazilian>
+        <Catalan>Fa que el gran personatge descobreixi una tecnologia nova mentre es consumeix en el procés.</Catalan>
+        <Ukrainian>Це змусить Велику людину допомогти з дослідженням технології. Це знищить Велику людину.</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_MISSION_ESPIONAGE_SLEEP</Tag>
+        <English>Gather Intel</English>
+        <French>Récolte d'infos</French>
+        <German>Sammle Geheimdienstinformationen</German>
+        <Polish>Zgromadé Informacje</Polish>
+        <Korean>정보 수집</Korean>
+        <Czech>Shromažďovat informace</Czech>
+        <Spanish>Reunir información</Spanish>
+        <Brazilian>Reunir Informações de Inteligência</Brazilian>
+        <Portuguese>Reunir Informações de Inteligência</Portuguese>
+        <ChineseSimp>收集情报</ChineseSimp>
+        <Italian>Raccogli informazioni</Italian>
+        <Dutch>Verzamel informatie</Dutch>
+        <Russian>Собрать развед-данные</Russian>
+        <Ukrainian>Збирати розвіддані</Ukrainian>
+        <Hungarian>Információ gyűjtése</Hungarian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_MISSION_ESPIONAGE_SLEEP_HELP</Tag>
+        <English>This unit will gather intelligence and not awaken until it reaches the maximum espionage bonus</English>
+        <French>Cette unité va récolter des informations et devenir à nouveau active lorsqu'elle aura atteint son bonus maximum d'espionnage.</French>
+        <German>Diese Einheit wird Geheimdienstinformationen sammeln und nicht aufwachen, bis sie ihren Spionagebonus maximiert hat</German>
+        <Polish>Jednostka będzie zbieraâ informacje i nie obudzi się aë do maksymalnej premii szpiegostwa</Polish>
+        <Korean>이 유닛은 정보를 수집합니다. 최대 첩보 수치에 도달하기까지 깨어나지 않습니다</Korean>
+        <Czech>Jednotka bude shromažďovat informace a nevzbudí se dokud nedosáhne nejvyššího špionážního bonusu.</Czech>
+        <Spanish>Esta unidad reunirá informaciónes y no despertó hasta que llegue el bono máximo de espionaje</Spanish>
+        <Brazilian>Essa unidade reunirá informações de inteligência e não despertará até que ela atinja o bônus máximo de espionagem</Brazilian>
+        <Portuguese>Essa unidade reunirá informações de inteligência e não despertará até que ela atinja o bônus máximo de espionagem</Portuguese>
+        <ChineseSimp>该单位将收集情报，直到达到最大谍报奖励才会被唤醒。</ChineseSimp>
+        <Russian>Юнит будет собирать разве-данные и не будет активирован до тех пор, пока не достигнет максимального бонуса шпионажа</Russian>
+        <Ukrainian>Цей підрозділ буде збирати розвіддані та не прокинеться, поки не отримає максимального бонусу за шпигунство</Ukrainian>
+        <Italian>L'unità raccoglierà informazioni e si risveglierà quando avrà raggiunto il bonus massimo di spionaggio</Italian>
+        <Hungarian>Az egység információt gyűjt és nem ébred fel, amíg el nem éri a maximális kémkedési bónuszt</Hungarian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_MISSION_FENGAGE</Tag>
+        <English>Fighter Engagement</English>
+        <French>Engagement aérien</French>
+        <German>Jägerangriff</German>
+        <Italian>Ingaggio</Italian>
+        <Polish>Angaëowanie myäliwców</Polish>
+        <Spanish>Lucha de Cazas</Spanish>
+        <Russian>Преследование</Russian>
+        <Korean>전투기 교전</Korean>
+        <Czech>Stíhací útok</Czech>
+        <Brazilian>Engajamento</Brazilian>
+        <Portuguese>Engajamento</Portuguese>
+        <Danish>Jæger kamphandlinger</Danish>
+        <ChineseSimp>战斗合作</ChineseSimp>
+        <Ukrainian>Знищення винищувачів</Ukrainian>
+        <Turkish>Savaşçı Katılımı</Turkish>
+        <Hungarian>Vadászgép harc</Hungarian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_MISSION_FENGAGE_HELP</Tag>
+        <English>Select a fighter unit, select the fighter engagement mission and then select the enemy unit to attack.</English>
+        <French>Sélectionner un avion de chasse, puis l'action 'engagement aérien', et enfin la cible à attaquer.</French>
+        <German>Wähle eine Jägereinheit, wählen Sie den Auftrag Jägerangriff und anschließend die feindliche Einheit, welche angegriffen werden soll.</German>
+        <Italian>Seleziona una unità da caccia, seleziona la missione "Ingaggio" e infine selezione l'unità nemica da attaccare.</Italian>
+        <Polish>Wybierz jednostkę myäliwca, wybierz misję angaëowania myäliwców i wybierz jednostkę wroga do zaatakowania.</Polish>
+        <Russian>Выберите отряд истребителей, выберите задание "Преследование", затем нацельтесь на вражеский юнит.</Russian>
+        <Czech>Vyberte stíhací jednotku, vyberte příkaz stíhacího útoku a poté vyberte nepřátelskou jednotku, na kterou zaútočíte.</Czech>
+        <Spanish>Seleccione una unidad de combate, seleccione a la misión de compromiso de combate y luego seleccione la unidad enemiga para atacar.</Spanish>
+        <Brazilian>Selecione uma unidade Caça, selecione a missão Engajamento e em seguida, selecione a unidade inimiga para atacar.</Brazilian>
+        <Portuguese>Selecione uma unidade Caça, selecione a missão Engajamento e em seguida, selecione a unidade inimiga para atacar.</Portuguese>
+        <ChineseSimp>选择一个战斗单位,选择战斗合作,然后攻击指定敌方单位</ChineseSimp>
+        <Korean>전투기를 선택하고, 전투기 교전 임무를 선정할 공격할 적 유닛을 클릭합니다.</Korean>
+        <Ukrainian>Оберіть винищувач, оберіть завдання "Знищення винищувачів", і тоді оберіть ворожий підрозділ для атаки.</Ukrainian>
+        <Hungarian>Válassz ki egy vadászgép egységet, válaszd ki a vadászgép harc küldetést, majd válaszd ki az ellenséges egységet a támadáshoz.</Hungarian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_MISSION_FORTIFY</Tag>
+        <English>Fortify</English>
+        <French>Se retrancher</French>
+        <German>Verschanzen</German>
+        <Italian>Fortifica</Italian>
+        <Spanish>Fortificar</Spanish>
+        <Finnish>Linnoittaudu</Finnish>
+        <Hungarian>Erõsítés</Hungarian>
+        <Polish>Fortyfikuj</Polish>
+        <Russian>Укрепиться</Russian>
+        <Japanese>守りを固める</Japanese>
+        <Korean>요새화</Korean>
+        <ChineseSimp>驻防</ChineseSimp>
+        <Portuguese>Fortificar</Portuguese>
+        <Czech>Opevnit</Czech>
+        <Brazilian>Fortificar</Brazilian>
+        <Catalan>Fortifica't</Catalan>
+        <Turkish>Tahkim Et</Turkish>
+        <Dutch>Versterk</Dutch>
+        <Ukrainian>Закріпитися</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_MISSION_FORTIFY_HELP</Tag>
+        <English>The unit "digs in" to better withstand enemy attack. A unit gets a 5%% defensive bonus for each turn it is fortified, to a maximum bonus of 25%%.</English>
+        <French>L'unité se retranche pour mieux résister aux attaques ennemies. Une unité retranchée bénéficie d'un bonus de défense de 5%% pour chaque tour passé à se régénérer, avec un maximum de 25%%.</French>
+        <German>Die Einheit "gräbt sich ein", um dem Feind besser standhalten zu können. Befestigte Einheiten erhalten pro Runde 5%% Defensivbonus (maximal 25%%).</German>
+        <Italian>L'unità si "trincera" per poter fronteggiare meglio l'attacco nemico. Un'unità guadagna il 5%% di bonus difensivo per ogni turno che rimane fortificata, fino a un massimo del 25%%.</Italian>
+        <Spanish>La unidad se "atrinchera" para aguantar mejor los ataques del enemigo. Obtiene una bonificación defensiva del 5%% por cada turno que se fortifique hasta un máximo de un 25%%.</Spanish>
+        <Finnish>Yksikkö kaivatuu parempiin asemiin vihollista varten. Yksikkö saa 5%% puolustusbonuksen joka vuorolta (enintään 25%%).</Finnish>
+        <Hungarian>Az egység "beássa" magát, hogy jobban ellenálljon az ellenség támadásának. Egy egység 5%% védelmi bónuszt kap beásott körönként, az elérhetõ maximum 25%%.</Hungarian>
+        <Polish>Rozkaz okopania się spowoduje zwiększenie obrony. Jednostka otrzymuje 5%% premii obronnej za kaëdá turę do maksymalnie 25%.</Polish>
+        <Russian>Отряд окопается, чтобы лучше противостоять вражеской атаке. За каждый ход, когда отряд укреплен, отряд получает 5%% бонус к защите, до максимального 25%% бонуса.</Russian>
+        <Japanese>ユニットが塹壕を掘って防備を固めます。要塞化したユニットはターンごとに防御ボーナスが5%%ずつ加算され、最大25%%に達します。</Japanese>
+        <Korean>유닛이 적의 공격을 더 잘 막아내기 위해서 방어태세에 들어갑니다. 방어태세 상태의 유닛은 매 턴당 5%% 씩 최대 25%% 까지 방어 보너스를 얻습니다.</Korean>
+        <ChineseSimp>单位将进行"土木作业"以更好地经受敌人的攻击.驻防单位将获得每回合5%%的防御奖励,上限是25%%.</ChineseSimp>
+        <Portuguese>A unidade se dignará a melhor o suporte contra o ataque inimigo. Uma unidade Obtém 5%% de bônus defensivo em cada turno que estiver fortificada até um bônus máximo de 25%%.</Portuguese>
+        <Czech>Jednotka se "zakope", aby lépe ustála útok nepřítele. Takto získá 5%% obranný bonus každé kolo, dokud nedosáhne nejvyššího bonusu 25%%.</Czech>
+        <Brazilian>A unidade se dignará a melhor o suporte contra o ataque inimigo. Uma unidade Obtém 5%% de bônus defensivo em cada turno que estiver fortificada até um bônus máximo de 25%%.</Brazilian>
+        <Catalan>La unitat s'atrinxera per poder fer front als atacs de l'enemic. Obté un bonificació defensiva del 5%% per cada torn que roman fortificada, fins a un màxim del 25%%.</Catalan>
+        <Ukrainian>Підрозділ "закопується", щоб краще протистояти ворожим атакам. Підрозділ отримує захисний бонус в 5% за кожний хід укріплення, до максимального 25%.</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_MISSION_GOODWILL</Tag>
+        <English>[COLOR_HIGHLIGHT_TEXT]Goodwill Diplomacy[COLOR_REVERT]</English>
+        <Polish>[COLOR_HIGHLIGHT_TEXT]Skuteczna Dyplomacja[COLOR_REVERT]</Polish>
+        <French>[COLOR_HIGHLIGHT_TEXT]Diplomatie de bonne volonté[COLOR_REVERT]</French>
+        <Czech>[COLOR_HIGHLIGHT_TEXT]Diplomacie dobré vůle[COLOR_REVERT]</Czech>
+        <Spanish>[COLOR_HIGHLIGHT_TEXT]Diplomacia de buena voluntad[COLOR_REVERT]</Spanish>
+        <Brazilian>[COLOR_HIGHLIGHT_TEXT]Diplomacia Benevolente[COLOR_REVERT]</Brazilian>
+        <German>[COLOR_HIGHLIGHT_TEXT]Wohlwollende Diplomatie[COLOR_REVERT]</German>
+        <Portuguese>[COLOR_HIGHLIGHT_TEXT]Diplomacia Benevolente[COLOR_REVERT]</Portuguese>
+        <ChineseSimp>[COLOR_HIGHLIGHT_TEXT]亲善外交[COLOR_REVERT]</ChineseSimp>
+        <Korean>[COLOR_HIGHLIGHT_TEXT]친선 외교[COLOR_REVERT]</Korean>
+        <Italian>[COLOR_HIGHLIGHT_TEXT]Diplomazia benevolente[COLOR_REVERT]</Italian>
+        <Ukrainian>[COLOR_HIGHLIGHT_TEXT]Доброзичлива дипломатія[COLOR_REVERT]</Ukrainian>
+        <Hungarian>[COLOR_HIGHLIGHT_TEXT]Jóakaratú diplomácia[COLOR_REVERT]</Hungarian>
+        <Russian>[COLOR_HIGHLIGHT_TEXT]Дипломатия доброй воли[COLOR_REVERT]</Russian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_MISSION_GOODWILL_HELP</Tag>
+        <English>Embark on an Diplomatic Mission to Permanently improve Foreign relations. It consumes the Great Person.</English>
+        <Polish>Rozpocznij misję dyplomatyczn± która polepszy na stałe relacje z inn± cywilizacj±. Ta misja konsumuje Wielkiego Człowieka</Polish>
+        <French>Embarquez pour une mission diplomatique pour améliorer en permanence la politique étrangère. Cela consomme le personnage illustre.</French>
+        <Czech>Pustit se do diplomatické mise, která trvale zlepší zahraniční vztahy. Velká osobnost bude spotřebována.</Czech>
+        <Spanish>Se embarcan en una misión diplomática para mejorar permanentemente las relaciones exteriores. Consume a la gran persona.</Spanish>
+        <Brazilian>Embarca em uma Missão Diplomática para melhorar permanentemente as relações exteriores. A Grande Pessoa será consumida.</Brazilian>
+        <German>Auf eine diplomatische Mission schicken, um Auslandsbeziehungen dauerhaft zu verbessern. Die Große Persönlichkeit wird dabei verbraucht.</German>
+        <Portuguese>Embarca em uma Missão Diplomática para melhorar permanentemente as relações exteriores. A Grande Pessoa será consumida.</Portuguese>
+        <ChineseSimp>开展一项外交行动以永久性改善外交关系.这将消耗掉该伟人.</ChineseSimp>
+        <Korean>영구적으로 외교 관계를 개선하는 외교 임무를 수행합니다. 이것은 위대한 위인을 소모합니다.</Korean>
+        <Ukrainian>Почати Дипломатичну місію для загального поліпшення відносин з іншими державами. Це знищить Велику людину.</Ukrainian>
+        <Italian>Manda in Missione diplomatica per migliorare permanentemente le relazioni estere. L'azione consuma il personaggio.</Italian>
+        <Hungarian>Egy diplomáciai misszió keretében végérvényesen javítja a külkapcsolatokat. Elfogyasztja a Nagy Személyt.</Hungarian>
+        <Russian>Отправьте дипломатическую миссию для постоянного улучшения международных отношений. Это израсходует великого человека.</Russian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_MISSION_GOTO</Tag>
+        <English>Go To City</English>
+        <French>Aller à la ville</French>
+        <Polish>Idé do Miasta</Polish>
+        <Czech>Jít do města</Czech>
+        <Spanish>Ir a la ciudad</Spanish>
+        <Brazilian>Ir para Cidade</Brazilian>
+        <Danish>Gå til by</Danish>
+        <German>Gehe zur Stadt</German>
+        <Korean>도시로 가기</Korean>
+        <Portuguese>Ir para Cidade</Portuguese>
+        <Russian>Войти в город</Russian>
+        <Italian>Vai alla città</Italian>
+        <ChineseSimp>前往城市</ChineseSimp>
+        <Dutch>Ga naar stad</Dutch>
+        <Ukrainian>Перейти до міста</Ukrainian>
+        <Hungarian>Menj ebbe a városba</Hungarian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_MISSION_GOTO_HELP</Tag>
+        <English>Select a city to send this unit to. The city does not need to be inside the current Viewport.</English>
+        <French>Selectionner une ville dans laquelle envoyer cette unité. La ville n'a pas besoin d'être visible à l'écran.</French>
+        <Polish>Wybierz miasto do którego się ma udaâ jednostka. Miasto nie musi znajdowaâ się na bieëácym Viewporcie.</Polish>
+        <Czech>Vybrat město, do kterého tato jednotka půjde. Město nemusí být v záběru kamery.</Czech>
+        <Spanish>Seleccione una ciudad para enviar la unidad a. La ciudad no necesita estar dentro de la vista actual.</Spanish>
+        <Brazilian>Selecione uma cidade para enviar esta unidade. A cidade não precisa estar dentro do quadro de visualização atual.</Brazilian>
+        <German>Wähle eine Stadt, um die Einheit dorthin zu senden. Die Stadt muss nicht im aktuellen Sichtbereich liegen.</German>
+        <Portuguese>Selecione uma cidade para enviar esta unidade. A cidade não precisa estar dentro do quadro de visualização atual.</Portuguese>
+        <ChineseSimp>选择该单位前往的城市.该城市不必在当前视野中.</ChineseSimp>
+        <Dutch>Selecteer een stad om deze eenheid naartoe te sturen. De stad hoeft zich niet binnen de huidige viewport te bevinden.</Dutch>
+        <Ukrainian>Оберіть місто, в яку треба відправити підрозділ. Місто не обов'язково повинно бути в середині поточного вікна огляду.</Ukrainian>
+        <Korean>이 유닛을 보낼 도시를 선택하십시오. 도시는 현재 시야 안에있을 필요가 없습니다.</Korean>
+        <Italian>Seleziona una città verso cui mandare quest'unità. Non è necessario che la meta sia nella visuale.</Italian>
+        <Hungarian>Válaszd ki a várost ahová az egységet küldeni akarod. A városnak nem kell az aktuális nézetablakon belül lennie.</Hungarian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_MISSION_GREAT_COMMANDER</Tag>
+        <English>Field Commander</English>
+        <French>Commandant de terrain</French>
+        <Polish>Dowódca Polowy</Polish>
+        <Korean>야전 지휘관</Korean>
+        <Czech>Polní velitel</Czech>
+        <Spanish>Comandante de campo</Spanish>
+        <Brazilian>Tornar-se Comandante</Brazilian>
+        <German>Heeresführer</German>
+        <Portuguese>Tornar-se Comandante</Portuguese>
+        <ChineseSimp>野战指挥官</ChineseSimp>
+        <Russian>Полевой командир</Russian>
+        <Italian>Comandante di campo</Italian>
+        <Dutch>Veldcommandant</Dutch>
+        <Ukrainian>Польовий командир</Ukrainian>
+        <Turkish>Alan Komutanı</Turkish>
+        <Hungarian>Fegyverparancsnok</Hungarian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_MISSION_GREAT_COMMANDER_HELP</Tag>
+        <English>Turns the Great General into a Field Commander, which loses its abilites to join cities, units, or construct wonders, but gives it the ability to earn experience, gain promotions, and lead units in the field.</English>
+        <French>Converti le général illustre en commandant de terrain, qui perd la possibilité de s'associer aux villes et unités, mais peut acquérir de l'expérience et des promotions, et mener les unités sur le terrain.</French>
+        <Polish>Zmień Wielkiego Generała w Dowódce Polowego, traci wówczas moëliwoäâ by dołáczyâ do miast, jednostek czy budowaâ cuda, ale daje moëliwoäâ zdobywania doäwiadczenia, promocji oraz prowadziâ jednostki na polu bitwy.</Polish>
+        <Korean>위대한 장군을 야전 지휘관으로 변경시 도시나 유닛 합류, 불가사의 건설 능력은 잃지만 경험치와 진급, 야전에서 유닛을 통솔할 수 있는 능력을 얻습니다.</Korean>
+        <Czech>Velký generál se přemění v Polního velitele, který ztratí schopnost přidávat se k městům, jednotkám, nebo stavět divy, ale získá schopnost získávat zkušenosti, povýšení a vést jednotky v terénu.</Czech>
+        <Spanish>Vuelve el gran General a un comandante de campo, que pierde sus debilidades para unirse en ciudades, unidades o construir maravillas, sino que le da la posibilidad de ganar experiencia, ganar promociones y conducir las unidades en el campo.</Spanish>
+        <Brazilian>Transforma o Grande General em um Comandante de Campo de Batalha, que perde suas habilidades de junção a cidades, unidades ou de construir Maravilhas, mas obtém a capacidade de ganhar experiência, ganhar promoções e conduzir as unidades no campo.</Brazilian>
+        <German>Wandelt den Großen General in einen Heeresführer um, wodurch dieser die Fähigkeit verliert, Städte zu betreten oder Wunder zu bauen. Er gewinnt aber die Fähigkeit, Erfahrung zu sammeln, befördert zu werden und Feldeinheiten zu führen.</German>
+        <Portuguese>Transforma o Grande General em um Comandante de Campo de Batalha, que perde suas habilidades de junção a cidades, unidades ou de construir Maravilhas, mas obtém a capacidade de ganhar experiência, ganhar promoções e conduzir as unidades no campo.</Portuguese>
+        <ChineseSimp>将该大军事家转为野战指挥官,这将使其丧失加入城市,军队或者建设奇迹的能力,但可以得到晋升并能指挥野战军队.</ChineseSimp>
+        <Ukrainian>Перетворює Великого генерала в Польового командира, при цьому він втрачає можливість приєднуватися до міст, підрозділів, або будувати дива, але дає можливість заробити досвід, заробити підвищення, і вести підрозділи на полі бою.</Ukrainian>
+        <Turkish>Büyük Generali şehirlere katılmak, birliklere katılmak ya da harikalar yaratmak gibi kendi yeteneklerini kaybederek bir Alan Komutanı yapar, ancak tecrübe kazanmak, terfi almak ve sahada birimleri yönetme olanağı verir.</Turkish>
+        <Hungarian>A nagy tábornokot egy fegyverparancsnokká változtatja, amely ezután már nem tud csatlakozni városokhoz, egységekhez, vagy csodákat építeni, de képes lesz tapasztalatot szerezni, előléptetéseket szerezni és a harci egységeket vezetni a csatatéren.</Hungarian>
+        <Italian>Converte il Grande generale in un Comandante di campo, che perde le capacità di unirsi a città o unità, e guadagna l'abilità di ottenere esperienza,  promozioni e di guidare le truppe.</Italian>
+        <Russian>Превращает великого генерала в полевого командира, который теряет свои способности присоединяться к городам, подразделениям или создавать чудеса, но получает возможность зарабатывать опыт, получать повышения и возглавлять подразделения на поле боя.</Russian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_MISSION_HEAL</Tag>
+        <English>Fortify Until Healed</English>
+        <French>Se retrancher jusqu'à guérison</French>
+        <German>Bis zur vollständigen Heilung verschanzen</German>
+        <Italian>Fortifica finché non raggiunge il massimo della salute</Italian>
+        <Spanish>Fortificar hasta curarse</Spanish>
+        <Finnish>Linnoittaudu, kunnes levätty</Finnish>
+        <Hungarian>Erõsítés, amíg teljesen ép nem lesz</Hungarian>
+        <Polish>Fortyfikuj do wyleczenia</Polish>
+        <Russian>Укрепиться до выздоровления</Russian>
+        <Japanese>回復するまで守りを固める</Japanese>
+        <Korean>회복할 때까지 요새화</Korean>
+        <ChineseSimp>驻防至恢复</ChineseSimp>
+        <Portuguese>Fortificar até a cura</Portuguese>
+        <Czech>Opevnit do uzdravení</Czech>
+        <Brazilian>Fortificar até a cura</Brazilian>
+        <Catalan>Fortifica't fins que hagis recuperat la salut</Catalan>
+        <Ukrainian>Закріпити до зцілення</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_MISSION_HEAL_HELP</Tag>
+        <English>The unit remains inactive until it reaches full strength.</English>
+        <French>L'unité reste inactive tant que son niveau de santé n'est pas au maximum.</French>
+        <German>Die Einheit bleibt inaktiv, bis sie ihre volle Stärke erreicht hat.</German>
+        <Italian>L'unità rimane inattiva finché non ritorna al massimo delle forze.</Italian>
+        <Spanish>La unidad permanecerá inactiva hasta que recobre el total de su fuerza.</Spanish>
+        <Finnish>Yksikkö pysyy epäaktiivisena kunnes se saa täydet voimat.</Finnish>
+        <Hungarian>Az egység mindaddig inaktív marad, míg vissza nem nyeri teljes életerejét.</Hungarian>
+        <Polish>Jednostka pozostaje bezczynna do momentu osiágnięcia pełnego zdrowia.</Polish>
+        <Russian>Отряд останется неактивным, пока не восстановит полную силу.</Russian>
+        <Japanese>ユニットは戦闘力が全快するまで活動を停止します。</Japanese>
+        <Korean>유닛이 체력을 모두 회복할 때까지 움직이지 않습니다.</Korean>
+        <ChineseSimp>将选定单位进入休眠直到其力量恢复满.</ChineseSimp>
+        <Portuguese>A unidade permanece inativa até que ele atinja toda a força.</Portuguese>
+        <Czech>Jednotka bude neaktivní dokud nedosáhne plné síly.</Czech>
+        <Brazilian>A unidade permanece inativa até que ele atinja toda a força.</Brazilian>
+        <Catalan>La unitat romandrà inactiva fins que recuperi la salut.</Catalan>
+        <Ukrainian>Підрозділ залишається неактивним до досягнення повної сили.</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_MISSION_HERD</Tag>
+        <English>Herd Animals</English>
+        <French>Troupeau d'animaux</French>
+        <Polish>Udomowienie Zwierzęcia</Polish>
+        <Czech>Chovat zvířata</Czech>
+        <Spanish>Reunir animales en manada</Spanish>
+        <Brazilian>Arrebanhar Animais</Brazilian>
+        <German>Tiere hüten</German>
+        <Portuguese>Arrebanhar Animais</Portuguese>
+        <ChineseSimp>放牧牲畜</ChineseSimp>
+        <Korean>짐승 떼</Korean>
+        <Italian>Pascola la mandria</Italian>
+        <Dutch>Kudde dieren</Dutch>
+        <Russian>Пасти животных</Russian>
+        <Ukrainian>Випасати тварин</Ukrainian>
+        <Hungarian>Állatok megtelepítése</Hungarian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_MISSION_HERD_HELP</Tag>
+        <English>Consumes a Captured Animal unit and spawns the matching animal resource on the target tile.</English>
+        <French>Consomme une unité animale capturée et génère la ressource animale correspondante sur la case ciblée.</French>
+        <Polish>Jednostka znikie ale w miejscu użycia pojawi się surowiec.</Polish>
+        <Czech>Spotřebuje jednotku chyceného zvířete a vytvoří odpovídající surovinu na cílovém poli.</Czech>
+        <Spanish>Consume una unidad de animal capturado y engendra el correspondiente recurso de animal en la casilla.</Spanish>
+        <Brazilian>Consume uma unidade Animal capturada e espalha o correspondente recurso animal no terreno alvo.</Brazilian>
+        <German>Verbraucht ein gefangenes Tier und erzeugt die entsprechende Tier-Ressource auf dem ausgewählten Geländefeld.</German>
+        <Portuguese>Consume uma unidade Animal capturada e espalha o correspondente recurso animal no terreno alvo.</Portuguese>
+        <ChineseSimp>消耗捕获的动物单位,并将其对应动物资源传播到目标地块.</ChineseSimp>
+        <Russian>Поглощает захваченное животное и создает ресурс с соответствующим животным на выбранной клетке.</Russian>
+        <Ukrainian>Знищує захоплених тварин і створює відповідний ресурс на цільовій клітині.</Ukrainian>
+        <Korean>포획 된 동물 유닛을 소모하고 대상 타일에 동물 자원을 생성합니다.</Korean>
+        <Italian>Perdi un'animale catturato e fai comparire la corrispondente risorsa nella casella selezionata.</Italian>
+        <Hungarian>Az elfogott állati egységet elfogyasztja és vele egyező állati erőforrást hoz létre a célterületen.</Hungarian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_MISSION_HURRY_FOOD</Tag>
+        <English>Hurry Food</English>
+        <French>Surplus de nourriture</French>
+        <German>Nahrung beschleunigen</German>
+        <Polish>Przyäpiesz ëywnoäâ</Polish>
+        <Korean>식량 긴급공급</Korean>
+        <Czech>Urychlit jídlo</Czech>
+        <Spanish>Prise alimentos</Spanish>
+        <Brazilian>Acelerar produção de Alimento</Brazilian>
+        <Portuguese>Acelerar produção de Alimento</Portuguese>
+        <ChineseSimp>增加食物</ChineseSimp>
+        <Italian>Accelera produzione alimentare</Italian>
+        <Dutch>Versnel voedsel</Dutch>
+        <Ukrainian>Прискорити виробництво їжі</Ukrainian>
+        <Hungarian>Élelemtermelés gyorsítása</Hungarian>
+        <Russian>Увеличить пищу</Russian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_MISSION_HURRY_FOOD_HELP</Tag>
+        <English>This order will increase the cities food supply. It consumes the unit.</English>
+        <French>Cet ordre va accroitre la réserve de nourriture des villes. L'unité est détruite.</French>
+        <German>Dieser Befehl steigert die Nahrungsversorgung der Stadt. Die Einheit wird dabei verbraucht.</German>
+        <Polish>Ten rozkaz zwiększy zaopatrzenie miasta w ëywnoäâ. Jest to zuëywane przez jednostki.</Polish>
+        <Korean>이 임무는 유닛을 소모하여 도시의 식량공급을 증가합니다.</Korean>
+        <Czech>Tento příkaz zvýší městské zásoby potravin. Spotřebuje jednotku.</Czech>
+        <Spanish>Esta orden incrementará el suministro de alimentos de las ciudades. Consume la unidad.</Spanish>
+        <Brazilian>Esta ordem aumentará a oferta de alimentos da cidade. A unidade será consumida.</Brazilian>
+        <Portuguese>Esta ordem aumentará a oferta de alimentos da cidade. A unidade será consumida.</Portuguese>
+        <ChineseSimp>该命令将增加城市的食物储备，并消耗掉该单位。</ChineseSimp>
+        <Ukrainian>Цей наказ збільшить поставки продовольства в місто. Це знищить підрозділ.</Ukrainian>
+        <Italian>Questo comando aumenterà le scorte di cibo della città. L'unità verrà sacrificata nell'azione.</Italian>
+        <Hungarian>Az egységet elfogyasztja és növeli a város élelmiszer készletét.</Hungarian>
+        <Russian>Приказ увеличит запас пищи в городе. Это приведет к потере отряда.</Russian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_MISSION_HURRY_PRODUCTION</Tag>
+        <English>Hurry Production</English>
+        <French>Accélérer la production</French>
+        <German>Produktion beschleunigen</German>
+        <Italian>Produzione accelerata</Italian>
+        <Spanish>Acelerar la producción</Spanish>
+        <Finnish>Nopeuta rakentamista</Finnish>
+        <Hungarian>Az elõállítás sürgetése</Hungarian>
+        <Polish>Przyspiesz produkcję</Polish>
+        <Russian>Ускорить производство:</Russian>
+        <Japanese>生産速度の向上</Japanese>
+        <Korean>생산 속도의 향상</Korean>
+        <ChineseSimp>加速建造</ChineseSimp>
+        <Portuguese>Acelerar Produção</Portuguese>
+        <Czech>Urychlit výrobu</Czech>
+        <Brazilian>Acelerar Produção</Brazilian>
+        <Catalan>Accelera la producció</Catalan>
+        <Danish>Haste produktion</Danish>
+        <Dutch>Versnel productie</Dutch>
+        <Ukrainian>Прискорити виробництво</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_MISSION_HURRY_PRODUCTION_HELP</Tag>
+        <English>This order will hurry production on the city's current effort. It consumes the Great Person.</English>
+        <French>Accélérer la production en cours de la ville, ce qui détruit le personnage illustre.</French>
+        <German>Dieser Auftrag beschleunigt die aktuelle Produktion der Stadt. Die Große Persönlichkeit wird dabei aufgebraucht.</German>
+        <Italian>Con questo ordine, la produzione attuale di una città viene accelerata. L'unità viene sacrificata nel procedimento.</Italian>
+        <Spanish>El gran personaje acelera la producción que la ciudad esté llevando a cabo, consumiéndose en el proceso.</Spanish>
+        <Finnish>Kiirehtii kaupungin tuotantoa. Käsky poistaa suurmiehen.</Finnish>
+        <Hungarian>Ezzel a lépéssel a Haza Nagyja megsürgeti a várban jelenleg zajló munkálatot, majd befejezi pályafutását.</Hungarian>
+        <Polish>Wielki Człowiek pomoëe w przyspieszeniu produkcji, ten rozkaz zlikwiduje jednostkę.</Polish>
+        <Russian>Приказ Великому человеку ускорить строительство в городе. Это приведет к потере Великого Человека.</Russian>
+        <Japanese>偉人ユニットを消費して、生産の完了を早めます。</Japanese>
+        <Korean>현재 도시의 생산물을 긴급히 생산합니다. 이 과정에서 해당 위인은 소모됩니다.</Korean>
+        <ChineseSimp>这项命令将立即完成该城市目前的建造项目,但伟人将被消耗掉.</ChineseSimp>
+        <Portuguese>Esta ordem aumentará o esforço de  produção atual da cidade. A Grande Pessoa será consumida.</Portuguese>
+        <Czech>Tento příkaz urychlí výrobu týkající se nynějšího úsilí města. Tato akce velkou osobnost spotřebuje.</Czech>
+        <Brazilian>Esta ordem aumentará o esforço de  produção atual da cidade. A Grande Pessoa será consumida.</Brazilian>
+        <Catalan>El gran personatge accelera la producció que la ciutat duu a terme mentre es consumeix en el procés.</Catalan>
+        <Ukrainian>Цей наказ прискорить поточне виробництво в місті. Це знищить Велику людину.</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_MISSION_INFILTRATE</Tag>
+        <English>Infiltrate Player's City</English>
+        <French>Infiltrer la ville d'un joueur</French>
+        <German>Spielerstadt infiltrieren</German>
+        <Italian>Infiltrati nella città</Italian>
+        <Spanish>Infiltrar en ciudad de jugador</Spanish>
+        <Hungarian>Beszivárogni játékosok városába</Hungarian>
+        <Polish>Infiltracja miasta gracza</Polish>
+        <Russian>Внедриться в город игрока</Russian>
+        <Japanese>都市へ潜入する</Japanese>
+        <Korean>플레이어의 도시에 침투합니다.</Korean>
+        <ChineseSimp>城市渗透行动</ChineseSimp>
+        <Czech>Proniknout do hráčova města</Czech>
+        <Brazilian>Infiltra-se na cidade do jogador</Brazilian>
+        <Portuguese>Infiltra-se na cidade do jogador</Portuguese>
+        <Dutch>Infiltreer spelers stad</Dutch>
+        <Ukrainian>Проникнути в місто гравця</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_MISSION_INFILTRATE_HELP</Tag>
+        <English>This order will have the Spy infiltrate a foreign city, providing you Espionage Points against the target player. It consumes the Spy.</English>
+        <French>Ordonner à votre espion d'infiltrer une ville étrangère, vous faisant ainsi bénéficier de points d'espionnage contre le joueur visé. L'espion est détruit après la mission.</French>
+        <German>Der Auftrag lässt den Spion eine feindliche Stadt infiltrieren. Dafür erhaltst du Spionagepunkte gegen den jeweiligen Spieler. Der Spion wird aufgebraucht.</German>
+        <Italian>Questo ordine farà in modo che la Spia si infiltri in una città straniera, ammesso che tu abbia punti spionaggio contro il giocatore bersaglio. L'unità viene sacrificata nel procedimento.</Italian>
+        <Spanish>Esta orden hará que el espía se infiltre en una ciudad extranjera y proporcione puntos de espionaje contra el jugador objetivo. Ello consumirá al espía.</Spanish>
+        <Hungarian>Ezzel a paranccsal a kém beszivárog egy idegen városba, Kémkedési Pontokat adva neked a céljátékossal szemben. Az akció felemészti a kémet.</Hungarian>
+        <Polish>Ten rozkaz spowoduje, ië szpieg dokona infiltracji obcego miasta oraz zapewni zdobycie Punktów Szpiegostwa przeciwko poszczególnych misji. Po wykonaniu rozkazu jednostka zostanie utracona.</Polish>
+        <Russian>По этому приказу шпион проникнет в город и начнет снабжать очками шпионажа против заданного игрока. При этом Шпион будет израсходован.</Russian>
+        <Japanese>この命令を実行すると、スパイは外国の都市へ潜入し、その国に対する諜報ポイントが手に入ります。潜入したスパイは消えます。</Japanese>
+        <Korean>이 명령은 스파이를 외국 도시에 침투시켜 목표 플레이어에 대한 첩보 점수를 줍니다. 스파이를 소비합니다.</Korean>
+        <ChineseSimp>命令间谍在别国城市实施渗透行动,以增加针对该国的谍报点数.该间谍将被消耗掉.</ChineseSimp>
+        <Czech>Po tomto příkazu vyzvědač pronikne do cizího města. Poskytne vám proti cílovému hráči vyzvědačské body. Přikaz spotřebuje špióna.</Czech>
+        <Brazilian>Esta ordem infiltrará o espião em uma cidade estrangeira, fornecendo-lhe pontos de espionagem contra o jogador alvo. O espião será consumido.</Brazilian>
+        <Portuguese>Esta ordem infiltrará o espião em uma cidade estrangeira, fornecendo-lhe pontos de espionagem contra o jogador alvo. O espião será consumido.</Portuguese>
+        <Ukrainian>Цей наказ змусить шпигуна проникнути в іноземне місто, надаючи вам бали шпигунства проти цільового гравця. Це знищить шпигуна.</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_MISSION_INQUISITION</Tag>
+        <English>Perform Inquisition</English>
+        <French>Réaliser une inquisition</French>
+        <German>Inquisition durchführen</German>
+        <Spanish>Realiza Tribunal de la Fe</Spanish>
+        <Polish>Dokonaj Inkwizycji</Polish>
+        <Russian>Провести инквизиционный процесс</Russian>
+        <Korean>종교재판 수행</Korean>
+        <Czech>Provést inkvizici</Czech>
+        <Brazilian>Executar Inquisição</Brazilian>
+        <Portuguese>Executar Inquisição</Portuguese>
+        <ChineseSimp>执行宗教审判</ChineseSimp>
+        <Italian>Inquisisci</Italian>
+        <Dutch>Voer inquisitie uit</Dutch>
+        <Ukrainian>Створити Інквізицію</Ukrainian>
+        <Hungarian>Inkvizíció végrehajtása</Hungarian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_MISSION_INQUISITION_HELP</Tag>
+        <English>Allows the unit to remove all non-state religions.</English>
+        <French>Permet à l'unité de purger la ville de toutes les religions non-officielles.</French>
+        <German>Ermöglicht der Einheit alle nichtstaatlichen Religionen zu eliminieren.</German>
+        <Spanish>Permite a la unidad eliminar todas las religiones no oficiales.</Spanish>
+        <Polish>Pozwala jednosce, usunáâ wszystkie niepaństwowe religie.</Polish>
+        <Korean>비국교인 모든 종교를 몰아낸다.</Korean>
+        <Czech>Dovolí, aby jednotka odstranila veškerá státem neuznávaná náboženství.</Czech>
+        <Brazilian>Permite à unidade remover todas as religiões não-estatais.</Brazilian>
+        <Portuguese>Permite à unidade remover todas as religiões não-estatais.</Portuguese>
+        <ChineseSimp>允许该单位消除所有非国教宗教.</ChineseSimp>
+        <Italian>Permetti all'unità di sradicare tutte le religioni non di stato.</Italian>
+        <Russian>Позволяет юниту вычищать все не-государственные религии</Russian>
+        <Ukrainian>Дозволяє підрозділу винищити всі недержавні релігії.</Ukrainian>
+        <Hungarian>Lehetővé teszi az egység számára, hogy eltávolítsa az összes nem állami vallást.</Hungarian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_MISSION_INTERCEPT</Tag>
+        <English>Intercept</English>
+        <French>Intercepter</French>
+        <German>Abfangen</German>
+        <Italian>Intercetta</Italian>
+        <Spanish>Interceptar</Spanish>
+        <Finnish>Torju</Finnish>
+        <Hungarian>Elfogás</Hungarian>
+        <Polish>Przechwyâ</Polish>
+        <Russian>Перехватить</Russian>
+        <Japanese>迎撃</Japanese>
+        <Korean>요격</Korean>
+        <ChineseSimp>拦截</ChineseSimp>
+        <Portuguese>Interceptar</Portuguese>
+        <Czech>Hlídat vzdušný prostor</Czech>
+        <Brazilian>Interceptar</Brazilian>
+        <Catalan>Intercepta</Catalan>
+        <Dutch>Onderschep</Dutch>
+        <Ukrainian>Перехоплення</Ukrainian>
+        <Turkish>Durdurmak</Turkish>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_MISSION_INTERCEPT_HELP</Tag>
+        <English>This air unit order will tell the craft to attempt interception with any incoming air attacks.</English>
+        <French>Ordonner à l'unité de tenter d'intercepter toutes les raids aériens ennemis.</French>
+        <German>Dieser Auftrag läst eine Lufteinheit versuchen, alle Luftangriffe abzufangen.</German>
+        <Italian>Questo ordine serve per dire al velivolo di intercettare qualsiasi tentativo di attacco aereo.</Italian>
+        <Spanish>Esta orden es para unidades aéreas y les dice que intenten interceptar todos los ataques aéreos que lleguen.</Spanish>
+        <Finnish>Määrää ilma-aluksen torjumaan tulevat ilmahyökkäykset.</Finnish>
+        <Hungarian>Kiadja a légi parancsot, hogy a repülõ kíséreljen meg elfogni bármely ellenséges gépet, mely behatol a légtérbe.</Hungarian>
+        <Polish>Nakazuje jednostkom latajácym przechwytywanie samolotów podczas nadchodzácego ataku.</Polish>
+        <Russian>Приказ этому летающему отряду совершать попытку перехвата любых приближающихся летающих угроз.</Russian>
+        <Japanese>航空ユニットに、飛来する敵機の撃墜を命じます。</Japanese>
+        <Korean>비행 유닛으로 하여금 적의 공중 공격을 요격시킵니다.</Korean>
+        <ChineseSimp>这个空军单位指令将使飞行器尝试拦截任何入侵的空袭.</ChineseSimp>
+        <Portuguese>A unidade aérea tentará interceptar qualquer ataque aéreo inimigo.</Portuguese>
+        <Czech>Tento příkaz letecké jednotce přikáže, aby se pokusila odrazit všechny přicházející letecké útoky.</Czech>
+        <Brazilian>A unidade aérea tentará interceptar qualquer ataque aéreo inimigo.</Brazilian>
+        <Catalan>Aquesta ordre és per a les unitats aèries i fa que intentin interceptar tots els atacs que arribin a la casella on es troba.</Catalan>
+        <Ukrainian>Цей наказ повітряному підрозділу скаже спробувати перехопити будь-які ворожі повітряні атаки.</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_MISSION_JOIN_CITY</Tag>
+        <English>Join City</English>
+        <French>Rejoindre la ville</French>
+        <German>Der Stadt anschließen</German>
+        <Italian>Unisci alla città</Italian>
+        <Spanish>Unirse a ciudad</Spanish>
+        <Finnish>Liity kaupunkiin</Finnish>
+        <Hungarian>Csatlakozás a városhoz</Hungarian>
+        <Polish>Przyłácz miasto</Polish>
+        <Russian>Поселить в городе</Russian>
+        <Japanese>都市に定住</Japanese>
+        <Korean>도시 합류</Korean>
+        <ChineseSimp>加入城市</ChineseSimp>
+        <Portuguese>Juntar-se à Cidade</Portuguese>
+        <Czech>Přidat se k městu</Czech>
+        <Brazilian>Juntar-se à Cidade</Brazilian>
+        <Catalan>Uneix-te a la ciutat</Catalan>
+        <Ukrainian>Приєднатися до міста</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_MISSION_JOIN_CITY_HELP</Tag>
+        <English>This order will make the Great Person join the city as a super specialist. It will consume the Great Person.</English>
+        <French>Ordonner à ce personnage illustre de rejoindre la ville en tant que super-spécialiste. Il est alors détruit.</French>
+        <German>Dies lässt die Große Persönlichkeit sich der Stadt als Super-Spezialist anschließen. Dabei wird die Große Persönlichkeit aufgebraucht.</German>
+        <Italian>Con questo ordine, i Grandi Personaggi possono unirsi alla città in veste di super specialisti, venendo sacrificati nel procedimento.</Italian>
+        <Spanish>Esta orden hace que el gran personaje se quede en la ciudad como un superespecialista, consumiéndose en el proceso.</Spanish>
+        <Finnish>Määrää suurmiehen liittymään kaupunkiin erikoisasiantuntijana ja poistaa suurmiehen.</Finnish>
+        <Hungarian>Ezzel a lépéssel a Haza Nagyja különleges lakosként mindörökké a városba költözik.</Hungarian>
+        <Polish>Nakazuje Wielkiemu Człowiekowi dołáczenie do miasta jako super-specjalista, jednostka zostanie zlikwidowana.</Polish>
+        <Russian>Приказ Великому человеку присоединиться к городу и стать суперспециалистом. Это приведет к потере Великого человека.</Russian>
+        <Japanese>専門家中の専門家として偉人が都市運営に加わります。ただし、その偉人ユニットは失われます。</Japanese>
+        <Korean>위인이 최고 전문가로서 도시에 합류합니다. 이 과정에서 해당 위인은 소모됩니다.</Korean>
+        <ChineseSimp>这项命令将把伟人加入城市变成一个超级专业人员,但会消耗掉这个伟人.</ChineseSimp>
+        <Portuguese>Esta ordem fará a Grande Pessoa Juntar-se à cidade como um super especialista.  A Grande Pessoa será consumida.</Portuguese>
+        <Czech>Tento příkaz nechá velkou osobnost přidat se ke městu jako vynikající odborník. Tato akce velkou osobnost spotřebuje.</Czech>
+        <Brazilian>Esta ordem fará a Grande Pessoa Juntar-se à cidade como um super especialista.  A Grande Pessoa será consumida.</Brazilian>
+        <Catalan>Fa que el gran personatge es quedi a la ciutat com a un superespecialista mentre es consumeix en el procés.</Catalan>
+        <Ukrainian>Цей наказ змусить Велику людину приєднатися до міста в якості суперспеціаліста. Це знищить Велику людину.</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_MISSION_KILL_SPY</Tag>
+        <English>Kill Nearby Spy</English>
+        <French>Tuer espion proche</French>
+        <German>Spion in der Nähe töten</German>
+        <Italian>Uccidi la spia vicina</Italian>
+        <Spanish>Matar al espía cercano</Spanish>
+        <Hungarian>Közeli kém meggyilkolása</Hungarian>
+        <Polish>Wyeliminuj szpiega</Polish>
+        <Russian>Устранить ближайшего шпиона</Russian>
+        <Japanese>近くのスパイを暗殺する</Japanese>
+        <Korean>가까이에 있는 스파이를 죽입니다.</Korean>
+        <ChineseSimp>消灭附近的间谍</ChineseSimp>
+        <Czech>Zabít nedalekého špeha</Czech>
+        <Brazilian>Matar espião nas proximidades</Brazilian>
+        <Portuguese>Matar espião nas proximidades</Portuguese>
+        <Ukrainian>Вбити шпигунів поблизу</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_MISSION_KILL_SPY_HELP</Tag>
+        <English>Kill adjacent Spy</English>
+        <French>Tuer espion adjacent</French>
+        <German>Nebenstehenden Spion töten</German>
+        <Italian>Uccidi la spia adiacente</Italian>
+        <Spanish>Matar al espía adyacente.</Spanish>
+        <Hungarian>Megöli a szomszédos kémet</Hungarian>
+        <Polish>Szpieg działajácy w okolicy zostanie zabity.</Polish>
+        <Russian>Устранить смежного с нашим шпиона</Russian>
+        <Japanese>近くのスパイを殺す</Japanese>
+        <Korean>인접 스파이를 죽입니다.</Korean>
+        <ChineseSimp>消灭邻近间谍</ChineseSimp>
+        <Czech>Zabít sousedního špeha</Czech>
+        <Brazilian>Matar o espião adjacente</Brazilian>
+        <Portuguese>Matar o espião adjacente</Portuguese>
+        <Ukrainian>Вбити шпигунів по сусідству</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_MISSION_LEAD_TROOPS</Tag>
+        <English>Lead Troops as a Warlord</English>
+        <French>Diriger les troupes en tant que Seigneur de guerre</French>
+        <German>Truppen als Kriegsherr anführen</German>
+        <Italian>Guida le truppe come Guerriero</Italian>
+        <Spanish>Liderar tropas como un Caudillo</Spanish>
+        <Finnish>Johda yksikköjä sotapäällikkönä</Finnish>
+        <Hungarian>Hadúrként vezeti a katonákat</Hungarian>
+        <Polish>Dowodzi oddziałami jako Wielki Generał</Polish>
+        <Russian>Вести войска как Воевода</Russian>
+        <Japanese>ウォーロードとして兵士たちを率いる</Japanese>
+        <Korean>장군으로 부대를 지휘하세요.</Korean>
+        <ChineseSimp>作为军事统帅直接指挥军队</ChineseSimp>
+        <Czech>Vést vojáky jako vojenský vůdce</Czech>
+        <Brazilian>Liderar Tropas como um Senhor da Guerra</Brazilian>
+        <Portuguese>Liderar Tropas como um Senhor da Guerra</Portuguese>
+        <Ukrainian>Повести війська як воєначальник</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_MISSION_MOVE_TO</Tag>
+        <English>Move To</English>
+        <French>Aller vers</French>
+        <German>Gehe zu</German>
+        <Italian>Vai</Italian>
+        <Spanish>Mover a</Spanish>
+        <Finnish>Siirry</Finnish>
+        <Hungarian>Úticél megadása</Hungarian>
+        <Polish>Przejdé do</Polish>
+        <Russian>Идти к</Russian>
+        <Japanese>移動</Japanese>
+        <Korean>이동</Korean>
+        <ChineseSimp>移动到</ChineseSimp>
+        <Portuguese>Mover-se para</Portuguese>
+        <Czech>Přesunout se na</Czech>
+        <Brazilian>Mover-se para</Brazilian>
+        <Catalan>Vés cap a</Catalan>
+        <Dutch>Verplaats naar</Dutch>
+        <Ukrainian>Перейти до</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_MISSION_MOVE_TO_HELP</Tag>
+        <English>Set your unit to move to a specific plot</English>
+        <French>Ordonner à l'unité de rejoindre une position sur la carte.</French>
+        <German>Schickt die Einheit auf ein bestimmtes Geländefeld.</German>
+        <Italian>Ordina alla tua unità di muoversi in una casella specifica.</Italian>
+        <Spanish>Para decirle a la unidad que vaya a una casilla concreta.</Spanish>
+        <Finnish>Käskee yksikön liikkumaan valittuun paikkaan</Finnish>
+        <Hungarian>Az egység elmegy egy kijelölt mezõig</Hungarian>
+        <Polish>Rozkazuje udaâ się jednostce do wybranego pola.</Polish>
+        <Russian>Приказ вашему отряду передвинуться в указанную клетку</Russian>
+        <Japanese>ユニットが指定のスクエアを目指して移動を開始します。</Japanese>
+        <Korean>유닛을 특정 타일로 이동시킵니다</Korean>
+        <ChineseSimp>将你的单位派到指定的地区</ChineseSimp>
+        <Portuguese>Define que a sua unidade se mova para um local específico</Portuguese>
+        <Czech>Určit jednotce, aby se přesunula na určité pole</Czech>
+        <Brazilian>Define que a sua unidade se mova para um local específico</Brazilian>
+        <Catalan>Ordena a la unitat que vagi cap a una casella específica.</Catalan>
+        <Ukrainian>Вказати вашому підрозділу рухатися до певної ділянки</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_MISSION_MOVE_TO_SENTRY</Tag>
+        <English>Move and Sentry</English>
+        <French>Déplacement en sentinelle</French>
+        <German>Wache bei Fortbewegung</German>
+        <Italian>Muoviti e fai la sentinella</Italian>
+        <Spanish>Moverse y Vigilar</Spanish>
+        <Polish>Ruch i Warta</Polish>
+        <Russian>Двигаться и сторожить</Russian>
+        <Korean>감시 이동</Korean>
+        <Czech>Přemístit se a hlídat</Czech>
+        <Brazilian>Mover-se e ficar de Sentinela</Brazilian>
+        <Portuguese>Mover-se e ficar de Sentinela</Portuguese>
+        <ChineseSimp>移动并警戒</ChineseSimp>
+        <Ukrainian>Рухатися та вартувати</Ukrainian>
+        <Hungarian>Mozgó őrködés</Hungarian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_MISSION_MOVE_TO_SENTRY_HELP</Tag>
+        <English>The unit moves until an enemy unit of the same type enters its visibility range.</English>
+        <French>L'unité se déplace automatiquement tant qu'une unité ennemie ne pénètre pas dans son champ de vision.</French>
+        <German>Die Einheit bewegt sich, bis einer feindliche Einheit desselben Typs in Sichtweite kommt.</German>
+        <Italian>L'unitàsi muove finché un'unità nemica non diventa visibile.</Italian>
+        <Spanish>La unidad se mueve hasta que una unidad enemiga del mismo tipo se sitúe al alcance de la visibilidad.</Spanish>
+        <Polish>Jednostka będzie poruszaâ się tak długo aë nie spotka wrogiej jednostki</Polish>
+        <Russian>Подразделение будет двигаться, пока вражеские войска подобного типа не окажутся в зоне видимости.</Russian>
+        <Korean>가시범위에 같은 유형의 적 유닛이 출현할때까지 이동한다.</Korean>
+        <Czech>Jednotka se přemísťuje, dokud do jejího dosahu nevkročí nepřátelská jednotka téhož typu.</Czech>
+        <Brazilian>A unidade avança até que uma unidade inimiga do mesmo tipo entre no seu alcance de visão.</Brazilian>
+        <Portuguese>A unidade avança até que uma unidade inimiga do mesmo tipo entre no seu alcance de visão.</Portuguese>
+        <ChineseSimp>该单位持续移动，直到同类敌方单位进入其视野范围.</ChineseSimp>
+        <Ukrainian>Підрозділ рухатиметься, допоки ворог того ж типу не увійде в зону його видимості.</Ukrainian>
+        <Hungarian>Az egység addig mozog, amíg egy azonos típusú ellenséges egység nem lép be a láthatósági tartományába.</Hungarian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_MISSION_MOVE_TO_UNIT</Tag>
+        <English>Move To Unit</English>
+        <French>Aller vers l'unité</French>
+        <German>Gehe zu Einheit</German>
+        <Italian>Vai all'unità</Italian>
+        <Spanish>Llevar hasta la unidad</Spanish>
+        <Finnish>Siirry yksikköön</Finnish>
+        <Hungarian>Egység úticéljának megadása</Hungarian>
+        <Polish>Przejdé do jednostki</Polish>
+        <Russian>Двигать к отряду</Russian>
+        <Japanese>ユニットに移動</Japanese>
+        <Korean>유닛 이동</Korean>
+        <ChineseSimp>移动到单位</ChineseSimp>
+        <Portuguese>Mover-se até a unidade</Portuguese>
+        <Czech>Přesunout se k jednotce</Czech>
+        <Brazilian>Mover-se até a unidade</Brazilian>
+        <Catalan>Vés cap a la unitat</Catalan>
+        <Dutch>Verplaats naar eenheid</Dutch>
+        <Ukrainian>Перейти до підрозділу</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_MISSION_MOVE_TO_UNIT_HELP</Tag>
+        <English>Set your unit to move to a unit</English>
+        <French>Ordonner à l'unité de rejoindre une autre unité.</French>
+        <German>Schickt die Einheit zu einer anderen Einheit.</German>
+        <Italian>Ordina alla tua unità di muoversi verso un'altra unità.</Italian>
+        <Spanish>Para decirle a la unidad que vaya hasta otra unidad.</Spanish>
+        <Finnish>Valitsee yksikkösi siirtymään toisen yksikön luo</Finnish>
+        <Hungarian>Az egység egy másik egységig megy</Hungarian>
+        <Polish>Rozkaz udania się do jednostki.</Polish>
+        <Russian>Приказ вашему отряду двигаться к другому отряду</Russian>
+        <Japanese>ユニットを指定のユニットのもとへ向かわせます。</Japanese>
+        <Korean>유닛을 다른 유닛으로 이동시킵니다.</Korean>
+        <ChineseSimp>设定你的单位向另一个单位移动</ChineseSimp>
+        <Portuguese>Define que a sua unidade se mova até uma outra unidade.</Portuguese>
+        <Czech>Přikázat jednotce, aby se přesunula k jednotce</Czech>
+        <Brazilian>Define que a sua unidade se mova até uma outra unidade.</Brazilian>
+        <Catalan>Ordena a la unitat que vagi cap a una altra unitat.</Catalan>
+        <Ukrainian>Вказати вашому підрозділу перейти до іншого підрозділу</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_MISSION_NUKE</Tag>
+        <English>Plant Nuclear Device</English>
+        <French>Placer une arme nucléaire</French>
+        <Italian>Bomba nucleare</Italian>
+        <Spanish>Lanzar arma nuclear</Spanish>
+        <Finnish>Pommita ydinohjuksella</Finnish>
+        <Hungarian>Atombomba bevetése</Hungarian>
+        <Polish>Podłóë ładunek Nuklearny</Polish>
+        <Russian>Ядерный удар</Russian>
+        <Japanese>核兵器</Japanese>
+        <Korean>핵폭탄 설치</Korean>
+        <ChineseSimp>核打击</ChineseSimp>
+        <Portuguese>Plantar Dispositivo Nuclear</Portuguese>
+        <Czech>Nastražit jaderné zařízení</Czech>
+        <Brazilian>Plantar Dispositivo Nuclear</Brazilian>
+        <Catalan>Llança bomba atòmica</Catalan>
+        <German>Atombombe zünden</German>
+        <Ukrainian>Встановити ядерну зброю</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_MISSION_NUKE_HELP</Tag>
+        <English>Drops a nuclear device onto the selected space.</English>
+        <French>Larguer une arme nucléaire sur la case sélectionnée.</French>
+        <German>Wirft im Zielgebiet eine Atombombe ab.</German>
+        <Italian>Lancia una bomba nucleare nella casella selezionata.</Italian>
+        <Spanish>Deja caer una bomba nuclear en la casilla seleccionada.</Spanish>
+        <Finnish>Pudottaa ydinaseen valittuun kohtaan.</Finnish>
+        <Hungarian>Nukleáris bombát dob a kiválasztott területre.</Hungarian>
+        <Polish>Zrzuca głowicę atomowá na wybrany obszar.</Polish>
+        <Russian>Сбросить ядерное устройство в выбранное место.</Russian>
+        <Japanese>選択したスクエアに核爆弾を投下します。</Japanese>
+        <Korean>선택 지점에 핵무기를 떨어트립니다.</Korean>
+        <ChineseSimp>在选定位置投掷核弹.</ChineseSimp>
+        <Portuguese>Lança uma bomba nuclear no espaço selecionado.</Portuguese>
+        <Czech>Položí jaderné zařízení na vybrané místo.</Czech>
+        <Brazilian>Lança uma bomba nuclear no espaço selecionado.</Brazilian>
+        <Catalan>Llança una bomba atòmica a la casella seleccionada.</Catalan>
+        <Ukrainian>Встановити ядерну зброю в обраному місці.</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_MISSION_PARADROP</Tag>
+        <English>Paradrop</English>
+        <French>Parachuter</French>
+        <German>Fallschirmsprung</German>
+        <Italian>Lancio col paracadute</Italian>
+        <Spanish>Desembarco aéreo</Spanish>
+        <Hungarian>Ejtõernyõs ugrás</Hungarian>
+        <Polish>Zrzut</Polish>
+        <Russian>Авиадесантирование</Russian>
+        <Japanese>空挺降下</Japanese>
+        <Korean>공중 투하</Korean>
+        <ChineseSimp>空降</ChineseSimp>
+        <Czech>Vzdušný výsadek</Czech>
+        <Brazilian>Saltar de Paraquedas</Brazilian>
+        <Portuguese>Saltar de Paraquedas</Portuguese>
+        <Ukrainian>Десантування</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_MISSION_PARADROP_HELP</Tag>
+        <English>Paradrops to a specified location. The mission is subject to interception.</English>
+        <French>Parachuter des troupes à un endroit précis. La mission peut être interceptée.</French>
+        <German>Fallschirmsprung an eine ausgewählte Stelle. Die Mission kann abgefangen werden.</German>
+        <Italian>Si lancia col paracadute nella posizione specificata. La missione può essere intercettata.</Italian>
+        <Spanish>Se lanza en paracaídas en el lugar especificado. La misión es susceptible de ser interceptada.</Spanish>
+        <Hungarian>A választott területre ugrik. A légvédelem megakadályozhatja a küldetést.</Hungarian>
+        <Polish>Przerzuca wojska na wybrane miejsce. Podlega przechwytywaniu.</Polish>
+        <Russian>Десантируется с парашютом в заданном месте. В процессе операции возможен перехват противником.</Russian>
+        <Japanese>指定した場所に空挺降下します。ただし迎撃を受ける恐れがあります。</Japanese>
+        <Korean>지정한 위치에 공중 투하합니다. 임무는 요격을 받을 수도 있습니다.</Korean>
+        <ChineseSimp>空降至指定位置.空降行动可能遭到拦截.</ChineseSimp>
+        <Czech>Shoz padákem na určené místo. Zranitelné vůči protivzdušné obraně.</Czech>
+        <Brazilian>Salta para um local especificado. A missão está sujeita a interceptação.</Brazilian>
+        <Portuguese>Salta para um local especificado. A missão está sujeita a interceptação.</Portuguese>
+        <Ukrainian>Десантування у вказане місце. Це завдання може бути ціллю перехоплення.</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_MISSION_PATROL_TO_HELP</Tag>
+        <English>Set your unit to patrol (repeats a goto path indefinitely)</English>
+        <French>Ordonner à l'unité de patrouiller entre sa position et le point indiqué (l'unité obéit à deux ordres Aller à indéfiniment).</French>
+        <German>Versetzt die Einheit in den Patrouillenmodus.</German>
+        <Italian>Ordina all'unità di pattugliare la zona (ripetendo lo stesso percorso a tempo indeterminato).</Italian>
+        <Spanish>Para poner la unidad a patrullar (recorrer indefinidamente un camino)</Spanish>
+        <Finnish>Käskee yksikön partioida (toistaa reittiä loputtomiin)</Finnish>
+        <Hungarian>Az egység járõrözni fog (folyamatosan ismétli egy út bejárását)</Hungarian>
+        <Polish>Wydaje rozkaz patrolowania (jednostka porusza się wyznaczoná trasá).</Polish>
+        <Russian>Приказ вашему отряду патрулировать территорию (повторять траекторию "путь к" бесконечно).</Russian>
+        <Japanese>ユニットをパトロール（ほぼ同じ径路を繰り返しなぞること）させます。</Japanese>
+        <Korean>유닛에게 해당 구간을 계속 순찰시킵니다.</Korean>
+        <ChineseSimp>派你的单位巡逻(不断重复巡逻路线)</ChineseSimp>
+        <Portuguese>Definir que a unidade faça patrulha (repete um caminho "ir para" indefinidamente)</Portuguese>
+        <Czech>Přikázat jednotce, aby hlídkovala (dokola opakuje určenou trasu)</Czech>
+        <Brazilian>Definir que a unidade faça patrulha (repete um caminho "ir para" indefinidamente)</Brazilian>
+        <Catalan>Ordena a la unitat que patrulli (recorre indefinidament un camí).</Catalan>
+        <Ukrainian>Вказати вашому підрозділу патрулювати (повторюватиме маршрут пересування невизначений час)</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_MISSION_PERFORM_ESPIONAGE</Tag>
+        <English>Perform Espionage Mission</English>
+        <French>Exécuter mission d'espionnage</French>
+        <German>Spionagemission ausführen</German>
+        <Italian>Effettua missione di spionaggio</Italian>
+        <Spanish>Realizar misión de espionaje</Spanish>
+        <Hungarian>Kémkedési akció végrehajtása</Hungarian>
+        <Polish>Wykonaj misję szpiegowská</Polish>
+        <Russian>Выполнить шпионское задание</Russian>
+        <Japanese>諜報任務を行う</Japanese>
+        <Korean>첩보 임무를 수행합니다.</Korean>
+        <ChineseSimp>执行谍报任务</ChineseSimp>
+        <Czech>Vykonat vyzvědačskou misi</Czech>
+        <Brazilian>Realizar Missão de Espionagem</Brazilian>
+        <Portuguese>Realizar Missão de Espionagem</Portuguese>
+        <Dutch>Voer spionagemissie uit</Dutch>
+        <Ukrainian>Виконати шпигунську місію</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_MISSION_PILLAGE</Tag>
+        <English>Pillage</English>
+        <German>Plündern</German>
+        <Italian>Saccheggia</Italian>
+        <Spanish>Saquear</Spanish>
+        <Finnish>Ryöstä</Finnish>
+        <Hungarian>Zsákmányolás</Hungarian>
+        <Polish>Pládrowanie</Polish>
+        <Russian>Разграбить улучшение</Russian>
+        <Japanese>略奪</Japanese>
+        <Korean>약탈</Korean>
+        <ChineseSimp>劫掠</ChineseSimp>
+        <Portuguese>Pilhagem</Portuguese>
+        <Czech>Vyplenit</Czech>
+        <Brazilian>Pilhagem</Brazilian>
+        <Catalan>Saqueja</Catalan>
+        <Dutch>Plunder</Dutch>
+        <Ukrainian>Мародерство</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_MISSION_PILLAGE_CITY</Tag>
+        <English>The unit plunders the city, probably killing 1 population</English>
+        <Dutch>De eenheid plundert een stad en vermoordt daarbij waarschijnlijk 1 populatie</Dutch>
+        <Spanish>La unidad saquea la ciudad, probablemente matando a 1 población</Spanish>
+        <Korean>유닛이 도시를 약탈하면서 아무래도 인구 1 명을 살해한듯 합니다.</Korean>
+        <Brazilian>A unidade saqueia a cidade, provavelmente, matando 1 população</Brazilian>
+        <Italian>L'unità saccheggia la città, probabilmente uccidendo 1 unità di popolazione.</Italian>
+        <Polish>Ta jednostka splądruje miasto, prawdopodobnie zmniejszając populację o 1</Polish>
+        <Ukrainian>Підрозділ грабує місто з ймовірністю зменшення населення на 1</Ukrainian>
+        <ChineseSimp>单位劫掠城市时，可能杀死1人口</ChineseSimp>
+        <German>Die Einheit plündert die Stadt, wahrscheinlich wird 1 Bevölkerung getötet</German>
+        <Hungarian>Az egység kizsákmányolja a várost, valószínűleg 1 lakost megöl.</Hungarian>
+        <Russian>Отряд грабит город, вероятно, убивая единицу населения.</Russian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_MISSION_PILLAGE_HELP</Tag>
+        <English>The unit destroys an improvement in the tile it occupies.</English>
+        <French>L'unité détruit un aménagement de terrain dans la case qu'elle occupe.</French>
+        <German>Die Einheit zerstört eine Modernisierung auf ihrem Geländefeld.</German>
+        <Italian>L'unità distrugge un miglioramento sulla casella che occupa.</Italian>
+        <Spanish>La unidad destruye una mejora en la casilla en que se encuentre.</Spanish>
+        <Finnish>Yksikkö tuhoaa oheisrakenteen tai tien ruudusta, jota se miehittää.</Finnish>
+        <Hungarian>Az egység elpusztítja a mezõn lévõ utat vagy fejlesztést. </Hungarian>
+        <Polish>Jednostka zniszczyła udoskonalenie na okupowanym polu.</Polish>
+        <Russian>Отряд уничтожит улучшение или дорогу в клетке, на которой сейчас находится.</Russian>
+        <Japanese>ユニットが、今いるスクエアの資源活用施設やルートを破壊します。</Japanese>
+        <Korean>이 유닛은 점유한 타일의 자원 시설을 파괴합니다.</Korean>
+        <ChineseSimp>单位摧毁当地的设施或道路</ChineseSimp>
+        <Portuguese>A unidade destrói uma melhoria no terreno que ocupa.</Portuguese>
+        <Czech>Jednotka zničí vylepšení na poli, které zabírá.</Czech>
+        <Brazilian>A unidade destrói uma melhoria no terreno que ocupa.</Brazilian>
+        <Catalan>La unitat destrueix una millora o ruta de la casella on es troba.</Catalan>
+        <Dutch>De eenheid vernietigt een verbetering op de tegel die hij inneemt.</Dutch>
+        <Ukrainian>Підрозділ зруйнує поліпшення клітини, на якій знаходиться.</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_MISSION_PLUNDER</Tag>
+        <English>Blockade</English>
+        <French>Blocus</French>
+        <Italian>Embargo</Italian>
+        <Spanish>Bloqueo</Spanish>
+        <Hungarian>Blokád</Hungarian>
+        <Polish>Blokada</Polish>
+        <Russian>Блокада</Russian>
+        <Japanese>海上封鎖</Japanese>
+        <Korean>해상 봉쇄</Korean>
+        <ChineseSimp>封锁</ChineseSimp>
+        <Czech>Uzavřít blokádou</Czech>
+        <Brazilian>Bloqueio</Brazilian>
+        <Danish>Blokade</Danish>
+        <Portuguese>Bloqueio</Portuguese>
+        <German>Blockieren</German>
+        <Turkish>Abluka</Turkish>
+        <Dutch>Blokkade</Dutch>
+        <Ukrainian>Блокада</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_MISSION_PLUNDER_HELP</Tag>
+        <English>The unit disrupts the trade route so that no intercontinental trade can pass through the blockaded tile</English>
+        <French>L'unité effectue le blocus de la case pour empêcher tout commerce intercontinental par cette route commerciale.</French>
+        <German>Die Einheit unterbricht den Handelsweg, daher kann auf dem blockierten Geländefeld kein interkontinentaler Handel mehr stattfinden</German>
+        <Italian>L'unità interrompe la rotta commerciale in modo che nessuna rotta commerciale intercontinentale possa passare dalla casella bloccata.</Italian>
+        <Spanish>La unidad corta la ruta comercial para que ninguna operación de comercio intercontinental pueda atravesar la casilla bloqueada.</Spanish>
+        <Hungarian>Az egység megbontja a kereskedelmi útvonalakat, így a nemzetközi kereskedelem útvonalai nem jutnak át a blokád alá vett mezõkön</Hungarian>
+        <Polish>Jednostka przerywa szlak handlowy tak, ëe ëaden handel międzykontynentalny nie moëe przechodziâ przez blokowane pole.</Polish>
+        <Russian>Подразделение нарушает торговый путь таким образом, что межконтинентальная торговля не может проходить через заблокированный квадрат</Russian>
+        <Japanese>ユニットが交易路を混乱させ、そこを通る大陸間交易を遮断します。</Japanese>
+        <Korean>유닛이 무역로를 두절시켜 봉쇄한 타일을 통해서는 대륙간 무역을 할 수 없습니다.</Korean>
+        <ChineseSimp>破坏商路使得洲际贸易无法通过被封锁区域进行</ChineseSimp>
+        <Czech>Jednotka přeruší obchodní cestu, takže přes blokovaná pole nelze obchodovat ze zámoří</Czech>
+        <Brazilian>A unidade interrompe a rota de comércio para que nenhum comércio intercontinental passe pelo terreno bloqueado</Brazilian>
+        <Portuguese>A unidade interrompe a rota de comércio para que nenhum comércio intercontinental passe pelo terreno bloqueado</Portuguese>
+        <Ukrainian>Підрозділ блокує торговий маршрут таким чином, щоб унеможливити міжконтинентальну торгівлю через вказану клітину</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_MISSION_POWER</Tag>
+        <English>Disable Power Grid</English>
+        <French>Désactiver la production d'électricité</French>
+        <Polish>Wyłácz Prád</Polish>
+        <Korean>전력망 파괴</Korean>
+        <Czech>Vyřadit rozvodnou síť</Czech>
+        <Spanish>Desactivar la red eléctrica</Spanish>
+        <Brazilian>Desativar Rede de Energia</Brazilian>
+        <German>Stromnetz sabotieren</German>
+        <Portuguese>Desativar Rede de Energia</Portuguese>
+        <ChineseSimp>破坏电网</ChineseSimp>
+        <Ukrainian>Відключити електричну мережу</Ukrainian>
+        <Italian>Disattiva Rete elettrica</Italian>
+        <Russian>Отключить энергоснабжение</Russian>
+        <Hungarian>Elektromos hálózat kiiktatása</Hungarian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_MISSION_PRETARGET_NUKE</Tag>
+        <English>Pretarget Nuke</English>
+        <French>Verrouillage des cibles nucléaires</French>
+        <Polish>Cel</Polish>
+        <Korean>핵 조준</Korean>
+        <Czech>Určit cíl jaderné zbraně</Czech>
+        <Spanish>Pre-objectivo la arma nuclear</Spanish>
+        <Brazilian>Apontar Arma Nuclear</Brazilian>
+        <German>Atombombe platzieren</German>
+        <Portuguese>Apontar Arma Nuclear</Portuguese>
+        <ChineseSimp>定位核弹</ChineseSimp>
+        <Russian>Выбрать цель ядерного удара</Russian>
+        <Ukrainian>Попередня ядерна ціль</Ukrainian>
+        <Italian>Preselezione bersagli</Italian>
+        <Hungarian>Atomcsapás beállítása</Hungarian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_MISSION_PRETARGET_NUKE_HELP</Tag>
+        <English>Pretargets a nuclear device onto the selected space.</English>
+        <French>Permet de verrouiller la cible d'un missile nucléaire sur l'espace sélectionné.</French>
+        <Polish>Wybierz cel pocisku nuklearnego.</Polish>
+        <Korean>선택한 공간에 핵 장비 조준.</Korean>
+        <Czech>Určit vybrané místo jako cíl jaderné zbraně.</Czech>
+        <Spanish>Pre-objectivo una arma nuclear en el espacio seleccionado.</Spanish>
+        <Brazilian>Aponta um dispositivo nuclear para o espaço selecionado.</Brazilian>
+        <German>Eine Atombombe im markierten Bereich platzieren.</German>
+        <Portuguese>Aponta um dispositivo nuclear para o espaço selecionado.</Portuguese>
+        <ChineseSimp>将一枚核装置定位到选定地点.</ChineseSimp>
+        <Russian>Сделать точку предварительной целью для ядерного устройства </Russian>
+        <Ukrainian>Встановити обране місце попередньою ціллю ядерної зброї.</Ukrainian>
+        <Italian>Imposta una casella come obiettivo predefinito di un'arma atomica.</Italian>
+        <Hungarian>A nukleáris eszköz célpontját a kiválasztott helyre állítja.</Hungarian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_MISSION_RBOMBARD</Tag>
+        <English>Ranged Bombardment</English>
+        <French>Bombardement à distance</French>
+        <German>Fernbombardement</German>
+        <Italian>Bombardamento ad area</Italian>
+        <Spanish>Cañoneo de alcance</Spanish>
+        <Polish>Atak dystansowy</Polish>
+        <Russian>Дистанционный удар</Russian>
+        <Korean>원거리 포격</Korean>
+        <Czech>Dálkově bombardovat</Czech>
+        <Brazilian>Bombardeio de Longo Alcance</Brazilian>
+        <Portuguese>Bombardeio de Longo Alcance</Portuguese>
+        <Danish>Distance bombardement</Danish>
+        <ChineseSimp>范围轰炸</ChineseSimp>
+        <Ukrainian>Далекобійне бомбардування</Ukrainian>
+        <Turkish>Uzaktan Bombardıman</Turkish>
+        <Hungarian>Távolsági bombázás</Hungarian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_MISSION_RBOMBARD_HELP</Tag>
+        <English>Select an artillery unit, select the bombard mission, then click on the plot to bombard.</English>
+        <French>Sélectionnez une unité d'artillerie puis une mission de bombardement. Cliquez ensuite sur la case à bombarder.</French>
+        <German>Wählen Sie eine Artillerieeinheit, aktivieren Sie den Auftrag "Bombardement" und klicken Sie dann auf das Geländefeld, das bombardiert werden soll.</German>
+        <Italian>Seleziona un'unità di artiglieria, seleziona "Bombardamento ad Area", quindi clicca sulla casella da bombardare.</Italian>
+        <Spanish>Se elige una unidad de artillería, una misión de bombardeo y se hace clic en la casilla a bombardear.</Spanish>
+        <Polish>Wybierz jednostkę artyleryjská, wybierz misję ataku dystansowego a następnie kliknij na polu, które chcesz zbombardowaâ.</Polish>
+        <Russian>Выберите артиллерийский отряд, выберите задание бомбардировки, затем нацельтесь на клетку обстрела.</Russian>
+        <Korean>포병 유닛을 선택하고, 포격 임무를 선택하고, 포격할 곳을 클릭합니다.</Korean>
+        <Czech>Vyberte dělostřeleckou jednotku, vyberte cíl k ostřelování, a potom klepněte na pole, které bude ostřelováno.</Czech>
+        <Brazilian>Selecione uma unidade Artilharia, selecione a missão Bombardeio e, em seguida, clique sobre um espaço para bombardear.</Brazilian>
+        <Portuguese>Selecione uma unidade Artilharia, selecione a missão Bombardeio e, em seguida, clique sobre um espaço para bombardear.</Portuguese>
+        <ChineseSimp>选中一个火炮单位，选择轰击任务，然后点击要轰击的地点.</ChineseSimp>
+        <Ukrainian>Оберіть артилерійській підрозділ, оберіть завдання Бомбардувати, потім натисніть на ділянку, яку потрібно бомбардувати.</Ukrainian>
+        <Hungarian>Válassz ki egy tüzérségi egységet, válaszd ki a távolsági bombázás küldetést, majd kattints a kívánt mezőre a bombázáshoz.</Hungarian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_MISSION_RECON</Tag>
+        <English>Recon</English>
+        <French>Reconnaissance</French>
+        <German>Aufklärung</German>
+        <Italian>Ricognizione</Italian>
+        <Spanish>Reconocer</Spanish>
+        <Finnish>Tiedustele</Finnish>
+        <Hungarian>Felderítés</Hungarian>
+        <Polish>Zwiad</Polish>
+        <Russian>Разведка</Russian>
+        <Japanese>偵察</Japanese>
+        <Korean>정찰</Korean>
+        <ChineseSimp>侦察</ChineseSimp>
+        <Portuguese>Reconhecimento</Portuguese>
+        <Czech>Průzkum</Czech>
+        <Brazilian>Reconhecimento</Brazilian>
+        <Catalan>Reconeixement</Catalan>
+        <Dutch>Verkenner</Dutch>
+        <Ukrainian>Розвідка</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_MISSION_RECON_HELP</Tag>
+        <English>Clears the fog of war from around the selected space for one turn.</English>
+        <French>Lever le brouillard de guerre autour de la case sélectionnée pendant un tour.</French>
+        <German>Der Nebel des Krieges lichtet sich im Zielgebiet für eine Runde.</German>
+        <Italian>Elimina la nebbia di guerra dallo spazio selezionato per un turno.</Italian>
+        <Spanish>Despeja durante un turno la niebla de la guerra que haya alrededor de la casilla seleccionada.</Spanish>
+        <Finnish>Tiedustelutehtävä poistaa sotasumun valitun kohdan ympäriltä yhden vuoron ajaksi.</Finnish>
+        <Hungarian>A kiválasztott hely körül láthatóvá válik a terület 1 körig.</Hungarian>
+        <Polish>Odsłania mgłę wojny z wybranego obszaru na jedná turę.</Polish>
+        <Russian>Снимает "туман войны" на один ход вокруг указанного места.</Russian>
+        <Japanese>選択したスクエアの暗闇を1ターンの間だけ明らかにします。</Japanese>
+        <Korean>한 턴 동안 선택 지점 주위의 시야를 밝혀줍니다.</Korean>
+        <ChineseSimp>将选定区域附近的战争迷雾驱散一回合.</ChineseSimp>
+        <Portuguese>Limpa a névoa de guerra ao redor do espaço selecionado por um turno.</Portuguese>
+        <Czech>Na jedno kolo vyčistí válečnou mlhu okolo vybraného místa.</Czech>
+        <Brazilian>Limpa a névoa de guerra ao redor do espaço selecionado por um turno.</Brazilian>
+        <Catalan>Elimina la boira de guerra del voltant de la casella seleccionada durant un torn.</Catalan>
+        <Ukrainian>Очищує туман війни біля обраного місця на один хід.</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_MISSION_REVOLT</Tag>
+        <English>Aid Rebel Factions</English>
+        <French>Aider les factions rebelles</French>
+        <Polish>Zaoferuj Pomoc Rebelii</Polish>
+        <Korean>반란 파벌 지원</Korean>
+        <Czech>Pomoci odbojovým frakcím</Czech>
+        <Spanish>Ayudar a las facciones rebeldes</Spanish>
+        <Brazilian>Auxiliar Facções Rebeldes</Brazilian>
+        <German>Rebellenfraktionen unterstützen</German>
+        <Portuguese>Auxiliar Facções Rebeldes</Portuguese>
+        <ChineseSimp>帮助叛乱团体</ChineseSimp>
+        <Italian>Sostieni le fazioni ribelli</Italian>
+        <Russian>Поддержать повстанческие фракции</Russian>
+        <Ukrainian>Допомогти повстанській фракції</Ukrainian>
+        <Hungarian>Lázadók támogatása</Hungarian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_MISSION_ROUTE_TO</Tag>
+        <English>Route To</English>
+        <French>Route vers</French>
+        <German>Straße nach</German>
+        <Italian>Intinerario</Italian>
+        <Spanish>Ir en ruta a</Spanish>
+        <Finnish>Reitti</Finnish>
+        <Hungarian>Útépítés célponttal</Hungarian>
+        <Polish>Droga do</Polish>
+        <Russian>Дорога к</Russian>
+        <Japanese>ルート建設</Japanese>
+        <Korean>도로</Korean>
+        <ChineseSimp>道路连接到</ChineseSimp>
+        <Portuguese>Rota Para</Portuguese>
+        <Czech>Cesta do</Czech>
+        <Brazilian>Rota Para</Brazilian>
+        <Catalan>Itinerari cap a</Catalan>
+        <Dutch>Route naar</Dutch>
+        <Ukrainian>Маршрут до</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_MISSION_ROUTE_TO_HELP</Tag>
+        <English>This order causes the worker to build a road (or railroad) to the location selected. The worker will follow the shortest path to the location. The worker wakes when it has completed the assignment.</English>
+        <French>Ordonner à l'ouvrier de construire une route (ou une voie ferrée) vers l'endroit indiqué. Il suivra le chemin le plus court et sera à nouveau disponible lorsqu'il aura terminé sa mission.</French>
+        <German>Dieser Auftrag lässt den Bautrupp eine Straße (oder Eisenbahnstrecke) zur gewählten Position zu bauen. Ihr Bautrupp wählt nun den kürzesten Weg und wartet nach dem Bau der Straße/Eisenbahnstrecke auf weitere Befehle.</German>
+        <Italian>Con questo ordine, si obbliga un lavoratore a costruire una strada (o una ferrovia) nel luogo prescelto. Il lavoratore farà il percorso più breve per raggiungere il punto e si sveglierà quando avrà completato il proprio incarico.</Italian>
+        <Spanish>Con esta orden hacéis que un trabajador construya una carretera (o ferrocarril) al lugar seleccionado. El trabajador seguirá el camino más corto hasta dicho lugar. Se despertará cuando haya cumplido su cometido.</Spanish>
+        <Finnish>Määrää työntekijän rakentamaan tien (tai rautatien) valittuun paikkaan asti. Työntekijä rakentaa lyhimmän tien. Yksikkö lopettaa, kunnes on saanut tehtävänsä valmiiksi.</Finnish>
+        <Hungarian>Ezzel a paranccsal a Munkás utat/vasutat épít a kijelölt helyig. A Munkás a lehetõ legrövidebb utat fogja követni. Ha véget ér a küldetés, a munkás jelentkezik utasításért.</Hungarian>
+        <Polish>Ten rozkaz spowoduje zbudowanie trasy po najkrótszej drodze do wskazanego miesjca. Robotnik zbudzi się po wykonaniu zadania</Polish>
+        <Russian>Приказ вашему рабочему строить дорогу (или железную дорогу) до указанной клетки. Рабочий будет следовать кратчайшим путем. Рабочий очнется, когда исполнит назначенное.</Russian>
+        <Japanese>労働者に命じて、指定の場所に道路または鉄道をつくらせます。労働者は最短距離をとって目的の場所に向かうでしょう。任務が完了すると、労働者は覚醒します。</Japanese>
+        <Korean>노동자가 선택한 지점까지 도로나 철도를 건설합니다. 노동자는 목표 지점까지 최단경로로 도로나 철도를 건설합니다. 임무 완료 후 노동자는 깨어납니다.</Korean>
+        <ChineseSimp>该命令将使工人在指定的位置修建道路(或铁路).工人将按到该地去的最短的路线施工.工人将在完成该任务后唤醒.</ChineseSimp>
+        <Portuguese>Esta ordem faz com que o trabalhador construa uma estrada (ou trilho) até o local selecionado. O trabalhador seguirá o caminho mais curto para o local. O trabalhador acorda quando ele completar a missão.</Portuguese>
+        <Czech>Tento příkaz nechá dělníka postavit cestu (nebo železnici) do vybraného místa. Dělník použije nejkratší možnou trasu k místu. Dělník se po dokončení úkolu vzbudí.</Czech>
+        <Brazilian>Esta ordem faz com que o trabalhador construa uma estrada (ou trilho) até o local selecionado. O trabalhador seguirá o caminho mais curto para o local. O trabalhador acorda quando ele completar a missão.</Brazilian>
+        <Catalan>Fas que construeixi una carretera (o ferrocarril) a la casella especificada. El treballador seguirà el camí més curt fins a la casella seleccionada. Despertarà un cop hagi acabat la tasca.</Catalan>
+        <Ukrainian>Цей наказ змушує працівника будувати дорогу (або залізницю) до обраного місця. Працівник буде рухатися найкоротшим шляхом. Працівник прокинеться після виконання завдання.</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_MISSION_SABOTAGE</Tag>
+        <English>Sabotage</English>
+        <Italian>Sabota</Italian>
+        <Spanish>Sabotear</Spanish>
+        <Finnish>Sabotoi</Finnish>
+        <Hungarian>Szabotázs</Hungarian>
+        <Polish>Sabotaë</Polish>
+        <Russian>Диверсия</Russian>
+        <Japanese>破壊工作</Japanese>
+        <Korean>파괴 공작</Korean>
+        <ChineseSimp>破坏</ChineseSimp>
+        <Portuguese>Sabotagem</Portuguese>
+        <Czech>Sabotovat</Czech>
+        <Brazilian>Sabotagem</Brazilian>
+        <Catalan>Saboteja</Catalan>
+        <German>Sabotieren</German>
+        <Dutch>Saboteer</Dutch>
+        <Ukrainian>Саботаж</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_MISSION_SABOTAGE_HELP</Tag>
+        <English>The [COLOR_UNIT_TEXT]Spy[COLOR_REVERT] will attempt to sabotage the tile's improvement.</English>
+        <French>L'[COLOR_UNIT_TEXT]espion[COLOR_REVERT] tente de saboter un aménagement sur cette case.</French>
+        <German>Der [COLOR_UNIT_TEXT]Spion[COLOR_REVERT] versucht, die Modernisierung eines Geländefelds zu sabotieren.</German>
+        <Italian>La [COLOR_UNIT_TEXT]spia[COLOR_REVERT] tenterà di sabotare il miglioramento della casella.</Italian>
+        <Spanish>El [COLOR_UNIT_TEXT]Espía[COLOR_REVERT] intentará sabotear la mejora que haya en la casilla.</Spanish>
+        <Finnish>[COLOR_UNIT_TEXT]Vakooja[COLOR_REVERT] yrittää sabotoida ruudun oheisrakenteita.</Finnish>
+        <Hungarian>A [COLOR_UNIT_TEXT]Kém[COLOR_REVERT] megpróbálja szabotálni a játékmezõn található fejlesztést.</Hungarian>
+        <Polish>[COLOR_UNIT_TEXT]Szpieg[COLOR_REVERT] bedzie próbował sabotowaâ ulepszenia.</Polish>
+        <Russian>[COLOR_UNIT_TEXT]Шпион[COLOR_REVERT] попробует уничтожить улучшение территории.</Russian>
+        <Japanese>[COLOR_UNIT_TEXT]スパイ[COLOR_REVERT]ユニットが、今いるスクエアの資源活用施設を破壊しようと試みます。</Japanese>
+        <Korean>[COLOR_UNIT_TEXT]스파이[COLOR_REVERT]가 해당 자원 활용 시설을 파괴합니다.</Korean>
+        <ChineseSimp>[COLOR_UNIT_TEXT]间谍[COLOR_REVERT]将尝试破坏地块上的设施.</ChineseSimp>
+        <Portuguese>O [COLOR_UNIT_TEXT]Espião[COLOR_REVERT] tentará sabotar o terreno melhorado.</Portuguese>
+        <Czech>[COLOR_UNIT_TEXT]Špeh[COLOR_REVERT] se pokusí sabotovat vylepšení na poli.</Czech>
+        <Brazilian>O [COLOR_UNIT_TEXT]Espião[COLOR_REVERT] tentará sabotar o terreno melhorado.</Brazilian>
+        <Catalan>L'[COLOR_UNIT_TEXT]espia[COLOR_REVERT] intentarà sabotejar la millora de la casella.</Catalan>
+        <Ukrainian>[COLOR_UNIT_TEXT]Шпигун[COLOR_REVERT] намагатиметься саботувати поліпшення в клітині.</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_MISSION_SEAPATROL</Tag>
+        <English>Sea Patrol</English>
+        <French>Patrouille des mers</French>
+        <German>Seepatrouille</German>
+        <Italian>Pattuglia marina</Italian>
+        <Spanish>Patrulla marítima</Spanish>
+        <Hungarian>Õrjárat</Hungarian>
+        <Polish>Patrol morski</Polish>
+        <Russian>Морской патруль</Russian>
+        <Japanese>海上パトロール</Japanese>
+        <Korean>해상 순찰</Korean>
+        <ChineseSimp>海上巡逻</ChineseSimp>
+        <Czech>Mořská patrola</Czech>
+        <Brazilian>Patrulha Marítima</Brazilian>
+        <Portuguese>Patrulha Marítima</Portuguese>
+        <Ukrainian>Морське патрулювання</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_MISSION_SEAPATROL_HELP</Tag>
+        <English>This order will tell the unit to attack enemy ships attempting to pillage adjacent tiles</English>
+        <French>Ordonner à l'unité d'attaquer les navires ennemis se livrant au pillage de cases adjacentes</French>
+        <German>Die Einheit wird feindliche Schiffe angreifen, welche angrenzende Geländefelder plündern wollen</German>
+        <Italian>Questo ordine farà in modo che l'unità attacchi le navi nemiche che cercano di saccheggiare le caselle circostanti</Italian>
+        <Spanish>Esta orden le dirá a la unidad que ataque a los barcos enemigos que intenten saquear las casillas adyacentes.</Spanish>
+        <Hungarian>Ezzel megparancsolod a hajóidnak, hogy megtámadják azokat az ellenséges hajókat, akik a szomszédos mezõkrõl akarnak zsákmányolni.</Hungarian>
+        <Polish>Jednostka będzie atakowaâ wrogie statki próbujáce niszczyâ ulepszenia na sásiednich polach</Polish>
+        <Russian>По этому приказу подразделение атакует корабли противника, пытающиеся разграбить прилежащие клетки </Russian>
+        <Japanese>周辺海域で略奪を行う敵艦船を攻撃するように命じます。</Japanese>
+        <Korean>이 명령은 유닛에게 인접 타일의 약탈을 시도하는 적의 배를 공격하도록 합니다.</Korean>
+        <ChineseSimp>命令该单位攻击任何准备劫掠邻近区域的敌方舰船</ChineseSimp>
+        <Czech>Tento příkaz řekne jednotce, aby útočila na nepřátelské lodě pokoušející se o plenění sousedních polí.</Czech>
+        <Brazilian>Esta ordem fará com que a unidade ataque navios inimigos que tentem saquear terrenos adjacentes</Brazilian>
+        <Portuguese>Esta ordem fará com que a unidade ataque navios inimigos que tentem saquear terrenos adjacentes</Portuguese>
+        <Ukrainian>Цей наказ скаже підрозділу атакувати ворожі кораблі, які намагаються грабувати сусідні клітини</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_MISSION_SENTRY</Tag>
+        <English>Sentry</English>
+        <French>Sentinelle</French>
+        <German>Wachen</German>
+        <Italian>Sentinella</Italian>
+        <Spanish>Vigilar</Spanish>
+        <Finnish>Vartioi</Finnish>
+        <Hungarian>Õrködés</Hungarian>
+        <Polish>Warta</Polish>
+        <Russian>Часовой</Russian>
+        <Japanese>歩哨</Japanese>
+        <Korean>감시</Korean>
+        <ChineseSimp>警戒</ChineseSimp>
+        <Portuguese>Sentinela</Portuguese>
+        <Czech>Hlídka</Czech>
+        <Brazilian>Sentinela</Brazilian>
+        <Catalan>Vigila</Catalan>
+        <Turkish>Nöbet</Turkish>
+        <Ukrainian>Варта</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_MISSION_SENTRY_HELP</Tag>
+        <English>The unit remains inactive until an enemy unit enters its visibility range.</English>
+        <French>L'unité reste inactive tant qu'une unité ennemie ne pénètre pas dans son champ de vision.</French>
+        <German>Die Einheit bleibt inaktiv, bis eine feindliche Einheit in Sichtweite kommt.</German>
+        <Italian>L'unità rimane inattiva finché un'unità nemica non diventa visibile.</Italian>
+        <Spanish>La unidad permanecerá inactiva hasta que una unidad enemiga se sitúe al alcance de la visibilidad.</Spanish>
+        <Hungarian>Az egység mindaddig inaktív marad, amíg látókörébe nem lép egy ellenséges egység.</Hungarian>
+        <Polish>Jednostka pozostanie nieruchoma aë wroga jednostka wejdzie w jej zasięg widzenia.</Polish>
+        <Finnish>Yksikkö pysyy epäaktiivisena kunnes vastustajan yksikkö tulee viereiseen ruutuun.</Finnish>
+        <Russian>Отряд остается неактивным, пока вражеский отряд не войдет в какую либо смежную клетку.</Russian>
+        <Japanese>敵ユニットが視界に入ってくるまで、ユニットは待機します。</Japanese>
+        <Korean>적 유닛이 가시 범위에 들어올 때 까지 활동하지 않습니다.</Korean>
+        <ChineseSimp>将选定单位保持休眠状态直到有敌方单位进入其视野范围。</ChineseSimp>
+        <Portuguese>A unidade permanece inativa até que uma unidade inimiga entre em seu alcance visual.</Portuguese>
+        <Czech>Jednotka zůstane nečinná, dokud na její dohled nevstoupí nepřátelská jednotka.</Czech>
+        <Brazilian>A unidade permanece inativa até que uma unidade inimiga entre em seu alcance visual.</Brazilian>
+        <Catalan>La unitat romandrà inactiva fins que una unitat enemiga es trobi en una casella adjacent.</Catalan>
+        <Ukrainian>Підрозділ залишатиметься неактивним, допоки ворожий підрозділ не увійде в його зону видимості.</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_MISSION_SENTRY_LAND_UNITS</Tag>
+        <English>Sentry (Land Units)</English>
+        <French>Sentinelle (Unités terrestres)</French>
+        <German>Wachen (Landeinheiten)</German>
+        <Italian>Sentinella (Unità Terrestri)</Italian>
+        <Spanish>Vigilar (Unidades Terrestres)</Spanish>
+        <Polish>Warta (Jednostki ládowe)</Polish>
+        <Russian>Сторожить (Наземные войска)</Russian>
+        <Korean>감시 (지상유닛)</Korean>
+        <Czech>Hlídka (pozemní jednotky)</Czech>
+        <Brazilian>Sentinela (Unidades Terrestres)</Brazilian>
+        <Portuguese>Sentinela (Unidades Terrestres)</Portuguese>
+        <ChineseSimp>警戒（陆地单位）</ChineseSimp>
+        <Ukrainian>Варта (Наземні підрозділи)</Ukrainian>
+        <Hungarian>Őrködés (földi egységek)</Hungarian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_MISSION_SENTRY_LAND_UNITS_HELP</Tag>
+        <English>The unit remains inactive until an enemy land unit enters its visibility range.</English>
+        <French>L'unité reste inactive tant qu'aucune unité terrestre ennemie ne pénètre pas dans son champ de vision.</French>
+        <German>Die Einheit bleibt inaktiv, bis eine feindliche Landeinheit in Sichtweite kommt.</German>
+        <Italian>L'unità rimane inattiva finché un'unità nemica non diventa visibile.</Italian>
+        <Spanish>La unidad permanecerá inactiva hasta que una unidad terrestre enemiga se sitúe al alcance de la visibilidad.</Spanish>
+        <Polish>Jednostka pozostaje bezczynna, dopóki wroga jednostka ládowa nie zbliëy się do zasięgu.</Polish>
+        <Russian>Подразделение будет неактивно, пока вражеские наземные подразделения не появятся в зоне видимости. </Russian>
+        <Korean>가시범위에 적 지상유닛이 출현할때까지 비활성화 된다.</Korean>
+        <Czech>Jednotka zůstane nečinná, dokud na její dohled nevstoupí nepřátelská pozemní jednotka.</Czech>
+        <Brazilian>A unidade permanece inativa até que uma unidade terrestre inimiga entra em seu alcance visual.</Brazilian>
+        <Portuguese>A unidade permanece inativa até que uma unidade terrestre inimiga entra em seu alcance visual.</Portuguese>
+        <ChineseSimp>该单位保持休眠直到敌方陆地单位进入其视野。</ChineseSimp>
+        <Ukrainian>Підрозділ залишатиметься неактивним, допоки ворожий наземний підрозділ не увійде в його зону видимості.</Ukrainian>
+        <Hungarian>Az egység mindaddig inaktív marad, amíg látókörébe nem lép egy ellenséges földi egység.</Hungarian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_MISSION_SENTRY_NAVAL_UNITS</Tag>
+        <English>Sentry (Naval Units)</English>
+        <French>Sentinelle (Unités navales)</French>
+        <German>Wachen (Marineeinheiten)</German>
+        <Italian>Sentinella (Unità Navali)</Italian>
+        <Spanish>Vigilar (Unidades Navales)</Spanish>
+        <Polish>Wartownik (Jednostki morskie)</Polish>
+        <Russian>Сторожить (Корабли)</Russian>
+        <Korean>감시 (해상유닛)</Korean>
+        <Czech>Hlídka (námořní jednotky)</Czech>
+        <Brazilian>Sentinela (Unidades Navais)</Brazilian>
+        <Portuguese>Sentinela (Unidades Navais)</Portuguese>
+        <ChineseSimp>警戒（海上单位）</ChineseSimp>
+        <Ukrainian>Варта (Морські підрозділи)</Ukrainian>
+        <Hungarian>Őrködés (vizi egységek)</Hungarian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_MISSION_SENTRY_NAVAL_UNITS_HELP</Tag>
+        <English>The unit remains inactive until an enemy naval unit enters its visibility range.</English>
+        <French>L'unité reste inactive tant qu'aucune unité navale ennemie ne pénètre pas dans son champ de vision.</French>
+        <German>Die Einheit bleibt inaktiv, bis eine feindliche Marineeinheit in Sichtweite kommt.</German>
+        <Italian>L'unità rimane inattiva finché un'unità nemica non diventa visibile.</Italian>
+        <Spanish>La unidad permanecerá inactiva hasta que una unidad naval enemiga se sitúe al alcance de la visibilidad.</Spanish>
+        <Polish>Jednostka pozostaje bezczynna, dopóki wroga jednostka morska nie zbliëy się do zasięgu.</Polish>
+        <Russian>Подразделение будет неактивно, пока вражеские корабли не появятся в зоне видимости. </Russian>
+        <Korean>가시범위에 적 해상유닛이 출현할때까지 비활성화 된다.</Korean>
+        <Czech>Jednotka zůstane nečinná, dokud na její dohled nevstoupí nepřátelská námořní jednotka.</Czech>
+        <Brazilian>A unidade permanece inativa até que uma unidade naval inimiga entre em seu alcance visual.</Brazilian>
+        <Portuguese>A unidade permanece inativa até que uma unidade naval inimiga entre em seu alcance visual.</Portuguese>
+        <ChineseSimp>该单位将保持休眠直到地方海上单位进入其视野。</ChineseSimp>
+        <Ukrainian>Підрозділ залишатиметься неактивним, допоки ворожий морський підрозділ не увійде в його зону видимості.</Ukrainian>
+        <Hungarian>Az egység mindaddig inaktív marad, amíg látókörébe nem lép egy ellenséges vizi egység.</Hungarian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_MISSION_SENTRY_WHILE_HEAL</Tag>
+        <English>Sentry Until Healed</English>
+        <French>Sentinelle pendant la guérison</French>
+        <German>Wachen bis geheilt</German>
+        <Italian>Fai la sentinella fino alla guarigione</Italian>
+        <Spanish>Vigilar hasta curarse</Spanish>
+        <Polish>Ulecz</Polish>
+        <Russian>Сторожить до исцеления</Russian>
+        <Korean>완치까지 감시</Korean>
+        <Czech>Hlídka do vyléčení</Czech>
+        <Brazilian>Ficar de sentinela até a cura</Brazilian>
+        <Portuguese>Ficar de sentinela até a cura</Portuguese>
+        <ChineseSimp>警戒直到治愈</ChineseSimp>
+        <Ukrainian>Вартувати до лікування</Ukrainian>
+        <Hungarian>Őrködés, amíg teljesen ép nem lesz</Hungarian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_MISSION_SENTRY_WHILE_HEAL_HELP</Tag>
+        <English>The unit remains inactive until it reaches full strength or an enemy unit enters its visibility range.</English>
+        <French>L'unité reste inactive jusqu'à ce qu'elle soit guérie, et tant qu'aucune unité ennemie ne pénètre pas dans son champ de vision.</French>
+        <German>Die Einheit bleibt inaktiv, bis sie vollständig geheilt ist oder eine feindliche Einheit in Sichtweite kommt.</German>
+        <Italian>L'unità rimane inattiva finché non ritorna a piena forza o un'unità nemica non diventa visibile.</Italian>
+        <Spanish>La unidad permanecerá inactiva hasta que recobre el total de su fuerza o una unidad enemiga se sitúe al alcance de la visibilidad.</Spanish>
+        <Polish>Jednostka pozostaje bezczynna, dopóki nie osiága pełnej siły lub jednostka wroga nie zbliëy się do zasięgu.</Polish>
+        <Russian>Подразделение будет неактивно до тех пор, пока не достигнет полной силы или вражеское подразделение не появится в зоне видимости. </Russian>
+        <Korean>유닛은 완치 또는 가시범위에 적이 출현할때까지 비활성화 된다.</Korean>
+        <Czech>Jednotka bude nečinná, dokud nedosáhne plné síly, nebo dokud do jejího dosahu nevkročí nepřátelská jednotka.</Czech>
+        <Brazilian>A unidade permanece inativa até atingir força total ou até uma unidade inimiga entrar em seu alcance visual.</Brazilian>
+        <Portuguese>A unidade permanece inativa até atingir força total ou até uma unidade inimiga entrar em seu alcance visual.</Portuguese>
+        <ChineseSimp>该单位将保持休眠，直到其完全恢复或敌方单位进入其视野。</ChineseSimp>
+        <Ukrainian>Підрозділ залишатиметься неактивним, допоки не відновить повністю силу або ворожий підрозділ не увійде в його зону видимості.</Ukrainian>
+        <Hungarian>Az egység mindaddig inaktív marad, míg vissza nem nyeri teljes életerejét vagy egy ellenséges egység lép a látókörébe.</Hungarian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_MISSION_SKIP</Tag>
+        <English>Skip Turn</English>
+        <French>Passer le tour</French>
+        <German>Runde überspringen</German>
+        <Italian>Salta turno</Italian>
+        <Spanish>Saltar turno</Spanish>
+        <Finnish>Jätä vuoro väliin</Finnish>
+        <Hungarian>A kör kihagyása</Hungarian>
+        <Polish>Opuäâ turę</Polish>
+        <Russian>Пропустить ход</Russian>
+        <Japanese>ターンを飛ばす</Japanese>
+        <Korean>턴을 지나침</Korean>
+        <ChineseSimp>跳过回合</ChineseSimp>
+        <Portuguese>Pular Turno</Portuguese>
+        <Czech>Přeskočit kolo</Czech>
+        <Brazilian>Pular Turno</Brazilian>
+        <Danish>Spring tur over</Danish>
+        <Catalan>Salta torn</Catalan>
+        <Dutch>Sla beurt over</Dutch>
+        <Ukrainian>Пропустити хід</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_MISSION_SKIP_HELP</Tag>
+        <English>Do nothing. The unit will awake and ask again for orders the next turn.</English>
+        <French>Ne rien faire. L'unité attend le tour suivant pour demander de nouveaux ordres.</French>
+        <German>Nichts tun. Die Einheit wacht in der nächsten Runde auf und wartet auf weitere Befehle.</German>
+        <Italian>Nessun ordine. L'unità si sveglierà e attenderà altri ordini al turno successivo.</Italian>
+        <Spanish>La unidad no hará nada, despertará y volverá a solicitar órdenes al turno siguiente.</Spanish>
+        <Finnish>Yksikkö ei tee mitään. Yksikkö on valmiina taas ensi vuorolla.</Finnish>
+        <Hungarian>Az egység tétlen marad, és a következõ körben majd újra vár utasítást.</Hungarian>
+        <Polish>Nie rób nic. Jednostka poprosi o rozkazy w następnej turze.</Polish>
+        <Russian>Ничего не делать. На следующий ход отряд очнется и снова запросит приказ.</Russian>
+        <Japanese>ユニットを覚醒させ、次のターンで再び命令できるようにします。</Japanese>
+        <Korean>아무것도 하지 않습니다. 유닛은 다음 턴에도 깨어나서 명령을 기다립니다.</Korean>
+        <ChineseSimp>休息。该单位将在下回合再次激活并等待新的指令。</ChineseSimp>
+        <Portuguese>Não faça nada. A unidade será acordada e pedirá novamente ordens na próximo turno.</Portuguese>
+        <Czech>Nedělat nic. Jednotka se probudí a řekne si o příkazy v příštím kole.</Czech>
+        <Brazilian>Não faça nada. A unidade será acordada e pedirá novamente ordens na próximo turno.</Brazilian>
+        <Catalan>La unitat no farà res. Al següent torn es despertarà i tornarà a sol·licitar ordres.</Catalan>
+        <Dutch>Doe niets. De eenheid zal de volgende beurt wakker worden en om bevelen vragen.</Dutch>
+        <Ukrainian>Нічого не робити. Підрозділ прокинеться і знову запитає накази на наступному ході.</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_MISSION_SLEEP</Tag>
+        <English>Sleep</English>
+        <French>Dormir</French>
+        <German>Ausruhen</German>
+        <Italian>Dormi</Italian>
+        <Spanish>Dormir</Spanish>
+        <Finnish>Nuku</Finnish>
+        <Hungarian>Pihentetés</Hungarian>
+        <Polish>Uäpij</Polish>
+        <Russian>Спать</Russian>
+        <Japanese>休眠</Japanese>
+        <Korean>활동중지</Korean>
+        <ChineseSimp>休眠</ChineseSimp>
+        <Portuguese>Dormir</Portuguese>
+        <Czech>Spát</Czech>
+        <Brazilian>Dormir</Brazilian>
+        <Danish>Sov</Danish>
+        <Catalan>Dorm</Catalan>
+        <Turkish>Uyu</Turkish>
+        <Ukrainian>Спати</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_MISSION_SLEEP_HELP</Tag>
+        <English>Order the unit to sleep until activated by the player</English>
+        <French>Ordonner à l'unité de se mettre en sommeil tant qu'elle n'est pas réactivée par le joueur.</French>
+        <German>Lässt die Einheit in ausruhen, bis sie vom Spieler wieder aktiviert wird.</German>
+        <Italian>Ordina all'unità di riposare finché non viene attivata dal giocatore</Italian>
+        <Spanish>Para ordenarle a la unidad que duerma hasta que la activéis.</Spanish>
+        <Finnish>Käskee yksikköä lepäämään, kunnes toisin määrätään.</Finnish>
+        <Hungarian>Az egység tétlen lesz, egészen addig, míg a játékos nem aktiválja.</Hungarian>
+        <Polish>Rozkaz spoczynku do momentu zbudzenia przez gracza.</Polish>
+        <Russian>Приказать отряду "спать" до активации его игроком.</Russian>
+        <Japanese>ユニットに休眠を命じます。</Japanese>
+        <Korean>플레이어가 활성화 할 때까지 유닛을 재웁니다.</Korean>
+        <ChineseSimp>命令单位休眠直到玩家将其唤醒</ChineseSimp>
+        <Portuguese>Ordena à unidade que durma até que seja ativada pelo jogador</Portuguese>
+        <Czech>Přikázat jednotce spát, dokud nebude hráčem probuzena</Czech>
+        <Brazilian>Ordena à unidade que durma até que seja ativada pelo jogador</Brazilian>
+        <Catalan>Ordena a la unitat que dormi fins que la despertis.</Catalan>
+        <Ukrainian>Наказує підрозділу спати, допоки його не активує гравець</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_MISSION_SPREAD</Tag>
+        <English>Spread Religion</English>
+        <French>Propager la religion</French>
+        <German>Religion verbreiten</German>
+        <Italian>Diffondi religione</Italian>
+        <Spanish>Propagar religión</Spanish>
+        <Finnish>Levitä uskontoa</Finnish>
+        <Hungarian>Vallás terjesztése</Hungarian>
+        <Polish>Rozprzestrzeniaj religię</Polish>
+        <Russian>Распространить религию</Russian>
+        <Japanese>宗教を布教</Japanese>
+        <Korean>종교의 포교</Korean>
+        <ChineseSimp>传播信仰</ChineseSimp>
+        <Portuguese>Espalhar Religião</Portuguese>
+        <Czech>Šířit náboženství</Czech>
+        <Brazilian>Espalhar Religião</Brazilian>
+        <Danish>Spred religion</Danish>
+        <Catalan>Difon la religió</Catalan>
+        <Dutch>Verspreid religie</Dutch>
+        <Ukrainian>Поширювати релігію</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_MISSION_SPREAD_CORPORATION</Tag>
+        <English>Expand Corporation</English>
+        <French>Développer une société commerciale</French>
+        <German>Kapitalgesellschaft expandieren</German>
+        <Italian>Espandi corporazione</Italian>
+        <Spanish>Expandir corporación</Spanish>
+        <Hungarian>Részvénytársaság terjesztése</Hungarian>
+        <Polish>Zakładanie filii</Polish>
+        <Russian>Распространить корпорацию</Russian>
+        <Japanese>企業を進出</Japanese>
+        <Korean>주식회사를 확장시킵니다.</Korean>
+        <ChineseSimp>扩展公司业务</ChineseSimp>
+        <Czech>Rozšířit korporaci</Czech>
+        <Brazilian>Expandir Corporation</Brazilian>
+        <Portuguese>Expandir Corporation</Portuguese>
+        <Dutch>Corporatie uitbreiden</Dutch>
+        <Ukrainian>Розширювати корпорацію</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_MISSION_SPREAD_CORPORATION_HELP</Tag>
+        <English>This order will consume the [COLOR_UNIT_TEXT]Executive[COLOR_REVERT] unit but expand their corporation into the city.</English>
+        <French>Cet ordre détruira le [COLOR_UNIT_TEXT]Directeur[COLOR_REVERT] mais développera sa société commerciale dans la ville.</French>
+        <German>Der [COLOR_UNIT_TEXT]Vorstand[COLOR_REVERT] wird geopfert, damit die Kapitalgesellschaft in die Stadt expandieren kann.</German>
+        <Italian>Con questo ordine, si sacrifica un [COLOR_UNIT_TEXT]Funzionario[COLOR_REVERT], ma la corporazione si espande nella città.</Italian>
+        <Spanish>Esta orden consumirá a la unidad de [COLOR_UNIT_TEXT]Ejecutivo[COLOR_REVERT] pero expandirá su corporación en la ciudad.</Spanish>
+        <Hungarian>Ez a parancs felemészti a [COLOR_UNIT_TEXT]Executive[COLOR_REVERT] egységet, de a részvénytársaságát terjeszti a városban.</Hungarian>
+        <Polish>Ten rozkaz spowoduje utratę [COLOR_UNIT_TEXT]Przedstawiciela[COLOR_REVERT], który załoëy filię korporacji w tym mieäcie.</Polish>
+        <Russian>Этот приказ израсходует подразделение [COLOR_UNIT_TEXT]Executive[COLOR_REVERT], но распространит его корпорацию в город.</Russian>
+        <Japanese>[COLOR_UNIT_TEXT]重役[COLOR_REVERT]ユニットに命じて、都市に企業を進出させます。これを命じられた重役ユニットは消滅します。</Japanese>
+        <Korean>이 명령은 도시에 주식회사를 확장시키지만 [COLOR_UNIT_TEXT]임원[COLOR_REVERT] 유닛을 소비합니다.</Korean>
+        <ChineseSimp>将消耗掉该[COLOR_UNIT_TEXT]经理[COLOR_REVERT]单位并将相应公司的业务扩展到该城市.</ChineseSimp>
+        <Czech>Tento příkaz spotřebuje jednotku [COLOR_UNIT_TEXT]Představitele[COLOR_REVERT], ale rozšíří její korporaci do města.</Czech>
+        <Brazilian>Essa ordem consumirá o [COLOR_UNIT_TEXT]Executivo[COLOR_REVERT] mas expandirá a corporação para a cidade.</Brazilian>
+        <Portuguese>Essa ordem consumirá o [COLOR_UNIT_TEXT]Executivo[COLOR_REVERT] mas expandirá a corporação para a cidade.</Portuguese>
+        <Ukrainian>Цей наказ знищить [COLOR_UNIT_TEXT]Виконавчий[COLOR_REVERT] підрозділ, але поширить його корпорацію в місті.</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_MISSION_SPREAD_HELP</Tag>
+        <English>This order will consume the [COLOR_UNIT_TEXT]Missionary[COLOR_REVERT] unit but spread their religion to the city.</English>
+        <French>Cet ordre détruit le [COLOR_UNIT_TEXT]missionnaire[COLOR_REVERT], mais sa religion sera propagée à la ville.</French>
+        <German>Opfern Sie einen [COLOR_UNIT_TEXT]Missionar[COLOR_REVERT], damit dieser seine Religion in der Welt verbreitet.</German>
+        <Italian>Con questo ordine, si sacrifica un [COLOR_UNIT_TEXT]missionario[COLOR_REVERT], ma viene diffusa la religione nella città.</Italian>
+        <Spanish>Esta orden hará que se consuma la unidad de [COLOR_UNIT_TEXT]Misionero[COLOR_REVERT], pero propagará la religión por la ciudad.</Spanish>
+        <Finnish>Poistaa [COLOR_UNIT_TEXT]lähetyssaarnaajan[COLOR_REVERT] ja levittää sen uskontoa kaupunkiin.</Finnish>
+        <Hungarian>Ezzel a lépéssel a [COLOR_UNIT_TEXT]Misszionárius[COLOR_REVERT] eltûnik, de egyben elterjeszti vallását a városban.</Hungarian>
+        <Polish>Ten rozkaz zlikwiduje [COLOR_UNIT_TEXT]Misjonarza[COLOR_REVERT], ale spowoduje rozprzestrzenienie się religii w mieäcie.</Polish>
+        <Russian>Этот приказ израсходует отряд [COLOR_UNIT_TEXT]Миссионер[COLOR_REVERT], но распространит его религию в городе.</Russian>
+        <Japanese>その[COLOR_UNIT_TEXT]宣教師[COLOR_REVERT]ユニットを消費して、都市に宗教を広めます。</Japanese>
+        <Korean>[COLOR_UNIT_TEXT]선교사[COLOR_REVERT] 유닛을 소모하는 대신 종교를 전파합니다.</Korean>
+        <ChineseSimp>该命令将消耗掉[COLOR_UNIT_TEXT]传教士[COLOR_REVERT]但将把该宗教传入该城市中。</ChineseSimp>
+        <Portuguese>Essa ordem consumirá o [COLOR_UNIT_TEXT]Missionário[COLOR_REVERT] mas espalhará a religião para a cidade.</Portuguese>
+        <Czech>Tento příkaz spotřebuje jednotku [COLOR_UNIT_TEXT]Misionáře[COLOR_REVERT], ale rozšíří její náboženství do města.</Czech>
+        <Brazilian>Essa ordem consumirá o [COLOR_UNIT_TEXT]Missionário[COLOR_REVERT] mas espalhará a religião para a cidade.</Brazilian>
+        <Catalan>Aquesta ordre sacrificarà el [COLOR_UNIT_TEXT]missioner[COLOR_REVERT], però propagarà la religió a la ciutat.</Catalan>
+        <Ukrainian>Цей наказ знищить [COLOR_UNIT_TEXT]Місіонерський[COLOR_REVERT] підрозділ, але поширить його релігію в місті.</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_MISSION_START_GOLDENAGE</Tag>
+        <English>Start a Golden Age</English>
+        <French>Déclencher un âge d'or</French>
+        <German>Goldenes Zeitalter beginnen</German>
+        <Italian>Avvia un'Età dell'Oro</Italian>
+        <Spanish>Iniciar una edad de oro</Spanish>
+        <Finnish>Aloita kulta-aika</Finnish>
+        <Hungarian>Aranykor elindítása</Hungarian>
+        <Polish>Rozpocznij Złoty Wiek</Polish>
+        <Russian>Начать Золотой Век</Russian>
+        <Japanese>黄金時代に突入</Japanese>
+        <Korean>황금시대의 시작</Korean>
+        <ChineseSimp>开创黄金时代</ChineseSimp>
+        <Portuguese>Iniciar uma Era Dourada</Portuguese>
+        <Czech>Odstartovat zlatý věk</Czech>
+        <Brazilian>Iniciar uma Era Dourada</Brazilian>
+        <Danish>Start en guldalder</Danish>
+        <Catalan>Comença Edat Daurada</Catalan>
+        <Dutch>Een Gouden Eeuw starten</Dutch>
+        <Ukrainian>Почати Золотий вік</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_MISSION_START_GOLDENAGE_HELP</Tag>
+        <English>This order will consume one or more Great People (of different types) and initiate a Golden Age (extra [ICON_PRODUCTION], [ICON_COMMERCE], [ICON_GREATPEOPLE], no Anarchy).</English>
+        <French>Cette ordre consommera plusieurs personnages illustres (de types différents) et déclenchera un âge d'or ([ICON_PRODUCTION], [ICON_COMMERCE], [ICON_GREATPEOPLE] supplémentaires, pas d'anarchie).</French>
+        <German>Opfern Sie eine oder mehrere Große Persönlichkeiten (unterschiedlicher Klassen), um ein Goldenes Zeitalter (zusätzliche [ICON_PRODUCTION], [ICON_COMMERCE], [ICON_GREATPEOPLE], keine Anarchie) zu begründen.</German>
+        <Italian>Con questo ordine si consumano uno o più Grandi Personaggi (di tipi differenti) e si avvia un'Età dell'Oro (extra [ICON_PRODUCTION], [ICON_COMMERCE], [ICON_GREATPEOPLE], nessuna anarchia).</Italian>
+        <Spanish>Esta orden consume uno o más grandes personajes (de diferentes tipos) e inicia una edad de oro (extra [ICON_PRODUCTION], [ICON_COMMERCE], [ICON_GREATPEOPLE], sin Anarquía).</Spanish>
+        <Polish>Wykonanie tego rozkazu wymaga poäwięcenia jednego lub więcej "Wielkich Ludzi" (kaédy innego typu) i powoduje rozpoczęcie Złotego Wieku (dodatkowe [ICON_PRODUCTION], [ICON_COMMERCE], [ICON_GREATPEOPLE], brak Anarchii).</Polish>
+        <Finnish>Poistaa useita suurmiehiä (erityyppisiä) ja aloittaa kulta-ajan (lisää [ICON_PRODUCTION] &amp; [ICON_COMMERCE]).</Finnish>
+        <Hungarian>Ezzel a lépéssel a (különbözõ foglalkozású) Haza Nagyjai többen együtt elindítanak egy Aranykort (extra [ICON_PRODUCTION] and [ICON_COMMERCE]).</Hungarian>
+        <Russian>Приказ нескольким разнотипным Великим людям начать Золотой Век, при котором будут производиться дополнительные [ICON_PRODUCTION] &amp;[ICON_COMMERCE].</Russian>
+        <Japanese>1人、またはタイプの異なる2人以上の偉人を消費して黄金時代を到来させます（[ICON_PRODUCTION]、[ICON_COMMERCE]、[ICON_GREATPEOPLE]が向上し、無政府状態なし）。</Japanese>
+        <Korean>이 명령은 하나 또는 두명 이상의 다른 종류의 위인을 소비해서 황금시대를 시작합니다. 황금시대 : ([ICON_PRODUCTION], [ICON_COMMERCE], [ICON_GREATPEOPLE] 추가, 무정부상태 없음).</Korean>
+        <ChineseSimp>这项命令将消耗掉一位或多位(不同类型的)伟人并使你进入黄金时代(增加[ICON_PRODUCTION]与商业[ICON_COMMERCE]，[ICON_GREATPEOPLE]不经历无政府状态).</ChineseSimp>
+        <Portuguese>Essa ordem consumirá uma ou mais Grandes Pessoas (de diferentes tipos) e iniciará uma Era Dourada (extra [ICON_PRODUCTION], [ICON_COMMERCE], [ICON_GREATPEOPLE], sem Anarquia).</Portuguese>
+        <Czech>Tento příkaz spotřebuje jednu nebo více velkých osobností (různých typů) a odstartuje Zlatý věk (více [ICON_PRODUCTION], [ICON_COMMERCE], [ICON_GREATPEOPLE], žádná anarchie).</Czech>
+        <Brazilian>Essa ordem consumirá uma ou mais Grandes Pessoas (de diferentes tipos) e iniciará uma Era Dourada (extra [ICON_PRODUCTION], [ICON_COMMERCE], [ICON_GREATPEOPLE], sem Anarquia).</Brazilian>
+        <Catalan>Aquesta ordre consumeix diversos grans personatges (de diferents tipus) i inicia una edat daurada ([ICON_PRODUCTION] i [ICON_COMMERCE] s'incrementen).</Catalan>
+        <Ukrainian>Цей наказ знищить одного чи більше Великий людей (різних типів) і починає Золотий вік (додаткові [ICON_PRODUCTION], [ICON_COMMERCE], [ICON_GREATPEOPLE], немає анархії).</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_MISSION_STEAL_PLANS</Tag>
+        <English>Steal Plans</English>
+        <French>Voler des plans</French>
+        <German>Pläne stehlen</German>
+        <Italian>Ruba i piani</Italian>
+        <Spanish>Robar planos</Spanish>
+        <Finnish>Varasta suunnitelmat</Finnish>
+        <Hungarian>Haditervek ellopása</Hungarian>
+        <Polish>Wykradnij plany</Polish>
+        <Russian>Украсть военную карту</Russian>
+        <Japanese>計画を盗む</Japanese>
+        <Korean>계획을 훔침</Korean>
+        <ChineseSimp>窃取计划</ChineseSimp>
+        <Portuguese>Roubar Planos</Portuguese>
+        <Czech>Ukrást plány</Czech>
+        <Brazilian>Roubar Planos</Brazilian>
+        <Danish>Stjæl planer</Danish>
+        <Catalan>Roba els plànols</Catalan>
+        <Ukrainian>Вкрасти плани</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_MISSION_STEAL_PLANS_HELP</Tag>
+        <English>The [COLOR_UNIT_TEXT]Spy[COLOR_REVERT] will attempt to steal plans, which will reveal all of the target civilization's units.</English>
+        <French>L'[COLOR_UNIT_TEXT]espion[COLOR_REVERT] tentera de voler des plans, qui révèlent toutes les unités de la civilisation visée.</French>
+        <German>Der [COLOR_UNIT_TEXT]Spion[COLOR_REVERT] versucht, Pläne zu stehlen, die alle Einheiten der gewünschten Zivilisation enthüllen.</German>
+        <Italian>La [COLOR_UNIT_TEXT]spia[COLOR_REVERT] tenterà di rubare dei documenti per rivelare tutte le unità della civiltà bersaglio.</Italian>
+        <Spanish>El [COLOR_UNIT_TEXT]Espía[COLOR_REVERT] intentará robar los planos, que revelarán todas las unidades de la civilización objetivo.</Spanish>
+        <Finnish>[COLOR_UNIT_TEXT]Vakooja[COLOR_REVERT] yrittää varastaa suunnitelmat. Jos temppu onnistuu, vastustajan yksiköt tulevat näkyviin.</Finnish>
+        <Hungarian>A [COLOR_UNIT_TEXT]Kém[COLOR_REVERT] megkísérli ellopni a katonai tervet, és ezzel annak a népnek valamennyi egysége láthatóvá válik.</Hungarian>
+        <Polish>[COLOR_UNIT_TEXT]Szpieg[COLOR_REVERT] będzie próbował wykraäâ plany ujawniajáce plany innych cywilizacji.</Polish>
+        <Russian>[COLOR_UNIT_TEXT]Шпион[COLOR_REVERT] попробует украсть карты, которые покажут все отряды этой цивилизации.</Russian>
+        <Japanese>[COLOR_UNIT_TEXT]スパイ[COLOR_REVERT]ユニットが、計画書を盗み出そうと試みます。成功すると、敵文明のユニットがすべて見えるようになります。</Japanese>
+        <Korean>[COLOR_UNIT_TEXT]스파이[COLOR_REVERT]가 목표 문명이 소유한 모든 유닛에 대한 정보가 담긴 계획서를 훔칩니다.</Korean>
+        <ChineseSimp>[COLOR_UNIT_TEXT]间谍[COLOR_REVERT]将尝试盗窃情报，这将使所有目标文明的单位暴露出来。</ChineseSimp>
+        <Portuguese>O [COLOR_UNIT_TEXT]Espião[COLOR_REVERT] tentará roubar planos que revelarão todas as unidades da Civilização alvo.</Portuguese>
+        <Czech>[COLOR_UNIT_TEXT]Špeh[COLOR_REVERT] se pokusí ukradnout plány, což odhalí všechny jednotky dané civilizace.</Czech>
+        <Brazilian>O [COLOR_UNIT_TEXT]Espião[COLOR_REVERT] tentará roubar planos que revelarão todas as unidades da Civilização alvo.</Brazilian>
+        <Catalan>L'[COLOR_UNIT_TEXT]espia[COLOR_REVERT] intentarà robar els plànols, la qual cosa revelarà el camp de visió i les unitats de la civilització objectiu.</Catalan>
+        <Ukrainian>[COLOR_UNIT_TEXT]Шпигун[COLOR_REVERT] намагатиметься вкрасти плани, які відкриють розташування кожного підрозділу цивілізації.</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_MISSION_TRADE_NET_TO</Tag>
+        <English>Trade Route To</English>
+        <French>>Route commerciale vers</French>
+        <German>Handelsweg nach</German>
+        <Italian>Itinerario commerciale</Italian>
+        <Spanish>Ruta comercial a</Spanish>
+        <Hungarian>Kereskedelmi útvonal ide</Hungarian>
+        <Polish>Szlak handlowy do</Polish>
+        <Russian>Торговый путь в</Russian>
+        <Japanese>交易路設定</Japanese>
+        <Korean>무역로 설정</Korean>
+        <ChineseSimp>开辟商路模式</ChineseSimp>
+        <Czech>Obchodní stezka do</Czech>
+        <Brazilian>Rota Comercial Para</Brazilian>
+        <Portuguese>Rota Comercial Para</Portuguese>
+        <Dutch>Handelsroute naar</Dutch>
+        <Ukrainian>Торговий маршрут до</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_MISSION_TRADE_NET_TO_HELP</Tag>
+        <English>This order causes the workboat to build a sea trade route to the location selected. The workboat will follow the shortest path to the location. The workboat wakes when it has completed the assignment.</English>
+        <French>Ordonner au Bateau-atelier de construire une route commerciale jusqu'à l'endroit sélectionné. Le bateau-atelier suivra le chemin le plus court et sera de nouveau disponible lorsqu'il aura terminé sa mission</French>
+        <German>Das Arbeitsboot beginnt, einen Seehandelsweg zur ausgewählten Stelle zu errichten. Das Arbeitsboot wählt den kürzesten Weg, um zu dieser Stelle zu gelangen. Wenn es die Aufgabe erfüllt hat, ist das Arbeitsboot erneut einsatzbereit.</German>
+        <Italian>Con questo ordine, si obbliga una barca da lavoro a creare una rotta commerciale marina verso il luogo prescelto. La barca da lavoro farà il percorso più breve per raggiungere il punto e rimarrà in attesa di ordini quando avrà completato il proprio incarico.</Italian>
+        <Spanish>Con esta orden hacéis que un barco faenero construya una ruta comercial marítima al lugar seleccionado. El barco faenero seguirá el camino más corto hasta dicho lugar. Se despertará cuando haya cumplido su cometido.</Spanish>
+        <Hungarian>Ez a parancs utasítja a munkahajót, hogy a kiválasztott célponttal kereskedelmi útvonalat hozzon létre. A munkahajó ezt a legrövidebb útvonalon hajtja végre. A feladat elvégzése után új parancsok adhatók neki.</Hungarian>
+        <Polish>Ten rozkaz spowoduje, ëe kuter wyznaczy morski szlak handlowy do wybranego miejsca. Kuter wybierze najkrótszá z dostępnych dróg, a po wykonaniu zadania uaktywni się.</Polish>
+        <Russian>По этому приказу рабочей лодкой будет создан морской торговый путь к выбранной точке. Рабочая лодка пройдет кратчайшим путем в заданное место. Выполнив задание, лодка исчезнет.</Russian>
+        <Japanese>作業船に命じて、指定した目的地まで最短で行ける海上交易路を建設させます。海路の建設が完了すると作業船は再び目覚めます。</Japanese>
+        <Korean>이 명령은 작업선에 선택한 위치까지 해상 무역로를 짓도록 합니다. 작업선은 가장 빠른 길을 따라갑니다. 작업선은 할당된 일을 끝내면 깨어납니다.</Korean>
+        <ChineseSimp>执行该命令的工船将建立通往选定区域的海上商路.工船将自动选择尽可能短的路径.任务完成后工船可继续执行其他命令.</ChineseSimp>
+        <Czech>Tento příkaz nechá pracovní loď postavit mořskou obchodní cestu do vybrané lokace. Vybere nejkratší možnou trasu. Loď se probudí až bude mít úkol hotový.</Czech>
+        <Brazilian>Esta ordem fará com que o catamarã construa uma rota de comércio marítima até o local selecionado. O catamarã seguirá o caminho mais curto para o local. O catamarã acorda quando ele completar a missão.</Brazilian>
+        <Portuguese>Esta ordem fará com que o catamarã construa uma rota de comércio marítima até o local selecionado. O catamarã seguirá o caminho mais curto para o local. O catamarã acorda quando ele completar a missão.</Portuguese>
+        <Ukrainian>Цей наказ змусить робоче судно будувати морський торговий маршрут до обраного місця. Робоче судно буде рухатися найкоротшим шляхом. Робоче судно прокинеться після виконання завдання.</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_MISSION_WAIT_FOR_TECH</Tag>
+        <English>Choose Desired Discovery Tech</English>
+        <French>Choisir la technologie désirée</French>
+        <Polish>Wybierz poëádaná Technologie</Polish>
+        <Korean>발견할 기술을 선택</Korean>
+        <Czech>Vybrat požadovanou technologii k objevení</Czech>
+        <Spanish>Elija la tecnología para descubrir</Spanish>
+        <Brazilian>Escolher Descoberta da Tecnologia Desejada</Brazilian>
+        <German>Gewünschte Technologie auswählen</German>
+        <Portuguese>Escolher Descoberta da Tecnologia Desejada</Portuguese>
+        <ChineseSimp>选择想要研发的科技</ChineseSimp>
+        <Russian>Выбрать технологию, которую вы бы хотели исследовать</Russian>
+        <Ukrainian>Обрати бажану технологію для дослідження</Ukrainian>
+        <Italian>Scegli la tecnologia che desideri</Italian>
+        <Hungarian>Válaszd ki a felfedezni kívánt technológiát.</Hungarian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_MISSION_WAIT_FOR_TECH_HELP</Tag>
+        <English>Allows selection of a of the desired discovery tech. The unit will sleep until that tech becomes available to research, and then will be consumed in researching it.</English>
+        <French>Permet à la sélection d'unité d'aider à la découvert d'une technologie. L'unité sera en veille jusqu'à ce que la technologie soit découverte, puis sera enlevée.</French>
+        <Polish>Pozwala zaznaczonej jednostce na póéniejsze odkrycie technologii. Jednostka będzie usypiona dopóki technologia nie będzie moëliwa do wynalezienia. Gdy juë będzie moëliwe odkrycie danej technologii jednostka automatycznie zostanie wykorzystana do odkrycia jej.</Polish>
+        <Korean>발견할 기술을 선택할 수 있습니다. 유닛은 기술 연구가 가능한 시점까지 대기한 후 연구 개발로 소비됩니다.</Korean>
+        <Czech>Umožní výběr požadované technologie k objevení. Jednotka bude spát dokud se tato technologie nezpřístupní, poté ji vyzkoumá, přičemž bude spotřebována.</Czech>
+        <Spanish>Permite la selección de una de la tecnología para descubrir. La unidad dormirá hasta que esa tecnología esté disponible para la investigación y luego se consumirá en investigando.</Spanish>
+        <Brazilian>Permite a seleção da descoberta da tecnologia desejada. A unidade vai dormir até que a tecnologia torne-se disponível para pesquisa e então será consumida na pesquisa.</Brazilian>
+        <German>Ermöglicht die Auswahl der gewünschten Technologie. Die Einheit wird ausruhen, bis die Technologie zur Erforschung zur Verfügung steht und wird dann dafür verbraucht.</German>
+        <Portuguese>Permite a seleção da descoberta da tecnologia desejada. A unidade vai dormir até que a tecnologia torne-se disponível para pesquisa e então será consumida na pesquisa.</Portuguese>
+        <ChineseSimp>允许选择一项希望研发的科技.该单位将休眠直到该科技可以开始研究,然后消耗该单位以研究该科技.</ChineseSimp>
+        <Russian>Позволяет выбрать технологию, которую вы бы хотели исследовать. Юнит будет неактивен до тех пор, пока технология не станет доступна для изучения. После этого он будет использован для исследования.</Russian>
+        <Ukrainian>Дозволяє обрати технологію, яку потрібно відкрити. Підрозділ буле спати, допоки технологія не стане доступною для дослідження, а потім буде знищений під час дослідження.</Ukrainian>
+        <Hungarian>Lehetővé teszi a felfedezni kívánt technológia kiválasztását. Az egység inaktív lesz míg a technológia elérhetővé nem válik, majd az egység elhasználódik a technológia kikutatása során.</Hungarian>
+        <Italian>Permette di selezionare una tecnologia da ricercare. Se mancano dei requisiti per poterla ricercare l'unità rimarrà in attesa fino a quando la tecnologia non diventerà ricercabile, quindi la scoprirà e verrà consumata nel processo.</Italian>
+    </TEXT>
+</Civ4GameText>

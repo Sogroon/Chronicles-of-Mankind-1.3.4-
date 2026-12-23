@@ -1,0 +1,16 @@
+<?xml version="1.0"?>
+<!-- Sid Meier's Civilization 4 Beyond the Sword -->
+<!-- Modified by the Civ Gold Team -->
+<!-- -->
+<Civ4ArtDefines xmlns="x-schema:Shaybani_CIV4ArtDefinesSchema.xml">
+	<LeaderheadArtInfos>
+		<LeaderheadArtInfo>
+			<Type>ART_DEF_LEADER_SHAYBANI</Type>
+			<Button>Art/Uzbek/Shaybani/Shaybani.dds</Button>
+			<NIF>Art/Uzbek/Shaybani/tokugawa.nif</NIF>
+			<KFM>Art/Uzbek/Shaybani/tokugawa.kfm</KFM>
+			<NoShaderNIF>Art/Uzbek/Shaybani/tokugawa.nif</NoShaderNIF>
+			<BackgroundKFM>Art/Uzbek/Shaybani/montezuma_bg.kfm</BackgroundKFM>
+		</LeaderheadArtInfo>
+	</LeaderheadArtInfos>
+</Civ4ArtDefines>

@@ -1,0 +1,342 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Chronicles of Mankind -->
+<!-- Weather Effects - English text for all 10 WE types (Description, Civilopedia, Appears/Spreads/Exists/Disappears). -->
+<!-- %s2 in the message keys expands to " in <CityName>" when the affected tile has a city, or to nothing otherwise (see weatherEffectCityPhrase() in CvPlot.cpp). -->
+<!-- Merge these TEXT entries into Chronicles_Other.xml. Hungarian left for Zsolt to add per his own workflow. -->
+<Civ4GameText>
+	<TEXT>
+		<Tag>TXT_KEY_WEATHEREFFECT_STORM</Tag>
+		<English>Storm</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_WEATHEREFFECT_STORM_PEDIA</Tag>
+		<English>A generic band of severe weather that can strike almost anywhere. Storms batter defenses, damage units caught in the open, and block new improvements while they last. Weakened Hurricanes settle into ordinary Storms as they die down.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_WEATHEREFFECT_STORM_APPEARS</Tag>
+		<English>A %s1 has broken out%s2!</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_WEATHEREFFECT_STORM_SPREADS</Tag>
+		<English>The %s1 is spreading%s2.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_WEATHEREFFECT_STORM_EXISTS</Tag>
+		<English>The %s1 rages on%s2.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_WEATHEREFFECT_STORM_DISAPPEARS</Tag>
+		<English>The %s1 has blown itself out%s2.</English>
+	</TEXT>
+
+	<TEXT>
+		<Tag>TXT_KEY_WEATHEREFFECT_HURRICANE</Tag>
+		<English>Hurricane</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_WEATHEREFFECT_HURRICANE_PEDIA</Tag>
+		<English>A powerful tropical cyclone that forms over warm coastal and open waters near the equator, then tracks poleward with the prevailing winds. Hurricanes savage coastal cities, pillage improvements, and can level buildings and kill population before finally weakening into an ordinary Storm.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_WEATHEREFFECT_HURRICANE_APPEARS</Tag>
+		<English>A %s1 has formed over the water%s2!</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_WEATHEREFFECT_HURRICANE_SPREADS</Tag>
+		<English>The %s1 is tracking toward new territory%s2!</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_WEATHEREFFECT_HURRICANE_EXISTS</Tag>
+		<English>The %s1 continues to batter the coast%s2.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_WEATHEREFFECT_HURRICANE_DISAPPEARS</Tag>
+		<English>The %s1 has weakened%s2.</English>
+	</TEXT>
+
+	<TEXT>
+		<Tag>TXT_KEY_WEATHEREFFECT_SANDSTORM</Tag>
+		<English>Sandstorm</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_WEATHEREFFECT_SANDSTORM_PEDIA</Tag>
+		<English>A blinding wall of wind-driven sand that sweeps across desert terrain, choking off yields, weakening defenses, and preventing new improvements from being built while it passes.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_WEATHEREFFECT_SANDSTORM_APPEARS</Tag>
+		<English>A %s1 is sweeping across the desert%s2!</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_WEATHEREFFECT_SANDSTORM_SPREADS</Tag>
+		<English>The %s1 is moving on%s2.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_WEATHEREFFECT_SANDSTORM_EXISTS</Tag>
+		<English>The %s1 still rages%s2.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_WEATHEREFFECT_SANDSTORM_DISAPPEARS</Tag>
+		<English>The %s1 has died down%s2.</English>
+	</TEXT>
+
+	<TEXT>
+		<Tag>TXT_KEY_WEATHEREFFECT_SNOWSTORM</Tag>
+		<English>Snowstorm</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_WEATHEREFFECT_SNOWSTORM_PEDIA</Tag>
+		<English>A blizzard of driving snow and ice that descends on tundra and frozen ground. Visibility drops, defenses suffer, yields are cut, and no new improvements can be started until it passes.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_WEATHEREFFECT_SNOWSTORM_APPEARS</Tag>
+		<English>A %s1 has set in%s2!</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_WEATHEREFFECT_SNOWSTORM_SPREADS</Tag>
+		<English>The %s1 is drifting onward%s2.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_WEATHEREFFECT_SNOWSTORM_EXISTS</Tag>
+		<English>The %s1 continues%s2.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_WEATHEREFFECT_SNOWSTORM_DISAPPEARS</Tag>
+		<English>The %s1 has passed%s2.</English>
+	</TEXT>
+
+	<TEXT>
+		<Tag>TXT_KEY_WEATHEREFFECT_WILDFIRE</Tag>
+		<English>Wildfire</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_WEATHEREFFECT_WILDFIRE_PEDIA</Tag>
+		<English>An uncontrolled blaze that takes hold in Forest, Jungle, or Savannah, spreading rapidly to neighboring stands of the same growth. It scorches yields, pillages improvements, kills population and destroys buildings in cities caught in its path, and leaves burnt terrain behind once it burns itself out.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_WEATHEREFFECT_WILDFIRE_APPEARS</Tag>
+		<English>A %s1 has broken out%s2!</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_WEATHEREFFECT_WILDFIRE_SPREADS</Tag>
+		<English>The %s1 is spreading to nearby growth%s2!</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_WEATHEREFFECT_WILDFIRE_EXISTS</Tag>
+		<English>The %s1 continues to burn%s2.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_WEATHEREFFECT_WILDFIRE_DISAPPEARS</Tag>
+		<English>The %s1 has burned itself out%s2.</English>
+	</TEXT>
+
+	<TEXT>
+		<Tag>TXT_KEY_WEATHEREFFECT_DROUGHT</Tag>
+		<English>Drought</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_WEATHEREFFECT_DROUGHT_PEDIA</Tag>
+		<English>A prolonged dry spell that settles over a patch of land, sharply reducing food yields for as long as it lingers.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_WEATHEREFFECT_DROUGHT_APPEARS</Tag>
+		<English>A %s1 has begun%s2!</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_WEATHEREFFECT_DROUGHT_SPREADS</Tag>
+		<English>The %s1 is spreading to neighboring land%s2.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_WEATHEREFFECT_DROUGHT_EXISTS</Tag>
+		<English>The %s1 continues%s2.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_WEATHEREFFECT_DROUGHT_DISAPPEARS</Tag>
+		<English>The %s1 has broken%s2.</English>
+	</TEXT>
+
+	<TEXT>
+		<Tag>TXT_KEY_WEATHEREFFECT_FLOODING</Tag>
+		<English>Flooding</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_WEATHEREFFECT_FLOODING_PEDIA</Tag>
+		<English>Rivers burst their banks and swamp the surrounding flatland, cutting into food, production and commerce until the waters recede.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_WEATHEREFFECT_FLOODING_APPEARS</Tag>
+		<English>%s1 has struck%s2!</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_WEATHEREFFECT_FLOODING_SPREADS</Tag>
+		<English>The %s1 is spreading along the river%s2.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_WEATHEREFFECT_FLOODING_EXISTS</Tag>
+		<English>The %s1 continues%s2.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_WEATHEREFFECT_FLOODING_DISAPPEARS</Tag>
+		<English>The waters of the %s1 have receded%s2.</English>
+	</TEXT>
+
+	<TEXT>
+		<Tag>TXT_KEY_WEATHEREFFECT_FOG</Tag>
+		<English>Fog</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_WEATHEREFFECT_FOG_PEDIA</Tag>
+		<English>A dense bank of fog that settles over cold-to-temperate flatlands - Snow, Tundra, Grassland, Plains, and Marsh - improving defenses for units caught inside it but obscuring visibility. Only forms 20 degrees or more from the equator, and burns off faster in milder terrain and lower latitudes.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_WEATHEREFFECT_FOG_APPEARS</Tag>
+		<English>%s1 has rolled in%s2.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_WEATHEREFFECT_FOG_SPREADS</Tag>
+		<English>The %s1 is spreading%s2.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_WEATHEREFFECT_FOG_EXISTS</Tag>
+		<English>The %s1 lingers%s2.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_WEATHEREFFECT_FOG_DISAPPEARS</Tag>
+		<English>The %s1 has lifted%s2.</English>
+	</TEXT>
+
+	<TEXT>
+		<Tag>TXT_KEY_WEATHEREFFECT_PLAGUE</Tag>
+		<English>Plague</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_WEATHEREFFECT_PLAGUE_PEDIA</Tag>
+		<English>An outbreak of disease that takes hold in unhealthy cities, killing population every turn it persists. A healthy city recovers faster, while the plague itself can leap to other cities along active trade routes.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_WEATHEREFFECT_PLAGUE_APPEARS</Tag>
+		<English>A %s1 has broken out%s2!</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_WEATHEREFFECT_PLAGUE_SPREADS</Tag>
+		<English>The %s1 has spread%s2 along a trade route!</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_WEATHEREFFECT_PLAGUE_EXISTS</Tag>
+		<English>The %s1 continues to claim lives%s2.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_WEATHEREFFECT_PLAGUE_DISAPPEARS</Tag>
+		<English>The %s1 has run its course%s2.</English>
+	</TEXT>
+
+	<TEXT>
+		<Tag>TXT_KEY_WEATHEREFFECT_SMOG</Tag>
+		<English>Smog</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_WEATHEREFFECT_SMOG_PEDIA</Tag>
+		<English>A choking haze of industrial pollution that settles over a polluted city on flat ground, damaging the health of its citizens for as long as it hangs in the air.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_WEATHEREFFECT_SMOG_APPEARS</Tag>
+		<English>A cloud of %s1 has settled%s2!</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_WEATHEREFFECT_SMOG_EXISTS</Tag>
+		<English>The %s1 lingers%s2.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_WEATHEREFFECT_SMOG_DISAPPEARS</Tag>
+		<English>The %s1 has cleared%s2.</English>
+	</TEXT>
+
+	<TEXT>
+		<Tag>TXT_KEY_FEATURE_VOLCANO</Tag>
+		<English>Volcano</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_FEATURE_VOLCANO_PEDIA</Tag>
+		<English>A rare, towering peak that conceals a chamber of molten rock beneath it. Most volcanoes lie dormant for centuries, but every so often one stirs, wakes, and erupts, sending lava and wildfire down its slopes before falling still again.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_FEATURE_ASH</Tag>
+		<English>Ash</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_FEATURE_ASH_PEDIA</Tag>
+		<English>A layer of fine volcanic ash left behind after lava has cooled, blanketing whatever was there before. It chokes yields and blocks new improvements until it is cleared.</English>
+	</TEXT>
+
+	<TEXT>
+		<Tag>TXT_KEY_WEATHEREFFECT_DORMANT</Tag>
+		<English>Dormant Volcano</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_WEATHEREFFECT_DORMANT_PEDIA</Tag>
+		<English>A volcano at rest. It may sleep for centuries, but it will eventually stir and become Active.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_WEATHEREFFECT_DORMANT_APPEARS</Tag>
+		<English>A %s1 slumbers%s2.</English>
+	</TEXT>
+
+	<TEXT>
+		<Tag>TXT_KEY_WEATHEREFFECT_ACTIVE</Tag>
+		<English>Active Volcano</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_WEATHEREFFECT_ACTIVE_PEDIA</Tag>
+		<English>A volcano that has begun to stir, venting smoke as pressure builds beneath it. An eruption will follow shortly.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_WEATHEREFFECT_ACTIVE_APPEARS</Tag>
+		<English>The %s1 has begun to smoke%s2!</English>
+	</TEXT>
+
+	<TEXT>
+		<Tag>TXT_KEY_WEATHEREFFECT_ERUPTING</Tag>
+		<English>Erupting Volcano</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_WEATHEREFFECT_ERUPTING_PEDIA</Tag>
+		<English>A volcano in full eruption, hurling smoke and lava into the air. Molten rock may spill onto the surrounding slopes before it subsides.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_WEATHEREFFECT_ERUPTING_APPEARS</Tag>
+		<English>The %s1 is erupting%s2!</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_WEATHEREFFECT_ERUPTING_EXISTS</Tag>
+		<English>The %s1 continues to erupt%s2.</English>
+	</TEXT>
+
+	<TEXT>
+		<Tag>TXT_KEY_WEATHEREFFECT_INACTIVE</Tag>
+		<English>Inactive Volcano</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_WEATHEREFFECT_INACTIVE_PEDIA</Tag>
+		<English>A volcano that has quieted after erupting. It will eventually become Active again.</English>
+	</TEXT>
+
+	<TEXT>
+		<Tag>TXT_KEY_WEATHEREFFECT_LAVA</Tag>
+		<English>Lava</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_WEATHEREFFECT_LAVA_PEDIA</Tag>
+		<English>A flow of molten rock spilling down a volcano's slopes, scorching everything it touches to Ash and occasionally setting the surrounding land ablaze.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_WEATHEREFFECT_LAVA_APPEARS</Tag>
+		<English>%s1 has spilled out%s2!</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_WEATHEREFFECT_LAVA_DISAPPEARS</Tag>
+		<English>The %s1 has cooled into ash.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_MISC_FEATURE_TRANSFORMED</Tag>
+		<English>A %s1 has grown in place of a %s2.</English>
+	</TEXT>
+</Civ4GameText>

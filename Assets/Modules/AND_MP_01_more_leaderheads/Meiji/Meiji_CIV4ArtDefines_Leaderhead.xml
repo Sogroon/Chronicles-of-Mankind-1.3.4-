@@ -1,0 +1,16 @@
+<?xml version="1.0"?>
+<!-- Sid Meier's Civilization 4 Beyond the Sword -->
+<!-- Modified by the Civ Gold Team -->
+<!-- -->
+<Civ4ArtDefines xmlns="x-schema:Meiji_CIV4ArtDefinesSchema.xml">
+	<LeaderheadArtInfos>
+		<LeaderheadArtInfo>
+			<Type>ART_DEF_LEADER_MEIJI</Type>
+			<Button>art/Meiji/Btn_LH_Meiji.dds</Button>
+			<NIF>art/Meiji/meiji.nif</NIF>
+			<KFM>art/Meiji/mao_tse_tung.kfm</KFM>
+			<NoShaderNIF/>
+			<BackgroundKFM>art/Meiji/mao_tse_tung_bg.kfm</BackgroundKFM>
+		</LeaderheadArtInfo>
+	</LeaderheadArtInfos>
+</Civ4ArtDefines>

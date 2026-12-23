@@ -1,0 +1,8 @@
+
+		<SoundData>
+			<SoundID>SND_LKW_HORN</SoundID>
+			<Filename>.../TRUCK/LKW_HORN</Filename>
+			<LoadType>DYNAMIC_RES</LoadType>
+			<bIsCompressed>1</bIsCompressed>
+			<bInGeneric>1</bInGeneric>
+		</SoundData>

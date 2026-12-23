@@ -1,0 +1,16 @@
+<?xml version="1.0"?>
+<!-- Sid Meier's Civilization 4 Beyond the Sword -->
+<!-- Modified by the Civ Gold Team -->
+<!-- -->
+<Civ4ArtDefines xmlns="x-schema:Makeda_CIV4ArtDefinesSchema.xml">
+	<LeaderheadArtInfos>
+		<LeaderheadArtInfo>
+			<Type>ART_DEF_LEADER_MAKEDA</Type>
+			<Button>art/Yemen/Makeda/Button_Bilqis.dds</Button>
+			<NIF>art/Yemen/Makeda/Hammurabi.nif</NIF>
+			<KFM>Art/LeaderHeads/Hammurabi/Hammurabi.kfm</KFM>
+			<NoShaderNIF>art/Yemen/Makeda/Hammurabi.nif</NoShaderNIF>
+			<BackgroundKFM>art/Yemen/Makeda/Hammurabi_Backgrnd.kfm</BackgroundKFM>
+		</LeaderheadArtInfo>
+	</LeaderheadArtInfos>
+</Civ4ArtDefines>

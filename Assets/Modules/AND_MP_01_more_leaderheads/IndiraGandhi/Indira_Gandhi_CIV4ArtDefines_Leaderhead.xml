@@ -1,0 +1,16 @@
+<?xml version="1.0"?>
+<!-- Sid Meier's Civilization 4 Beyond the Sword -->
+<!-- Modified by the Civ Gold Team -->
+<!-- -->
+<Civ4ArtDefines xmlns="x-schema:Indira_Gandhi_CIV4ArtDefinesSchema.xml">
+	<LeaderheadArtInfos>
+		<LeaderheadArtInfo>
+			<Type>ART_DEF_LEADER_INDIRA_GANDHI</Type>
+			<Button>art/IndiraGandhi/IGandhi.dds</Button>
+			<NIF>art/IndiraGandhi/victoria.nif</NIF>
+			<KFM>art/IndiraGandhi/victoria.kfm</KFM>
+			<NoShaderNIF>art/IndiraGandhi/victoria_noshader.nif</NoShaderNIF>
+			<BackgroundKFM>art/IndiraGandhi/victoria_BG.kfm</BackgroundKFM>
+		</LeaderheadArtInfo>
+	</LeaderheadArtInfos>
+</Civ4ArtDefines>

@@ -1,0 +1,17 @@
+<?xml version="1.0"?>
+<!-- edited with XMLSPY v2004 rel. 2 U (http://www.xmlspy.com) by Firaxis Games (Firaxis Games) -->
+<!-- Sid Meier's Civilization 4 -->
+<!-- Copyright Firaxis Games 2005 -->
+<!-- -->
+<Civ4ArtDefines xmlns="x-schema:HTN_CIV4ArtDefinesSchema.xml">
+	<LeaderheadArtInfos>
+		<LeaderheadArtInfo>
+			<Type>ART_DEF_LEADER_HTN</Type>
+			<Button>art/Henry the Navigator/HTN_button.dds</Button>
+			<NIF>art/Henry the Navigator/Henry.nif</NIF>
+			<KFM>art/Henry the Navigator/Henry.kfm</KFM>
+			<NoShaderNIF>art/Henry the Navigator/Henry.nif</NoShaderNIF>
+			<BackgroundKFM>art/Henry the Navigator/henry_BG.kfm</BackgroundKFM>
+		</LeaderheadArtInfo>
+	</LeaderheadArtInfos>
+</Civ4ArtDefines>

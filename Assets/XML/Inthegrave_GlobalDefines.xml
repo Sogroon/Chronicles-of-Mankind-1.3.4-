@@ -1,0 +1,86 @@
+<?xml version="1.0"?>
+<Civ4Defines xmlns="x-schema:CIV4GlobalDefinesSchema.xml">
+	<!-- f1rpo (start) -->
+	<!-- GlobalDefines for AI attitude -->
+	<Define>
+		<DefineName>PEACE_WEIGHT_PERCENT</DefineName>
+		<iDefineIntVal>66</iDefineIntVal>
+	</Define>
+	<Define>
+		<DefineName>WARMONGER_RESPECT_PERCENT</DefineName>
+		<iDefineIntVal>80</iDefineIntVal>
+	</Define>
+	<!-- The threshold for the AI nuke value gets multiplied by this percentage.
+		 The AI will only attack with a nuke if the nuke value of the best
+		 target plot exceeds the threshold. I.e. increasing the percentage
+		 makes the AI more reluctant to fire nukes. -->
+	<Define>
+		<DefineName>AI_NUKE_ATTACK_RELUCTANCE</DefineName>
+		<iDefineIntVal>100</iDefineIntVal>
+	</Define>
+	<!-- f1rpo: end -->
+	<!-- Toffer -->
+	<Define>
+		<!--
+			At 100, if the unit performing the volley has the same effective strength as the victim, then the victim would suffer 1/3 of its max health.
+			Higher value means more damage (can be considered a percentage), at 25 the damage would be about 1/12 of its max health.
+			Example values above assumes the unit doing the volley has "iVolleyEfficiency = 100", iVolleyEfficiency is the unit specific version of this global define.
+			If victim is relatively stronger to the unit performing the volley then it will take less damage, and vice versa.
+			Defense modifiers reduce damage dealt to a unit by a volley, but base strength is more significant than the adjusted strength from defense modifiers.
+			e.g. a unit with 10 strength and no defense modifiers will be protected slightly more from volley than a strength 5 unit with 100% defense modifier.
+		-->
+		<DefineName>VOLLEY_STRENGTH</DefineName>
+		<iDefineIntVal>50</iDefineIntVal>
+	</Define>
+	<Define>
+		<!-- Enforced lower limit for volley accuracy -->
+		<DefineName>VOLLEY_MIN_ACCURACY</DefineName>
+		<iDefineIntVal>5</iDefineIntVal>
+	</Define>
+	<Define>
+		<!--
+			Used when evaluating if player is well enough funded to start planning a war.
+			Value divided by 2 for limited war plan, and divided by 3 for dogpile war plan.
+		-->
+		<DefineName>ESTIMATED_EXTRA_WAR_EXPENSE_PERCENT</DefineName>
+		<iDefineIntVal>12</iDefineIntVal>
+	</Define>
+	<Define>
+		<!-- AI Gold Slider Safety Percent
+			This is the BASE income to expense ratio that the AI feels comfortable with.
+			e.g. a value of 10 would mean that the AI feels confortable if their net income is only 10% of gross income.
+				This does not mean it will always feel unconfortable if net income is less, it is just a general baseline.
+				It considers how much net income it could potentially have if it reduced resarch or other non-gold commerce sliders.
+			It noteworthily affects how much tolerance the AI has where it feels ready to grow.
+			Increase to make the AI more sensitive to gold concerns and reduce for more reckless behavior.
+			This may be rather interesting to convert to an AI personality matter or at least give a personality based modifier eventually
+			Value range: 0-100; Original Value: 50 
+Was 25, Nexus
+		-->
+		<DefineName>SAFE_PROFIT_MARGIN_BASE_PERCENT</DefineName>
+		<iDefineIntVal>10</iDefineIntVal>
+	</Define>
+	<Define>
+		<!--
+			Volley Movement Point (MP) cost percentage of units max MP.
+			If final MP is below 1 after percentage is applied, then it will lose all MP.
+			Volley has a hardcoded minimum of 1 MP cost, so setting a low value here like 10 won't cause a unit with 2 MP to only spend 0.2 MP on volley.
+		-->
+		<DefineName>VOLLEY_MP_COST_PERCENT</DefineName>
+		<iDefineIntVal>75</iDefineIntVal>
+	</Define>
+	<Define>
+		<DefineName>CRIME_PER_100_POPULATION</DefineName>
+		<iDefineIntVal>100</iDefineIntVal>
+	</Define>
+	<Define>
+		<!-- What value of crime the max penalty is given, crime points can still go higher than this value -->
+		<DefineName>CRIME_MAX_LIMIT</DefineName>
+		<iDefineIntVal>100</iDefineIntVal>
+	</Define>
+	<Define>
+		<DefineName>CRIME_MAX_COMMERCE_PERCENT_PENALTY</DefineName>
+		<iDefineIntVal>75</iDefineIntVal>
+	</Define>
+	<!-- ! Toffer -->
+</Civ4Defines>

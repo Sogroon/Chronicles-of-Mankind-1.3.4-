@@ -1,0 +1,16 @@
+<?xml version="1.0"?>
+<!-- Sid Meier's Civilization 4 Beyond the Sword -->
+<!-- Modified by the Civ Gold Team -->
+<!-- -->
+<Civ4ArtDefines xmlns="x-schema:Lady_Xoc_CIV4ArtDefinesSchema.xml">
+	<LeaderheadArtInfos>
+		<LeaderheadArtInfo>
+			<Type>ART_DEF_LEADER_XOC</Type>
+			<Button>art/Lady_Xoc/Xoc.dds</Button>
+			<NIF>art/Lady_Xoc/hatshepsut.nif</NIF>
+			<KFM>art/Lady_Xoc/hatshepsut.kfm</KFM>
+			<NoShaderNIF>art/Lady_Xoc/hatshepsut.nif</NoShaderNIF>
+			<BackgroundKFM>art/Lady_Xoc/mao_tse_tung_bg.kfm</BackgroundKFM>
+		</LeaderheadArtInfo>
+	</LeaderheadArtInfos>
+</Civ4ArtDefines>

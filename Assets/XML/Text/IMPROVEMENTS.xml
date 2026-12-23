@@ -1,0 +1,1961 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Civ4GameText>
+    <TEXT>
+        <Tag>TXT_KEY_IMPROVEMENT_APPLE_FARM</Tag>
+        <English>Orchard</English>
+        <French>
+            <Text>Verger</Text>
+            <Gender>Female</Gender>
+            <Plural>0</Plural>
+        </French>
+        <Polish>Sad Jabłkowy</Polish>
+        <German>Obstplantage</German>
+        <Russian>Фруктовый сад</Russian>
+        <Czech>Sad</Czech>
+        <Japanese>リンゴ園</Japanese>
+        <Korean>과수원</Korean>
+        <Spanish>Huerta</Spanish>
+        <Brazilian>Pomar</Brazilian>
+        <Hungarian>Gyümölcsöskert</Hungarian>
+        <Danish>Plantage</Danish>
+        <Portuguese>Pomar</Portuguese>
+        <Italian>Frutteto</Italian>
+        <ChineseSimp>果园</ChineseSimp>
+        <Greek>Οπωρώνας</Greek>
+        <Arabic>بستان</Arabic>
+        <Turkish>Meyve Bahçesi</Turkish>
+        <Ukrainian>Фруктовий сад</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_IMPROVEMENT_BUILD_ONLY_WATER</Tag>
+        <English>[ICON_BULLET]Built only in Water</English>
+        <French>[ICON_BULLET]Peut être construit uniquement dans l'eau</French>
+        <German>[ICON_BULLET]Kann nur im Wasser errichtet werden</German>
+        <Italian>[ICON_BULLET]Si può costruire solo in acqua</Italian>
+        <Spanish>[ICON_BULLET]Solo se construye en el agua</Spanish>
+        <Finnish>[ICON_BULLET]Rakennettavissa vain veteen</Finnish>
+        <Hungarian>[ICON_BULLET]Csak vízen építhetõ fel</Hungarian>
+        <Polish>[ICON_BULLET]Może być zbudowane tylko na wodzie</Polish>
+        <Russian>[ICON_BULLET]Строится только на воде</Russian>
+        <Czech>[ICON_BULLET]Stavěno jen ve vodě</Czech>
+        <Japanese>[ICON_BULLET]海洋でのみ建設</Japanese>
+        <Korean>[ICON_BULLET]물에서만 건설</Korean>
+        <ChineseSimp>[ICON_BULLET]只能在水上建造</ChineseSimp>
+        <Portuguese>[ICON_BULLET]Somente Pode Ser Construído na Água</Portuguese>
+        <Brazilian>[ICON_BULLET]Somente Pode Ser Construído na Água</Brazilian>
+        <Catalan>[ICON_BULLET]Només es pot construir a l'aigua</Catalan>
+        <Danish>[ICON_BULLET]Bygges kun i eller på vand</Danish>
+        <Greek>[ICON_BULLET] Χτίζεται μόνο στο νερό</Greek>
+        <Arabic>[ICON_BULLET] يُبنى فقط في المياه</Arabic>
+        <Turkish>[ICON_BULLET]Yalnızca Suda İnşaa Edilebilir</Turkish>
+        <Ukrainian>[ICON_BULLET]Можна побудувати тільки на воді</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_IMPROVEMENT_BUNKER</Tag>
+        <English>Bunker</English>
+        <Polish>Bunkier</Polish>
+        <Spanish>Refugio:Refugios</Spanish>
+        <Finnish>bunkkeri:bunkkerin:bunkkeria</Finnish>
+        <Italian>Bunker:Bunker</Italian>
+        <Russian>Бункер</Russian>
+        <Czech>Bunkr</Czech>
+        <Japanese>バンカー</Japanese>
+        <Korean>벙커</Korean>
+        <ChineseSimp>地堡</ChineseSimp>
+        <Portuguese>Casamata</Portuguese>
+        <Brazilian>Casamata</Brazilian>
+        <Catalan>Búnquer:Búnquers</Catalan>
+        <Greek>Καταφύγιο</Greek>
+        <Bulgarian>Бункер</Bulgarian>
+        <Ukrainian>Бункер</Ukrainian>
+        <Arabic>مخبأ</Arabic>
+        <Turkish>Sığınak</Turkish>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_IMPROVEMENT_CAMP</Tag>
+        <English>Camp</English>
+        <German>
+            <Text>Lager</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </German>
+        <Italian>
+            <Text>Campo:Campi</Text>
+            <Gender>Male</Gender>
+            <Plural>0:1</Plural>
+        </Italian>
+        <Spanish>
+            <Text>Campamento:Campamentos</Text>
+            <Gender>Male</Gender>
+            <Plural>0:1</Plural>
+        </Spanish>
+        <Finnish>leiri:leirin:leiriä:leiriksi</Finnish>
+        <Hungarian>Vadásztábor</Hungarian>
+        <Polish>Obozowisko</Polish>
+        <Russian>Лагерь:Лагерь:Лагеря:Лагерем:Лагерю:Лагерей</Russian>
+        <Czech>Tábor</Czech>
+        <Japanese>キャンプ</Japanese>
+        <Korean>야영지</Korean>
+        <ChineseSimp>猎场</ChineseSimp>
+        <Portuguese>
+            <Text>Acampamento</Text>
+            <Gender>Male</Gender>
+            <Plural>0:1</Plural>
+        </Portuguese>
+        <Brazilian>Acampamento</Brazilian>
+        <Catalan>Campament:Campaments</Catalan>
+        <Danish>Lejr</Danish>
+        <Bulgarian>Лагер</Bulgarian>
+        <Greek>Κατασκήνωση</Greek>
+        <Arabic>مخيم</Arabic>
+        <Turkish>Kamp</Turkish>
+        <Ukrainian>Табір</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_IMPROVEMENT_CARRIES_IRRIGATION</Tag>
+        <English>[ICON_BULLET]Carries [LINK=CONCEPT_IRRIGATION]Irrigation[\LINK]</English>
+        <French>[ICON_BULLET]Assure [LINK=CONCEPT_IRRIGATION]l'irrigation[\LINK]</French>
+        <German>[ICON_BULLET]Fördert [LINK=CONCEPT_IRRIGATION]Bewässerung[\LINK]</German>
+        <Italian>[ICON_BULLET]Diffonde [LINK=CONCEPT_IRRIGATION]l'irrigazione[\LINK]</Italian>
+        <Spanish>[ICON_BULLET]Propaga el [LINK=CONCEPT_IRRIGATION]riego[\LINK]</Spanish>
+        <Finnish>[ICON_BULLET]Levittää [LINK=CONCEPT_IRRIGATION]kastelua[\LINK]</Finnish>
+        <Polish>[ICON_BULLET]Rozprowadza [LINK=CONCEPT_IRRIGATION]Nawodnienie[\LINK]</Polish>
+        <Hungarian>[ICON_BULLET]Öntözéssel is ellát</Hungarian>
+        <Russian>[ICON_BULLET]Дает  [LINK=CONCEPT_IRRIGATION]орошение[\LINK]</Russian>
+        <Czech>[ICON_BULLET]Rozvádí [LINK=CONCEPT_IRRIGATION]vláhu[\LINK]</Czech>
+        <Japanese>[ICON_BULLET][LINK=CONCEPT_IRRIGATION]灌漑[\LINK]の水を引きます。</Japanese>
+        <Korean>[ICON_BULLET][LINK=CONCEPT_IRRIGATION]관개[\LINK]를 진행</Korean>
+        <ChineseSimp>[ICON_BULLET]可以提供[LINK=CONCEPT_IRRIGATION]灌溉[\LINK]</ChineseSimp>
+        <Portuguese>[ICON_BULLET]Difunde: [LINK=CONCEPT_IRRIGATION]Irrigação[\LINK]</Portuguese>
+        <Brazilian>[ICON_BULLET]Difunde: [LINK=CONCEPT_IRRIGATION]Irrigação[\LINK]</Brazilian>
+        <Catalan>[ICON_BULLET]Transporta la irrigació</Catalan>
+        <Greek>[ICON_BULLET]Μεταφέρει [LINK = CONCEPT_IRRIGATION] άρδευση[\LINK]</Greek>
+        <Turkish>[ICON_BULLET]Taşır [LINK=CONCEPT_IRRIGATION]Irrigation[\LINK]</Turkish>
+        <Ukrainian>[ICON_BULLET]Дає [LINK=CONCEPT_IRRIGATION]орошення[\LINK]</Ukrainian>
+        <Arabic>[ICON_BULLET]يحمل [LINK=CONCEPT_IRRIGATION]سقي[\LINK]</Arabic>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_IMPROVEMENT_CHANCE_DISCOVER</Tag>
+        <English>[ICON_BULLET]Small chance of discovering[SPACE]</English>
+        <French>[ICON_BULLET]Faibles chances de découvrir :[SPACE]</French>
+        <German>[ICON_BULLET]Geringe Entdeckungschance[SPACE]</German>
+        <Italian>[ICON_BULLET]Una piccola probabilità di scoprire[SPACE]</Italian>
+        <Spanish>[ICON_BULLET]Pequeña probabilidad de descubrir[SPACE]</Spanish>
+        <Finnish>[ICON_BULLET]Pieni mahdollisuus löytää[SPACE]</Finnish>
+        <Hungarian>[ICON_BULLET]Kis esély a következő nyersanyagok felfedezésére:[SPACE]</Hungarian>
+        <Polish>[ICON_BULLET]Mała szansa na odkrycie:[SPACE]</Polish>
+        <Russian>[ICON_BULLET]Небольшой шанс обнаружить:[SPACE]</Russian>
+        <Czech>[ICON_BULLET]Možnost objevení[SPACE]</Czech>
+        <Japanese>[ICON_BULLET]発見のチャンス向上:[SPACE]</Japanese>
+        <Korean>[ICON_BULLET]발견할 희박한 가능성:[SPACE]</Korean>
+        <ChineseSimp>[ICON_BULLET]有较小机会发现[SPACE]</ChineseSimp>
+        <Portuguese>[ICON_BULLET]Pequena Chance de Descobrir: [SPACE]</Portuguese>
+        <Brazilian>[ICON_BULLET]Pequena Chance de Descobrir: [SPACE]</Brazilian>
+        <Catalan>[ICON_BULLET]Petita probabilitat de descobrir[SPACE]</Catalan>
+        <Danish>[ICON_BULLET]Lille chance for at opdage [SPACE]</Danish>
+        <Bulgarian>[ICON_BULLET]Малък шанс за откриване [SPACE]</Bulgarian>
+        <Greek>[ICON_BULLET]Μικρή πιθανότητα ανακάλυψης [SPACE]</Greek>
+        <Dutch>[ICON_BULLET]Kleine kans om te ontdekken [SPACE]</Dutch>
+        <Ukrainian>[ICON_BULLET]Невеликий шанс виявити[SPACE]</Ukrainian>
+        <Turkish>[ICON_BULLET]Küçük şansa [SPACE] keşif etme.
+</Turkish>
+        <Arabic>[ICON_BULLET]فرصة صغيرة من الإكتشاف[SPACE]</Arabic>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_IMPROVEMENT_CITY_RUINS</Tag>
+        <English>City Ruins</English>
+        <French>
+            <Text>Ruines</Text>
+            <Gender>Female</Gender>
+            <Plural>1</Plural>
+        </French>
+        <German>
+            <Text>Stadtruinen</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </German>
+        <Italian>
+            <Text>Rovina cittadina:Rovine cittadine</Text>
+            <Gender>Female</Gender>
+            <Plural>0:1</Plural>
+        </Italian>
+        <Spanish>
+            <Text>Ruinas de ciudad:Ruinas de ciudad</Text>
+            <Gender>Female</Gender>
+            <Plural>0:1</Plural>
+        </Spanish>
+        <Finnish>kaupungin rauniot:kaupungin rauniot:kaupungin raunioita:kaupungin raunioiksi</Finnish>
+        <Hungarian>Romváros</Hungarian>
+        <Polish>Ruiny miasta</Polish>
+        <Russian>Руины города:Руины города:Руин города:Руинами города:Руинам города:Руин городов</Russian>
+        <Czech>Rozvaliny města</Czech>
+        <Japanese>都市の廃墟</Japanese>
+        <Korean>도시 폐허</Korean>
+        <ChineseSimp>城市废墟</ChineseSimp>
+        <Portuguese>
+            <Text>Ruínas de Cidade</Text>
+            <Gender>Female</Gender>
+            <Plural>0:1</Plural>
+        </Portuguese>
+        <Brazilian>Ruínas de Cidade</Brazilian>
+        <Greek>Ερείπια πόλης</Greek>
+        <Catalan>Ruïnes de la ciutat:Ruïnes de la ciutat</Catalan>
+        <Danish>By ruiner</Danish>
+        <Bulgarian>Градски руини</Bulgarian>
+        <Arabic>أطلال المدينة</Arabic>
+        <Turkish>Şehir Kalıntıları</Turkish>
+        <Ukrainian>Руїни</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_IMPROVEMENT_COTTAGE</Tag>
+        <English>Cottage</English>
+        <German>
+            <Text>Hütte</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </German>
+        <Italian>
+            <Text>Villetta:Villette</Text>
+            <Gender>Female</Gender>
+            <Plural>0:1</Plural>
+        </Italian>
+        <Spanish>
+            <Text>Villa:Villas</Text>
+            <Gender>Female</Gender>
+            <Plural>0:1</Plural>
+        </Spanish>
+        <Finnish>mökki:mökin:mökkiä:mökiksi</Finnish>
+        <Hungarian>Tanya</Hungarian>
+        <Polish>Chatka</Polish>
+        <Russian>Усадьба:Усадьбу:Усадьбы:Усадьбой:Усадьбе:Усадеб</Russian>
+        <Czech>Domek</Czech>
+        <Japanese>小屋</Japanese>
+        <Korean>오두막</Korean>
+        <ChineseSimp>农舍</ChineseSimp>
+        <Portuguese>
+            <Text>Cabana</Text>
+            <Gender>Female</Gender>
+            <Plural>0:1</Plural>
+        </Portuguese>
+        <Brazilian>Cabana</Brazilian>
+        <Catalan>Vila:Viles</Catalan>
+        <Danish>Hytte</Danish>
+        <Greek>Αγροικία</Greek>
+        <Arabic>كوخ</Arabic>
+        <Turkish>Yazlık</Turkish>
+        <Ukrainian>Садиба</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_IMPROVEMENT_DEFENSE_MODIFIER</Tag>
+        <English>[ICON_BULLET]%D1%% Tile Defense</English>
+        <French>[ICON_BULLET]Défense de la case %D1%%</French>
+        <German>[ICON_BULLET]%D1%% Geländefeld-Verteidigung</German>
+        <Italian>[ICON_BULLET]%D1%% difensiva della casella</Italian>
+        <Spanish>[ICON_BULLET]%D1%% a la defensa de la casilla</Spanish>
+        <Finnish>[ICON_BULLET]%D1%% ruudun puolustusta</Finnish>
+        <Hungarian>[ICON_BULLET]%D1%% pozícióelőny védekezéskor</Hungarian>
+        <Polish>[ICON_BULLET]%D1%% do premii obronnej</Polish>
+        <Russian>[ICON_BULLET]Защита клетки: %D1%%</Russian>
+        <Czech>[ICON_BULLET]%D1%% Obranný bonus pole</Czech>
+        <Japanese>[ICON_BULLET]スクエアの防御%D1%%</Japanese>
+        <Korean>[ICON_BULLET]타일의 방어 %D1%%</Korean>
+        <ChineseSimp>[ICON_BULLET]%D1%% 区域防御</ChineseSimp>
+        <Portuguese>[ICON_BULLET]Defesa de Terreno: %D1%%</Portuguese>
+        <Greek>[ICON_BULLET]%D1%% Άμυνα Τετραγώνου</Greek>
+        <Brazilian>[ICON_BULLET]Defesa de Terreno: %D1%%</Brazilian>
+        <Catalan>[ICON_BULLET]%D1%% a la defensa de la casella</Catalan>
+        <Danish>[ICON_BULLET]%D1%% Felt forsvarsbonus</Danish>
+        <Bulgarian>[ICON_BULLET] % D1 %% полева отбраната</Bulgarian>
+        <Dutch>[ICON_BULLET]%D1%% Tegel Verdediging</Dutch>
+        <Ukrainian>[ICON_BULLET]%D1%% Захист клітинки</Ukrainian>
+        <Turkish>[ICON_BULLET]%D1%% Kare Savunması</Turkish>
+        <Arabic>[ICON_BULLET]%D1%% دفاع منطقة</Arabic>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_IMPROVEMENT_DEFENSE_MODIFIER_EXTRA</Tag>
+        <English>[ICON_BULLET]Acts as a city for combat purposes</English>
+        <French>[ICON_BULLET]Agit comme une ville pour les combats</French>
+        <German>[ICON_BULLET]Dient als Standort für militärische Zwecke</German>
+        <Italian>[ICON_BULLET]Ai fini del combattimento equivale ad una città</Italian>
+        <Spanish>[ICON_BULLET]Hace las veces de ciudad a efectos de combate</Spanish>
+        <Finnish>[ICON_BULLET]käyttäytyy kaupunkina sotatarkoituksissa</Finnish>
+        <Polish>[ICON_BULLET]Funkcjonuje jak miasto podczas walki.</Polish>
+        <Russian>[ICON_BULLET]Действует подобно городу для боевых задач</Russian>
+        <Japanese>[ICON_BULLET]戦闘時に都市として機能します。</Japanese>
+        <Korean>[ICON_BULLET]전투 목적을 위해 도시처럼 사용한다.</Korean>
+        <ChineseSimp>[ICON_BULLET]军事作用与城市相同</ChineseSimp>
+        <Czech>[ICON_BULLET]Slouží jako město pro účely bojů</Czech>
+        <Brazilian>[ICON_BULLET]Funciona Como uma Cidade para Fins de Combate</Brazilian>
+        <Danish>[ICON_BULLET]Fungerer som en by under kampformål</Danish>
+        <Portuguese>[ICON_BULLET]Funciona Como uma Cidade para Fins de Combate</Portuguese>
+        <Greek>[ICON_BULLET]Λειτουργεί ως μια πόλη για πολεμικούς σκοπούς </Greek>
+        <Turkish>[ICON_BULLET]Savaş amaçları için bir şehir gibi davranır.</Turkish>
+        <Ukrainian>[ICON_BULLET]Діє подібно до міста для бойових завдань</Ukrainian>
+        <Hungarian>[ICON_BULLET]Városként funkcionál harcászati tevékenység esetén</Hungarian>
+        <Arabic>[ICON_BULLET]يتصرف كمدينة من أجل أغراض الهجوم</Arabic>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_IMPROVEMENT_DEPLETED_MINE</Tag>
+        <English>Depleted Mine</English>
+        <French>Mine épuisée</French>
+        <German>Erschöpfte Mine</German>
+        <Polish>Zuëyta kopalnia</Polish>
+        <Korean>고갈된 광산</Korean>
+        <Czech>Vyčerpaný důl</Czech>
+        <Spanish>Mina agotada</Spanish>
+        <Brazilian>Mina Exaurida</Brazilian>
+        <Danish>Udtømt Mine</Danish>
+        <Hungarian>Kimerült bánya</Hungarian>
+        <Russian>Истощённая шахта</Russian>
+        <Bulgarian>Изчерпана мина</Bulgarian>
+        <Portuguese>Mina Esgotada</Portuguese>
+        <ChineseSimp>废弃矿井</ChineseSimp>
+        <Greek>Εξαντλημένο ορυχείο</Greek>
+        <Italian>Miniera esaurita</Italian>
+        <Turkish>Tükenmiş Maden</Turkish>
+        <Ukrainian>Виснажена шахта</Ukrainian>
+        <Arabic>لغم مُستنذف</Arabic>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_IMPROVEMENT_DIGSITE</Tag>
+        <English>Dig Site</English>
+        <Arabic>موقع حفر </Arabic>
+        <French>Site de fouille</French>
+        <Czech>Vykopávky</Czech>
+        <Brazilian>Local de Escavação</Brazilian>
+        <Russian>Место раскопок</Russian>
+        <ChineseSimp>发掘现场</ChineseSimp>
+        <Greek>Περιοχή ανασκαφών</Greek>
+        <Hungarian>Ásatási terület</Hungarian>
+        <Turkish>Kazı Alanı</Turkish>
+        <Polish>Wykopaliska</Polish>
+        <Portuguese>Local de escavação</Portuguese>
+        <Korean>발굴현장</Korean>
+        <German>Ausgrabungsstätte</German>
+        <Spanish>Excavación</Spanish>
+        <Ukrainian>Місце розкопок</Ukrainian>
+        <Italian>Sito di scavo</Italian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_IMPROVEMENT_DOME_FARM</Tag>
+        <English>Dome Farm</English>
+        <Brazilian>Fazenda Domo</Brazilian>
+        <Italian>Fattoria idroponica</Italian>
+        <Korean>돔 농장</Korean>
+        <Spanish>Granja bóveda</Spanish>
+        <Russian>Купольная ферма</Russian>
+        <Greek>Φάρμα Θόλου</Greek>
+        <Turkish>Kubbe Çiftlik</Turkish>
+        <Hungarian>Kupolafarm</Hungarian>
+        <Polish>Kopuła Uprawna</Polish>
+        <Ukrainian>Ферма під куполом</Ukrainian>
+        <ChineseSimp>圆顶农场</ChineseSimp>
+        <Arabic>قبة مزرعة</Arabic>
+        <German>Glaskuppel-Bauernhof</German>
+        <Japanese>ドーム農場</Japanese>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_IMPROVEMENT_EVOLVES</Tag>
+        <English>[ICON_BULLET]Becomes a [COLOR_HIGHLIGHT_TEXT][LINK=literal]%s1_ImpName[\LINK][COLOR_REVERT] in %d2_Num [NUM2:Turn:Turns]</English>
+        <French>[ICON_BULLET]Se transforme en : [COLOR_HIGHLIGHT_TEXT][LINK=literal]%s1_ImpName[\LINK][COLOR_REVERT] après %d2_Num [NUM2:tour:tours]</French>
+        <German>[ICON_BULLET]Wird in %d2_Num [NUM2:Runde:Runden] zu der Modernisierung [COLOR_HIGHLIGHT_TEXT][LINK=literal]%s1_ImpName[\LINK][COLOR_REVERT]</German>
+        <Italian>[ICON_BULLET]Diventa [NUM1:un:una] [COLOR_HIGHLIGHT_TEXT][LINK=literal]%s1_ImpName[\LINK][COLOR_REVERT] in %d2_Num [NUM2:Turno:Turni]</Italian>
+        <Spanish>[ICON_BULLET]Se convierte en [COLOR_HIGHLIGHT_TEXT][LINK=literal]%s1_ImpName[\LINK][COLOR_REVERT] en %d2_Num [NUM2:turno:turnos]</Spanish>
+        <Finnish>[ICON_BULLET]Tulee [COLOR_HIGHLIGHT_TEXT][LINK=literal]%s1:4_ImpName[\LINK][COLOR_REVERT] %d2_Num vuorossa</Finnish>
+        <Hungarian>[ICON_BULLET][COLOR_HIGHLIGHT_TEXT][LINK=literal]%s1_ImpName[\LINK][COLOR_REVERT] lesz %d2_Num [NUM2:kör:kör] múlva</Hungarian>
+        <Polish>[ICON_BULLET]Stanie się: [COLOR_HIGHLIGHT_TEXT]%s1_ImpName[COLOR_REVERT] za %d2_Num [NUM2:tura:tur].</Polish>
+        <Russian>[ICON_BULLET]Перерастет в [COLOR_HIGHLIGHT_TEXT][LINK=literal]%s1:2_ImpName[\LINK][COLOR_REVERT] через %d2_Num хо[NUM2:д:дов]</Russian>
+        <Japanese>[ICON_BULLET]%d2_Num [NUM2:ターン:ターン]で[COLOR_HIGHLIGHT_TEXT][LINK=literal]%s1_ImpName[\LINK][COLOR_REVERT]に</Japanese>
+        <Korean>[ICON_BULLET]%d2_Num [NUM2:턴:턴]에 [COLOR_HIGHLIGHT_TEXT][LINK=literal]%s1_ImpName[\LINK][COLOR_REVERT] 건물로 변함</Korean>
+        <ChineseSimp>[ICON_BULLET]升级为[COLOR_HIGHLIGHT_TEXT][LINK=literal]%s1_ImpName[\LINK][COLOR_REVERT]需要%d2_Num回合</ChineseSimp>
+        <Czech>[ICON_BULLET]Stane se [COLOR_HIGHLIGHT_TEXT][LINK=literal]%s1_ImpName[\LINK][COLOR_REVERT] během %d2_Num [NUM2:Kola:Kol]</Czech>
+        <Portuguese>[ICON_BULLET]Será Convertido em [COLOR_HIGHLIGHT_TEXT][LINK=literal]%s1_ImpName[\LINK][COLOR_REVERT] em: %d2_Num [NUM2:Turno:Turnos]</Portuguese>
+        <Brazilian>[ICON_BULLET]Será Convertido em [COLOR_HIGHLIGHT_TEXT][LINK=literal]%s1_ImpName[\LINK][COLOR_REVERT] em: %d2_Num [NUM2:Turno:Turnos]</Brazilian>
+        <Catalan>[ICON_BULLET]Esdevindrà [COLOR_HIGHLIGHT_TEXT][LINK=literal]%s1_ImpName[\LINK] en %d2_Num [NUM2:torn:torns]</Catalan>
+        <Danish>[ICON_BULLET]Bliver en [COLOR_HIGHLIGHT_TEXT][LINK=literal]%s1_ImpName[\LINK][COLOR_REVERT] om %d2_Num [NUM2:Tur:Ture]</Danish>
+        <Greek>[ICON_BULLET]Γίνεται ένα [COLOR_HIGHLIGHT_TEXT][LINK=literal]%s1_ImpName[\LINK][COLOR_REVERT] στο %d2_Num [NUM2:Turn:Turns]</Greek>
+        <Turkish>[ICON_BULLET]Olur[COLOR_HIGHLIGHT_TEXT][LINK=literal]%s1_ImpName[\LINK][COLOR_REVERT] %d2_Num içinde [NUM2:Turn:Turns]</Turkish>
+        <Ukrainian>[ICON_BULLET]Переросте у [COLOR_HIGHLIGHT_TEXT][LINK=literal]%s1:2_ImpName[\LINK][COLOR_REVERT] через %d2_Num хо[NUM2:д:дів]</Ukrainian>
+        <Arabic>[ICON_BULLET]يصبح  [COLOR_HIGHLIGHT_TEXT][LINK=literal]%s1_ImpName[\LINK][COLOR_REVERT] في %d2_Num [NUM2:Turn:Turns]</Arabic>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_IMPROVEMENT_EXPLORETEMPLE</Tag>
+        <English>Archeological Site</English>
+        <French>Site archéologique</French>
+        <German>Archäologische Stätte</German>
+        <Polish>Stanowisko archeologiczne</Polish>
+        <Russian>Археологические раскопки</Russian>
+        <Japanese>考古学的な遺跡</Japanese>
+        <Korean>고고학 유적</Korean>
+        <Czech>Archeologické naleziště</Czech>
+        <Spanish>Excavación arqueológica</Spanish>
+        <Brazilian>Sítio Arqueológico</Brazilian>
+        <Danish>Arkæologiske område</Danish>
+        <Hungarian>Régészeti terület</Hungarian>
+        <Italian>Sito Archeologico:Siti Archeologici</Italian>
+        <Bulgarian>Археологически обект</Bulgarian>
+        <Greek>Αρχαιολογικός Χώρος</Greek>
+        <Portuguese>Local Arqueológico</Portuguese>
+        <ChineseSimp>考古遗址</ChineseSimp>
+        <Turkish>Arkeoloji Alanı</Turkish>
+        <Ukrainian>Археологічні розкопки</Ukrainian>
+        <Arabic>موقع أثري</Arabic>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_IMPROVEMENT_EXTRACTION_FACILITY</Tag>
+        <English>Extraction Facility</English>
+        <French>Complexe d'extraction</French>
+        <German>Extraktionsanlage</German>
+        <Polish>Platforma wydobywcza</Polish>
+        <Russian>Добывающая станция</Russian>
+        <Japanese>抽出施設</Japanese>
+        <Korean>채취 시설</Korean>
+        <Czech>Těžební zařízení</Czech>
+        <Spanish>Plataforma de extracción</Spanish>
+        <Brazilian>Planta de Extração</Brazilian>
+        <Danish>Udvinding anlæg</Danish>
+        <Hungarian>Kitermelő üzem</Hungarian>
+        <Portuguese>Planta de Extração</Portuguese>
+        <ChineseSimp>萃取设备</ChineseSimp>
+        <Greek>Εγκατάσταση εξόρυξης</Greek>
+        <Turkish>Özütleme Tesisi</Turkish>
+        <Ukrainian>Добувна станція</Ukrainian>
+        <Italian>Impianto di estrazione</Italian>
+        <Arabic>مرفق إستخراج</Arabic>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_IMPROVEMENT_FARM</Tag>
+        <English>Farm</English>
+        <French>
+            <Text>Ferme</Text>
+            <Gender>Female</Gender>
+            <Plural>0</Plural>
+        </French>
+        <German>
+            <Text>Bauernhof</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </German>
+        <Italian>
+            <Text>Fattoria:Fattorie</Text>
+            <Gender>Female</Gender>
+            <Plural>0:1</Plural>
+        </Italian>
+        <Spanish>
+            <Text>Granja:Granjas</Text>
+            <Gender>Female</Gender>
+            <Plural>0:1</Plural>
+        </Spanish>
+        <Finnish>maatila:maatilan:maatilaa:maatilaksi</Finnish>
+        <Hungarian>Gazdaság</Hungarian>
+        <Polish>Farma</Polish>
+        <Russian>Ферма:Ферму:Фермы:Фермой:Ферме:Ферм</Russian>
+        <Japanese>農場</Japanese>
+        <Korean>농장</Korean>
+        <ChineseSimp>农场</ChineseSimp>
+        <Czech>Farma</Czech>
+        <Portuguese>
+            <Text>Quinta</Text>
+            <Gender>Female</Gender>
+            <Plural>0:1</Plural>
+        </Portuguese>
+        <Brazilian>Fazenda</Brazilian>
+        <Greek>Φάρμα.</Greek>
+        <Catalan>Granja:Granges</Catalan>
+        <Bulgarian>Ферма</Bulgarian>
+        <Arabic>مزرعة</Arabic>
+        <Turkish>Tarla</Turkish>
+        <Ukrainian>Ферма</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_IMPROVEMENT_FISHING_BOATS</Tag>
+        <English>Fishing Boats</English>
+        <French>
+            <Text>Bateaux de pêche</Text>
+            <Gender>Male</Gender>
+            <Plural>1</Plural>
+        </French>
+        <German>
+            <Text>Fischerboote</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </German>
+        <Italian>
+            <Text>Peschereccio:Pescherecci</Text>
+            <Gender>Male</Gender>
+            <Plural>0:1</Plural>
+        </Italian>
+        <Spanish>
+            <Text>Barco pesquero:Barcos pesqueros</Text>
+            <Gender>Male</Gender>
+            <Plural>0:1</Plural>
+        </Spanish>
+        <Finnish>kalastusalus:kalastusaluksen:kalastusalusta:kalastusalukseksi</Finnish>
+        <Hungarian>Halászhajó</Hungarian>
+        <Polish>Sieâ rybacka</Polish>
+        <Russian>Рыбацкое судно:Рыбацкое судно:Рыбацкого судна:Рыбацким судном:Рыбацкому судну:Рыбацких судов</Russian>
+        <Japanese>漁船</Japanese>
+        <Korean>어선</Korean>
+        <ChineseSimp>渔船</ChineseSimp>
+        <Czech>Rybářské lodě</Czech>
+        <Portuguese>
+            <Text>Barco Pesqueiro</Text>
+            <Gender>Male</Gender>
+            <Plural>0:1</Plural>
+        </Portuguese>
+        <Brazilian>Barco Pesqueiro</Brazilian>
+        <Catalan>Pesquer:Pesquers</Catalan>
+        <Danish>Fiskerbåde</Danish>
+        <Greek>Αλιευτικά σκάφη</Greek>
+        <Arabic>مراكب صيد</Arabic>
+        <Turkish>Balıkçı Teknesi</Turkish>
+        <Ukrainian>Рибальське судно</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_IMPROVEMENT_FOREST_PRESERVE</Tag>
+        <English>Forest Preserve</English>
+        <French>
+            <Text>Réserve boisée:Réserves boisées</Text>
+            <Gender>Female</Gender>
+            <Plural>0:1</Plural>
+        </French>
+        <German>
+            <Text>Aufforstungsgebiet</Text>
+            <Gender>Neuter</Gender>
+            <Plural>0</Plural>
+        </German>
+        <Italian>
+            <Text>Riserva forestale:Riserve forestali</Text>
+            <Gender>Female</Gender>
+            <Plural>0:1</Plural>
+        </Italian>
+        <Spanish>
+            <Text>Reserva forestal:Reservas forestales</Text>
+            <Gender>Female</Gender>
+            <Plural>0:1</Plural>
+        </Spanish>
+        <Finnish>suojelualue:suojelualueen:suojelualuetta</Finnish>
+        <Hungarian>Természetvédelmi terület</Hungarian>
+        <Polish>Rezerwat przyrody</Polish>
+        <Russian>Лесной Заповедник:Лесной Заповедник:Лесного Заповедника:Лесным Заповедником:Лесному Заповеднику:Лесных Заповедников</Russian>
+        <Japanese>保安林</Japanese>
+        <Korean>보안림</Korean>
+        <ChineseSimp>森林保护区</ChineseSimp>
+        <Czech>Lesní rezervace</Czech>
+        <Brazilian>Reserva Florestal</Brazilian>
+        <Danish>Skov reservat</Danish>
+        <Portuguese>Reserva Florestal</Portuguese>
+        <Greek>Δασικό καταφύγιο</Greek>
+        <Turkish>Orman Koru</Turkish>
+        <Ukrainian>Лісовий заповідник</Ukrainian>
+        <Arabic>صائن الغابة</Arabic>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_IMPROVEMENT_FORT</Tag>
+        <English>Fort</English>
+        <German>
+            <Text>Festung</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </German>
+        <Italian>
+            <Text>Fortezza:Fortezze</Text>
+            <Gender>Female</Gender>
+            <Plural>0:1</Plural>
+        </Italian>
+        <Spanish>
+            <Text>Fuerte:Fuertes</Text>
+            <Gender>Male</Gender>
+            <Plural>0:1</Plural>
+        </Spanish>
+        <Finnish>linnoitus:linnoituksen:linnoitusta:linnoitukseksi</Finnish>
+        <Hungarian>Erőd</Hungarian>
+        <Polish>Fortyfikacja</Polish>
+        <Russian>Крепость:Крепость:Крепости:Крепостью:Крепости:Крепостей</Russian>
+        <Japanese>要塞</Japanese>
+        <Korean>요새</Korean>
+        <ChineseSimp>要塞</ChineseSimp>
+        <Czech>Pevnost</Czech>
+        <Portuguese>
+            <Text>Forte</Text>
+            <Gender>Female</Gender>
+            <Plural>0:1</Plural>
+        </Portuguese>
+        <Brazilian>Forte</Brazilian>
+        <Greek>Φρούριο</Greek>
+        <Catalan>Fortalesa:Fortaleses</Catalan>
+        <Arabic>حصن</Arabic>
+        <Turkish>Kale</Turkish>
+        <Ukrainian>Фортеця</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_IMPROVEMENT_FUTURE_BUNKER</Tag>
+        <English>Command Center</English>
+        <French>Centre de commandement</French>
+        <German>Kommandozentrum</German>
+        <Polish>Bunkier Przyszłoäci</Polish>
+        <Russian>Командный центр</Russian>
+        <Korean>사령부</Korean>
+        <Czech>Velitelství</Czech>
+        <Spanish>Centro de mando</Spanish>
+        <Brazilian>Centro de Comando</Brazilian>
+        <Danish>Kommando central</Danish>
+        <Hungarian>Irányítóközpont</Hungarian>
+        <Portuguese>Centro de Comando</Portuguese>
+        <Italian>Centro di comando</Italian>
+        <ChineseSimp>指挥中心</ChineseSimp>
+        <Greek>Κέντρο διοίκησης</Greek>
+        <Arabic>مركز القيادة</Arabic>
+        <Turkish>Kumanda Merkezi</Turkish>
+        <Ukrainian>Командний центр</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_IMPROVEMENT_GEOTHERMAL_BOREHOLE</Tag>
+        <English>Geothermal Factory</English>
+        <French>Forage géothermique</French>
+        <German>Geothermalfabrik</German>
+        <Polish>Zakład Geotermalny</Polish>
+        <Russian>Геотермальная фабрика</Russian>
+        <Japanese>地熱工場</Japanese>
+        <Korean>지열 공장</Korean>
+        <Czech>Geotermální továrna</Czech>
+        <Spanish>Planta geotérmica</Spanish>
+        <Brazilian>Fábrica de Energia Geotérmica</Brazilian>
+        <Danish>Geotermisk fabrik</Danish>
+        <Hungarian>Geotermikus gyár</Hungarian>
+        <Italian>Centrale Geotermica:Centrali Geotermiche</Italian>
+        <Greek>Γεοθερμικό Εργοστάσιο</Greek>
+        <Portuguese>Central Geotérmica</Portuguese>
+        <ChineseSimp>地热工厂</ChineseSimp>
+        <Arabic>مصنع الطاقة الحرارية الأرضية </Arabic>
+        <Turkish>Jeotermal Fabrika</Turkish>
+        <Ukrainian>Геотермальна фабрика</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_IMPROVEMENT_GOODY_HUT</Tag>
+        <English>Tribal Village</English>
+        <French>
+            <Text>Village tribal</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </French>
+        <German>
+            <Text>Stammesdorf</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </German>
+        <Italian>
+            <Text>Villaggio tribale:Villaggi tribali</Text>
+            <Gender>Male</Gender>
+            <Plural>0:1</Plural>
+        </Italian>
+        <Spanish>
+            <Text>Aldea tribal:Aldeas tribales</Text>
+            <Gender>Female</Gender>
+            <Plural>0:1</Plural>
+        </Spanish>
+        <Finnish>heimokylä:heimokylän:heimokylää:heimokyläksi</Finnish>
+        <Hungarian>Törzsi falu</Hungarian>
+        <Polish>Wioska plemienna</Polish>
+        <Russian>Племенная деревня:Племенную деревню:Племенной деревни:Племенной деревней:Племенной деревне:Племенных деревень:</Russian>
+        <Japanese>部族集落</Japanese>
+        <Korean>원주민 부락</Korean>
+        <ChineseSimp>部落村庄</ChineseSimp>
+        <Czech>Domorodá vesnice</Czech>
+        <Portuguese>
+            <Text>Aldeia Tribal</Text>
+            <Gender>Female</Gender>
+            <Plural>0:1</Plural>
+        </Portuguese>
+        <Brazilian>Aldeia Tribal</Brazilian>
+        <Catalan>Aldea tribal:Aldees tribals</Catalan>
+        <Danish>Stamme landsby</Danish>
+        <Greek>Φυλετικό χωριό</Greek>
+        <Arabic>قرية قبلية </Arabic>
+        <Turkish>Kabile Köyü</Turkish>
+        <Ukrainian>Племінне село</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_IMPROVEMENT_GROUNDWATER_WELL</Tag>
+        <English>Groundwater Well</English>
+        <French>Puits souterrain</French>
+        <German>Grundwasserbrunnen</German>
+        <Polish>Studnia Głębinowa</Polish>
+        <Russian>Скважина подземных вод</Russian>
+        <Japanese>井戸</Japanese>
+        <Korean>지하수 우물</Korean>
+        <Czech>Studna</Czech>
+        <Spanish>Pozo de agua subterránea</Spanish>
+        <Brazilian>Extrator de Águas Subterrâneas</Brazilian>
+        <Danish>Grundvand brønd</Danish>
+        <Hungarian>Talajvízi kút</Hungarian>
+        <Portuguese>Furo de Água</Portuguese>
+        <ChineseSimp>地下水井</ChineseSimp>
+        <Greek>Πηγάδι υπόγειων υδάτων</Greek>
+        <Arabic>مياه جوفية صالحة</Arabic>
+        <Turkish>Yeraltı Kuyusu</Turkish>
+        <Ukrainian>Свердловина підземних вод</Ukrainian>
+        <Italian>Pozzo sotterraneo</Italian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_IMPROVEMENT_HAMLET</Tag>
+        <English>Hamlet</English>
+        <French>
+            <Text>Hameau</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </French>
+        <German>
+            <Text>Weiler</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </German>
+        <Italian>
+            <Text>Casale:Casali</Text>
+            <Gender>Male</Gender>
+            <Plural>0:1</Plural>
+        </Italian>
+        <Spanish>
+            <Text>Caserío:Caseríos</Text>
+            <Gender>Male</Gender>
+            <Plural>0:1</Plural>
+        </Spanish>
+        <Finnish>pikkukylä:pikkukylän:pikkukylää:pikkukyläksi</Finnish>
+        <Hungarian>Falu</Hungarian>
+        <Polish>Osada</Polish>
+        <Russian>Деревня:Деревню:Деревни:Деревней:Деревне:Деревень</Russian>
+        <Japanese>村落</Japanese>
+        <Korean>작은 마을</Korean>
+        <ChineseSimp>小村</ChineseSimp>
+        <Czech>Osada</Czech>
+        <Portuguese>
+            <Text>Aldeia</Text>
+            <Gender>Female</Gender>
+            <Plural>0:1</Plural>
+        </Portuguese>
+        <Brazilian>Aldeia</Brazilian>
+        <Catalan>Caseria:Caseries</Catalan>
+        <Danish>Landsby</Danish>
+        <Greek>Χωριουδάκι</Greek>
+        <Arabic>قرية</Arabic>
+        <Turkish>Mezra</Turkish>
+        <Ukrainian>Село</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_IMPROVEMENT_HYBRID_FOREST</Tag>
+        <English>Hybrid Forest</English>
+        <French>
+            <Text>Forêt hybride</Text>
+            <Gender>Female</Gender>
+            <Plural>0</Plural>
+        </French>
+        <German>Hybrider Wald</German>
+        <Polish>Las Hybrydowy</Polish>
+        <French>
+            <Text>Forêt hybride</Text>
+            <Gender>Female</Gender>
+            <Plural>0</Plural>
+        </French>
+        <Russian>Гибридный лес</Russian>
+        <Japanese>多用性森林</Japanese>
+        <Korean>하이브리드 숲</Korean>
+        <Czech>Smíšený les</Czech>
+        <Spanish>Bosque híbrido</Spanish>
+        <Brazilian>Floresta Híbrida</Brazilian>
+        <Danish>Hybrid skov</Danish>
+        <Hungarian>Hibrid erdő</Hungarian>
+        <Portuguese>Floresta Híbrida</Portuguese>
+        <ChineseSimp>混合林</ChineseSimp>
+        <Greek>Υβριδικό δάσος</Greek>
+        <Italian>Foresta ibrida</Italian>
+        <Turkish>Hibrid Orman</Turkish>
+        <Ukrainian>Гібридний ліс</Ukrainian>
+        <Arabic>غابة هجينة</Arabic>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_IMPROVEMENT_ICON_BULLET</Tag>
+        <English>[NEWLINE][ICON_BULLET]</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_IMPROVEMENT_INDUSTRIAL_COMPLEX</Tag>
+        <English>Industrial Complex</English>
+        <French>Complexe industriel</French>
+        <Polish>Kompleks Przemysłowy</Polish>
+        <German>Industriekomplex</German>
+        <Korean>공업 단지</Korean>
+        <Czech>Výrobní komplex</Czech>
+        <Spanish>Polígono industrial</Spanish>
+        <Brazilian>Complexo Industrial</Brazilian>
+        <Danish>Industrielt kompleks</Danish>
+        <Hungarian>Ipari komplexum</Hungarian>
+        <Russian>Промышленный комплекс</Russian>
+        <Portuguese>Complexo Industrial</Portuguese>
+        <ChineseSimp>工业中心</ChineseSimp>
+        <Greek>Βιομηχανικό συγκρότημα</Greek>
+        <Italian>Complesso industriale</Italian>
+        <Turkish>Endüstri Kompleksi</Turkish>
+        <Ukrainian>Промисловий комплекс</Ukrainian>
+        <Arabic>مجمع صناعي</Arabic>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_IMPROVEMENT_JUNGLE_CAMP</Tag>
+        <English>Jungle Camp</English>
+        <French>Camp de jungle</French>
+        <German>Dschungelcamp</German>
+        <Polish>Obóz w Dëungli</Polish>
+        <Korean>정글 야영지</Korean>
+        <Czech>Tábor v džungli</Czech>
+        <Spanish>Campamento selvático</Spanish>
+        <Brazilian>Acampamento de Selva</Brazilian>
+        <Danish>Jungle Lejr</Danish>
+        <Hungarian>Dzsungel tábor</Hungarian>
+        <Russian>Лагерь в джунглях</Russian>
+        <Italian>Accampamento nella giungla</Italian>
+        <Portuguese>Acampamento de Selva</Portuguese>
+        <ChineseSimp>丛林营地</ChineseSimp>
+        <Greek>Κατασκήνωση ζούγκλας</Greek>
+        <Arabic>مخيم غابة</Arabic>
+        <Turkish>Tropikal Orman Kampı</Turkish>
+        <Ukrainian>Табір у джунглях</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_IMPROVEMENT_LAND_WORKED</Tag>
+        <English>Land Worked</English>
+        <French>
+            <Text>En travaux</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </French>
+        <German>
+            <Text>Bearbeitetes Land</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </German>
+        <Italian>
+            <Text>Terreno bonificato:Terreni bonificati</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Italian>
+        <Spanish>
+            <Text>Tierra trabajada:Tierras trabajadas</Text>
+            <Gender>Female</Gender>
+            <Plural>0:1</Plural>
+        </Spanish>
+        <Finnish>työmaa:työmaan:työmaata:työmaaksi</Finnish>
+        <Hungarian>Megmûvelt föld</Hungarian>
+        <Polish>Prace ládowe</Polish>
+        <Russian>Обрабатываемая земля</Russian>
+        <Japanese>陸地スクエア利用中</Japanese>
+        <Korean>밭</Korean>
+        <ChineseSimp>工作地块</ChineseSimp>
+        <Czech>Země využita</Czech>
+        <Portuguese>
+            <Text>Terra Trabalhada</Text>
+            <Gender>Female</Gender>
+            <Plural>0:1</Plural>
+        </Portuguese>
+        <Brazilian>Terra Trabalhada</Brazilian>
+        <Catalan>Terra treballada:Terres treballades</Catalan>
+        <Danish>Forarbejdet Jord</Danish>
+        <Greek>Γη που δουλεύτηκε</Greek>
+        <Turkish>Çalışan Arazi</Turkish>
+        <Ukrainian>Земля, що обробляється</Ukrainian>
+        <Arabic>أرض عمل</Arabic>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_IMPROVEMENT_LUMBERMILL</Tag>
+        <English>Lumbermill</English>
+        <French>
+            <Text>Scierie</Text>
+            <Gender>Female</Gender>
+            <Plural>0</Plural>
+        </French>
+        <German>
+            <Text>Sägewerk</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </German>
+        <Italian>
+            <Text>Segheria:Segherie</Text>
+            <Gender>Female</Gender>
+            <Plural>0:1</Plural>
+        </Italian>
+        <Spanish>
+            <Text>Aserradero:Aserraderos</Text>
+            <Gender>Male</Gender>
+            <Plural>0:1</Plural>
+        </Spanish>
+        <Finnish>saha:sahan:sahaa:sahaksi</Finnish>
+        <Hungarian>Fatelep</Hungarian>
+        <Polish>Tartak</Polish>
+        <Russian>Лесопилка:Лесопилку:Лесопилки:Лесопилкой:Лесопилке:Лесопилок</Russian>
+        <Japanese>製材所</Japanese>
+        <Korean>제재소</Korean>
+        <ChineseSimp>锯木场</ChineseSimp>
+        <Czech>Pila</Czech>
+        <Portuguese>
+            <Text>Serraria</Text>
+            <Gender>Female</Gender>
+            <Plural>0:1</Plural>
+        </Portuguese>
+        <Brazilian>Serraria</Brazilian>
+        <Catalan>Serradora:Serradores</Catalan>
+        <Danish>Savværk</Danish>
+        <Greek>Υλοτομείο</Greek>
+        <Turkish>Kereste Değirmeni</Turkish>
+        <Ukrainian>Лісопильня</Ukrainian>
+        <Arabic>طاحونة خشب</Arabic>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_IMPROVEMENT_MINE</Tag>
+        <English>Mine</English>
+        <Italian>
+            <Text>Miniera:Miniere</Text>
+            <Gender>Female</Gender>
+            <Plural>0:1</Plural>
+        </Italian>
+        <Spanish>
+            <Text>Mina:Minas</Text>
+            <Gender>Female</Gender>
+            <Plural>0:1</Plural>
+        </Spanish>
+        <Finnish>kaivos:kaivoksen:kaivosta:kaivokseksi</Finnish>
+        <Hungarian>Bánya</Hungarian>
+        <Polish>Kopalnia</Polish>
+        <Russian>Шахта:Шахту:Шахты:Шахтой:Шахте:Шахт</Russian>
+        <Japanese>鉱山</Japanese>
+        <Korean>광산</Korean>
+        <ChineseSimp>矿井</ChineseSimp>
+        <Czech>Důl</Czech>
+        <Portuguese>
+            <Text>Mina</Text>
+            <Gender>Female</Gender>
+            <Plural>0:1</Plural>
+        </Portuguese>
+        <Brazilian>Mina</Brazilian>
+        <Greek>Ορυχείο.</Greek>
+        <Catalan>Mina:Mines</Catalan>
+        <Arabic>منجم </Arabic>
+        <Turkish>Maden</Turkish>
+        <Ukrainian>Шахта</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_IMPROVEMENT_MODERN_MINE</Tag>
+        <English>Modern Mine</English>
+        <French>
+            <Text>Mine moderne</Text>
+            <Gender>Female</Gender>
+            <Plural>0</Plural>
+        </French>
+        <German>Moderne Mine</German>
+        <Polish>Nowoczesna Kopalnia</Polish>
+        <Russian>Современная шахта</Russian>
+        <Japanese>機械化鉱山</Japanese>
+        <Korean>현대 광산</Korean>
+        <Czech>Moderní důl</Czech>
+        <Spanish>Mina moderna</Spanish>
+        <Greek>Σύγχρονο ορυχείο</Greek>
+        <Brazilian>Mina Moderna</Brazilian>
+        <Danish>Moderne Mine</Danish>
+        <Hungarian>Modern bánya</Hungarian>
+        <Portuguese>Mina Moderna</Portuguese>
+        <ChineseSimp>现代矿井</ChineseSimp>
+        <Turkish>Modern Maden</Turkish>
+        <Ukrainian>Сучасна шахта</Ukrainian>
+        <Italian>Miniera moderna</Italian>
+        <Arabic>منجم حديث</Arabic>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_IMPROVEMENT_MORE_GROWTH</Tag>
+        <English>[ICON_BULLET]Gives terrain a higher chance to spread</English>
+        <French>[ICON_BULLET]Augmente les chances de développement du terrain</French>
+        <German>[ICON_BULLET]Gelände hat eine höhere Ausbreitungsschance</German>
+        <Italian>[ICON_BULLET]Dà al terreno una maggiore probabilità di espandersi</Italian>
+        <Spanish>[ICON_BULLET]La característica tiene más posibilidades de propagarse a otros terrenos</Spanish>
+        <Polish>[ICON_BULLET]Zwiększa szanse na rozpowszechnienie się lasu lub dëungli</Polish>
+        <Russian>[ICON_BULLET]Дает ландшафту больший шанс распространиться</Russian>
+        <Japanese>[ICON_BULLET]地形への普及確率を高める</Japanese>
+        <Korean>[ICON_BULLET]지형의 확장 가능성을 높입니다.</Korean>
+        <ChineseSimp>[ICON_BULLET]提升地形扩散几率</ChineseSimp>
+        <Czech>[ICON_BULLET]Terén má vyšší šanci na rozšíření se</Czech>
+        <Brazilian>[ICON_BULLET]Dá ao terreno uma chance maior de se difundir</Brazilian>
+        <Danish>[ICON_BULLET]Giver terræn en højere chance for at udbrede</Danish>
+        <Portuguese>[ICON_BULLET]Dá ao terreno uma chance maior de se difundir</Portuguese>
+        <Greek>[ICON_BULLET]Δίνει στο έδαφος περισσότερες πιθανότητες να εξαπλωθεί</Greek>
+        <Turkish>[ICON_BULLET] Araziyi yaymak için büyük bir şans verir</Turkish>
+        <Ukrainian>[ICON_BULLET]Дає ландшафту більший шанс розповсюдитися</Ukrainian>
+        <Hungarian>[ICON_BULLET]Nagyobb esély az adott típusú terület terjedésére</Hungarian>
+        <Arabic>[ICON_BULLET]يُعطي التربة فرصة كبيرة للإنتشار</Arabic>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_IMPROVEMENT_NO_BUILD_FRESH_WATER</Tag>
+        <English>[ICON_BULLET]Cannot be built near Fresh Water</English>
+        <French>[ICON_BULLET]Construction impossible près d'eau douce</French>
+        <German>[ICON_BULLET]Kann nicht in der Nähe von Süßwassergebieten errichtet werden</German>
+        <Italian>[ICON_BULLET]Non può essere costruito vicino all'acqua dolce</Italian>
+        <Spanish>[ICON_BULLET]No se puede construir cerca de agua dulce</Spanish>
+        <Finnish>[ICON_BULLET]Ei voi rakentaa lähelle suolatonta vettä</Finnish>
+        <Hungarian>[ICON_BULLET]Friss víz mellett nem építhetõ fel</Hungarian>
+        <Polish>[ICON_BULLET]Nie moëna zbudowaâ blisko éródła słodkiej wody.</Polish>
+        <Russian>[ICON_BULLET]Нельзя построить около пресной воды</Russian>
+        <Japanese>[ICON_BULLET]きれいな水の付近では建設不可</Japanese>
+        <Korean>[ICON_BULLET]담수 근처에서는 건설 불가</Korean>
+        <ChineseSimp>[ICON_BULLET]不能在水源附近建造</ChineseSimp>
+        <Czech>[ICON_BULLET]Nelze postavit poblíž zdroje vody</Czech>
+        <Portuguese>[ICON_BULLET]Não Pode ser Construído Próximo a Água Doce</Portuguese>
+        <Brazilian>[ICON_BULLET]Não Pode ser Construído Próximo a Água Doce</Brazilian>
+        <Catalan>[ICON_BULLET]No es pot construir arran d'aigua dolça</Catalan>
+        <Danish>[ICON_BULLET]Kan ikke bygges i nærheden af ferskvand</Danish>
+        <Greek>[ICON_BULLET]Δεν μπορεί να χτιστεί κοντά σε γλυκό νερό</Greek>
+        <Turkish>[ICON_BULLET] Tatlı su kenarında kurulamaz</Turkish>
+        <Ukrainian>[ICON_BULLET]Неможливо побудувати біля прісної води</Ukrainian>
+        <Arabic>[ICON_BULLET]لا يمكن بناءه بقرب مياه نظيفة</Arabic>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_IMPROVEMENT_OFFSHORE_PLATFORM</Tag>
+        <English>Offshore Platform</English>
+        <French>
+            <Text>Plate-forme offshore</Text>
+            <Gender>Female</Gender>
+            <Plural>0</Plural>
+        </French>
+        <German>
+            <Text>Bohrinsel</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </German>
+        <Italian>
+            <Text>Piattaforma petrolifera:Piattaforme petrolifere</Text>
+            <Gender>Female</Gender>
+            <Plural>0:1</Plural>
+        </Italian>
+        <Spanish>
+            <Text>Plataforma petrolífera:Plataformas petrolíferas</Text>
+            <Gender>Female</Gender>
+            <Plural>0:1</Plural>
+        </Spanish>
+        <Finnish>öljynporauslautta:öljynporauslautan:öljynporauslauttaa:öljynporauslautaksi</Finnish>
+        <Hungarian>Tengeri fúrótorony</Hungarian>
+        <Polish>Platforma wiertnicza</Polish>
+        <Russian>Шельфовая платформа:Шельфовую платформу:Шельфовой платформы:Шельфовой платформой:Шельфовой платформе:Шельфовых платформ</Russian>
+        <Japanese>洋上プラットフォーム</Japanese>
+        <Korean>해상 플랫폼</Korean>
+        <ChineseSimp>海上平台</ChineseSimp>
+        <Czech>Ropná plošina</Czech>
+        <Portuguese>
+            <Text>Plataforma Petrolífera</Text>
+            <Gender>Female</Gender>
+            <Plural>0:1</Plural>
+        </Portuguese>
+        <Brazilian>Plataforma Petrolífera</Brazilian>
+        <Catalan>Plataforma petrolífera:Plataformes petrolíferes</Catalan>
+        <Danish>Olieboreplatform</Danish>
+        <Greek>Πλατφόρμα ανοικτής θάλασσας</Greek>
+        <Turkish>Deniz Aşırı Platform</Turkish>
+        <Ukrainian>Шельфова платформа</Ukrainian>
+        <Arabic>منصة بحرية</Arabic>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_IMPROVEMENT_OLIVE_FARM</Tag>
+        <English>Olive Orchard</English>
+        <French>
+            <Text>Oliveraie</Text>
+            <Gender>Female</Gender>
+            <Plural>0</Plural>
+        </French>
+        <German>Olivenhain</German>
+        <Polish>Sad Oliwny</Polish>
+        <Russian>Оливковая роща</Russian>
+        <Japanese>オリーブ園</Japanese>
+        <Korean>올리브 과수원</Korean>
+        <Czech>Olivový sad</Czech>
+        <Spanish>Olivar</Spanish>
+        <Brazilian>Pomar de Oliveiras</Brazilian>
+        <Danish>Oliven plantagen</Danish>
+        <Hungarian>Olívakert</Hungarian>
+        <Italian>Uliveto:Uliveti</Italian>
+        <Portuguese>Pomar de Oliveiras</Portuguese>
+        <ChineseSimp>橄榄园</ChineseSimp>
+        <Greek>Ελαιώνας</Greek>
+        <Turkish>Zeytin Bahçesi</Turkish>
+        <Ukrainian>Оливкова ферма</Ukrainian>
+        <Arabic>بستان زيتون</Arabic>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_IMPROVEMENT_ONLY_BUILD_FLATLANDS</Tag>
+        <English>[ICON_BULLET]Can only be built on Flatlands</English>
+        <French>[ICON_BULLET]Construction uniquement sur les plaines</French>
+        <German>[ICON_BULLET]Kann nur im Flachland errichtet werden</German>
+        <Italian>[ICON_BULLET]Si può costruire solo in pianura</Italian>
+        <Spanish>[ICON_BULLET]Solo se puede construir en terreno llano</Spanish>
+        <Finnish>[ICON_BULLET]Rakennettavissa vain tasangolle</Finnish>
+        <Hungarian>[ICON_BULLET]Csak sík vidéken építhető fel</Hungarian>
+        <Polish>[ICON_BULLET]Moëe byâ budowane tylko na równinach</Polish>
+        <Russian>[ICON_BULLET]Может быть построено только на равнине</Russian>
+        <Japanese>[ICON_BULLET]平地でのみ建設可能</Japanese>
+        <Korean>[ICON_BULLET]평지에서만 건설 가능</Korean>
+        <ChineseSimp>[ICON_BULLET]只能在平地建造</ChineseSimp>
+        <Czech>[ICON_BULLET]Lze postavit pouze na rovinách</Czech>
+        <Portuguese>[ICON_BULLET]Só Pode Ser Construído em Terrenos Planos</Portuguese>
+        <Brazilian>[ICON_BULLET]Somente Pode Ser Construído em Terrenos Planos</Brazilian>
+        <Catalan>[ICON_BULLET]Només es pot construir en plans</Catalan>
+        <Danish>[ICON_BULLET]Kan kun bygges på flade sletter</Danish>
+        <Greek>[ICON_BULLET]Μπορεί να χτιστεί μόνο σε κάμπους</Greek>
+        <Turkish>[ICON_BULLET]Yalnızca Düz Arazilerde kurulabilir</Turkish>
+        <Ukrainian>[ICON_BULLET]Можна побудувати тільки на рівнині</Ukrainian>
+        <Arabic>[ICON_BULLET]يمكن بناءه فقط علي أرض مستوية</Arabic>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_IMPROVEMENT_PASTURE</Tag>
+        <English>Pasture</English>
+        <French>
+            <Text>Pâturage</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </French>
+        <German>
+            <Text>Weide</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </German>
+        <Italian>
+            <Text>Pascolo:Pascoli</Text>
+            <Gender>Male</Gender>
+            <Plural>0:1</Plural>
+        </Italian>
+        <Spanish>
+            <Text>Pastizal:Pastizales</Text>
+            <Gender>Male</Gender>
+            <Plural>0:1</Plural>
+        </Spanish>
+        <Finnish>laidunmaa:laidunmaan:laidunmaaa:laidunmaaksi</Finnish>
+        <Hungarian>Legelő</Hungarian>
+        <Polish>Pastwisko</Polish>
+        <Russian>Пастбище:Пастбище:Пастбища:Пастбищем:Пастбищу:Пастбищ</Russian>
+        <Japanese>牧草地</Japanese>
+        <Korean>목장</Korean>
+        <ChineseSimp>牧场</ChineseSimp>
+        <Czech>Pastvina</Czech>
+        <Portuguese>
+            <Text>Pastagem</Text>
+            <Gender>Male</Gender>
+            <Plural>0:1</Plural>
+        </Portuguese>
+        <Brazilian>Pasto</Brazilian>
+        <Catalan>Cleda:Cledes</Catalan>
+        <Danish>Græsning</Danish>
+        <Greek>Βοσκότοπος</Greek>
+        <Turkish>Mera</Turkish>
+        <Ukrainian>Пасовище</Ukrainian>
+        <Arabic>مَرعي</Arabic>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_IMPROVEMENT_PILLAGE_YIELDS</Tag>
+        <English>[ICON_BULLET]Pillage yields %d1_Num[ICON_GOLD] on average</English>
+        <French>[ICON_BULLET]Le pillage rapporte en moyenne %d1_Num[ICON_GOLD].</French>
+        <German>[ICON_BULLET]Eine Plünderung erzielt durchschnittlich %d1_Num[ICON_GOLD]</German>
+        <Italian>[ICON_BULLET]Saccheggia in media %d1_Num[ICON_GOLD] prodotti</Italian>
+        <Spanish>[ICON_BULLET]El saqueo reporta %d1_Num[ICON_GOLD] de media</Spanish>
+        <Hungarian>[ICON_BULLET]A zsákmányolás átlagosan %d1_Num[ICON_COMMERCE] aranyat hoz </Hungarian>
+        <Polish>[ICON_BULLET]Spládrowanie daje %d1_Num[ICON_GOLD] złota.</Polish>
+        <Finnish>[ICON_BULLET]Ryöstöjen tuotto keskimäärin %d1_Num[ICON_COMMERCE]</Finnish>
+        <Russian>[ICON_BULLET]Средний доход от грабежа %d1_Num[ICON_COMMERCE]</Russian>
+        <Japanese>[ICON_BULLET]1回の略奪につき平均%d1_Num[ICON_GOLD]が得られます。</Japanese>
+        <Korean>[ICON_BULLET]평균 %d1_Num[ICON_GOLD]를 약탈합니다.</Korean>
+        <ChineseSimp>[ICON_BULLET]进行劫掠平均可获得 %d1_Num[ICON_GOLD]</ChineseSimp>
+        <Czech>[ICON_BULLET]Drancování vynáší průměrně %d1_Num[ICON_GOLD]</Czech>
+        <Portuguese>[ICON_BULLET]Pilhagem Renderá em Média: %d1_Num[ICON_COMMERCE]</Portuguese>
+        <Brazilian>[ICON_BULLET]Pilhagem Renderá em Média: %d1_Num[ICON_COMMERCE]</Brazilian>
+        <Catalan>[ICON_BULLET]El saqueig reporta %d1_Num [ICON_COMMERCE] de mitjana</Catalan>
+        <Danish>[ICON_BULLET]Plyndring giver %d1_Num [ICON_GOLD] udbytte i gennemsnit</Danish>
+        <Greek>[ICON_BULLET]Λεηλασία αποδίδει %d1_Num[ICON_GOLD] κατά μέσο όρο</Greek>
+        <Turkish>[ICON_BULLET]Yağma verimi ortalama %d1_Num[ICON_GOLD]</Turkish>
+        <Ukrainian>[ICON_BULLET]Середній дохід від грабежу %d1_Num[ICON_COMMERCE]</Ukrainian>
+        <Arabic>[ICON_BULLET]عائدات النهب %d1_Num[ICON_GOLD] في المتوسط</Arabic>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_IMPROVEMENT_PLANTATION</Tag>
+        <English>Plantation</English>
+        <German>
+            <Text>Plantage</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </German>
+        <Italian>
+            <Text>Piantagione:Piantagioni</Text>
+            <Gender>Female</Gender>
+            <Plural>0:1</Plural>
+        </Italian>
+        <Spanish>
+            <Text>Plantación:Plantaciones</Text>
+            <Gender>Female</Gender>
+            <Plural>0:1</Plural>
+        </Spanish>
+        <Finnish>plantaasi:plantaasin:plantaasia:plantaasiksi</Finnish>
+        <Hungarian>Ültetvény</Hungarian>
+        <Polish>Plantacja</Polish>
+        <Russian>Плантация:Плантацию:Плантации:Плантацией:Плантации:Плантаций</Russian>
+        <Japanese>大規模農場</Japanese>
+        <Korean>대농장</Korean>
+        <ChineseSimp>种植园</ChineseSimp>
+        <Czech>Plantáž</Czech>
+        <Portuguese>
+            <Text>Plantação</Text>
+            <Gender>Female</Gender>
+            <Plural>0:1</Plural>
+        </Portuguese>
+        <Brazilian>Plantação</Brazilian>
+        <Catalan>Plantació:Plantacions</Catalan>
+        <Danish>Plantage</Danish>
+        <Greek>Φυτεία</Greek>
+        <Turkish>Ekim</Turkish>
+        <Ukrainian>Плантація</Ukrainian>
+        <Arabic>مزرعة</Arabic>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_IMPROVEMENT_QUARRY</Tag>
+        <English>Quarry</English>
+        <French>
+            <Text>Carrière</Text>
+            <Gender>Female</Gender>
+            <Plural>0</Plural>
+        </French>
+        <German>
+            <Text>Steinbruch</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </German>
+        <Italian>
+            <Text>Cava:Cave</Text>
+            <Gender>Female</Gender>
+            <Plural>0:1</Plural>
+        </Italian>
+        <Spanish>
+            <Text>Cantera:Canteras</Text>
+            <Gender>Female</Gender>
+            <Plural>0:1</Plural>
+        </Spanish>
+        <Finnish>kivilouhos:kivilouhoksen:kivilouhosta:kivilouhokseksi</Finnish>
+        <Hungarian>Kõfejtõ</Hungarian>
+        <Polish>Kamieniołom</Polish>
+        <Russian>Каменоломня:Каменоломню:Каменоломни:Каменоломней:Каменоломне:Каменоломен</Russian>
+        <Japanese>採石場</Japanese>
+        <Korean>채석장</Korean>
+        <ChineseSimp>采石场</ChineseSimp>
+        <Czech>Lom</Czech>
+        <Portuguese>
+            <Text>Pedreira</Text>
+            <Gender>Female</Gender>
+            <Plural>0:1</Plural>
+        </Portuguese>
+        <Brazilian>Pedreira</Brazilian>
+        <Catalan>Pedrera:Pedreres</Catalan>
+        <Danish>Stenbrud</Danish>
+        <Greek>Λατομείο</Greek>
+        <Turkish>Taş Ocağı</Turkish>
+        <Ukrainian>Каменоломня</Ukrainian>
+        <Arabic>مقلع</Arabic>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_IMPROVEMENT_REQUIRES</Tag>
+        <English>[ICON_BULLET]Requires [COLOR_HIGHLIGHT_TEXT][LINK=literal]%s1_ImpName[\LINK][COLOR_REVERT] </English>
+        <French>[ICON_BULLET]a besoin de : [COLOR_HIGHLIGHT_TEXT][LINK=literal]%s1_ImpName[\LINK][COLOR_REVERT] </French>
+        <German>[ICON_BULLET]Benötigt [COLOR_HIGHLIGHT_TEXT][LINK=literal]%s1_ImpName[\LINK][COLOR_REVERT]</German>
+        <Italian>[ICON_BULLET]Diventa [NUM1:un:una] [COLOR_HIGHLIGHT_TEXT][LINK=literal]%s1_ImpName[\LINK][COLOR_REVERT] </Italian>
+        <Spanish>[ICON_BULLET]Requiere [COLOR_HIGHLIGHT_TEXT][LINK=literal]%s1_ImpName[\LINK][COLOR_REVERT] </Spanish>
+        <Polish>[ICON_BULLET]Wymaga [COLOR_HIGHLIGHT_TEXT][LINK=literal]%s1_ImpName[\LINK][COLOR_REVERT] </Polish>
+        <Korean>[ICON_BULLET][COLOR_HIGHLIGHT_TEXT][LINK=literal]%s1_ImpName[\LINK][COLOR_REVERT] 필요함 </Korean>
+        <Czech>[ICON_BULLET]Vyžaduje [COLOR_HIGHLIGHT_TEXT][LINK=literal]%s1_ImpName[\LINK][COLOR_REVERT] </Czech>
+        <Brazilian>[ICON_BULLET]Requer: [COLOR_HIGHLIGHT_TEXT][LINK=literal]%s1_ImpName[\LINK][COLOR_REVERT] </Brazilian>
+        <Danish>[ICON_BULLET]Kræver[COLOR_HIGHLIGHT_TEXT][LINK=literal]%s1_ImpName[\LINK][COLOR_REVERT] </Danish>
+        <Hungarian>[ICON_BULLET][COLOR_HIGHLIGHT_TEXT][LINK=literal]%s1_ImpName[\LINK][COLOR_REVERT] szükséges</Hungarian>
+        <Russian>[ICON_BULLET]Требует [COLOR_HIGHLIGHT_TEXT][LINK=literal]%s1_ImpName[\LINK][COLOR_REVERT] </Russian>
+        <Portuguese>[ICON_BULLET]Requer: [COLOR_HIGHLIGHT_TEXT][LINK=literal]%s1_ImpName[\LINK][COLOR_REVERT] </Portuguese>
+        <ChineseSimp>[ICON_BULLET]需要 [COLOR_HIGHLIGHT_TEXT][LINK=literal]%s1_ImpName[\LINK][COLOR_REVERT]</ChineseSimp>
+        <Greek>[ICON_BULLET]Απαιτεί [COLOR_HIGHLIGHT_TEXT][LINK=literal]%s1_ImpName[\LINK][COLOR_REVERT] </Greek>
+        <Turkish>[ICON_BULLET]Gereken [COLOR_HIGHLIGHT_TEXT][LINK=literal]%s1_ImpName[\LINK][COLOR_REVERT] </Turkish>
+        <Ukrainian>[ICON_BULLET]Необхідно [COLOR_HIGHLIGHT_TEXT][LINK=literal]%s1_ImpName[\LINK][COLOR_REVERT]</Ukrainian>
+        <Arabic>[ICON_BULLET]يتطلب [COLOR_HIGHLIGHT_TEXT][LINK=literal]%s1_ImpName[\LINK][COLOR_REVERT] </Arabic>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_IMPROVEMENT_REQUIRES_RIVER</Tag>
+        <English>[ICON_BULLET]Requires River</English>
+        <French>[ICON_BULLET]Requiert une rivière</French>
+        <German>[ICON_BULLET]Erfordert einen Fluss</German>
+        <Italian>[ICON_BULLET]Richiede un fiume</Italian>
+        <Spanish>[ICON_BULLET]Requiere un río</Spanish>
+        <Finnish>[ICON_BULLET]Tarvitaan joki</Finnish>
+        <Hungarian>[ICON_BULLET]Folyó szükséges</Hungarian>
+        <Polish>[ICON_BULLET]Wymaga rzeki</Polish>
+        <Russian>[ICON_BULLET]Требуется река</Russian>
+        <Japanese>[ICON_BULLET]川が必要</Japanese>
+        <Korean>[ICON_BULLET]강이 필요</Korean>
+        <ChineseSimp>[ICON_BULLET]需要河流</ChineseSimp>
+        <Czech>[ICON_BULLET]Vyžaduje řeku</Czech>
+        <Portuguese>[ICON_BULLET]Requer: Rio</Portuguese>
+        <Brazilian>[ICON_BULLET]Requer: Rio</Brazilian>
+        <Catalan>[ICON_BULLET]Requereix un riu</Catalan>
+        <Danish>[ICON_BULLET]Kræver flod</Danish>
+        <Greek>[ICON_BULLET]Απαιτεί ποτάμι</Greek>
+        <Dutch>[ICON_BULLET]Vereist Rivier</Dutch>
+        <Ukrainian>[ICON_BULLET]Необхідна ріка</Ukrainian>
+        <Turkish>[ICON_BULLET]Nehir gerektirir</Turkish>
+        <Arabic>[ICON_BULLET]يتطلب نهر</Arabic>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_IMPROVEMENT_SAFARI</Tag>
+        <English>Safari</English>
+        <Russian>Сафари</Russian>
+        <Japanese>動物公園</Japanese>
+        <Korean>사파리</Korean>
+        <Hungarian>Szafari</Hungarian>
+        <Greek>Σαφάρι</Greek>
+        <ChineseSimp>商队</ChineseSimp>
+        <Ukrainian>Сафарі</Ukrainian>
+        <Arabic>سفاري</Arabic>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_IMPROVEMENT_SEA_AIR_DEFENSE</Tag>
+        <English>Seafort</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_IMPROVEMENT_SEA_AIR_DEFENSE_HELP</Tag>
+        <English>[ICON_BULLET]+50%% Air Defense</English>
+        <French>[ICON_BULLET]+50%% Défense aérienne</French>
+        <German>[ICON_BULLET]+50%% Luftverteidigung</German>
+        <Polish>[ICON_BULLET]+50%% obrony przeciwpowietrznej</Polish>
+        <Russian>[ICON_BULLET]+50%% Защиты от авиации</Russian>
+        <Japanese>[ICON_BULLET]+50%% 防空</Japanese>
+        <Czech>[ICON_BULLET]+50%% protivzdušná obrana</Czech>
+        <Spanish>[ICON_BULLET]+50%% a la defensa aérea</Spanish>
+        <Brazilian>[ICON_BULLET]Defesa Aérea: +50%%</Brazilian>
+        <Danish>[ICON_BULLET]+50%% Luftforsvar</Danish>
+        <Hungarian>[ICON_BULLET]+50%% légvédelem</Hungarian>
+        <Portuguese>[ICON_BULLET]Defesa Aérea: +50%%</Portuguese>
+        <ChineseSimp>[ICON_BULLET]+50%% 防空</ChineseSimp>
+        <Greek>[ICON_BULLET]+50%% αεράμυνα</Greek>
+        <Turkish>[ICON_BULLET]+50%% Hava Savunması</Turkish>
+        <Korean>[ICON_BULLET]대공방어 +50%%</Korean>
+        <Ukrainian>[ICON_BULLET]+50%% Захисту від авіації</Ukrainian>
+        <Italian>[ICON_BULLET] Difesa antiaerea +50%%</Italian>
+        <Arabic>[ICON_BULLET]+50%% دفاع جوي</Arabic>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_IMPROVEMENT_SEA_FORT</Tag>
+        <English>Aquatic Forcefield</English>
+        <French>Champ de force aquatique</French>
+        <German>Wasser-Schutzschild</German>
+        <Polish>Nawodne Pole Siłowe</Polish>
+        <Russian>Морское укрепление</Russian>
+        <Japanese>海上基地</Japanese>
+        <Korean>수중 포스필드</Korean>
+        <Czech>Vodní silové pole</Czech>
+        <Spanish>Campo de fuerza acuático</Spanish>
+        <Brazilian>Campo de Força Aquático</Brazilian>
+        <Hungarian>Vízi erőtér</Hungarian>
+        <Portuguese>Campo de Força Aquático</Portuguese>
+        <ChineseSimp>水力场</ChineseSimp>
+        <Greek>Υδάτινο δυναμικό πεδίο</Greek>
+        <Turkish>Akuatik Güç Alanı</Turkish>
+        <Ukrainian>Морське укріплення</Ukrainian>
+        <Italian>Campo di forza acquatico</Italian>
+        <Arabic>مجال طاقة مائي</Arabic>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_IMPROVEMENT_SHAFT_MINE</Tag>
+        <English>Shaft Mine</English>
+        <French>Puits de mine</French>
+        <German>Schachtmine</German>
+        <Polish>Kopalnia Szybowa</Polish>
+        <Russian>Глубокая шахта</Russian>
+        <Japanese>大鉱山</Japanese>
+        <Korean>수갱 광산</Korean>
+        <Czech>Šachtový důl</Czech>
+        <Spanish>Pozo minero</Spanish>
+        <Brazilian>Mina Vertical</Brazilian>
+        <Hungarian>Akna (bánya)</Hungarian>
+        <Portuguese>Mina Vertical</Portuguese>
+        <Italian>Miniera Verticale</Italian>
+        <ChineseSimp>竖井开采矿</ChineseSimp>
+        <Greek>Κατακόρυφο ορυχείο</Greek>
+        <Turkish>Şaft Madeni</Turkish>
+        <Ukrainian>Глибока шахта</Ukrainian>
+        <Arabic>فتحة منجم</Arabic>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_IMPROVEMENT_SILK_FARM</Tag>
+        <English>Silk Farm</English>
+        <French>
+            <Text>Culture de soie</Text>
+            <Gender>Female</Gender>
+            <Plural>0</Plural>
+        </French>
+        <German>Seidenfarm</German>
+        <Polish>Farma Jedwabiu</Polish>
+        <Russian>Шелковая ферма</Russian>
+        <Japanese>絹農園</Japanese>
+        <Korean>비단 농장</Korean>
+        <Czech>Farma hedvábí</Czech>
+        <Spanish>Cultivo de seda</Spanish>
+        <Brazilian>Fazenda de Seda</Brazilian>
+        <Danish>Silke Farm</Danish>
+        <Hungarian>Selyemgazdaság</Hungarian>
+        <Italian>Sericoltura:Sericolture</Italian>
+        <Portuguese>Exploração de Seda</Portuguese>
+        <ChineseSimp>丝织园</ChineseSimp>
+        <Greek>Αγρόκτημα μεταξιού</Greek>
+        <Turkish>İpek Çiftliği</Turkish>
+        <Ukrainian>Шовкова ферма</Ukrainian>
+        <Arabic>مزرعة حرير</Arabic>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_IMPROVEMENT_SUBMERGED_TOWN</Tag>
+        <English>Submerged Town</English>
+        <French>
+            <Text>Ville sous-marine</Text>
+            <Gender>Female</Gender>
+            <Plural>0</Plural>
+        </French>
+        <German>Unterwasserstadt</German>
+        <Polish>Zatopione miasto</Polish>
+        <Russian>Подводный город</Russian>
+        <Japanese>水上都市</Japanese>
+        <Korean>수중 소도시</Korean>
+        <Czech>Ponořené město</Czech>
+        <Spanish>Asentamiento submarino</Spanish>
+        <Brazilian>Cidade Submersa</Brazilian>
+        <Danish>Undersøisk by</Danish>
+        <Hungarian>Süllyesztett város</Hungarian>
+        <Portuguese>Cidade Submersa</Portuguese>
+        <ChineseSimp>淹没的城镇</ChineseSimp>
+        <Greek>Υποθαλάσσια πόλη</Greek>
+        <Turkish>Batık Kasaba</Turkish>
+        <Ukrainian>Підводне місто</Ukrainian>
+        <Italian>Città sommersa</Italian>
+        <Arabic>مزرعة غارقة</Arabic>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_IMPROVEMENT_TOWN</Tag>
+        <English>Town</English>
+        <French>
+            <Text>Ville</Text>
+            <Gender>Female</Gender>
+            <Plural>0</Plural>
+        </French>
+        <German>
+            <Text>Gemeinde</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </German>
+        <Italian>
+            <Text>Paese:Paesi</Text>
+            <Gender>Female</Gender>
+            <Plural>0:1</Plural>
+        </Italian>
+        <Spanish>
+            <Text>Pueblo:Pueblos</Text>
+            <Gender>Male</Gender>
+            <Plural>0:1</Plural>
+        </Spanish>
+        <Finnish>lähiö:lähiön:lähiötä:lähiöksi</Finnish>
+        <Hungarian>Kisváros</Hungarian>
+        <Polish>Miasteczko</Polish>
+        <Russian>Городок:Городок:Городка:Городком:Городку:Городков</Russian>
+        <Japanese>町</Japanese>
+        <Korean>소도시</Korean>
+        <ChineseSimp>小镇</ChineseSimp>
+        <Czech>Městečko</Czech>
+        <Portuguese>
+            <Text>Vila</Text>
+            <Gender>Female</Gender>
+            <Plural>0:1</Plural>
+        </Portuguese>
+        <Brazilian>Vila</Brazilian>
+        <Greek>Πόλη</Greek>
+        <Catalan>Poble:Pobles</Catalan>
+        <Danish>Lille By</Danish>
+        <Turkish>Kasaba</Turkish>
+        <Ukrainian>Містечко</Ukrainian>
+        <Arabic>مدينة</Arabic>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_IMPROVEMENT_TREEFARM</Tag>
+        <English>Treefarm</English>
+        <French>Ferme arboricole</French>
+        <German>Baumschule</German>
+        <Polish>Plantacja Drzew</Polish>
+        <Russian>Древесная ферма</Russian>
+        <Japanese>植林地</Japanese>
+        <Korean>나무 농장</Korean>
+        <Czech>Farma na dřevo</Czech>
+        <Spanish>Plantación de árboles</Spanish>
+        <Brazilian>Fazenda de Árvores</Brazilian>
+        <Danish>Træfarm</Danish>
+        <Hungarian>Fagazdaság</Hungarian>
+        <Portuguese>Exploração agrícola de árvores</Portuguese>
+        <ChineseSimp>林场 </ChineseSimp>
+        <Greek>Φυτώριο δέντρων</Greek>
+        <Turkish>Ağaç Tarlası</Turkish>
+        <Ukrainian>Деревна ферма</Ukrainian>
+        <Italian>Silvicoltura:Silvicolture</Italian>
+        <Arabic>مزرعة أشجار</Arabic>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_IMPROVEMENT_VILLAGE</Tag>
+        <English>Village</English>
+        <German>
+            <Text>Dorf</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </German>
+        <Italian>
+            <Text>Villaggio:Villaggi</Text>
+            <Gender>Male</Gender>
+            <Plural>0:1</Plural>
+        </Italian>
+        <Spanish>
+            <Text>Aldea:Aldeas</Text>
+            <Gender>Female</Gender>
+            <Plural>0:1</Plural>
+        </Spanish>
+        <Finnish>kylä:kylän:kylää:kyläksi</Finnish>
+        <Hungarian>Község</Hungarian>
+        <Polish>Wioska</Polish>
+        <Russian>Село:Село:Села:Селом:Селу:Сел</Russian>
+        <Japanese>村</Japanese>
+        <Korean>마을</Korean>
+        <ChineseSimp>大村</ChineseSimp>
+        <Czech>Vesnice</Czech>
+        <Portuguese>
+            <Text>Vilarejo</Text>
+            <Gender>Male</Gender>
+            <Plural>0:1</Plural>
+        </Portuguese>
+        <Brazilian>Vilarejo</Brazilian>
+        <Greek>Χωριό</Greek>
+        <Catalan>Aldea:Aldees</Catalan>
+        <Danish>Landsby</Danish>
+        <Turkish>Köy</Turkish>
+        <Ukrainian>Село</Ukrainian>
+        <Arabic>قرية</Arabic>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_IMPROVEMENT_WATER_WORKED</Tag>
+        <English>Water Worked</English>
+        <French>
+            <Text>En travaux</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </French>
+        <German>
+            <Text>Bearbeitetes Wasser</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </German>
+        <Italian>
+            <Text>Irrigazione:Irrigazioni</Text>
+            <Gender>Female</Gender>
+            <Plural>0:1</Plural>
+        </Italian>
+        <Spanish>
+            <Text>Agua faenada:Aguas faenadas</Text>
+            <Gender>Female</Gender>
+            <Plural>0:1</Plural>
+        </Spanish>
+        <Finnish>vesityömaa:vesityömaan:vesityömaata:vesityömaaksi</Finnish>
+        <Hungarian>Kihasznált vizek</Hungarian>
+        <Polish>Nawadnianie</Polish>
+        <Russian>Обрабатываемая вода</Russian>
+        <Japanese>海洋スクエア利用中</Japanese>
+        <Korean>논</Korean>
+        <ChineseSimp>工作水域</ChineseSimp>
+        <Czech>Voda využita</Czech>
+        <Portuguese>
+            <Text>Água Trabalhada</Text>
+            <Gender>Female</Gender>
+            <Plural>0:1</Plural>
+        </Portuguese>
+        <Brazilian>Água Trabalhada</Brazilian>
+        <Catalan>Aigua pescada:Aigües pescades</Catalan>
+        <Greek>Νερό που δουλέυτηκε</Greek>
+        <Turkish>Çalışan Su</Turkish>
+        <Ukrainian>Вода, що обробляється</Ukrainian>
+        <Arabic>مياه عمل</Arabic>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_IMPROVEMENT_WATERMILL</Tag>
+        <English>Watermill</English>
+        <French>
+            <Text>Moulin à eau</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </French>
+        <German>
+            <Text>Wassermühle</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </German>
+        <Italian>
+            <Text>Mulino ad acqua:Mulini ad acqua</Text>
+            <Gender>Male</Gender>
+            <Plural>0:1</Plural>
+        </Italian>
+        <Spanish>
+            <Text>Molino de agua:Molinos de agua</Text>
+            <Gender>Male</Gender>
+            <Plural>0:1</Plural>
+        </Spanish>
+        <Finnish>vesimylly:vesimyllyn:vesimyllyä:vesimyllyksi</Finnish>
+        <Hungarian>Vizimalom</Hungarian>
+        <Polish>Młyn wodny</Polish>
+        <Russian>Водяная мельница:Водяную мельницу:Водяной мельницы:Водяной мельницей:Водяной мельнице:Водяных мельниц</Russian>
+        <Japanese>水車</Japanese>
+        <Korean>물레방앗간</Korean>
+        <ChineseSimp>水力磨坊</ChineseSimp>
+        <Czech>Vodní mlýn</Czech>
+        <Portuguese>
+            <Text>Moinho de Água</Text>
+            <Gender>Male</Gender>
+            <Plural>0:1</Plural>
+        </Portuguese>
+        <Brazilian>Moinho de Água</Brazilian>
+        <Catalan>Molí d'aigua:Molins d'aigua</Catalan>
+        <Danish>Vandmølle</Danish>
+        <Greek>Νερόμυλος</Greek>
+        <Turkish>Su Değirmeni</Turkish>
+        <Ukrainian>Водяний млин</Ukrainian>
+        <Arabic>طاحونة مياه</Arabic>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_IMPROVEMENT_WELL</Tag>
+        <English>Well</English>
+        <French>
+            <Text>Puits</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </French>
+        <German>
+            <Text>Quelle</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </German>
+        <Italian>
+            <Text>Pozzo:Pozzi</Text>
+            <Gender>Male</Gender>
+            <Plural>0:1</Plural>
+        </Italian>
+        <Spanish>
+            <Text>Pozo:Pozos</Text>
+            <Gender>Male</Gender>
+            <Plural>0:1</Plural>
+        </Spanish>
+        <Finnish>öljylähde:öljylähteen:öljylähdettä:öljylähteeksi</Finnish>
+        <Hungarian>Fúrótorony</Hungarian>
+        <Polish>Szyb naftowy</Polish>
+        <Russian>Скважина:Скважину:Скважины:Скважиной:Скважине:Скважин</Russian>
+        <Japanese>油井</Japanese>
+        <Korean>유정</Korean>
+        <ChineseSimp>油井</ChineseSimp>
+        <Czech>Vrt</Czech>
+        <Portuguese>
+            <Text>Poço de petróleo</Text>
+            <Gender>Male</Gender>
+            <Plural>0:1</Plural>
+        </Portuguese>
+        <Brazilian>Captador de Petróleo</Brazilian>
+        <Greek>Πηγάδι.</Greek>
+        <Catalan>Pou:Pous</Catalan>
+        <Danish>Brønd</Danish>
+        <Turkish>Kuyu</Turkish>
+        <Ukrainian>Свердловина</Ukrainian>
+        <Arabic>حسناً</Arabic>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_IMPROVEMENT_WHALING_BOATS</Tag>
+        <English>Whaling Boats</English>
+        <French>
+            <Text>Baleiniers</Text>
+            <Gender>Male</Gender>
+            <Plural>1</Plural>
+        </French>
+        <German>
+            <Text>Walfänger</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </German>
+        <Italian>
+            <Text>Baleniera:Baleniere</Text>
+            <Gender>Female</Gender>
+            <Plural>0:1</Plural>
+        </Italian>
+        <Spanish>
+            <Text>Barco ballenero:Barcos balleneros</Text>
+            <Gender>Male</Gender>
+            <Plural>0:1</Plural>
+        </Spanish>
+        <Finnish>valaanpyyntialus:valaanpyyntialuksen:valaanpyyntialusta:valaanpyyntialukseksi</Finnish>
+        <Hungarian>Bálnavadász hajó</Hungarian>
+        <Polish>Okręt wielorybniczy</Polish>
+        <Russian>Вельбот:Вельбот:Вельбота:Вельботом:Вельботу:Вельботами</Russian>
+        <Japanese>捕鯨船</Japanese>
+        <Korean>포경선</Korean>
+        <ChineseSimp>捕鲸船</ChineseSimp>
+        <Czech>Velrybářské lodě</Czech>
+        <Portuguese>
+            <Text>Barco Baleeiro</Text>
+            <Gender>Male</Gender>
+            <Plural>0:1</Plural>
+        </Portuguese>
+        <Brazilian>Barco Baleeiro</Brazilian>
+        <Catalan>Balener:Baleners</Catalan>
+        <Danish>Hvalfangst både</Danish>
+        <Greek>Φαλαινοθηρικά σκάφη</Greek>
+        <Turkish>Balina Botları</Turkish>
+        <Ukrainian>Вельбот</Ukrainian>
+        <Arabic>قوارب حيتان</Arabic>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_IMPROVEMENT_WINDFARM</Tag>
+        <English>Windfarm</English>
+        <Czech>Větrná farma</Czech>
+        <Danish>Vindmøllepark</Danish>
+        <Spanish>Parque eólico</Spanish>
+        <French>Parc éolien</French>
+        <Hungarian>Szélerőmű</Hungarian>
+        <Portuguese>Parque eólico</Portuguese>
+        <Brazilian>Fazenda Eólica</Brazilian>
+        <Russian>Ветровая электростанция</Russian>
+        <German>Windpark</German>
+        <ChineseSimp>风力发电厂</ChineseSimp>
+        <Greek>Αιολικό πάρκο</Greek>
+        <Polish>Elektrownia wiatrowa</Polish>
+        <Turkish>Rüzgar Tarlası</Turkish>
+        <Korean>풍력 발전</Korean>
+        <Ukrainian>Вітрова електростанція</Ukrainian>
+        <Italian>Parco eolico:Parchi eolici</Italian>
+        <Arabic>مزرعة رياح</Arabic>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_IMPROVEMENT_WINDMILL</Tag>
+        <English>Windmill</English>
+        <French>
+            <Text>Moulin à vent</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </French>
+        <German>
+            <Text>Windmühle</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </German>
+        <Italian>
+            <Text>Mulino a vento:Mulini a vento</Text>
+            <Gender>Male</Gender>
+            <Plural>0:1</Plural>
+        </Italian>
+        <Spanish>
+            <Text>Molino de viento:Molinos de viento</Text>
+            <Gender>Male</Gender>
+            <Plural>0:1</Plural>
+        </Spanish>
+        <Finnish>tuulimylly:tuulimyllyn:tuulimyllyä:tuulimyllyksi</Finnish>
+        <Hungarian>Szélmalom</Hungarian>
+        <Polish>Wiatrak</Polish>
+        <Russian>Ветряная мельница:Ветряную мельницу:Ветряной мельницы:Ветряной мельницей:Ветряной мельнице:Ветряных мельниц</Russian>
+        <Japanese>風車</Japanese>
+        <Korean>풍차</Korean>
+        <ChineseSimp>风力磨坊</ChineseSimp>
+        <Czech>Větrný mlýn</Czech>
+        <Portuguese>
+            <Text>Moinho de Vento</Text>
+            <Gender>Male</Gender>
+            <Plural>0:1</Plural>
+        </Portuguese>
+        <Brazilian>Moinho de Vento</Brazilian>
+        <Greek>Ανεμόμυλος</Greek>
+        <Catalan>Molí de vent:Molins de vent</Catalan>
+        <Danish>Vindmølle</Danish>
+        <Turkish>Yel Değirmeni</Turkish>
+        <Ukrainian>Вітровий млин</Ukrainian>
+        <Arabic>طاحونة رياح</Arabic>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_IMPROVEMENT_WINDTRAP</Tag>
+        <English>Windtrap</English>
+        <French>Piège à vent</French>
+        <German>Windfalle</German>
+        <Polish>Elektrownia Wiatrowa</Polish>
+        <Russian>Ветроловушка</Russian>
+        <Korean>윈드트랩</Korean>
+        <Czech>Větrolap</Czech>
+        <Spanish>Trampa de viento</Spanish>
+        <Brazilian>Captador de Vento</Brazilian>
+        <Danish>Vindfælde</Danish>
+        <Hungarian>Szélcsapda</Hungarian>
+        <Portuguese>Captador de Vento</Portuguese>
+        <ChineseSimp>风力发电站</ChineseSimp>
+        <Greek>Ανεμοπαγίδα</Greek>
+        <Turkish>Rüzgar Tuzağı</Turkish>
+        <Ukrainian>Вітровловлювач</Ukrainian>
+        <Italian>Condensatore atmosferico</Italian>
+        <Arabic>لغم هوائي</Arabic>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_IMPROVEMENT_WINERY</Tag>
+        <English>Winery</English>
+        <French>
+            <Text>Exploitation vinicole</Text>
+            <Gender>Female</Gender>
+            <Plural>0</Plural>
+        </French>
+        <German>
+            <Text>Weingut</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </German>
+        <Italian>
+            <Text>Azienda vinicola:Aziende vinicole</Text>
+            <Gender>Female</Gender>
+            <Plural>0:1</Plural>
+        </Italian>
+        <Spanish>
+            <Text>Viñedo:Viñedos</Text>
+            <Gender>Female</Gender>
+            <Plural>0:1</Plural>
+        </Spanish>
+        <Finnish>viinitila:viinitilan:viinitilaa:viinitilaksi</Finnish>
+        <Hungarian>Borászat</Hungarian>
+        <Polish>Winnica</Polish>
+        <Russian>Винодельня:Винодельню:Винодельни:Винодельней:Винодельне:Виноделен</Russian>
+        <Japanese>ワイン醸造所</Japanese>
+        <Korean>포도주 양조장</Korean>
+        <ChineseSimp>酿酒坊</ChineseSimp>
+        <Czech>Vinice</Czech>
+        <Portuguese>
+            <Text>Exploração Vinícola</Text>
+            <Gender>Female</Gender>
+            <Plural>0:1</Plural>
+        </Portuguese>
+        <Brazilian>Vinícola</Brazilian>
+        <Catalan>Vinya:Vinyes</Catalan>
+        <Danish>Vingård</Danish>
+        <Greek>Οινοποιείο</Greek>
+        <Turkish>Şaraphane</Turkish>
+        <Ukrainian>Винарня</Ukrainian>
+        <Arabic>مصنع خمرة</Arabic>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_IMPROVEMENT_WITH_TECH</Tag>
+        <English>[ICON_BULLET]%D1_Change%F2_YieldIcon with [COLOR_TECH_TEXT]%s3_TechName[COLOR_REVERT]</English>
+        <French>[ICON_BULLET]%D1_Change%F2_YieldIcon avec : [COLOR_TECH_TEXT]%s3_TechName[COLOR_REVERT]</French>
+        <German>[ICON_BULLET]%D1_Change%F2_YieldIcon mit der Technologie [COLOR_TECH_TEXT]%s3_TechName[COLOR_REVERT]</German>
+        <Italian>[ICON_BULLET]%D1_Change%F2_YieldIcon con [NUM3:il:la:gli:le] [COLOR_TECH_TEXT]%s3_TechName[COLOR_REVERT]</Italian>
+        <Spanish>[ICON_BULLET]%D1_Change%F2_YieldIcon con [NUM3:el:la:los:las] [COLOR_TECH_TEXT]%s3_TechName[COLOR_REVERT]</Spanish>
+        <Finnish>[ICON_BULLET]%D1_Change%F2_YieldIcon kun keksitty [COLOR_TECH_TEXT]%s3_TechName[COLOR_REVERT]</Finnish>
+        <Polish>[ICON_BULLET]%D1_Change%F2_YieldIcon z [COLOR_TECH_TEXT]%s3_TechName[COLOR_REVERT]</Polish>
+        <Russian>[ICON_BULLET]%D1_Change%F2_YieldIcon при знании [COLOR_TECH_TEXT]%s3:3_TechName[COLOR_REVERT]</Russian>
+        <Japanese>[ICON_BULLET] [COLOR_TECH_TEXT]%s3_TechName[COLOR_REVERT]があれば、%F2_YieldIcon%D1_Change</Japanese>
+        <Korean>[ICON_BULLET] [COLOR_TECH_TEXT]%s3_TechName[COLOR_REVERT] 기술이 있으면, %D1_Change%F2_YieldIcon</Korean>
+        <ChineseSimp>[ICON_BULLET]%D1_Change%F2_YieldIcon 需要 [COLOR_TECH_TEXT]%s3_TechName[COLOR_REVERT]</ChineseSimp>
+        <Czech>[ICON_BULLET]%D1_Change%F2_YieldIcon s [COLOR_TECH_TEXT]%s3_TechName[COLOR_REVERT]</Czech>
+        <Portuguese>[ICON_BULLET]%D1_Change %F2_YieldIcon com [COLOR_TECH_TEXT]%s3_TechName[COLOR_REVERT]</Portuguese>
+        <Brazilian>[ICON_BULLET]%D1_Change %F2_YieldIcon com [COLOR_TECH_TEXT]%s3_TechName[COLOR_REVERT]</Brazilian>
+        <Catalan>[ICON_BULLET]%D1_Change %F2_YieldIcon amb [COLOR_TECH_TEXT]%s3_TechName[COLOR_REVERT]</Catalan>
+        <Greek>[ICON_BULLET]%D1_Change%F2_YieldIcon με [COLOR_TECH_TEXT]%s3_TechName[COLOR_REVERT]</Greek>
+        <Turkish>[ICON_BULLET]%D1_Change%F2_YieldIcon ile [COLOR_TECH_TEXT]%s3_TechName[COLOR_REVERT]</Turkish>
+        <Ukrainian>[ICON_BULLET]%D1_Change%F2_YieldIcon при знанні [COLOR_TECH_TEXT]%s3:3_TechName[COLOR_REVERT]</Ukrainian>
+        <Hungarian>[ICON_BULLET]%D1_Change%F2_YieldIcon a(z) [COLOR_TECH_TEXT]%s3_TechName[COLOR_REVERT] technológiával</Hungarian>
+        <Arabic>[ICON_BULLET]%D1_تغيير%F2_YieldIcon مع [COLOR_TECH_TEXT]%s3_TechName[COLOR_REVERT]</Arabic>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_IMPROVEMENT_WOODCUTTER</Tag>
+        <English>Woodcutter</English>
+        <French>Cabane de bûcheron</French>
+        <Polish>Obóz Drwali</Polish>
+        <German>Holzfäller</German>
+        <Czech>Dřevorubectví</Czech>
+        <Spanish>Leñador</Spanish>
+        <Greek>Ξυλοκόπος</Greek>
+        <Brazilian>Madeireira</Brazilian>
+        <Danish>Skovhugger</Danish>
+        <Hungarian>Favágó</Hungarian>
+        <Russian>Лесоруб</Russian>
+        <Portuguese>Madeireira</Portuguese>
+        <Italian>Taglialegna:Taglialegna</Italian>
+        <ChineseSimp>锯木厂</ChineseSimp>
+        <Turkish>Oduncu</Turkish>
+        <Korean>벌목지</Korean>
+        <Ukrainian>Лісоруб</Ukrainian>
+        <Arabic>قاطع أخشاب</Arabic>
+        <Japanese>木工所</Japanese>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_IMPROVEMENT_WORKSHOP</Tag>
+        <English>Workshop</English>
+        <French>
+            <Text>Atelier</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </French>
+        <German>
+            <Text>Werkstatt</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </German>
+        <Italian>
+            <Text>Bottega:Botteghe</Text>
+            <Gender>Female</Gender>
+            <Plural>0:1</Plural>
+        </Italian>
+        <Spanish>
+            <Text>Taller:Talleres</Text>
+            <Gender>Male</Gender>
+            <Plural>0:1</Plural>
+        </Spanish>
+        <Finnish>työpaja:työpajan:työpajaa:työpajaksi</Finnish>
+        <Hungarian>Mûhely</Hungarian>
+        <Polish>Warsztat</Polish>
+        <Russian>Мастерская:Мастерскую:Мастерской:Мастерской:Мастерской:Мастерских</Russian>
+        <Japanese>工房</Japanese>
+        <Korean>작업장</Korean>
+        <ChineseSimp>工场</ChineseSimp>
+        <Czech>Dílna</Czech>
+        <Portuguese>
+            <Text>Oficina</Text>
+            <Gender>Female</Gender>
+            <Plural>0:1</Plural>
+        </Portuguese>
+        <Brazilian>Oficina</Brazilian>
+        <Catalan>Taller:Tallers</Catalan>
+        <Danish>Værksted</Danish>
+        <Greek>Εργαστήριο</Greek>
+        <Turkish>Atölye</Turkish>
+        <Ukrainian>Майстерня</Ukrainian>
+        <Arabic>ورشة عمل</Arabic>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_IMPROVEMENT_XFACTORY</Tag>
+        <English>Industry</English>
+        <French>
+            <Text>Industrie</Text>
+            <Gender>Female</Gender>
+            <Plural>0</Plural>
+        </French>
+        <German>Industrie</German>
+        <Polish>Fabryka</Polish>
+        <Czech>Továrna</Czech>
+        <Spanish>Fábrica</Spanish>
+        <Greek>Βιομηχανία</Greek>
+        <Brazilian>Indústria</Brazilian>
+        <Danish>Industri</Danish>
+        <Hungarian>Ipar</Hungarian>
+        <Russian>Промышленность</Russian>
+        <Portuguese>Indústria</Portuguese>
+        <ChineseSimp>工业</ChineseSimp>
+        <Turkish>Endüstri</Turkish>
+        <Korean>산업단지</Korean>
+        <Ukrainian>Промисловість</Ukrainian>
+        <Italian>Industria:Industrie</Italian>
+        <Arabic>صناعة</Arabic>
+    </TEXT>
+</Civ4GameText>

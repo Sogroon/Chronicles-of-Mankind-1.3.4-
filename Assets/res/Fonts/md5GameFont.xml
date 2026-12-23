@@ -1,0 +1,12 @@
+<?xml version="1.0"?>
+<!-- Enter here the md5 checksums of the GameFont so the launcher can switch between Latin and Asian gamefont -->
+<root>	
+	<Asian>
+		<gf75>5a3afe567397ffd3bc3276df0ebb71cd</gf75>
+        <gf100>7015dbac6c9d0cdb928b99e4175b33a6</gf100>
+	</Asian>
+	<Latin>
+		<gf75>c0ffdc504dff6422f00c3a2bbe4d03f0</gf75>
+        <gf100>4e1f722cc066e91c9bf4efbd9297d139</gf100>
+	</Latin>
+</root>

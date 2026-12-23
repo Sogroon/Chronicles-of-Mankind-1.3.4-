@@ -1,0 +1,16 @@
+<?xml version="1.0"?>
+<!-- Sid Meier's Civilization 4 Beyond the Sword -->
+<!-- Modified by the Civ Gold Team -->
+<!-- -->
+<Civ4ArtDefines xmlns="x-schema:Eyadema_CIV4ArtDefinesSchema.xml">
+	<LeaderheadArtInfos>
+		<LeaderheadArtInfo>
+			<Type>ART_DEF_LEADER_EYADEMA</Type>
+			<Button>art/Eyadema/Eyadema.dds</Button>
+			<NIF>art/Eyadema/fdr.nif</NIF>
+			<KFM>art/Eyadema/fdr.kfm</KFM>
+			<NoShaderNIF>art/Eyadema/fdr_noshader.nif</NoShaderNIF>
+			<BackgroundKFM>art/Eyadema/fdr_bg.kfm</BackgroundKFM>
+		</LeaderheadArtInfo>
+	</LeaderheadArtInfos>
+</Civ4ArtDefines>

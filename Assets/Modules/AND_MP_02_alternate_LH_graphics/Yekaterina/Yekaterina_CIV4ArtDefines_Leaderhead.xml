@@ -1,0 +1,16 @@
+<?xml version="1.0"?>
+<!-- Sid Meier's Civilization 4 Beyond the Sword -->
+<!-- Modified by the Civ Gold Team -->
+<!-- -->
+<Civ4ArtDefines xmlns="x-schema:Hselassie_CIV4ArtDefinesSchema.xml">
+	<LeaderheadArtInfos>
+		<LeaderheadArtInfo>
+			<Type>ART_DEF_LEADER_CATHERINE</Type>
+			<Button>Art/Leaderheads/Yekaterina/Button_Yekaterina.dds</Button>
+			<NIF>Art/Leaderheads/Yekaterina/catherine.nif</NIF>
+			<KFM>Art/Leaderheads/Yekaterina/catherine.kfm</KFM>
+			<NoShaderNIF>Art/Leaderheads/Yekaterina/catherine.nif</NoShaderNIF>
+			<BackgroundKFM>Art/Leaderheads/Yekaterina/catherine_BG.kfm</BackgroundKFM>
+		</LeaderheadArtInfo>
+	</LeaderheadArtInfos>
+</Civ4ArtDefines>

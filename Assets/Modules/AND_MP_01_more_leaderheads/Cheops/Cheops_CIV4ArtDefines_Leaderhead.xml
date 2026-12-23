@@ -1,0 +1,16 @@
+<?xml version="1.0"?>
+<!-- Sid Meier's Civilization 4 Beyond the Sword -->
+<!-- Modified by the Civ Gold Team -->
+<!-- -->
+<Civ4ArtDefines xmlns="x-schema:Cheops_CIV4ArtDefinesSchema.xml">
+	<LeaderheadArtInfos>
+		<LeaderheadArtInfo>
+			<Type>ART_DEF_LEADER_CHEOPS</Type>
+			<Button>art/Cheops/Cheops.dds</Button>
+			<NIF>art/Cheops/Amenhotep_III.nif</NIF>
+			<KFM>art/Cheops/Darius.kfm</KFM>
+			<NoShaderNIF>art/Cheops/Darius_Nonshader.nif</NoShaderNIF>
+			<BackgroundKFM>art/Cheops/Darius_BG.kfm</BackgroundKFM>
+		</LeaderheadArtInfo>
+	</LeaderheadArtInfos>
+</Civ4ArtDefines>

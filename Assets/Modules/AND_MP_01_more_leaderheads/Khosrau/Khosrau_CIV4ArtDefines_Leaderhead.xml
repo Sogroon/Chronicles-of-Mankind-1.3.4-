@@ -1,0 +1,16 @@
+<?xml version="1.0"?>
+<!-- Sid Meier's Civilization 4 Beyond the Sword -->
+<!-- Modified by the Civ Gold Team -->
+<!-- -->
+<Civ4ArtDefines xmlns="x-schema:Khosrau_CIV4ArtDefinesSchema.xml">
+	<LeaderheadArtInfos>
+		<LeaderheadArtInfo>
+			<Type>ART_DEF_LEADER_KHOSRAU</Type>
+			<Button>art/Khosrau/Khosrau_Button.dds</Button>
+			<NIF>art/Khosrau/Suryavarman.nif</NIF>
+			<KFM>art/Khosrau/Suryavarman.kfm</KFM>
+			<NoShaderNIF>art/Khosrau/Suryavarman_BG.nif</NoShaderNIF>
+			<BackgroundKFM>art/Khosrau/Suryavarman_BG.kfm</BackgroundKFM>
+		</LeaderheadArtInfo>
+	</LeaderheadArtInfos>
+</Civ4ArtDefines>

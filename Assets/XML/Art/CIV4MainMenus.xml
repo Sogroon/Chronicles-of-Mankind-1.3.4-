@@ -1,0 +1,62 @@
+<?xml version="1.0"?>
+<!-- edited with XMLSPY v2004 rel. 2 U (http://www.xmlspy.com) by Alex Mantzaris (Firaxis Games) -->
+<!-- Sid Meier's Civilization 4 -->
+<!-- Copyright Firaxis Games 2005 -->
+<!-- -->
+<!-- Main Menu Infos -->
+<Civ4MainMenus xmlns="x-schema:CIV4ArtDefinesSchema.xml">
+	<MainMenus>
+		<MainMenu>
+			<Type>MAIN_MENU_VANILLA</Type>
+			<Description>Civilization IV</Description>
+			<Scene>MAINMENU_SCENE_VANILLA</Scene>
+			<SceneNoShader>MAINMENU_SCENE_VANILLA</SceneNoShader>
+			<Soundtrack>AS2D_OPENING_MENU_VANILLA</Soundtrack>
+			<Loading>CHRONICLES_LOAD_00</Loading>
+            <Loading1>CHRONICLES_LOAD_01</Loading1>
+            <Loading2>CHRONICLES_LOAD_02</Loading2>
+            <Loading3>CHRONICLES_LOAD_03</Loading3>
+            <Loading4>CHRONICLES_LOAD_04</Loading4>
+			<LoadingSlideshow>MAINMENU_SLIDESHOW_LOAD</LoadingSlideshow>
+		</MainMenu>
+		<MainMenu>
+			<Type>MAIN_MENU_WARLORDS</Type>
+			<Description>Warlords</Description>
+			<Scene>MAINMENU_SCENE_WARLORDS</Scene>
+			<SceneNoShader>MAINMENU_SCENE_NO_SHADER</SceneNoShader>
+			<Soundtrack>AS2D_OPENING_MENU_WARLORDS</Soundtrack>
+			<Loading>CHRONICLES_LOAD_10</Loading>
+            <Loading1>CHRONICLES_LOAD_11</Loading1>
+            <Loading2>CHRONICLES_LOAD_12</Loading2>
+            <Loading3>CHRONICLES_LOAD_13</Loading3>
+            <Loading4>CHRONICLES_LOAD_14</Loading4>
+			<LoadingSlideshow>MAINMENU_SLIDESHOW_LOAD_WARLORDS</LoadingSlideshow>
+		</MainMenu>
+		<MainMenu>
+			<Type>MAIN_MENU_CLASSICAL</Type>
+			<Description>BTS Classical</Description>
+			<Scene>MAINMENU_SCENE_CLASSICAL</Scene>
+			<SceneNoShader>MAINMENU_SCENE_CLASSICAL</SceneNoShader>
+			<Soundtrack>AS2D_OPENING_MENU</Soundtrack>
+			<Loading>CHRONICLES_LOAD_20</Loading>
+            <Loading1>CHRONICLES_LOAD_21</Loading1>
+            <Loading2>CHRONICLES_LOAD_22</Loading2>
+            <Loading3>CHRONICLES_LOAD_23</Loading3>
+            <Loading4>CHRONICLES_LOAD_24</Loading4>
+			<LoadingSlideshow>MAINMENU_SLIDESHOW_LOAD_CLASSICAL</LoadingSlideshow>
+		</MainMenu>
+		<MainMenu>
+			<Type>MAIN_MENU_AND</Type>
+			<Description>RoM A New Dawn</Description>
+			<Scene>MAINMENU_SCENE_AND</Scene>
+			<SceneNoShader>MAINMENU_SCENE_AND</SceneNoShader>
+			<Soundtrack>AS2D_OPENING_MENU_VANILLA</Soundtrack>
+			<Loading>MAINMENU_LOAD_0</Loading>
+            <Loading1>MAINMENU_LOAD_1</Loading1>
+            <Loading2>MAINMENU_LOAD_2</Loading2>
+            <Loading3>MAINMENU_LOAD_3</Loading3>
+            <Loading4>MAINMENU_LOAD_4</Loading4>
+			<LoadingSlideshow>MAINMENU_SLIDESHOW_LOAD_CLASSICAL</LoadingSlideshow>
+		</MainMenu>
+	</MainMenus>
+</Civ4MainMenus>

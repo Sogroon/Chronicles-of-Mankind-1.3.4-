@@ -1,0 +1,10 @@
+<?xml version="1.0"?>
+<root>
+    <name>Mega Pack: More Leaderheads for Vanilla Civs</name>
+    <version>3.1</version>
+    <extrafiles>
+    <!-- Add here all the files located outsite the mod Modules/ folder which are part of the mod. This will allow mod uninstallation. The parameter "default" should be set to 1 if the listed file replace a default mod file (= can't remove it without causing bug). Set it to 0 if this is safe to remove it. -->
+       <file default="0">assets/MegaPack1.fpk</file>
+       <file default="0">assets/MegaPack2.fpk</file>
+    </extrafiles>
+</root>

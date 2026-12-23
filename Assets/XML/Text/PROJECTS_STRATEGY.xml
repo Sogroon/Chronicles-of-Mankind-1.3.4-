@@ -1,0 +1,259 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Civ4GameText>
+    <TEXT>
+        <Tag>TXT_KEY_PROJECT_APOLLO_NEW_STRATEGY</Tag>
+        <English>Apollo Program provides +2 happiness and +5% culture in all cities.</English>
+        <Spanish>El programa Apolo provee +2 de felicidad y +5% cultura en todas las ciudades.</Spanish>
+        <Russian>Программа "Аполлон" даёт +2 счастья и +5% культуры во всех городах.</Russian>
+        <Italian>Il Programma Apollo fornisce +2[ICON_HAPPY]  e +5% cultura a tutte le città.</Italian>
+        <Turkish>Apollo projesi, tüm şehirlere +2 mutluluk ve +5% kültür sağlar.</Turkish>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_PROJECT_APOLLO_PROGRAM_STRATEGY</Tag>
+        <English>Required to build any spaceship parts.</English>
+        <French>Requis pour construire tous les composants du vaisseau spatial.</French>
+        <German>Wird für den Bau von Raumschiffteilen benötigt.</German>
+        <Italian>Richiesto per costruire i componenti dell'astronave.</Italian>
+        <Spanish>Necesario para construir cualquier pieza de la nave espacial.</Spanish>
+        <Finnish>Tarvitaan, jotta voi rakentaa avaruusaluksen osia.</Finnish>
+        <Hungarian>Elõfeltétele, hogy építhesd az Ûrhajó részeit.</Hungarian>
+        <Polish>Jest wymagany do budowy jakiejkolwiek częäci statku kosmicznego.</Polish>
+        <Russian>Необходим, чтобы построить любую из частей космического корабля.</Russian>
+        <Japanese>宇宙船のパーツをつくるのに必要です。</Japanese>
+        <Korean>우주선의 부품을 만드는데 필요합니다.</Korean>
+        <ChineseSimp>用于建造太空飞船组件。</ChineseSimp>
+        <Czech>Požadováno ke stavbě všech součástí vesmírné lodi.</Czech>
+        <Portuguese>Requerido Para Construir Qualquer Parte da Nave Espacial.</Portuguese>
+        <Brazilian>Requerido Para Construir Qualquer Parte da Nave Espacial.</Brazilian>
+        <Catalan>Necessari per poder construir qualsevol peça de la nau espacial.</Catalan>
+        <Danish>Kræves for at bygge rumskibsdele.</Danish>
+        <Turkish>Herhangi bir uzay gemisi parçası inşaa edebilmeniz için gereklidir.</Turkish>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_PROJECT_EDEN_STRATEGY</Tag>
+        <English>Completing the [COLOR_BUILDING_TEXT]Eden Project[COLOR_REVERT] improves all terrain within your cultural borders by one level.</English>
+        <French>Terminer le [COLOR_BUILDING_TEXT]projet Eden[COLOR_REVERT] améliore tous les terrains à l'intérieur des frontières d'un niveau.</French>
+        <German>Die Vollendung des [COLOR_BUILDING_TEXT]Eden-Projektes[COLOR_REVERT] verbessert alle Geländefelder innerhalb Deiner kulturellen Grenzen um eine Stufe.</German>
+        <Polish>Ukończony [COLOR_BUILDING_TEXT]Projekt Eden[COLOR_REVERT] ulepsza cały teren w Twoich granicach kulturowych o 1 poziom.</Polish>
+        <Russian>Завершение [COLOR_BUILDING_TEXT]Проекта Эдем[COLOR_REVERT] улучшает всю территорию внутри ваших культурных границ на один уровень. </Russian>
+        <Czech>Dokončení [COLOR_BUILDING_TEXT]Projektu Eden [COLOR_REVERT] vylepší všechen terén tvého území o jednu úroveň.</Czech>
+        <Spanish>Completar el [COLOR_BUILDING_TEXT]proyecto Eden[COLOR_REVERT] mejora todo el terreno dentro de las fronteras culturales en un nivel.</Spanish>
+        <Brazilian>A Conclusão do [COLOR_BUILDING_TEXT]Projeto Éden[COLOR_REVERT] melhora em um nível todos os terrenos nas suas fronteiras culturais.</Brazilian>
+        <Italian>Il completamento del [COLOR_BUILDING_TEXT]Progetto Eden[COLOR_REVERT] migliora di un livello tutti i terreni all'interno dei tuoi confini culturali.</Italian>
+        <Portuguese>A Conclusão do [COLOR_BUILDING_TEXT]Projeto Éden[COLOR_REVERT] melhora em um nível todos os terrenos nas suas fronteiras culturais.</Portuguese>
+        <ChineseSimp>完成[COLOR_BUILDING_TEXT]伊甸园计划[COLOR_REVERT]将使您的文化范围内的全部地块改善一级。</ChineseSimp>
+        <Turkish>[COLOR_BUILDING_TEXT]Cennet Projesi[COLOR_REVERT] tamamlandığında, kültürel sınırlarınız içindeki alanları bir seviye geliştirir.</Turkish>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_PROJECT_ENCYCLOPEDIE_STRATEGY</Tag>
+        <English>Grants all techs founded by 3 other civilizations.</English>
+        <French>Fournit toutes les technologies découvertes par 3 autres civilisations.</French>
+        <Polish>Dostarcza wszystkie technologie wynalezione przez przynajmniej 3 inne cywilizacje.</Polish>
+        <Czech>Poskytne všechny technologie vyzkoumané 3 dalšími civilizacemi.</Czech>
+        <Spanish>Concede a todos los técnicos fundados por 3 otras civilizaciones.</Spanish>
+        <Brazilian>Concede todas as tecnologias descobertas por 3 outras civilizações.</Brazilian>
+        <German>Gewährt alle Technologien von 3 anderen Zivilisationen.</German>
+        <Italian>Garantisce tutte le tecnologie scoperte da altre 3 civiltà.</Italian>
+        <Portuguese>Concede todas as tecnologias descobertas por 3 outras civilizações.</Portuguese>
+        <Russian>Предоставляет технологии, известные другим 3 цивилизациям..</Russian>
+        <ChineseSimp>获得所有已被3个其他文明掌握的技术。</ChineseSimp>
+        <Turkish>Diğer 3 uygarlık tarafından bulunan tüm teknolojileri verir.</Turkish>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_PROJECT_FIRST_CLONED_MAMMAL_STRATEGY</Tag>
+        <English>Enables cloning laboratory for everyone.</English>
+        <French>Permet les laboratoires de clonage pour tout le monde.</French>
+        <Polish>Umożliwia Laboratorium Klonowania dla wszystkich graczy.</Polish>
+        <Czech>Všem zpřístupní klonovací laboratoř.</Czech>
+        <Spanish>Permite la clonación laboratorio para todo el mundo.</Spanish>
+        <Brazilian>Permite Clonagem Laboratorial a todos.</Brazilian>
+        <German>Aktiviert das Klonlabor für jedermann.</German>
+        <Italian>Sblocca per tutti i giocatori i laboratori di clonaggio.</Italian>
+        <Portuguese>Permite Clonagem Laboratorial a todos.</Portuguese>
+        <Russian>Открывает для всех лаборатории по клонированию.</Russian>
+        <ChineseSimp>允许所有文明建造克隆实验室</ChineseSimp>
+        <Turkish>Herkes icin klonlama laboratuvarlarini saglar.</Turkish>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_PROJECT_HUBBLE_STRATEGY</Tag>
+        <English>Enables Deep Space Research Institute for everyone.</English>
+        <French>Permet les instituts de recherche spatiale profonde pour tout le monde.</French>
+        <Polish>Umożliwia Deep Space Research Institute dla wszystkich graczy</Polish>
+        <Czech>Všem zpřístupní Institut pro výzkum hlubokého vesmíru</Czech>
+        <Spanish>Permite el Instituto de Investigación Espacial Profundo para todo el mundo.</Spanish>
+        <Brazilian>Permite a todos o Instituto de Pesquisas do Espaço Profundo.</Brazilian>
+        <German>Aktiviert das Weltraumforschungsinstitut für jedermann.</German>
+        <Italian>Permette a tutti la costruzione dell'Istituto di ricerca dello spazio profondo.</Italian>
+        <Portuguese>Permite a todos o Instituto de Pesquisas do Espaço Profundo.</Portuguese>
+        <Russian>Открывает для всех Институт по изучению глубокого космоса.</Russian>
+        <ChineseSimp>允许所有文明建造深空研究院</ChineseSimp>
+        <Turkish>Herkes icin Derin Uzay Arastirma Enstitusunu saglar.</Turkish>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_PROJECT_IMF_STRATEGY</Tag>
+        <English>Allows all civilizations to build World Bank national wonder.</English>
+        <French>Permet à toutes les civilisations à bâtir la merveille nationale "banque mondiale".</French>
+        <Polish>Pozwala wszystkim cywilizacjom wybudować cud narodowy: Bank Światowy.</Polish>
+        <Czech>Umožní všem civilizacím postavit národní div Světová banku.</Czech>
+        <Spanish>Permite que todas las civilizaciones construirse la maravilla nacional del Banco Mundial.</Spanish>
+        <Brazilian>Permite a todas as civilizações a construção da Maravilha Nacional Banco Mundial</Brazilian>
+        <German>Erlaubt allen Zivilisationen den Bau des Nationalen Wunders Weltbank.</German>
+        <Italian>Permette a tutte le civiltà di costruire la meraviglia nazionale Banca Mondiale.</Italian>
+        <Portuguese>Permite a todas as civilizações a construção da Maravilha Nacional Banco Mundial</Portuguese>
+        <ChineseSimp>允许所有文明建造国家奇迹世界银行</ChineseSimp>
+        <Russian>Позволяет всем цивилизациям строить национальное чудо Всемирный Банк.</Russian>
+        <Turkish>Tum uygarliklar icin Dunya Bankasi ulusal harikasina izin verir.</Turkish>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_PROJECT_IST_STRATEGY</Tag>
+        <English>Enables Space Laboratories for everyone.</English>
+        <French>Permet les laboratoires spatiaux pour tout le monde.</French>
+        <Polish>Umożliwia Laboratorium Kosmiczne dla wszystkich graczy. </Polish>
+        <Czech>Všem zpřístupní Vesmírné laboratoře</Czech>
+        <Spanish>Permite a laboratorios espaciales para todo el mundo.</Spanish>
+        <Brazilian>Permite Laboratórios Espaciais a todos.</Brazilian>
+        <German>Aktiviert das Weltraumlabor für jedermann.</German>
+        <Italian>Sblocca i Laboratori Spaziali per tutti i giocatori.</Italian>
+        <Portuguese>Permite Laboratórios Espaciais a todos.</Portuguese>
+        <Russian>Открывает космические лаборатории для всех.</Russian>
+        <ChineseSimp>允许所有文明建造太空实验室。</ChineseSimp>
+        <Turkish>Herkes icin Uzay Laboratuvarlarina izin verir.</Turkish>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_PROJECT_ITER_STRATEGY</Tag>
+        <English>Allows all civilizations to build Fusion Power Plant national wonders once they have researched fusion tech.</English>
+        <French>Permet à toutes les civilisations de construire la merveille nationale centrale à fusion une fois la fusion découverte.</French>
+        <Polish>Pozwala wszystkim cywilizacjom wybudowanie cudu narodowego Fuzyjna Elektrownia zaraz po wynalezieniu Fuzji.</Polish>
+        <Czech>Umožní všem civilizacím postavit národní div Fúzní elektrárna, jakmile vyzkoumají technologii fúze.</Czech>
+        <Spanish>Permite que todas las civilizaciones construirse las maravillas nacionales de planta de energía de fusión una vez que han desarrollado la tecnología de fusión.</Spanish>
+        <Brazilian>Permite a todas as civilizações que descobrirem a tecnologia de fusão a construção da Maravilha Nacional Usina a Fusão.</Brazilian>
+        <German>Ermöglicht alle Zivilisationen, die die Fusionstechnik erforscht haben, das nationale Wunder Fusionskraftwerk zu bauen.</German>
+        <Portuguese>Permite a todas as civilizações que descobrirem a tecnologia de fusão a construção da Maravilha Nacional Usina a Fusão.</Portuguese>
+        <Italian>Permette a tutte le civiltà di costruire la meraviglia nazionale "Centrale a Fusione" una volta che hanno ricercato la tecnologia Fusione.</Italian>
+        <ChineseSimp>允许所有文明在拥有核聚变科技后建造国家奇观核聚变电站。</ChineseSimp>
+        <Russian>Позволяет всем цивилизациям строить национальное чудо Термоядерная Электростанция как только они исследуют технологию Термоядерный Синтез.</Russian>
+        <Turkish>Tum uygarliklarin Fuzyon Elektrik Santrali ulusal harikasini fuzyon teknolojisini gelistirdiklerinde insaa etmelerine izin verir.</Turkish>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_PROJECT_MANHATTAN_PROJECT_STRATEGY</Tag>
+        <English>Enables [COLOR_UNIT_TEXT]ICBMs[COLOR_REVERT] and [COLOR_BUILDING_TEXT]Bomb Shelters[COLOR_REVERT] for all players.</English>
+        <French>Permet de construire des [COLOR_UNIT_TEXT]missiles intercontinentaux[COLOR_REVERT] et des [COLOR_BUILDING_TEXT]abris antiaériens[COLOR_REVERT] pour tous les joueurs.</French>
+        <German>Ermöglicht allen Spielern den Bau von [COLOR_UNIT_TEXT]ICBMs[COLOR_REVERT] und [COLOR_BUILDING_TEXT]Luftschutzkellern[COLOR_REVERT]:</German>
+        <Italian>Permette la realizzazione di [COLOR_UNIT_TEXT]ICBM[COLOR_REVERT] e [COLOR_BUILDING_TEXT]rifugi antiatomici[COLOR_REVERT] per tutti i giocatori.</Italian>
+        <Spanish>Activa los [COLOR_UNIT_TEXT]ICBM[COLOR_REVERT] y los [COLOR_BUILDING_TEXT]Refugios antiaéreos[COLOR_REVERT] para todos los jugadores.</Spanish>
+        <Finnish>Mahdollistaa [COLOR_UNIT_TEXT]ydinohjukset[COLOR_REVERT] ja [COLOR_BUILDING_TEXT]pommisuojat[COLOR_REVERT] kaikille pelaajille.</Finnish>
+        <Hungarian>Lehetõvé teszi [COLOR_UNIT_TEXT]ICBM[COLOR_REVERT] töltetek gyártását, illetve [COLOR_BUILDING_TEXT]Óvõhelyek[COLOR_REVERT] épéítését - valamennyi játékos számára.</Hungarian>
+        <Polish>Umoëliwia tworzenie [COLOR_UNIT_TEXT]Pocisków Jádrowych[COLOR_REVERT] oraz [COLOR_BUILDING_TEXT]Schronów Przeciwatomowych[COLOR_REVERT] wszystkim graczom.</Polish>
+        <Russian>Дает возможность строить [COLOR_UNIT_TEXT]МБРы[COLOR_REVERT] и [COLOR_BUILDING_TEXT]Бомбоубежища[COLOR_REVERT] для всех игроков.</Russian>
+        <Japanese>すべてのプレイヤーが[COLOR_UNIT_TEXT]ICBM[COLOR_REVERT]と[COLOR_BUILDING_TEXT]核シェルター[COLOR_REVERT]を使えるようになります。</Japanese>
+        <Korean>모든 플레이어가 [COLOR_UNIT_TEXT]대륙간 탄도미사일[COLOR_REVERT]과 [COLOR_BUILDING_TEXT]방공호[COLOR_REVERT]를 사용할 수 있습니다.</Korean>
+        <ChineseSimp>所有玩家可建造[COLOR_UNIT_TEXT]战略导弹[COLOR_REVERT]与[COLOR_BUILDING_TEXT]防空洞[COLOR_REVERT]。</ChineseSimp>
+        <Czech>Všem hráčům zpřístupní [COLOR_UNIT_TEXT]ICBM[COLOR_REVERT] a [COLOR_BUILDING_TEXT]Protiletecký kryt[COLOR_REVERT].</Czech>
+        <Portuguese>Permite [COLOR_UNIT_TEXT]Mísseis Balísticos Inter-Continentais[COLOR_REVERT] e [COLOR_BUILDING_TEXT]Abrigos Nucleares[COLOR_REVERT] a Todos os Jogadores.</Portuguese>
+        <Brazilian>Permite [COLOR_UNIT_TEXT]Mísseis Balísticos Inter-Continentais[COLOR_REVERT] e [COLOR_BUILDING_TEXT]Abrigos Nucleares[COLOR_REVERT] a Todos os Jogadores.</Brazilian>
+        <Catalan>Permet construir [COLOR_UNIT_TEXT]ICBM[COLOR_REVERT] i [COLOR_BUILDING_TEXT]refugis antinuclears[COLOR_REVERT] a tots els jugadors.</Catalan>
+        <Turkish>Tum oyunculara [COLOR_UNIT_TEXT]KABF[COLOR_REVET] ve [COLOR_BUILDING_TEXT]Siginaklar[COLOR_REVERT] icin izin verir.</Turkish>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_PROJECT_MISSILE_DEFENCE_STRATEGY</Tag>
+        <English>Build the two Anti-Missile defenses in addition to SDI to further increase your national security and help keep you safe from enemy nukes. Although all three projects may give you 100% nuke-safe, be aware of smart-evading nukes.</English>
+        <French>Construire les défenses anti-missile pour améliorer encore plus la sécurité nationale et pour vous protéger des missiles ennemis. Bien que ces projets vous rendent 100% protégé, attention aux missiles intelligents.</French>
+        <German>Baut die zwei Anti-Flugkörper Abwehr zusätzlich zum SDI um die nationale Sicherheit zu erhöhen und hilft von feindlichen Atomwaffen sicher zu bleiben. Auch wenn alle drei Projekte 100%-ige nukleare Sicherheit garantieren, sei gerwarnt vor smart-ausweichenden Atomwaffen.</German>
+        <Italian>Build this system to drop enemy nukes from the sky.</Italian>
+        <Spanish>Build this system to drop enemy nukes from the sky.</Spanish>
+        <Polish>Zbuduj ten system by niszczyâ wrogie pociski jádrowe w powietrzu.</Polish>
+        <Czech>Postav oba protiraketové štíty spolu s SDI, abys více zvýšil národní bezpečnost a chránil se proti nepřátelským hlavicím. Přestože všechny tři projekty poskytují 100% ochranu, nezapomeň na chytře naváděné typy hlavic.</Czech>
+        <Brazilian>Construa as duas Defesas Anti-Mísseis em adição à IED para aumentar sua segurança nacional ainda mais e ajudá-lo a manter-se seguro contra armas nucleares inimigas. Embora todos os três projetos possam lhe dar 100% de segurança contra armas nucleares, esteja ciente das armas nucleares de evasão inteligente.</Brazilian>
+        <Portuguese>Construa as duas Defesas Anti-Mísseis em adição à IED para aumentar sua segurança nacional ainda mais e ajudá-lo a manter-se seguro contra armas nucleares inimigas. Embora todos os três projetos possam lhe dar 100% de segurança contra armas nucleares, esteja ciente das armas nucleares de evasão inteligente.</Portuguese>
+        <ChineseSimp>在SDI之外再建设两个反导防御系统，可以进一步增强您的国家安全，帮助防御敌方核武器。尽管这三个项目可以给你百分之百的核安全，但还是要小心灵巧规避型核弹。</ChineseSimp>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_PROJECT_PENICILLIN_STRATEGY</Tag>
+        <English>[COLOR_PROJECT_TEXT]Penicillin[COLOR_REVERT] provides +3 [ICON_HEALTH] in all cities across the globe and +1 [ICON_HAPPY] in all of your cities.</English>
+        <French>La [COLOR_PROJECT_TEXT]pénicilline[COLOR_REVERT] procure +3 [ICON_HEALTH] dans toutes les villes du monde et +1 [ICON_HAPPY] dans toutes vos villes.</French>
+        <Polish>La [COLOR_PROJECT_TEXT]pénicilline[COLOR_REVERT] procure +3 [ICON_HEALTH] dans toutes les villes du monde et +1 [ICON_HAPPY] dans toutes vos villes.</Polish>
+        <Czech>[COLOR_PROJECT_TEXT]Penicilín[COLOR_REVERT] poskytuje +3 [ICON_HEALTH] ve všech městech na planetě a +1 [ICON_HAPPY] ve všech tvých městech.</Czech>
+        <Spanish>La [COLOR_PROJECT_TEXT]penicilina[COLOR_REVERT] proporciona +3 [ICON_HEALTH] en todas las ciudades a lo largo del globo y +1 [ICON_HAPPY] en todas tus ciudades.</Spanish>
+        <Brazilian>[COLOR_PROJECT_TEXT]Penicilina[COLOR_REVERT] fornece +3 [ICON_HEALTH] em todas as cidades ao redor do globo e +1 [ICON_HAPPY] em todas as suas cidades.</Brazilian>
+        <German>[COLOR_PROJECT_TEXT]Penicillin [COLOR_REVERT] liefert +3 [ICON_HEALTH] in allen Städten auf der ganzen Welt und +1 [ICON_HAPPY] in allen Ihren Städten.</German>
+        <Italian>[COLOR_PROJECT_TEXT]Penicillina[COLOR_REVERT] produce +3 [ICON_HEALTH] in tutte le città del globo e +1 [ICON_HAPPY] in tutte le tue città.</Italian>
+        <Portuguese>[COLOR_PROJECT_TEXT]Penicilina[COLOR_REVERT] fornece +3 [ICON_HEALTH] em todas as cidades ao redor do globo e +1 [ICON_HAPPY] em todas as suas cidades.</Portuguese>
+        <Russian>[COLOR_PROJECT_TEXT]Пенициллин[COLOR_REVERT] обеспечивает +3 [ICON_HEALTH] во всех городах планеты, и +1 [ICON_HAPPY] во всех городах Вашей страны..</Russian>
+        <ChineseSimp>[COLOR_PROJECT_TEXT]青霉素[COLOR_REVERT] 提供 +3 [ICON_HEALTH]在全球所有城市，提供 +1 [ICON_HAPPY]在你的所有城市.</ChineseSimp>
+        <Turkish>[COLOR_PROJECT_TEXT]Penisilin[COLOR_REVERT] tum dunya ustundeki sehirlere +3[ICON_HEALTH] ve tum sehilerinize +1[ICON_HAPPY] saglar.</Turkish>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_PROJECT_SDI_STRATEGY</Tag>
+        <English>+75%% chance of intercepting [COLOR_UNIT_TEXT]ICBMs[COLOR_REVERT].</English>
+        <French>+75%% de chance d'intercepter les [COLOR_UNIT_TEXT]missiles intercontinentaux[COLOR_REVERT].</French>
+        <German>75%% größere Chance, [COLOR_UNIT_TEXT]ICBMs[COLOR_REVERT] abzufangen.</German>
+        <Italian>+75% di probabilità di intercettare gli [COLOR_UNIT_TEXT]ICBM[COLOR_REVERT].</Italian>
+        <Spanish>+75%% a la probabilidad de interceptar [COLOR_UNIT_TEXT]ICBM[COLOR_REVERT].</Spanish>
+        <Finnish>+75%% mahdollisuus torjua [COLOR_UNIT_TEXT]ydinohjuksia[COLOR_REVERT].</Finnish>
+        <Hungarian>Ennek meglétével +75%% nagyobb az esély ellenséges [COLOR_UNIT_TEXT]ICBM-ek[COLOR_REVERT] semlegesítésére.</Hungarian>
+        <Polish>+75% szans na przechwycenie [COLOR_UNIT_TEXT]pocisków jádrowych[COLOR_REVERT].</Polish>
+        <Russian>Шанс перехватить [COLOR_UNIT_TEXT]МБРы[COLOR_REVERT] повышается на +75%%.</Russian>
+        <Japanese>[COLOR_UNIT_TEXT]ICBM[COLOR_REVERT]を撃ち落とせる確率が75%%上昇します。</Japanese>
+        <Korean>[COLOR_UNIT_TEXT]대륙간 탄도미사일[COLOR_REVERT] 75%% 요격 확률.</Korean>
+        <ChineseSimp>+75%%几率拦截[COLOR_UNIT_TEXT]战略导弹[COLOR_REVERT]。</ChineseSimp>
+        <Czech>+75%% šance na sestřelení [COLOR_UNIT_TEXT]ICBM[COLOR_REVERT].</Czech>
+        <Portuguese>+75%% de probabilidade de interceptar [COLOR_UNIT_TEXT]ICBMs[COLOR_REVERT].</Portuguese>
+        <Brazilian>+75%% de probabilidade de interceptar [COLOR_UNIT_TEXT]ICBMs[COLOR_REVERT].</Brazilian>
+        <Catalan>+75%% de probabilitats d'interceptar els [COLOR_UNIT_TEXT]ICBM[COLOR_REVERT].</Catalan>
+        <Turkish>[COLOR_UNIT_TEXT]KABF[COLOR_REVET] icin +%%75 ihtimalle engellleme</Turkish>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_PROJECT_SPACE_SHIP_STRATEGY</Tag>
+        <English>A component of a space ship, required to achieve the [COLOR_HIGHLIGHT_TEXT]Space Race[COLOR_REVERT] victory condition.</English>
+        <French>Composant du vaisseau spatial, nécessaire pour remporter la victoire en mode [COLOR_HIGHLIGHT_TEXT]"Course à l'espace"[COLOR_REVERT].</French>
+        <German>Eine Raumschiffkomponente. Wird für die Erfüllung der Siegbedingung [COLOR_HIGHLIGHT_TEXT]Weltraumrennen[COLOR_REVERT] benötigt.</German>
+        <Italian>Componente dell'astronave, richiesta per il raggiungimento della condizione di vittoria[COLOR_HIGHLIGHT_TEXT]Corsa spaziale[COLOR_REVERT].</Italian>
+        <Spanish>Un componente de la nave espacial necesaria para conseguir la condición de victoria [COLOR_HIGHLIGHT_TEXT]por carrera espacial[COLOR_REVERT].</Spanish>
+        <Finnish>Avaruusaluksen komponentti, tarvitaan [COLOR_HIGHLIGHT_TEXT]avaruuskilpailun[COLOR_REVERT] voittamiseksi.</Finnish>
+        <Hungarian>Az Ûrhajó egy alkotóeleme, szükséges ahhoz, hogy [COLOR_HIGHLIGHT_TEXT]Ûrversennyel[COLOR_REVERT] megnyerd a játékot.</Hungarian>
+        <Polish>Komponent statku kosmicznego, niezbędny do odniesienia zwycięstwa poprzez [COLOR_HIGHLIGHT_TEXT]Wyäcig Kosmiczny[COLOR_REVERT].</Polish>
+        <Russian>Компонент космического корабля, необходимый для достижения победы в [COLOR_HIGHLIGHT_TEXT]Космической гонке[COLOR_REVERT].</Russian>
+        <Japanese>宇宙船のパーツ。[COLOR_HIGHLIGHT_TEXT]宇宙開発競争[COLOR_REVERT]の勝利条件として必要になります。</Japanese>
+        <Korean>[COLOR_HIGHLIGHT_TEXT]우주 승리[COLOR_REVERT]의 조건으로서 우주선의 부품이 필요합니다.</Korean>
+        <ChineseSimp>太空飞船组件之一，用于实现[COLOR_HIGHLIGHT_TEXT]太空胜利[COLOR_REVERT]。</ChineseSimp>
+        <Czech>Součást vesmírné lodě potřebná ke splnění podmínky k vítězství ve [COLOR_HIGHLIGHT_TEXT]vesmírném závodě[COLOR_REVERT].</Czech>
+        <Portuguese>Um componente da nave espacial, requerido para alcançar a condição de vitória por [COLOR_HIGHLIGHT_TEXT]Corrida Espacial[COLOR_REVERT].</Portuguese>
+        <Brazilian>Um componente da nave espacial, requerido para alcançar a condição de vitória por [COLOR_HIGHLIGHT_TEXT]Corrida Espacial[COLOR_REVERT].</Brazilian>
+        <Catalan>Una peça de la nau espacial, necessària per aconseguir una victòria [COLOR_HIGHLIGHT_TEXT]per cursa espacial[COLOR_REVERT].</Catalan>
+        <Turkish>Uzay gemisi parcasi, [COLOR_HIGHLIGHT_TEXT]Uzay Yarisi[COLOR_REVERT] ile zafer kazanmak icin gereklidir.</Turkish>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_PROJECT_THE_INTERNET_STRATEGY</Tag>
+        <English>Grants the builder all technologies that are already discovered by 2 known civilizations.</English>
+        <French>La civilisation qui crée Internet apprend instantanément toutes les technologies déjà découvertes par 2 civilisations connues.</French>
+        <German>Der Erbauer erhält alle von zwei bekannten Zivilisationen bereits entdeckten Technologien.</German>
+        <Italian>Concede al costruttore tutte le tecnologie che sono state già scoperte dal almeno due civiltà conosciute.</Italian>
+        <Spanish>Otorga a quien la cree todas las tecnologías que ya hayan descubierto dos civilizaciones conocidas.</Spanish>
+        <Finnish>Antaa rakentajalleen kaikki kahden tunnetun sivilisaation keksimät teknologiat.</Finnish>
+        <Hungarian>Ennek a csodának a megszerzõje megkap minden ismeretet, melyet legalább két, általa ismert nép birtokol.</Hungarian>
+        <Polish>Zapewnia znajomoäâ wszystkich technologii, które zostały odkryte przez dwie znane cywilizacje.</Polish>
+        <Russian>Дает построившему все технологии, которые известны как минимум двум знакомым цивилизациям.</Russian>
+        <Japanese>これを構築したプレイヤーには、他の2文明がすでに獲得しているテクノロジーすべてが与えられます。</Japanese>
+        <Korean>이것을 구축한 플레이어는 알려진 2개의 문명이 이미 획득한 모든 기술을 받습니다.</Korean>
+        <ChineseSimp>建造者自动获得所有已被两个文明发现的科技。</ChineseSimp>
+        <Czech>Poskytne staviteli všechny technologie objevené 2 známými civilizacemi.</Czech>
+        <Portuguese>Concede ao construtor todas as tecnologias que já foram descobertas por duas civilizações conhecidas.</Portuguese>
+        <Brazilian>Concede ao construtor todas as tecnologias que já foram descobertas por duas civilizações conhecidas.</Brazilian>
+        <Catalan>Atorga a qui el creï totes les tecnologies que hagin descobert dues civilitzacions conegudes.</Catalan>
+        <Turkish>Insaa eden icin bilinen 2 uygarligin tum kesfetmis oldugu teknolojileri verir.</Turkish>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_PROJECT_ZURICH_ORBITAL_STRATEGY</Tag>
+        <English>Build Zurich-Orbital to increase your gold and espionage production, as well as allowing you to build Zurich-Orbital Uplink.</English>
+        <French>Construire le "Zurich-orbital" pour augmenter votre or et votre espionnage, tout en permettant la construction la liaison spatiale "Zurich-orbital".</French>
+        <Polish>Construire le "Zurich-orbital" pour augmenter votre or et votre espionnage, tout en permettant la construction la liaison spatiale "Zurich-orbital".</Polish>
+        <Czech>Postav Curych-Orbital, abys zvýšil produkci zlatých a špionáže a navíc mohl postavit Curych-Orbital satelit.</Czech>
+        <Spanish>Construir Zurich-Orbital para aumentar su producción de oro y de espionaje, así como permite generar la enlace ascendente de Zurich-Orbital.</Spanish>
+        <Brazilian>Construa Zurique-Orbital para aumentar sua produção de ouro e espionagem, permitindo que você crie um Uplink com Zurique-Orbital.</Brazilian>
+        <German>Zürich-Orbital bauen, um sowohl Ihr Gold und Ihre Spionageproduktion zu erhöhen, als auch den Bau des Zürich-Orbital-Uplinks zu ermöglichen.</German>
+        <Portuguese>Construa Zurique-Orbital para aumentar sua produção de ouro e espionagem, permitindo que você crie um Uplink com Zurique-Orbital.</Portuguese>
+        <Italian>Costruisci lo Zurich-Orbital per aumentare il tuo oro e la produzione di spionaggio, oltre che permetterti di costruire l'Uplink dello Zurich-Orbital.</Italian>
+        <ChineseSimp>建造苏黎世轨道可以增加你的现金以及间谍防御能力，并且允许你建造苏黎世轨道上行链接</ChineseSimp>
+        <Turkish>Zurih-Orbital insaa etmeniz altin ve casusluk uretminizi arttirir ve ayni zmanda Zurich-Orbital Uplink insaasina izin verir.</Turkish>
+    </TEXT>
+</Civ4GameText>

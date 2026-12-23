@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="ISO-8859-1" ?>
+<!--
+    Vokarya Python Wonders
+-->
+
+<mod id="VokaryaWonders" module="VokaryaWonders">
+		<event type="buildingBuilt" function="onBuildingBuilt"/>
+		<event type="projectBuilt" function="onProjectBuilt"/>
+		<event type="combatResult" function="onCombatResult"/>
+  	<event type="vassalState" function="onVassalState"/>
+</mod>

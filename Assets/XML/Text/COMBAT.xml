@@ -1,0 +1,1399 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Civ4GameText>
+    <TEXT>
+        <Tag>TXT_ACO_AttackModifiers</Tag>
+        <English>[NEWLINE][COLOR_POSITIVE_TEXT]Attack modifiers:[COLOR_REVERT]</English>
+        <French>[NEWLINE][COLOR_POSITIVE_TEXT]Modificateurs d'attaque:[COLOR_REVERT]</French>
+        <German>[NEWLINE][COLOR_POSITIVE_TEXT]Angriffsmodifikatoren:[COLOR_REVERT]</German>
+        <Italian>[NEWLINE][COLOR_POSITIVE_TEXT]Modificatori offensivi:[COLOR_REVERT]</Italian>
+        <Spanish>[NEWLINE][COLOR_POSITIVE_TEXT]Modificadores de ataque:[COLOR_REVERT]</Spanish>
+        <Polish>[NEWLINE][COLOR_POSITIVE_TEXT]Modyfikatory ataku:[COLOR_REVERT]</Polish>
+        <Korean>[NEWLINE][COLOR_POSITIVE_TEXT]공격 수정치:[COLOR_REVERT]</Korean>
+        <Brazilian>[NEWLINE][COLOR_POSITIVE_TEXT]Modificadores de Ataque:[COLOR_REVERT]</Brazilian>
+        <Czech>[NEWLINE][COLOR_POSITIVE_TEXT]Útočné proměnné:[COLOR_REVERT]</Czech>
+        <Hungarian>[NEWLINE][COLOR_POSITIVE_TEXT]Támadási tényezők:[COLOR_REVERT]</Hungarian>
+        <Portuguese>[NEWLINE][COLOR_POSITIVE_TEXT]Modificadores de Ataque:[COLOR_REVERT]</Portuguese>
+        <Russian>[NEWLINE][COLOR_POSITIVE_TEXT]Модификаторы атаки:[COLOR_REVERT]</Russian>
+        <Danish>[NEWLINE][COLOR_POSITIVE_TEXT]Angrebsmodifikationer:[COLOR_REVERT]</Danish>
+        <ChineseSimp>[NEWLINE][COLOR_POSITIVE_TEXT]攻击修正:[COLOR_REVERT]</ChineseSimp>
+        <Turkish>[NEWLINE][COLOR_POSITIVE_TEXT]Saldırı Değiştiricileri:[COLOR_REVERT]</Turkish>
+        <Ukrainian>[NEWLINE][COLOR_POSITIVE_TEXT]Модифікатори атаки:[COLOR_REVERT]</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_ACO_AverageHP</Tag>
+        <English>[NEWLINE]Average HP:[SPACE]</English>
+        <French>[NEWLINE]PV moyen:[SPACE]</French>
+        <German>[NEWLINE]Mittlere TP:[SPACE]</German>
+        <Italian>[NEWLINE]PV medi:[SPACE]</Italian>
+        <Spanish>[NEWLINE]PG promedio:[SPACE]</Spanish>
+        <Polish>[NEWLINE]Ärednie HP:[SPACE]</Polish>
+        <Korean>[NEWLINE]평균 HP:[SPACE]</Korean>
+        <Brazilian>[NEWLINE]CV Média:[SPACE]</Brazilian>
+        <Czech>[NEWLINE]Průměrné HP:[SPACE]</Czech>
+        <Hungarian>[NEWLINE]Átlagos Életerő:[SPACE]</Hungarian>
+        <Greek>[NEWLINE]Μέσος όρος HP:[SPACE]</Greek>
+        <Portuguese>[NEWLINE]CV Média:[SPACE]</Portuguese>
+        <Danish>[NEWLINE]Gennemsnitlig HP:[SPACE]</Danish>
+        <ChineseSimp>[NEWLINE]平均HP:[SPACE]</ChineseSimp>
+        <Russian>[NEWLINE]Средние HP:[SPACE]</Russian>
+        <Turkish>[NEWLINE]Ortalama HP:[SPACE]</Turkish>
+        <Ukrainian>[NEWLINE]В середньому бали здоров'я:[SPACE]</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_ACO_BarbFreeWinsLeft</Tag>
+        <English>[COLOR_HIGHLIGHT_TEXT]Barbarian free wins left:[SPACE][COLOR_REVERT]</English>
+        <French>[COLOR_HIGHLIGHT_TEXT]Nombre de victoires automatiques contre les barbares restantes :[SPACE][COLOR_REVERT]</French>
+        <German>[COLOR_HIGHLIGHT_TEXT]Übrige sichere Siege gegen Barbaren:[SPACE][COLOR_REVERT]</German>
+        <Italian>[COLOR_HIGHLIGHT_TEXT]Vittorie barbariche garantite rimaste:[SPACE][COLOR_REVERT]</Italian>
+        <Spanish>[COLOR_HIGHLIGHT_TEXT]Número de victorias garantizadas contra los bárbaros:[SPACE][COLOR_REVERT]</Spanish>
+        <Polish>[COLOR_HIGHLIGHT_TEXT]Darmowe zwycięstwa przeciw barbarzyńcá:[SPACE][COLOR_REVERT]</Polish>
+        <Brazilian>[COLOR_HIGHLIGHT_TEXT]Vitórias Livres de Bárbaros Restantes:[SPACE][COLOR_REVERT]</Brazilian>
+        <Czech>[COLOR_HIGHLIGHT_TEXT]Zaručených vítězství proti barbarům zbývá:[SPACE][COLOR_REVERT]</Czech>
+        <Hungarian>[COLOR_HIGHLIGHT_TEXT]Barbár ingyen győzelem:[SPACE][COLOR_REVERT]</Hungarian>
+        <Portuguese>[COLOR_HIGHLIGHT_TEXT]Vitórias Livres de Bárbaros Restantes:[SPACE][COLOR_REVERT]</Portuguese>
+        <Danish>[COLOR_HIGHLIGHT_TEXT]Gratis sejr over Barbarere tilbage: [SPACE][COLOR_REVERT]</Danish>
+        <ChineseSimp>[COLOR_HIGHLIGHT_TEXT]野蛮人胜利回合:[SPACE][COLOR_REVERT]</ChineseSimp>
+        <Russian>[COLOR_HIGHLIGHT_TEXT]Свободных побед над варварами осталось:[SPACE][COLOR_REVERT]</Russian>
+        <Korean>[COLOR_HIGHLIGHT_TEXT]야만인 상대 무조건 승리 남은 횟수:[SPACE][COLOR_REVERT]</Korean>
+        <Ukrainian>[COLOR_HIGHLIGHT_TEXT]Залишилося безкоштовних перемог варварів:[SPACE][COLOR_REVERT]</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_ACO_Defeat</Tag>
+        <English>[COLOR_NEGATIVE_TEXT]Defeat[COLOR_REVERT]</English>
+        <French>[COLOR_NEGATIVE_TEXT]Défaite[COLOR_REVERT]</French>
+        <German>[COLOR_NEGATIVE_TEXT]Niederlage[COLOR_REVERT]</German>
+        <Italian>[COLOR_NEGATIVE_TEXT]Sconfitta[COLOR_REVERT]</Italian>
+        <Spanish>[COLOR_NEGATIVE_TEXT]Derrota[COLOR_REVERT]</Spanish>
+        <Polish>[COLOR_NEGATIVE_TEXT]Przegrana[COLOR_REVERT]</Polish>
+        <Korean>[COLOR_NEGATIVE_TEXT]패배[COLOR_REVERT]</Korean>
+        <Brazilian>[COLOR_NEGATIVE_TEXT]Derrota[COLOR_REVERT]</Brazilian>
+        <Czech>[COLOR_NEGATIVE_TEXT]Porážka[COLOR_REVERT]</Czech>
+        <Hungarian>[COLOR_NEGATIVE_TEXT]Vereség[COLOR_REVERT]</Hungarian>
+        <Greek>[COLOR_NEGATIVE_TEXT]Ηττα[COLOR_REVERT]</Greek>
+        <Portuguese>[COLOR_NEGATIVE_TEXT]Derrota[COLOR_REVERT]</Portuguese>
+        <Danish>[COLOR_NEGATIVE_TEXT]Nederlag[COLOR_REVERT]</Danish>
+        <Russian>[COLOR_NEGATIVE_TEXT]Поражние[COLOR_REVERT]</Russian>
+        <Turkish>[COLOR_NEGATIVE_TEXT]Yenilgi[COLOR_REVERT]</Turkish>
+        <Dutch>[COLOR_NEGATIVE_TEXT]Nederlaag[COLOR_REVERT]</Dutch>
+        <Ukrainian>[COLOR_NEGATIVE_TEXT]Поразка[COLOR_REVERT]</Ukrainian>
+        <ChineseSimp>[COLOR_NEGATIVE_TEXT]战胜[COLOR_REVERT]</ChineseSimp>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_ACO_DefenseModifiers</Tag>
+        <English>[NEWLINE][COLOR_NEGATIVE_TEXT]Defense modifiers:[COLOR_REVERT]</English>
+        <French>[NEWLINE][COLOR_NEGATIVE_TEXT]Modificateurs de défense:[COLOR_REVERT]</French>
+        <German>[NEWLINE][COLOR_NEGATIVE_TEXT]Verteidigungsmodifikatoren:[COLOR_REVERT]</German>
+        <Italian>[NEWLINE][COLOR_NEGATIVE_TEXT]Modificatori difensivi:[COLOR_REVERT]</Italian>
+        <Spanish>[NEWLINE][COLOR_NEGATIVE_TEXT]Modificadores defensivos:[COLOR_REVERT]</Spanish>
+        <Polish>[NEWLINE][COLOR_NEGATIVE_TEXT]Modyfikator Obrony:[COLOR_REVERT]</Polish>
+        <Korean>[NEWLINE][COLOR_NEGATIVE_TEXT]방어 수정치:[COLOR_REVERT]</Korean>
+        <Brazilian>[NEWLINE][COLOR_NEGATIVE_TEXT]Modificadores de Defesa:[COLOR_REVERT]</Brazilian>
+        <Czech>[NEWLINE][COLOR_NEGATIVE_TEXT]Obranné proměnné:[COLOR_REVERT]</Czech>
+        <Hungarian>[NEWLINE][COLOR_NEGATIVE_TEXT]Védekezési tényezők:[COLOR_REVERT]</Hungarian>
+        <Portuguese>[NEWLINE][COLOR_NEGATIVE_TEXT]Modificadores de Defesa:[COLOR_REVERT]</Portuguese>
+        <Danish>[NEWLINE][COLOR_NEGATIVE_TEXT]Forsvarsmodifikationer:[COLOR_REVERT]</Danish>
+        <Russian>[NEWLINE][COLOR_NEGATIVE_TEXT]Модификаторы обороны:[COLOR_REVERT]</Russian>
+        <Turkish>[NEWLINE][COLOR_NEGATIVE_TEXT]Savunma Değiştiricileri:[COLOR_REVERT]</Turkish>
+        <Ukrainian>[NEWLINE][COLOR_NEGATIVE_TEXT]Модифікатори захисту:[COLOR_REVERT]</Ukrainian>
+        <ChineseSimp>[NEWLINE][COLOR_POSITIVE_TEXT]防御修正:[COLOR_REVERT]</ChineseSimp>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_ACO_GuaranteedNoDefenderHit</Tag>
+        <English>[NEWLINE][COLOR_HIGHLIGHT_TEXT]Guaranteed! Defender cannot score a hit.[COLOR_REVERT]</English>
+        <French>[NEWLINE][COLOR_HIGHLIGHT_TEXT]C'est garanti! L'unité défensive ne peut porter de coup.[COLOR_REVERT]</French>
+        <German>[NEWLINE][COLOR_HIGHLIGHT_TEXT]Sicher! Der Verteidiger kann keinen Treffer landen.[COLOR_REVERT]</German>
+        <Italian>[NEWLINE][COLOR_HIGHLIGHT_TEXT]Certa! I difensori non possono colpire neppure una volta.[COLOR_REVERT]</Italian>
+        <Spanish>[NEWLINE][COLOR_HIGHLIGHT_TEXT]¡Garantizado! El defensor no puede dar en el blanco.[COLOR_REVERT]</Spanish>
+        <Polish>[NEWLINE][COLOR_HIGHLIGHT_TEXT]Gwarantowane! Obrońca nie moëe wykonác uderzenia.[COLOR_REVERT]</Polish>
+        <Korean>[NEWLINE][COLOR_HIGHLIGHT_TEXT]보장됨! 방어자는 점수를 획득할수 없습니다.[COLOR_REVERT]</Korean>
+        <Brazilian>[NEWLINE][COLOR_HIGHLIGHT_TEXT]Garantido! Defensor não pode ter êxito.[COLOR_REVERT]</Brazilian>
+        <Czech>[NEWLINE][COLOR_HIGHLIGHT_TEXT]Zaručeno! Obránce vám nemůže ublížit.[COLOR_REVERT]</Czech>
+        <Hungarian>[NEWLINE][COLOR_HIGHLIGHT_TEXT]Garantált! A védő egy csapást sem mérhet.[COLOR_REVERT]</Hungarian>
+        <Portuguese>[NEWLINE][COLOR_HIGHLIGHT_TEXT]Garantido! Defensor não pode ter êxito.[COLOR_REVERT]</Portuguese>
+        <Danish>[NEWLINE][COLOR_HIGHLIGHT_TEXT]Garenteret! Forsvarende har ingen chance for at ramme.[COLOR_REVERT]</Danish>
+        <Russian>[NEWLINE][COLOR_HIGHLIGHT_TEXT]Защитник не может попасть по цели![COLOR_REVERT]</Russian>
+        <Turkish>[NEWLINE][COLOR_HIGHLIGHT_TEXT]Garantilendi! Savunmacı bir şey yapamaz.[COLOR_REVERT]</Turkish>
+        <Ukrainian>[NEWLINE][COLOR_HIGHLIGHT_TEXT]Гарантовано! Захисник не зможе зробити удар.[COLOR_REVERT]</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_ACO_HitsAt</Tag>
+        <English>hits at</English>
+        <French>frappe à</French>
+        <German>trifft</German>
+        <Italian>colpisce</Italian>
+        <Spanish>golpea a</Spanish>
+        <Polish>uderzenie w</Polish>
+        <Brazilian>êxito em</Brazilian>
+        <Czech>dává rány za</Czech>
+        <Hungarian>találat</Hungarian>
+        <Greek>Χτυπάει σε</Greek>
+        <Portuguese>êxito em</Portuguese>
+        <Danish>Rammer på</Danish>
+        <Russian>хиты на</Russian>
+        <Turkish>vurdu</Turkish>
+        <Korean>공격에서</Korean>
+        <Ukrainian>влучить</Ukrainian>
+        <Arabic>يضرب في</Arabic>
+        <ChineseSimp>击中了</ChineseSimp>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_ACO_HP</Tag>
+        <English>HP</English>
+        <French>PV</French>
+        <German>TP</German>
+        <Italian>PV</Italian>
+        <Spanish>PG</Spanish>
+        <Polish>PŻ</Polish>
+        <Brazilian>CV</Brazilian>
+        <Hungarian>Életerő</Hungarian>
+        <Portuguese>CV</Portuguese>
+        <Ukrainian>Бали здоров'я</Ukrainian>
+        <Arabic>نقاط الصحة</Arabic>
+        <ChineseSimp>HP生命值</ChineseSimp>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_ACO_HP_NEUTRAL</Tag>
+        <English>[COLOR_UNIT_TEXT]HP[COLOR_REVERT]</English>
+        <French>[COLOR_UNIT_TEXT]PV[COLOR_REVERT]</French>
+        <German>[COLOR_UNIT_TEXT]TP[COLOR_REVERT]</German>
+        <Italian>[COLOR_UNIT_TEXT]PV[COLOR_REVERT]</Italian>
+        <Spanish>[COLOR_UNIT_TEXT]PG[COLOR_REVERT]</Spanish>
+        <Polish>[COLOR_UNIT_TEXT]PŻ[COLOR_REVERT]</Polish>
+        <Brazilian>[COLOR_UNIT_TEXT]CV[COLOR_REVERT]</Brazilian>
+        <Hungarian>[COLOR_UNIT_TEXT]Életerő[COLOR_REVERT]</Hungarian>
+        <Portuguese>[COLOR_UNIT_TEXT]CV[COLOR_REVERT]</Portuguese>
+        <Ukrainian>[COLOR_UNIT_TEXT]Бали здоров'я[COLOR_REVERT]</Ukrainian>
+        <Arabic>[COLOR_UNIT_TEXT]نقاط الصحة[COLOR_REVERT]</Arabic>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_ACO_INJURED_HP</Tag>
+        <English>%d1/%d2HP</English>
+        <French>%d1/%d2PV</French>
+        <German>%d1/%d2TP</German>
+        <Italian>%d1/%d2PV</Italian>
+        <Spanish>%d1/%d2PG</Spanish>
+        <Polish>%d1/%d2PŻ</Polish>
+        <Brazilian>%d1/%d2CV</Brazilian>
+        <Portuguese>%d1/%d2CV</Portuguese>
+        <Ukrainian>%d1/%d2балів здоров'я</Ukrainian>
+        <Arabic>%d1/%d2نقاط الصحة</Arabic>
+        <ChineseSimp>%d1/%d2生命值</ChineseSimp>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_ACO_MULTIPLY</Tag>
+        <English>×</English>
+        <Russian>Ч</Russian>
+        <Japanese>�~</Japanese>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_ACO_PressSHIFT</Tag>
+        <English>[COLOR_HIGHLIGHT_TEXT]Press SHIFT for more detail[COLOR_REVERT]</English>
+        <French>[COLOR_HIGHLIGHT_TEXT]Appuyez sur MAJ pour plus de détails[COLOR_REVERT]</French>
+        <German>[COLOR_HIGHLIGHT_TEXT]&lt;Umschalt> drücken für mehr Einzelheiten[COLOR_REVERT]</German>
+        <Italian>[COLOR_HIGHLIGHT_TEXT]Tieni premuto SHIFT per maggiori dettagli[COLOR_REVERT]</Italian>
+        <Spanish>[COLOR_HIGHLIGHT_TEXT]Pulse SHIFT para más detalles[COLOR_REVERT]</Spanish>
+        <Polish>[COLOR_HIGHLIGHT_TEXT]Naciänij SHIFT po więcej informacji[COLOR_REVERT]</Polish>
+        <Korean>[COLOR_HIGHLIGHT_TEXT]상세보기를 위해 SHIFT를 누르세요[COLOR_REVERT]</Korean>
+        <Brazilian>[COLOR_HIGHLIGHT_TEXT]Pressione SHIFT para mais detalhes[COLOR_REVERT]</Brazilian>
+        <Czech>[COLOR_HIGHLIGHT_TEXT]Stiskněte Shift pro více podrobností[COLOR_REVERT]</Czech>
+        <Hungarian>[COLOR_HIGHLIGHT_TEXT]Nyomj SHIFT-et több információért[COLOR_REVERT]</Hungarian>
+        <Portuguese>[COLOR_HIGHLIGHT_TEXT]Pressiona SHIFT para mais detalhes[COLOR_REVERT]</Portuguese>
+        <Danish>[COLOR_HIGHLIGHT_TEXT]Tryk på Skift for flere detaljer[COLOR_REVERT]</Danish>
+        <Russian>[COLOR_HIGHLIGHT_TEXT]Нажмите SHIFT чтобы увидеть детали[COLOR_REVERT]</Russian>
+        <Turkish>[COLOR_HIGHLIGHT_TEXT]Ayrıntılar için SHIFT'e bas[COLOR_REVERT]</Turkish>
+        <Dutch>[COLOR_HIGHLIGHT_TEXT]Druk op SHIFT voor meer details[COLOR_REVERT]</Dutch>
+        <Ukrainian>[COLOR_HIGHLIGHT_TEXT]Для подробиць натисніть SHIFT[COLOR_REVERT]</Ukrainian>
+        <Arabic>[COLOR_HIGHLIGHT_TEXT]أضغط SHIFT لتفاصيل أكثر[COLOR_REVERT]</Arabic>
+        <ChineseSimp>[COLOR_HIGHLIGHT_TEXT]按SHIFT 来获得更多细节信息[COLOR_REVERT]</ChineseSimp>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_ACO_Retreat</Tag>
+        <English>[COLOR_UNIT_TEXT]Retreat[COLOR_REVERT]</English>
+        <French>[COLOR_UNIT_TEXT]Retraite[COLOR_REVERT]</French>
+        <German>[COLOR_UNIT_TEXT]Rückzug[COLOR_REVERT]</German>
+        <Italian>[COLOR_UNIT_TEXT]Ritirata[COLOR_REVERT]</Italian>
+        <Spanish>[COLOR_UNIT_TEXT]Retirada[COLOR_REVERT]</Spanish>
+        <Polish>[COLOR_UNIT_TEXT]Ucieczka[COLOR_REVERT]</Polish>
+        <Korean>[COLOR_UNIT_TEXT]후퇴[COLOR_REVERT]</Korean>
+        <Brazilian>[COLOR_UNIT_TEXT]Retirada[COLOR_REVERT]</Brazilian>
+        <Czech>[COLOR_UNIT_TEXT]Útěk[COLOR_REVERT]</Czech>
+        <Hungarian>[COLOR_UNIT_TEXT]Visszavonulás[COLOR_REVERT]</Hungarian>
+        <Greek> [COLOR_UNIT_TEXT]Υποχώρηση[COLOR_REVERT]</Greek>
+        <Portuguese>[COLOR_UNIT_TEXT]Retirada[COLOR_REVERT]</Portuguese>
+        <Danish>[COLOR_UNIT_TEXT]Tilbagetrækning[COLOR_REVERT]</Danish>
+        <Russian>[COLOR_UNIT_TEXT]Отступление[COLOR_REVERT]</Russian>
+        <Turkish>[COLOR_UNIT_TEXT]Geri Çekildi[COLOR_REVERT]</Turkish>
+        <Dutch>[COLOR_UNIT_TEXT]Terugtrekking[COLOR_REVERT]</Dutch>
+        <Ukrainian>[COLOR_UNIT_TEXT]Відступ[COLOR_REVERT]</Ukrainian>
+        <Arabic>[COLOR_UNIT_TEXT]تراجع[COLOR_REVERT]</Arabic>
+        <ChineseSimp>[COLOR_UNIT_TEXT]撤退[COLOR_REVERT]</ChineseSimp>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_ACO_SurvivalGuaranteed</Tag>
+        <English>[COLOR_HIGHLIGHT_TEXT]Survival Guaranteed![COLOR_REVERT]</English>
+        <French>[COLOR_HIGHLIGHT_TEXT]Survie garantie![COLOR_REVERT]</French>
+        <German>[COLOR_HIGHLIGHT_TEXT]Sicheres Überleben![COLOR_REVERT]</German>
+        <Italian>[COLOR_HIGHLIGHT_TEXT]Sopravvivenza certa![COLOR_REVERT]</Italian>
+        <Spanish>[COLOR_HIGHLIGHT_TEXT]¡Supervivencia garantizada![COLOR_REVERT]</Spanish>
+        <Polish>[COLOR_HIGHLIGHT_TEXT]Gwarantowane przetrwanie![COLOR_REVERT]</Polish>
+        <Korean>[COLOR_HIGHLIGHT_TEXT]생존이 보장됨![COLOR_REVERT]</Korean>
+        <Brazilian>[COLOR_HIGHLIGHT_TEXT]Sobrevivência garantida![COLOR_REVERT]</Brazilian>
+        <Czech>[COLOR_HIGHLIGHT_TEXT]Přežití zaručeno![COLOR_REVERT]</Czech>
+        <Hungarian>[COLOR_HIGHLIGHT_TEXT]Garantált túlélés![COLOR_REVERT]</Hungarian>
+        <Greek>[COLOR_HIGHLIGHT_TEXT]Επιβίωση Εγγυήτε[COLOR_REVERT]</Greek>
+        <Portuguese>[COLOR_HIGHLIGHT_TEXT]Sobrevivência garantida![COLOR_REVERT]</Portuguese>
+        <Danish>[COLOR_HIGHLIGHT_TEXT]Overlevelse garanteret![COLOR_REVERT]</Danish>
+        <Russian>[COLOR_HIGHLIGHT_TEXT]Выживание гарантировано![COLOR_REVERT]</Russian>
+        <Dutch>[COLOR_HIGHLIGHT_TEXT]Overleving gegarandeerd![COLOR_REVERT]</Dutch>
+        <Turkish>[COLOR_HIGHLIGHT_TEXT]Kurtulma Garanti![COLOR_REVERT]</Turkish>
+        <Ukrainian>[COLOR_HIGHLIGHT_TEXT]Виживання гарантоване![COLOR_REVERT]</Ukrainian>
+        <ChineseSimp>[COLOR_HIGHLIGHT_TEXT]保证存活！[COLOR_REVERT]</ChineseSimp>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_ACO_SurvivalOdds</Tag>
+        <English>Survival odds:[SPACE]</English>
+        <French>Chances de survie:[SPACE]</French>
+        <German>Überlebenschance:[SPACE]</German>
+        <Italian>Probabilità di sopravvivenza:[SPACE]</Italian>
+        <Spanish>Probabilidad de supervivencia:[SPACE]</Spanish>
+        <Polish>Szanse przetrwania:[SPACE]</Polish>
+        <Korean>생존 확률:[SPACE]</Korean>
+        <Brazilian>Probabilidades de Sobrevivência:[SPACE]</Brazilian>
+        <Czech>Šance na přežití:[SPACE]</Czech>
+        <Greek>Πιθανότητες επιβίωσης:[SPACE]</Greek>
+        <Hungarian>Túlélési esély:[SPACE]</Hungarian>
+        <Portuguese>Probabilidades de Sobrevivência:[SPACE]</Portuguese>
+        <Danish>Overlevelsels odds: [SPACE]</Danish>
+        <Russian>Шансы на выживание:[SPACE]</Russian>
+        <Turkish>Yaşama Oranları:[SPACE]</Turkish>
+        <Dutch>Kans op overleving:[SPACE]</Dutch>
+        <Ukrainian>Шанси на виживання:[SPACE]</Ukrainian>
+        <ChineseSimp>幸存几率:[SPACE]</ChineseSimp>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_ACO_TotalDefenseModifier</Tag>
+        <English>[NEWLINE]Total defense modifier:[SPACE]</English>
+        <French>[NEWLINE]Modificateur total de défense:[SPACE]</French>
+        <German>[NEWLINE]Verteidigungsmodifikator absolut:[SPACE]</German>
+        <Italian>[NEWLINE]Modificatore difensivo totale:[SPACE]</Italian>
+        <Spanish>[NEWLINE]Modificador defensivo total:[SPACE]</Spanish>
+        <Polish>[NEWLINE]Całkowity modyfikator obrony:[SPACE]</Polish>
+        <Korean>[NEWLINE]전체 방어 수정치:[SPACE]</Korean>
+        <Brazilian>[NEWLINE]Modificador de Defesa Total:[SPACE]</Brazilian>
+        <Czech>[NEWLINE]Celkový obranný bonus:[SPACE]</Czech>
+        <Hungarian>[NEWLINE]Összesített védelem módosító:[SPACE]</Hungarian>
+        <Portuguese>[NEWLINE]Modificador de Defesa Total:[SPACE]</Portuguese>
+        <Danish>[NEWLINE]Totale forsvarsmodifikationer: [SPACE]</Danish>
+        <Russian>[NEWLINE]Общий модификатор обороны:[SPACE]</Russian>
+        <Turkish>[NEWLINE]Toplam Savunma Değiştiricileri:[SPACE]</Turkish>
+        <Ukrainian>[NEWLINE]Підсумкові модифікатори захисту:[SPACE]</Ukrainian>
+        <ChineseSimp>[NEWLINE]总防御修正:[SPACE]</ChineseSimp>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_ACO_Unharmed</Tag>
+        <English>[NEWLINE]Unharmed:[SPACE]</English>
+        <French>[NEWLINE]Indemne:[SPACE]</French>
+        <German>[NEWLINE]Unversehrt:[SPACE]</German>
+        <Italian>[NEWLINE]Non ferito:[SPACE]</Italian>
+        <Spanish>[NEWLINE]Ileso:[SPACE]</Spanish>
+        <Polish>[NEWLINE]Brak obraëeń:[SPACE]</Polish>
+        <Korean>[NEWLINE]온전한:[SPACE]</Korean>
+        <Brazilian>[NEWLINE]Ileso:[SPACE]</Brazilian>
+        <Czech>[NEWLINE]Nezraněno:[SPACE]</Czech>
+        <Hungarian>[NEWLINE]Sértetlen:[SPACE]</Hungarian>
+        <Portuguese>[NEWLINE]Ileso:[SPACE]</Portuguese>
+        <Danish>[NEWLINE]Uskadt: [SPACE]</Danish>
+        <Russian>[NEWLINE]Невредимый:[SPACE]</Russian>
+        <Greek>[NEWLINE]Αβλαβής:[SPACE]</Greek>
+        <Turkish>[NEWLINE]Zarar görmedi:[SPACE]</Turkish>
+        <Finnish>[NEWLINE]Vahingoittumaton:[SPACE]</Finnish>
+        <Dutch>[NEWLINE]Ongedeerd:[SPACE]</Dutch>
+        <Ukrainian>[NEWLINE]Без пошкоджень:[SPACE]</Ukrainian>
+        <Arabic>[NEWLINE]دون أذى:[SPACE]</Arabic>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_ACO_UnroundedXP</Tag>
+        <English>[NEWLINE]Unrounded XP:[SPACE]</English>
+        <French>[NEWLINE]EXP non-arrondie:[SPACE]</French>
+        <German>[NEWLINE]Ungerundete EP:[SPACE]</German>
+        <Italian>[NEWLINE]XP non arrotondati:[SPACE]</Italian>
+        <Spanish>[NEWLINE]XP no redondeados:[SPACE]</Spanish>
+        <Polish>[NEWLINE]Nie zaokráglone XP:[SPACE]</Polish>
+        <Korean>[NEWLINE]반올림안한 XP:[SPACE]</Korean>
+        <Brazilian>NOVA [LINHA]EXP Arredondada:[SPACE]</Brazilian>
+        <Czech>[NEWLINE]Nezaokrouhlené XP:[SPACE]</Czech>
+        <Hungarian>[NEWLINE]Kerekítetlen XP:[SPACE]</Hungarian>
+        <Portuguese>NOVA [LINHA]EXP Arredondada:[SPACE]</Portuguese>
+        <Danish>[NEWLINE]Uafrundede XP: [SPACE]</Danish>
+        <Russian>[NEWLINE]Общие XP:[SPACE]</Russian>
+        <Turkish>[NEWLINE]Çevrilmiş XP:[SPACE]</Turkish>
+        <Ukrainian>[NEWLINE]Дрібні бали досвіду:[SPACE]</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_ACO_Victory</Tag>
+        <English>[COLOR_POSITIVE_TEXT]Victory[COLOR_REVERT]</English>
+        <French>[COLOR_POSITIVE_TEXT]Victoire[COLOR_REVERT]</French>
+        <German>[COLOR_POSITIVE_TEXT]Sieg[COLOR_REVERT]</German>
+        <Italian>[COLOR_POSITIVE_TEXT]Vittoria[COLOR_REVERT]</Italian>
+        <Spanish>[COLOR_POSITIVE_TEXT]Victoria[COLOR_REVERT]</Spanish>
+        <Polish>[COLOR_POSITIVE_TEXT]Zwycięstwo[COLOR_REVERT]</Polish>
+        <Korean>[COLOR_POSITIVE_TEXT]승리[COLOR_REVERT]</Korean>
+        <Brazilian>[COLOR_POSITIVE_TEXT]Vitória[COLOR_REVERT]</Brazilian>
+        <Czech>[COLOR_POSITIVE_TEXT]Vítězství[COLOR_REVERT]</Czech>
+        <Hungarian>[COLOR_POSITIVE_TEXT]Győzelem[COLOR_REVERT]</Hungarian>
+        <Portuguese>[COLOR_POSITIVE_TEXT]Vitória[COLOR_REVERT]</Portuguese>
+        <Danish>[COLOR_POSITIVE_TEXT]Sejr [COLOR_REVERT]</Danish>
+        <Russian>[COLOR_POSITIVE_TEXT]Победа[COLOR_REVERT]</Russian>
+        <Turkish>[COLOR_POSITIVE_TEXT]Zafer[COLOR_REVERT]</Turkish>
+        <Finnish>[COLOR_POSITIVE_TEXT]Voitto[COLOR_REVERT]</Finnish>
+        <Dutch>[COLOR_POSITIVE_TEXT]Overwinning[COLOR_REVERT]</Dutch>
+        <Ukrainian>[COLOR_POSITIVE_TEXT]Перемога[COLOR_REVERT]</Ukrainian>
+        <ChineseSimp>[COLOR_POSITIVE_TEXT]胜利[COLOR_REVERT]</ChineseSimp>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_ACO_VS</Tag>
+        <English>[COLOR_POSITIVE_TEXT]%s1[COLOR_REVERT] vs. [COLOR_NEGATIVE_TEXT]%s2[COLOR_REVERT]</English>
+        <French>[COLOR_POSITIVE_TEXT]%s1[COLOR_REVERT] contre [COLOR_NEGATIVE_TEXT]%s2[COLOR_REVERT]</French>
+        <German>[COLOR_POSITIVE_TEXT]%s1[COLOR_REVERT] gegen [COLOR_NEGATIVE_TEXT]%s2[COLOR_REVERT]</German>
+        <Polish>[COLOR_POSITIVE_TEXT]%s1[COLOR_REVERT] przeciw [COLOR_NEGATIVE_TEXT]%s2[COLOR_REVERT]</Polish>
+        <Spanish>[COLOR_POSITIVE_TEXT]%s1[COLOR_REVERT] / [COLOR_NEGATIVE_TEXT]%s2[COLOR_REVERT]</Spanish>
+        <Finnish>[COLOR_POSITIVE_TEXT]%s1[COLOR_REVERT] vs. [COLOR_NEGATIVE_TEXT]%s2:3[COLOR_REVERT]</Finnish>
+        <Hungarian>[COLOR_POSITIVE_TEXT]%s1[COLOR_REVERT] ha az ellenség egy [COLOR_NEGATIVE_TEXT]%s2[COLOR_REVERT]</Hungarian>
+        <Italian>[COLOR_POSITIVE_TEXT]%s1[COLOR_REVERT] contro [COLOR_NEGATIVE_TEXT]%s2[COLOR_REVERT]</Italian>
+        <Russian>[COLOR_POSITIVE_TEXT]%s1[COLOR_REVERT] против [COLOR_NEGATIVE_TEXT]%s2:3[COLOR_REVERT]</Russian>
+        <Japanese>[COLOR_POSITIVE_TEXT]%s1[COLOR_REVERT] 対 [COLOR_NEGATIVE_TEXT]%s2[COLOR_REVERT]</Japanese>
+        <Korean>[COLOR_NEGATIVE_TEXT]%s2[COLOR_REVERT]에 대해 [COLOR_POSITIVE_TEXT]%s1[COLOR_REVERT]</Korean>
+        <ChineseSimp>[COLOR_POSITIVE_TEXT]%s1[COLOR_REVERT] 对 [COLOR_NEGATIVE_TEXT]%s2[COLOR_REVERT]</ChineseSimp>
+        <Czech>[COLOR_POSITIVE_TEXT]%s1[COLOR_REVERT] vs [COLOR_NEGATIVE_TEXT]%s2[COLOR_REVERT]</Czech>
+        <Catalan>[COLOR_POSITIVE_TEXT]%s1[COLOR_REVERT] contra [COLOR_NEGATIVE_TEXT]%s2[COLOR_REVERT]</Catalan>
+        <Danish>[COLOR_POSITIVE_TEXT]%s1[COLOR_REVERT] mod. [COLOR_NEGATIVE_TEXT]%s2[COLOR_REVERT]</Danish>
+        <Ukrainian>[COLOR_POSITIVE_TEXT]%s1[COLOR_REVERT] проти [COLOR_NEGATIVE_TEXT]%s2[COLOR_REVERT]</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_ACO_Withdraw</Tag>
+        <English>[COLOR_POSITIVE_TEXT]Withdraw[COLOR_REVERT]</English>
+        <French>[COLOR_POSITIVE_TEXT]Se retirer[COLOR_REVERT]</French>
+        <German>[COLOR_POSITIVE_TEXT]Flucht[COLOR_REVERT]</German>
+        <Italian>[COLOR_POSITIVE_TEXT]Fuga[COLOR_REVERT]</Italian>
+        <Spanish>[COLOR_POSITIVE_TEXT]Repliegue[COLOR_REVERT]</Spanish>
+        <Polish>[COLOR_POSITIVE_TEXT]Wycofanie[COLOR_REVERT]</Polish>
+        <Korean>[COLOR_POSITIVE_TEXT]철수[COLOR_REVERT]</Korean>
+        <Brazilian>[COLOR_POSITIVE_TEXT]Retirada[COLOR_REVERT]</Brazilian>
+        <Czech>[COLOR_POSITIVE_TEXT]Ústup[COLOR_REVERT]</Czech>
+        <Hungarian>[COLOR_POSITIVE_TEXT]Visszavonulás[COLOR_REVERT]</Hungarian>
+        <Portuguese>[COLOR_POSITIVE_TEXT]Retirada[COLOR_REVERT]</Portuguese>
+        <Danish>[COLOR_POSITIVE_TEXT]Tilbagetrække [COLOR_REVERT]</Danish>
+        <Russian>[COLOR_POSITIVE_TEXT]Отступить[COLOR_REVERT]</Russian>
+        <Finnish>[COLOR_POSITIVE_TEXT]Vetäytyä[COLOR_REVERT]</Finnish>
+        <Turkish>[COLOR_POSITIVE_TEXT]Geri Çekilme[COLOR_REVERT]</Turkish>
+        <Ukrainian>[COLOR_POSITIVE_TEXT]Відхід[COLOR_REVERT]</Ukrainian>
+        <ChineseSimp>[COLOR_POSITIVE_TEXT]撤退[COLOR_REVERT]</ChineseSimp>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_ACO_XP</Tag>
+        <English>XP</English>
+        <French>EXP</French>
+        <German>EP</German>
+        <Polish>EXP</Polish>
+        <Brazilian>EXP</Brazilian>
+        <Bulgarian>опит</Bulgarian>
+        <Portuguese>EXP</Portuguese>
+        <Korean>경험치</Korean>
+        <Ukrainian>Бали досвіду</Ukrainian>
+        <Arabic>نقاط خبرة</Arabic>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_COMBAT_KAMIKAZE_MOD</Tag>
+        <English>[ICON_BULLET]%D1_percent%% for Self-Destruction</English>
+        <French>[ICON_BULLET]Autodestruction %D1_percent%%</French>
+        <German>[ICON_BULLET]%D1_percent%% für Selbstzerstörung</German>
+        <Italian>[ICON_BULLET]%D1_percentuale%% per l'autodistruzione</Italian>
+        <Spanish>[ICON_BULLET]%D1_percent%% de autodestruirse</Spanish>
+        <Finnish>[ICON_BULLET]%D1_percent%% itsetuhosta</Finnish>
+        <Hungarian>[ICON_BULLET]%D1_percent%% önmegsemmisítésért</Hungarian>
+        <Polish>[ICON_BULLET]%D1_percent%% za samozniszczenie</Polish>
+        <Russian>[ICON_BULLET]%D1_percent%% для саморазрушения</Russian>
+        <Japanese>[ICON_BULLET]自爆により%D1_percent%%</Japanese>
+        <Korean>[ICON_BULLET]%D1_percent%% 자폭</Korean>
+        <ChineseSimp>[ICON_BULLET]自毁影响%D1_percent%%</ChineseSimp>
+        <Brazilian>[ICON_BULLET]%D1_percent%% por Auto-Destruição</Brazilian>
+        <Czech>[ICON_BULLET]%D1_percent%% za sebezničení</Czech>
+        <Portuguese>[ICON_BULLET]%D1_percent%% por Auto-Destruição</Portuguese>
+        <Danish>[ICON_BULLET]%D1_percent%% for selvdestruktion</Danish>
+        <Turkish>[ICON_BULLET]%D1_percent%% Kendini Yok Etmek İçin</Turkish>
+        <Ukrainian>[ICON_BULLET]%D1_percent%% самознищення</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_COMBAT_MESSAGE_AI_ANIMAL_COMBAT</Tag>
+        <English>(AI Animal Combat: %D1%%)</English>
+        <French>(Combat animal IA : %D1%%)</French>
+        <German>(KI-Tierkampf: %D1%%)</German>
+        <Italian>(Combattimento IA animali: %D1%%)</Italian>
+        <Spanish>(Combate del animal de la IA: %D1%%)</Spanish>
+        <Finnish>(AI-eläintaistelu: %D1%%)</Finnish>
+        <Hungarian>(Vadállatok ellen géppel vezérelve: %D1%%)</Hungarian>
+        <Polish>(Walka zwierz komputera: %D1%%)</Polish>
+        <Russian>(Битва с животными AI: %D1%%)</Russian>
+        <Japanese>（AI動物との戦い：%D1%%）</Japanese>
+        <Korean>(AI 동물과의 전투: %D1%%)</Korean>
+        <ChineseSimp>(电脑野兽作战: %D1%%)</ChineseSimp>
+        <Portuguese>(Combate Animal AI: %D1%%)</Portuguese>
+        <Brazilian>(Combate Animal AI: %D1%%)</Brazilian>
+        <Czech>(Boj se zvěří um. inteligence: %D1%%)</Czech>
+        <Catalan>(Combat de l'animal de la IA: %D1%%)</Catalan>
+        <Greek>(AI Μαχόμενο Ζώο: %D1%%)</Greek>
+        <Danish>(AI Vilddyr kamp: %D1%%)</Danish>
+        <Turkish>(AI Hayvan Savaşı: %D1%%)</Turkish>
+        <Ukrainian>(AI Бій з тваринами: %D1%%)</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_COMBAT_MESSAGE_ANIMAL_COMBAT</Tag>
+        <English>(Animal Combat: %D1%%)</English>
+        <French>(Combat animal : %D1%%)</French>
+        <German>(Tierkampf: %D1%%)</German>
+        <Italian>(Combattimento animali: %D1%%)</Italian>
+        <Spanish>(Combate del animal: %D1%%)</Spanish>
+        <Finnish>(Eläintaistelu: %D1%%)</Finnish>
+        <Hungarian>(Vadállatok ellen: %D1%%)</Hungarian>
+        <Polish>(Walka ze zwierzętami: %D1%%)</Polish>
+        <Russian>(Битва с животными: %D1%%)</Russian>
+        <Japanese>（動物との戦い：%D1%%）</Japanese>
+        <Korean>(동물과의 전투: %D1%%)</Korean>
+        <ChineseSimp>(野兽作战: %D1%%)</ChineseSimp>
+        <Portuguese>(Combate Animal: %D1%%)</Portuguese>
+        <Brazilian>(Combate Animal: %D1%%)</Brazilian>
+        <Czech>(Boj se zvěří: %D1%%)</Czech>
+        <Catalan>(Combat de l'animal: %D1%%)</Catalan>
+        <Greek>(Μαχόμενο Ζώο: %D1%%)</Greek>
+        <Danish>(Vilddyr kamp: %D1%%)</Danish>
+        <Turkish>(Hayvan Savunması: %D1%%)</Turkish>
+        <Ukrainian>(Бій з тваринами: %D1%%)</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_COMBAT_MESSAGE_BARBARIAN_AI_COMBAT</Tag>
+        <English>(AI Barbarian Combat: %D1%%)</English>
+        <French>(Combat barbare AI : %D1%%)</French>
+        <German>(KI-Barbarenkampf: %D1%%)</German>
+        <Italian>(Combattimento IA Barbari: %D1%%)</Italian>
+        <Spanish>(Combate del bárbaro de la IA: %D1%%)</Spanish>
+        <Finnish>(AI-barbaaritaistelu: %D1%%)</Finnish>
+        <Hungarian>(Barbárok ellen géppel vezérelve: %D1%%)</Hungarian>
+        <Polish>(Walka Barb. komputera: %D1%%)</Polish>
+        <Russian>(Битва с варварами AI: %D1%%)</Russian>
+        <Japanese>（AI蛮族との戦い：%D1%%）</Japanese>
+        <Korean>(AI 야만족과의 전투: %D1%%)</Korean>
+        <ChineseSimp>(电脑蛮族作战: %D1%%)</ChineseSimp>
+        <Portuguese>(Combate Bárbaro AI: %D1%%)</Portuguese>
+        <Brazilian>(Combate Bárbaro AI: %D1%%)</Brazilian>
+        <Czech>(Boj s barbary um. inteligence: %D1%%)</Czech>
+        <Catalan>(Combat del bàrbar de la IA: %D1%%)</Catalan>
+        <Danish>(AI Barbarisk kamp: %D1%%)</Danish>
+        <Turkish>(AI Barbar Savaşı: %D1%%)</Turkish>
+        <Ukrainian>(AI Бій з варварами: %D1%%)</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_COMBAT_MESSAGE_BARBARIAN_COMBAT</Tag>
+        <English>(Barbarian Combat: %D1%%)</English>
+        <French>(Combat barbare : %D1%%)</French>
+        <German>(Barbarenkampf: %D1%%)</German>
+        <Italian>(Combattimento Barbari: %D1%%)</Italian>
+        <Spanish>(Combate del bárbaro: %D1%%)</Spanish>
+        <Finnish>(Barbaaritaistelu: %D1%%)</Finnish>
+        <Hungarian>(Barbárok elleni ütközetek: %D1%%)</Hungarian>
+        <Polish>(Walka z barbarzyńcami: %D1%%)</Polish>
+        <Russian>(Битва с варварами: %D1%%)</Russian>
+        <Japanese>（蛮族との戦い：%D1%%）</Japanese>
+        <Korean>(야만족과의 전투: %D1%%)</Korean>
+        <ChineseSimp>(蛮族作战: %D1%%)</ChineseSimp>
+        <Portuguese>(Combate Bárbaro: %D1%%)</Portuguese>
+        <Brazilian>(Combate Bárbaro: %D1%%)</Brazilian>
+        <Czech>(Boj s barbary: %D1%%)</Czech>
+        <Catalan>(Combat del bàrbar: %D1%%)</Catalan>
+        <Danish>(Barbarisk kamp: %D1%%)</Danish>
+        <Turkish>(Barbar Savaşı: %D1%%)</Turkish>
+        <Ukrainian>(Бій з варварами: %D1%%)</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_COMBAT_MESSAGE_CITY_ATTACK</Tag>
+        <English>(City Attack: %D1%%)</English>
+        <French>(Attaque ville : %D1%%)</French>
+        <German>(Stadtangriff: %D1%%)</German>
+        <Italian>(Attacco città: %D1%%)</Italian>
+        <Spanish>(Ataque a la ciudad: %D1%%)</Spanish>
+        <Finnish>(Kaupunkiin hyökkäys: %D1%%)</Finnish>
+        <Hungarian>(Várostámadás: %D1%%)</Hungarian>
+        <Polish>(Szturm: %D1%%)</Polish>
+        <Russian>(Атака города: %D1%%)</Russian>
+        <Japanese>（都市を攻撃：%D1%%）</Japanese>
+        <Korean>(도시 공격: %D1%%)</Korean>
+        <ChineseSimp>(城市攻击: %D1%%)</ChineseSimp>
+        <Portuguese>(Ataque a Cidade: %D1%%)</Portuguese>
+        <Brazilian>(Ataque a Cidade: %D1%%)</Brazilian>
+        <Czech>(Útok na město: %D1%%)</Czech>
+        <Catalan>(Atac a la ciutat: %D1%%)</Catalan>
+        <Greek>(Επίθεση Πόλης: %D1%%)</Greek>
+        <Danish>(Byangreb: %D1%%)</Danish>
+        <Turkish>(Şehir Saldırısı: %D1%%)</Turkish>
+        <Dutch>(Stadsaanval: %D1%%)</Dutch>
+        <Ukrainian>(Атака міста: %D1%%)</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_COMBAT_MESSAGE_CITY_BARBARIAN_DEFENSE</Tag>
+        <English>(City Barbarian Defense: %D1%%)</English>
+        <French>(Défense ville barbare : %D1%%)</French>
+        <German>(Stadtverteidigung Barbaren: %D1%%)</German>
+        <Italian>(Difesa città Barbare: %D1%%)</Italian>
+        <Spanish>(Defensa de la ciudad contra bárbaros: %D1%%)</Spanish>
+        <Finnish>(Kaupungin barbaaripuolustus: %D1%%)</Finnish>
+        <Hungarian>(Barbárok elleni védelem: %D1%%)</Hungarian>
+        <Polish>(Obrona miasta barb.: %D1%%)</Polish>
+        <Russian>(Защита варварского города: %D1%%)</Russian>
+        <Japanese>（都市を蛮族から防御：%D1%%）</Japanese>
+        <Korean>(도시 야만족 방어: %D1%%)</Korean>
+        <ChineseSimp>(城市蛮族防御: %D1%%)</ChineseSimp>
+        <Portuguese>(Defesa da Cidade contra Bárbaros: %D1%%)</Portuguese>
+        <Brazilian>(Defesa da Cidade contra Bárbaros: %D1%%)</Brazilian>
+        <Czech>(Obrana města před barbary: %D1%%)</Czech>
+        <Catalan>(Defensa de la ciutat contra els bàrbars: %D1%%)</Catalan>
+        <Danish>(Barbarisk byforsvar: %D1%%)</Danish>
+        <Turkish>(Şehir Barbar Savunması: %D1%%)</Turkish>
+        <Ukrainian>(Захист варварського міста: %D1%%)</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_COMBAT_MESSAGE_CITY_DEFENSE</Tag>
+        <English>(City Defense: %D1%%)</English>
+        <French>(Défense ville : %D1%%)</French>
+        <German>(Stadtverteidigung: %D1%%)</German>
+        <Italian>(Difesa città: %D1%%)</Italian>
+        <Spanish>(Defensa de la ciudad: %D1%%)</Spanish>
+        <Finnish>(Kaupungin puolustus: %D1%%)</Finnish>
+        <Hungarian>(Városvédelem %D1%%)</Hungarian>
+        <Polish>(Obrona miasta: %D1%%)</Polish>
+        <Russian>(Защита города: %D1%%)</Russian>
+        <Japanese>（都市を防御：%D1%%）</Japanese>
+        <Korean>(도시 방어: %D1%%)</Korean>
+        <ChineseSimp>(城防: %D1%%)</ChineseSimp>
+        <Portuguese>(Defesa da Cidade: %D1%%)</Portuguese>
+        <Brazilian>(Defesa da Cidade: %D1%%)</Brazilian>
+        <Czech>(Obrana města: %D1%%)</Czech>
+        <Catalan>(Defensa de la ciutat: %D</Catalan>
+        <Greek>(Αμυνα Πόλης: %D1%%)</Greek>
+        <Danish>(Byforsvar: %D1%%)</Danish>
+        <Turkish>(Şehir Savunması: %D1%%)</Turkish>
+        <Dutch>(Stadsverdediging: %D1%%)</Dutch>
+        <Ukrainian>(Захист міста: %D1%%)</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_COMBAT_MESSAGE_CLASS_AMPHIB_ATTACK</Tag>
+        <English>(Amphibious Attack: %D1%%)</English>
+        <French>(Attaque amphibie : %D1%%)</French>
+        <German>(Amphibienangriff: %D1%%)</German>
+        <Italian>(Attacco anfibio: %D1%%)</Italian>
+        <Spanish>(Ataque anfibio: %D1%%)</Spanish>
+        <Finnish>(Amfibihyökkäys: %D1%%)</Finnish>
+        <Hungarian>(Kétéltû támadás: %D1%%)</Hungarian>
+        <Polish>(Desant: %D1%%)</Polish>
+        <Russian>(Атака с моря: %D1%%)</Russian>
+        <Japanese>（上陸戦：%D1%%）</Japanese>
+        <Korean>(수륙양용의 전투: %D1%%)</Korean>
+        <ChineseSimp>(两栖进攻: %D1%%)</ChineseSimp>
+        <Portuguese>(Ataque Anfíbio: %D1%%)</Portuguese>
+        <Brazilian>(Ataque Anfíbio: %D1%%)</Brazilian>
+        <Czech>(Obojživelný útok: %D1%%)</Czech>
+        <Catalan>(Atac amfibi: %D1%%)</Catalan>
+        <Danish>(Amfibie angreb:  %D1%%)</Danish>
+        <Turkish>(Amfibi Saldırısı: %D1%%)</Turkish>
+        <Ukrainian>(Напад з води: %D1%%)</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_COMBAT_MESSAGE_CLASS_ANIMAL_COMBAT</Tag>
+        <English>(Class Animal Combat: %D1%%)</English>
+        <French>(Combat animal groupe : %D1%%)</French>
+        <German>(Tierkampf Einheitentyp: %D1%%)</German>
+        <Italian>(Combattimento classe animali: %D1%%)</Italian>
+        <Spanish>(Clase de combate del animal: %D1%%)</Spanish>
+        <Finnish>(Tyyppieläintaistelu: %D1%%)</Finnish>
+        <Hungarian>(A fegyvernem vadállatok ellen: %D1%%)</Hungarian>
+        <Polish>(Walka klasy zwierz.: %D1%%)</Polish>
+        <Russian>(Класс битвы животного: %D1%%)</Russian>
+        <Japanese>（動物との戦いの等級づけ：%D1%%）</Japanese>
+        <Korean>(동물과의 전투 등급: %D1%%)</Korean>
+        <ChineseSimp>(单位对野兽作战: %D1%%)</ChineseSimp>
+        <Portuguese>(Classe de Combate Animal: %D1%%)</Portuguese>
+        <Brazilian>(Classe de Combate Animal: %D1%%)</Brazilian>
+        <Catalan>(Tipus de combat de l'animal: %D1%%)</Catalan>
+        <Czech>(Boj proti zvířatům: %D1%%)</Czech>
+        <Danish>(Klasse Vilddyrskamp: %D1%%)</Danish>
+        <Ukrainian>(Клас бою з тваринами: %D1%%)</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_COMBAT_MESSAGE_CLASS_ATTACK</Tag>
+        <English>(Class Attack: %D1%%)</English>
+        <French>(Attaque groupe : %D1%%)</French>
+        <German>(Angriff Einheitentyp: %D1%%)</German>
+        <Italian>(Attacco classe: %D1%%)</Italian>
+        <Spanish>(Clase de ataque: %D1%%)</Spanish>
+        <Finnish>(Tyyppihyökkäys: %D1%%)</Finnish>
+        <Hungarian>(Fegyvernem támadási elõnye: %D1%%)</Hungarian>
+        <Polish>(Klasa ataku: %D1%%)</Polish>
+        <Russian>(Класс атаки: %D1%%)</Russian>
+        <Japanese>（戦闘の等級づけ：%D1%%）</Japanese>
+        <Korean>(공격 등급: %D1%%)</Korean>
+        <ChineseSimp>(单位攻击: %D1%%)</ChineseSimp>
+        <Portuguese>(Classe de Ataque: %D1%%)</Portuguese>
+        <Brazilian>(Classe de Ataque: %D1%%)</Brazilian>
+        <Czech>(Útok proti třídě: %D1%%)</Czech>
+        <Catalan>(Tipus d'atac: %D1%%)</Catalan>
+        <Danish>(Klasse angreb: %D1%%)</Danish>
+        <Dutch>(Klasse-aanval: %D1%%)</Dutch>
+        <Ukrainian>(Клас атаки: %D1%%)</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_COMBAT_MESSAGE_CLASS_COMBAT</Tag>
+        <English>(Combat: %D1%%)</English>
+        <French>(Combat : %D1%%)</French>
+        <German>(Kampf: %D1%%)</German>
+        <Italian>(Combattimento: %D1%%)</Italian>
+        <Spanish>(Combate: %D1%%)</Spanish>
+        <Finnish>(Taistelu: %D1%%)</Finnish>
+        <Hungarian>(Ütközet: %D1%%)</Hungarian>
+        <Polish>(Walka: %D1%%)</Polish>
+        <Russian>(Битва: %D1%%)</Russian>
+        <Japanese>（戦闘：%D1%%）</Japanese>
+        <Korean>(전투: %D1%%)</Korean>
+        <ChineseSimp>(战斗: %D1%%)</ChineseSimp>
+        <Portuguese>(Combate: %D1%%)</Portuguese>
+        <Brazilian>(Combate: %D1%%)</Brazilian>
+        <Czech>(Boj: %D1%%)</Czech>
+        <Danish>(Kamp: %D1%%)</Danish>
+        <Ukrainian>(Бій: %D1%%)</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_COMBAT_MESSAGE_CLASS_DEFENSE</Tag>
+        <English>(Class Defense: %D1%%)</English>
+        <French>(Défense groupe : %D1%%)</French>
+        <German>(Verteidigung Einheitentyp: %D1%%)</German>
+        <Italian>(Difesa classe: %D1%%)</Italian>
+        <Spanish>(Clase de defensa: %D1%%)</Spanish>
+        <Finnish>(Tyyppipuolustus: %D1%%)</Finnish>
+        <Hungarian>(Fegyvernem védelmi elõnye: %D1%%)</Hungarian>
+        <Polish>(Klasa obrony: %D1%%)</Polish>
+        <Russian>(Класс защиты: %D1%%)</Russian>
+        <Japanese>（防御力の等級づけ：%D1%%）</Japanese>
+        <Korean>(방어 등급: %D1%%)</Korean>
+        <ChineseSimp>(单位防御: %D1%%)</ChineseSimp>
+        <Portuguese>(Classe de Defesa: %D1%%)</Portuguese>
+        <Brazilian>(Classe de Defesa: %D1%%)</Brazilian>
+        <Czech>(Obrana proti třídě: %D1%%)</Czech>
+        <Catalan>(Tipus de defensa: %D1%%)</Catalan>
+        <Danish>(Klasse Forsvar: %D1%%)</Danish>
+        <Dutch>(Klasseverdediging: %D1%%)</Dutch>
+        <Ukrainian>(Клас захисту: %D1%%)</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_COMBAT_MESSAGE_CLASS_DOMAIN</Tag>
+        <English>(Domain: %D1%%)</English>
+        <French>(Domaine : %D1%%)</French>
+        <German>(Gesamt: %D1%%)</German>
+        <Italian>(Dominio: %D1%%)</Italian>
+        <Spanish>(Posesión: %D1%%)</Spanish>
+        <Finnish>(Ala: %D1%%)</Finnish>
+        <Hungarian>(Terület: %D1%%)</Hungarian>
+        <Polish>(Domena: %D1%%)</Polish>
+        <Russian>(Область: %D1%%)</Russian>
+        <Japanese>（領土：%D1%%）</Japanese>
+        <Korean>(영역: %D1%%)</Korean>
+        <ChineseSimp>(领地: %D1%%)</ChineseSimp>
+        <Portuguese>(Domínio: %D1%%)</Portuguese>
+        <Brazilian>(Domínio: %D1%%)</Brazilian>
+        <Czech>(Doména: %D1%%)</Czech>
+        <Catalan>(Possessió: %D1%%)</Catalan>
+        <Danish>(Domæne: %D1%%)</Danish>
+        <Dutch>(Domein: %D1%%)</Dutch>
+        <Ukrainian>(Ділянка: %D1%%)</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_COMBAT_MESSAGE_CLASS_KAMIKAZE_ATTACK</Tag>
+        <English>(Kamikaze Attack: %D1%%)</English>
+        <French>(Attaque kamikaze : %D1%%)</French>
+        <German>(Kamikaze-Angriff: %D1%%)</German>
+        <Italian>(Attacco kamikaze: %D1%%)</Italian>
+        <Spanish>(Ataque kamikaze: %D1%%)</Spanish>
+        <Finnish>(Kamikaze-hyökkäys: %D1%%)</Finnish>
+        <Hungarian>(Kamikáze támadás: %D1%%)</Hungarian>
+        <Polish>(Atak kamikadze: %D1%%)</Polish>
+        <Russian>(Атака камикадзе: %D1%%)</Russian>
+        <Japanese>（カミカゼ攻撃：%D1%%）</Japanese>
+        <Korean>(가미가제 공격: %D1%%)</Korean>
+        <ChineseSimp>(自杀性攻击: %D1%%)</ChineseSimp>
+        <Brazilian>(Ataque Kamikaze: %D1%%)</Brazilian>
+        <Czech>(Kamikaze útok: %D1%%)</Czech>
+        <Portuguese>(Ataque Kamikaze: %D1%%)</Portuguese>
+        <Danish>(Kamikaze angreb: %D1%%)</Danish>
+        <Turkish>(Kamikaze Saldırısı: %D1%%)</Turkish>
+        <Dutch>(Kamikaze-Aanval: %D1%%)</Dutch>
+        <Ukrainian>(Атака камікадзе: %D1%%)</Ukrainian>
+        <Arabic>(هجوم إنتحاري: %D1%%)</Arabic>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_COMBAT_MESSAGE_CLASS_RIVER_ATTACK</Tag>
+        <English>(River Attack: %D1%%)</English>
+        <French>(Attaque rivière: %D1%%)</French>
+        <German>(Flussangriff: %D1%%)</German>
+        <Italian>(Attacco fiume: %D1%%)</Italian>
+        <Spanish>(Ataque por río: %D1%%)</Spanish>
+        <Finnish>(Jokihyökkäys: %D1%%)</Finnish>
+        <Hungarian>(Támadás folyón át: %D1%%)</Hungarian>
+        <Polish>(Atak z rzeki: %D1%%)</Polish>
+        <Russian>(Атака через реку: %D1%%)</Russian>
+        <Japanese>（河川戦：%D1%%）</Japanese>
+        <Korean>(강에서의 전투: %D1%%)</Korean>
+        <ChineseSimp>(渡河作战: %D1%%)</ChineseSimp>
+        <Portuguese>(Ataque por Rio: %D1%%)</Portuguese>
+        <Brazilian>(Ataque por Rio: %D1%%)</Brazilian>
+        <Czech>(Říční útok: %D1%%)</Czech>
+        <Catalan>(Atac per riu: %D1%%)</Catalan>
+        <Danish>(Flod angreb: %D1%%)</Danish>
+        <Turkish>(Nehir Saldırısı: %D1%%)</Turkish>
+        <Dutch>(Rivieraanval: %D1%%)</Dutch>
+        <Ukrainian>(Атака через ріку: %D1%%)</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_COMBAT_MESSAGE_DEFEATED</Tag>
+        <English>%[s1_CivName]'s %[s2_UnitName] has defeated %[s3_CivName]'s %[s4_UnitName]!</English>
+        <French>Les %[s1_CivName] (%[s2_UnitName]) ont vaincu l'unité des %[s3_CivName] (%[s4_UnitName]) !</French>
+        <German>%[s1_CivName]s Einheit %[s2_UnitName] hat %[s3_CivName]s Einheit %[s4_UnitName] besiegt!</German>
+        <Italian>L'unità %[s2_UnitName] dell'%[s1_CivName] ha sconfitto l'unità %[s4_UnitName] dell'%[s3_CivName]!</Italian>
+        <Spanish>[NUM2:Un:Una:Unos:Unas] %[s2_UnitName] del %[s1_CivName] [NUM2:ha:ha:han:han] derrotado a [NUM3:un:una:unos:unas] %[s3_UnitName] del %[s4_CivName].</Spanish>
+        <Finnish>Valtion %[s1_CivName] %[s2_UnitName] on voittanut valtion %[s3_CivName] %[s4:2_UnitName]!</Finnish>
+        <Hungarian>%[s1_CivName] egyik %[s2_UnitName] egységét legyõzte %[s3_CivName] egyik %[s4_UnitName] egysége!</Hungarian>
+        <Polish>%[s1_CivName] (%[s2_UnitName]) pokonała %[s3_CivName] (%[s4_UnitName])!</Polish>
+        <Russian>%[s2_UnitName] (%[s1:3_CivName]) одержа[NUM2:л:ла:ло:ли] победу над: %[s4:4_UnitName] (%[s3:3_CivName])!</Russian>
+        <Japanese>%[s1_CivName]の%[s2_UnitName]が%[s3_CivName]の%[s4_UnitName]を打ち倒しました！</Japanese>
+        <Korean>%[s1_CivName]의 %[s2_UnitName] 유닛이 %[s3_CivName]의 %[s4_UnitName] 유닛을 무찔렀습니다!</Korean>
+        <ChineseSimp>%[s1_CivName]的%[s2_UnitName]击败了%[s3_CivName]的%[s4_UnitName]!</ChineseSimp>
+        <Portuguese>%[s2_UnitName] do %[s1_CivName] derrotou %[s4_UnitName] do %[s3_CivName]!</Portuguese>
+        <Brazilian>%[s2_UnitName] do %[s1_CivName] derrotou %[s4_UnitName] do %[s3_CivName]!</Brazilian>
+        <Czech>%[s1_CivName]ův %[s2_UnitName] porazil %[s3_CivName]ova %[s4_UnitName]!</Czech>
+        <Catalan>La unitat %[s2_UnitName] de l'%[s1_CivName] ha derrotat a la unitat %[s4_UnitName] de l'%[s3_CivName]</Catalan>
+        <Danish>%[s1_CivName]'s %[s2_UnitName] har besejret %[s3_CivName]'s %[s4_UnitName]!</Danish>
+        <Ukrainian>%[s1_CivName] %[s2_UnitName] зазнав поразки від %[s3_CivName] %[s4_UnitName]!</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_COMBAT_MESSAGE_DOMAIN_DEFENSE</Tag>
+        <English>(Domain Defense: %D1%%)</English>
+        <French>(Défense domaine : %D1%%)</French>
+        <German>(Verteidigung gesamt: %D1%%)</German>
+        <Italian>(Difesa dominio: %D1%%)</Italian>
+        <Spanish>(Defensa de la posesión: %D1%%)</Spanish>
+        <Finnish>(Alapuolustus: %D1%%)</Finnish>
+        <Hungarian>(Területvédelem: %D1%%)</Hungarian>
+        <Polish>(Obrona domeny: %D1%%)</Polish>
+        <Russian>(Защита области: %D1%%)</Russian>
+        <Japanese>（領土の防御：%D1%%）</Japanese>
+        <Korean>(영역 방어: %D1%%)</Korean>
+        <ChineseSimp>(本土防御: %D1%%)</ChineseSimp>
+        <Portuguese>(Domínio de Defesa: %D1%%)</Portuguese>
+        <Brazilian>(Domínio de Defesa: %D1%%)</Brazilian>
+        <Czech>(Obrana domény: %D1%%)</Czech>
+        <Catalan>/Defensa de la possessió: %D1%%)</Catalan>
+        <Danish>(Domæne forsvar: %D1%%)</Danish>
+        <Dutch>(Domeinverdediging: %D1%%)</Dutch>
+        <Ukrainian>(Захист ділянки: %D1%%)</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_COMBAT_MESSAGE_EXTRA_COMBAT_PERCENT</Tag>
+        <English>(Extra Combat: %D1%%)</English>
+        <French>(Combat supplémentaire : %D1%%)</French>
+        <German>(Extrakampf: %D1%%)</German>
+        <Italian>(Combattimento extra: %D1%%)</Italian>
+        <Spanish>(Combate adicional: %D1%%)</Spanish>
+        <Finnish>(Lisätaistelu: %D1%%)</Finnish>
+        <Hungarian>(Extra ütközet: %D1%%)</Hungarian>
+        <Polish>(Dodatkowa walka: %D1%%)</Polish>
+        <Russian>(Дополнительная сила: %D1%%)</Russian>
+        <Japanese>（戦闘力ボーナス：%D1%%）</Japanese>
+        <Korean>(전투력 보너스: %D1%%)</Korean>
+        <ChineseSimp>(附加战力: %D1%%)</ChineseSimp>
+        <Portuguese>(Combate Adicional: %D1%%)</Portuguese>
+        <Brazilian>(Combate Adicional: %D1%%)</Brazilian>
+        <Czech>(Boj navíc: %D1%%)</Czech>
+        <Catalan>(Combat addicional: %D1%%)</Catalan>
+        <Danish>(Ekstra kamp: %D1%%)</Danish>
+        <Turkish>(Ekstra Savaş: %D1%%)</Turkish>
+        <Ukrainian>(Особливий бій: %D1%%)</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_COMBAT_MESSAGE_FEATURE</Tag>
+        <English>(Feature Defense: %D1%%)</English>
+        <French>(Défense caractéristique : %D1%%</French>
+        <German>(Geländeart-Verteidigung: %D1%%)</German>
+        <Italian>(Difesa da caratteristiche: %D1%%)</Italian>
+        <Spanish>(Defender accidente: %D1%%)</Spanish>
+        <Hungarian>(Jellegzetes Védelem: %D1%%)</Hungarian>
+        <Polish>(Cecha obrony: %D1%%</Polish>
+        <Finnish>(Pinta: %D1%%)</Finnish>
+        <Russian>(Защита от особенности территории: %D1%%)</Russian>
+        <Japanese>（特殊地形防御：%D1%%）</Japanese>
+        <Korean>(지형 방어: %D1%%)</Korean>
+        <ChineseSimp>(地貌防御: %D1%%)</ChineseSimp>
+        <Portuguese>(Recurso de Defesa: %D1%%)</Portuguese>
+        <Brazilian>(Recurso de Defesa: %D1%%)</Brazilian>
+        <Catalan>(Accident: %D1%%)</Catalan>
+        <Czech>(Obrana útvaru: %d1%%)</Czech>
+        <Danish>(Specialtræk forsvar: %D1%%)</Danish>
+        <Ukrainian>(Особливості захисту: %D1%%)</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_COMBAT_MESSAGE_FEATURE_ATTACK</Tag>
+        <English>(Feature Attack: %D1%%)</English>
+        <French>(Attaque caractéristique : %D1%%)</French>
+        <German>(Geländeart-Angriff: %D1%%)</German>
+        <Italian>(Attacco da caratteristiche: %D1%%)</Italian>
+        <Spanish>(Ataque a accidente: %D1%%)</Spanish>
+        <Hungarian>(Jellegzetes roham: %D1%%)</Hungarian>
+        <Polish>(Atak specjalny: %D1%%)</Polish>
+        <Russian>(Атака за особенность территории: %D1%%)</Russian>
+        <Japanese>（特殊地形攻撃：%D1%%）</Japanese>
+        <Korean>(특수 지형 공격: %D1%%)</Korean>
+        <ChineseSimp>(地貌攻击: %D1%%)</ChineseSimp>
+        <Brazilian>(Recurso de Ataque: %D1%%)</Brazilian>
+        <Czech>(Útok na útvar: %D1%%)</Czech>
+        <Portuguese>(Recurso de Ataque: %D1%%)</Portuguese>
+        <Danish>(Specialtræk angreb: %D1%%)</Danish>
+        <Ukrainian>(Особливості атаки: %D1%%)</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_COMBAT_MESSAGE_FORTIFY</Tag>
+        <English>(Fortify: %D1%%)</English>
+        <French>(Se retrancher : %D1%%)</French>
+        <German>(Verschanzen: %D1%%)</German>
+        <Italian>(Fortifica: %D1%%)</Italian>
+        <Spanish>(Fortificar: %D1%%)</Spanish>
+        <Finnish>(Linnoittautuminen: %D1%%)</Finnish>
+        <Hungarian>(Megerõsítés: %D1%%)</Hungarian>
+        <Polish>(Fortyfikacja: %D1%%)</Polish>
+        <Russian>(Укреплено: %D1%%)</Russian>
+        <Japanese>（守りを固める：%D1%%）</Japanese>
+        <Korean>(요새화: %D1%%)</Korean>
+        <ChineseSimp>(驻防状态: %D1%%)</ChineseSimp>
+        <Portuguese>(Fortificar: %D1%%)</Portuguese>
+        <Brazilian>(Fortificar: %D1%%)</Brazilian>
+        <Czech>(Opevnění: %D1%%)</Czech>
+        <Catalan>(Fortifica: %D1%%)</Catalan>
+        <Danish>(Forsvarsposition: %D1%%)</Danish>
+        <Turkish>(Tahkim: %D1%%)</Turkish>
+        <Ukrainian>(Закріплення: %D1%%)</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_COMBAT_MESSAGE_HILLS</Tag>
+        <English>(Hills Defense: %D1%%)</English>
+        <French>(Défense collines : %D1%%)</French>
+        <German>(Hügel-Verteidigung: %D1%%)</German>
+        <Italian>(Difesa in collina: %D1%%)</Italian>
+        <Spanish>(Defender colinas: %D1%%)</Spanish>
+        <Hungarian>(Védelem dombságon: %D1%%)</Hungarian>
+        <Polish>(Obrona na wzgórzach: %D1%%)</Polish>
+        <Finnish>(Mäet: %D1%%)</Finnish>
+        <Russian>(Защита на холмах: %D1%%)</Russian>
+        <Japanese>（丘陵防御：%D1%%）</Japanese>
+        <Korean>(언덕 방어: %D1%%)</Korean>
+        <ChineseSimp>(丘陵防御: %D1%%)</ChineseSimp>
+        <Portuguese>(Defesa de Colina: %D1%%)</Portuguese>
+        <Brazilian>(Defesa de Colina: %D1%%)</Brazilian>
+        <Czech>(Obrana kopců: %D1%%)</Czech>
+        <Catalan>(Turó: %D1%%)</Catalan>
+        <Danish>(Bagge forsvar: %D1%%)</Danish>
+        <Turkish>(Tepe Savunması: %D1%%)</Turkish>
+        <Ukrainian>(Захист на схилах: %D1%%)</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_COMBAT_MESSAGE_HILLS_ATTACK</Tag>
+        <English>(Hills Attack: %D1%%)</English>
+        <French>(Attaque collines : %D1%%)</French>
+        <German>(Hügel-Angriff: %D1%%)</German>
+        <Italian>(Attacco in collina: %D1%%)</Italian>
+        <Spanish>(Ataque a colinas: %D1%%)</Spanish>
+        <Finnish>(Mäkihyökkäystä: %D1%%)</Finnish>
+        <Hungarian>(Támadás dombságon: %D1%%)</Hungarian>
+        <Polish>(Atak na wzgórzach: %D1%%)</Polish>
+        <Russian>(Атака на холмах: %D1%%)</Russian>
+        <Japanese>（丘陵攻撃：%D1%%）</Japanese>
+        <Korean>(언덕 공격: %D1%%)</Korean>
+        <ChineseSimp>(丘陵攻击: %D1%%)</ChineseSimp>
+        <Brazilian>(Ataque a Colina: %D1%%)</Brazilian>
+        <Czech>(Útok do kopců: %D1%%)</Czech>
+        <Portuguese>(Ataque a Colina: %D1%%)</Portuguese>
+        <Danish>(Baggeangreb: %D1%%)</Danish>
+        <Turkish>(Tepe Saldırısı: %D1%%)</Turkish>
+        <Ukrainian>(Атака на схилах: %D1%%)</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_COMBAT_MESSAGE_HIT</Tag>
+        <English>%[s1_CivName]'s %[s2_UnitName] is hit for %[d3_damage] (%[d4]/%[d5]HP)</English>
+        <French>Les %[s1_CivName] (%[s2_UnitName]) infligent %[d3] points de dégâts (%[d4]/%[d5]PV)) !</French>
+        <German>%[s1_CivName]s Einheit %[s2_UnitName] fügt Einheit %[d3] (%[d4]/%[d5]TP)</German>
+        <Italian>L'unità %[s2_UnitName] dell'%[s1_CivName] viene colpita subendo %[d3] punti di danno (%[d4]/%[d5]PV)</Italian>
+        <Spanish>[NUM2:Un:Una:Unos:Unas] %[s2_UnitName] del %[s1_CivName] (con %[d3]/%[d4] PG) [NUM2:ha alcanzado:ha alcanzado:han alcanzado:han alcanzado] a [NUM6:un:una:unos:unas] %[s6_UnitName] del %[s5_CivName] (con %[d7]/%[d8] PG) y [NUM6:le han infligido:le han infligido:les han infligido:les han infligido] %[d9] de daño.</Spanish>
+        <Finnish>Valtion %[s1_CivName] %[s2_UnitName] sai vahinkoa %[d3_damage] (%[d4]/%[d5]HP)</Finnish>
+        <Hungarian>%[s1_CivName] %[s2_UnitName] egysége %[d3_damage] pontnyi kárt szenvedett. (%[d4]/%[d5]ÜE)</Hungarian>
+        <Polish>Jednostka %[s1_CivName] (%[s2_UnitName] otrzymała %[d3] obraëeń (%[d4]/%[d5]PV))!</Polish>
+        <Russian>Нанесен урон: %[s2_UnitName] (%[s1:3_CivName]) %[d3_damage] (%[d4]/%[d5]ХП)</Russian>
+        <Japanese>%[s1_CivName]の%[s2_UnitName]に%[d3_damage]ダメージ（%[d4]/%[d5]HP）</Japanese>
+        <Korean>%[s1_CivName]의 %[s2_UnitName] 유닛이 [d3_damage]의 피해를 입었습니다. (%[d4]/%[d5]HP)</Korean>
+        <ChineseSimp>%[s1_CivName]的%[s2_UnitName]受损%[d3_damage] (%[d4]/%[d5]生命值)</ChineseSimp>
+        <Portuguese>%[s2_UnitName] do %[s1_CivName] foi atingido por %[d3_damage] pontos de danos (%[d4]/%[d5] CV)</Portuguese>
+        <Brazilian>%[s2_UnitName] do %[s1_CivName] foi atingido por %[d3_damage] pontos de danos (%[d4]/%[d5] CV)</Brazilian>
+        <Czech>%[s1_CivName]ův %[s2_UnitName] je zasažen za %[d3_damage] (%[d4]/%[d5]HP)</Czech>
+        <Catalan>La unitat %[s2_UnitName] de l'%[s1_CivName] ha infringit %[d3] punts de danys.</Catalan>
+        <Danish>%[s1_CivName]'s %[s2_UnitName] bliver ramt for  %[d3_damage] (%[d4]/%[d5]HP)</Danish>
+        <Ukrainian>%[s1_CivName] %[s2_UnitName] завдав %[d3_damage] шкоди (%[d4]/%[d5]балів здоров'я)</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_COMBAT_MESSAGE_LOG</Tag>
+        <English>Combat Log</English>
+        <French>Journal de combat</French>
+        <German>Kampf-Log</German>
+        <Italian>Registro combattimenti</Italian>
+        <Spanish>Historial del combate</Spanish>
+        <Finnish>Taisteluloki</Finnish>
+        <Hungarian>Csatatéri napló</Hungarian>
+        <Polish>Zapis bitew</Polish>
+        <Russian>История сражений</Russian>
+        <Japanese>戦闘記録</Japanese>
+        <Korean>전투 기록</Korean>
+        <ChineseSimp>战斗记录</ChineseSimp>
+        <Portuguese>Log de Combate</Portuguese>
+        <Brazilian>Log de Combate</Brazilian>
+        <Czech>Záznam boje</Czech>
+        <Catalan>Registre del combat</Catalan>
+        <Danish>Kamp Log</Danish>
+        <Greek>Στατιστικά Μάχης</Greek>
+        <Turkish>Savaş Kaydı</Turkish>
+        <Ukrainian>Журнал бою</Ukrainian>
+        <Arabic>سجل القتال</Arabic>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_COMBAT_MESSAGE_ODDS</Tag>
+        <English>Combat Odds:</English>
+        <French>Probabilité de conflit :</French>
+        <German>Kampfchancen:</German>
+        <Italian>Probabilità di combattimento:</Italian>
+        <Spanish>Probabilidades del combate:</Spanish>
+        <Finnish>Taistelulukemat:</Finnish>
+        <Hungarian>Gyõzelmi esélyek</Hungarian>
+        <Polish>Szanse obrony</Polish>
+        <Russian>Шансы в бою:</Russian>
+        <Japanese>防御の成功率：</Japanese>
+        <Korean>전투 확률:</Korean>
+        <ChineseSimp>战斗胜率</ChineseSimp>
+        <Portuguese>Probabilidades de Combate:</Portuguese>
+        <Brazilian>Probabilidades de Combate:</Brazilian>
+        <Czech>Bojová statistika:</Czech>
+        <Catalan>Probabilitats del combat:</Catalan>
+        <Danish>Kamp Odds:</Danish>
+        <Turkish>Savaş Oranları:</Turkish>
+        <Ukrainian>Бойові шанси:</Ukrainian>
+        <Arabic>إحتمالات القتال:</Arabic>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_COMBAT_MESSAGE_PLOT_DEFENSE</Tag>
+        <English>(Plot Defense: %D1%%)</English>
+        <French>(Défense case : %D1%%)</French>
+        <German>(Geländefeldverteidigung: %D1%%)</German>
+        <Italian>(Difesa territorio: %D1%%)</Italian>
+        <Spanish>(Defensa de la casilla: %D1%%)</Spanish>
+        <Finnish>(Paikan puolustus: %D1%%)</Finnish>
+        <Hungarian>(Mezõvédelem: %D1%%)</Hungarian>
+        <Polish>(Obrona pola: %D1%%)</Polish>
+        <Russian>(Защита клетки: %D1%%)</Russian>
+        <Japanese>（スクエアの防御：%D1%%）</Japanese>
+        <Korean>(타일의 방어: %D1%%)</Korean>
+        <ChineseSimp>(区域防御: %D1%%)</ChineseSimp>
+        <Portuguese>(Defesa da Área: %D1%%)</Portuguese>
+        <Brazilian>(Defesa da Área: %D1%%)</Brazilian>
+        <Czech>(Obrana z pole: %D1%%)</Czech>
+        <Catalan>(Defensa de la casella: %D1%%)</Catalan>
+        <Danish>(Felt forsvar: %D1%%)</Danish>
+        <Turkish>(Arazi Savunması: %D1%%)</Turkish>
+        <Ukrainian>(Захист ділянки: %D1%%)</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_COMBAT_MESSAGE_STRENGTH_ABBR</Tag>
+        <English>Str</English>
+        <French>Pui</French>
+        <German>Strk</German>
+        <Italian>For</Italian>
+        <Spanish>Fue</Spanish>
+        <Finnish>Voima</Finnish>
+        <Hungarian>Erõ</Hungarian>
+        <Polish>Siła</Polish>
+        <Russian>Сила</Russian>
+        <Japanese>戦</Japanese>
+        <Korean>전투력</Korean>
+        <ChineseSimp>战斗力</ChineseSimp>
+        <Portuguese>For</Portuguese>
+        <Brazilian>For</Brazilian>
+        <Czech>Síla</Czech>
+        <Catalan>For</Catalan>
+        <Danish>Styrke</Danish>
+        <Turkish>Güç</Turkish>
+        <Ukrainian>Сили</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_COMBAT_MESSAGE_TERRAIN</Tag>
+        <English>(Terrain Defense: %d1%%)</English>
+        <French>(Défense terrain : %d1%%)</French>
+        <German>(Geländeverteidigung: %d1%%)</German>
+        <Italian>(Difesa da terreno: %d1%%)</Italian>
+        <Spanish>(Defender terreno: %d1%%)</Spanish>
+        <Hungarian>(Terep Védelem: %d%%)</Hungarian>
+        <Polish>(Obrona w terenie: %d1%%)</Polish>
+        <Finnish>(Maasto: %d%%)</Finnish>
+        <Russian>(Ландшафтная защита: %D1%%)</Russian>
+        <Japanese>（地形防御：%d1%%）</Japanese>
+        <Korean>(지형 방어: %d1%%)</Korean>
+        <ChineseSimp>(地形防御: %d1%%)</ChineseSimp>
+        <Portuguese>(Defesa do Terreno: %D1%%)</Portuguese>
+        <Brazilian>(Defesa do Terreno: %D1%%)</Brazilian>
+        <Czech>(Obrana z terénu: %d1%%)</Czech>
+        <Catalan>(Terreny: %D1%%)</Catalan>
+        <Danish>(Tærren forsvar: %d1%%)</Danish>
+        <Dutch>(Terreinverdediging: %d1%%)</Dutch>
+        <Ukrainian>(Захист місцевості: %d1%%)</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_COMBAT_MESSAGE_TERRAIN_ATTACK</Tag>
+        <English>(Terrain Attack: %D1%%)</English>
+        <French>(Attaque terrain : %D1%%)</French>
+        <German>(Geländeangriff: %D1%%)</German>
+        <Italian>(Attacco da terreno: %D1%%)</Italian>
+        <Spanish>(Ataque a terreno: %D1%%)</Spanish>
+        <Polish>(Atak w terenie: %D1%%)</Polish>
+        <Russian>(Атака территории: %D1%%)</Russian>
+        <Japanese>（地形攻撃：%D1%%）</Japanese>
+        <Korean>(지형 공격: %D1%%)</Korean>
+        <ChineseSimp>(地形攻击: %D1%%)</ChineseSimp>
+        <Brazilian>(Ataque de Terreno: %D1%%)</Brazilian>
+        <Czech>(Útok z terénu: %D1%%)</Czech>
+        <Portuguese>(Ataque de Terreno: %D1%%)</Portuguese>
+        <Danish>(Tærren angreb: %D1%%)</Danish>
+        <Dutch>(Terreinaanval: %D1%%)</Dutch>
+        <Ukrainian>(Атака на місцевості: %D1%%)</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_COMBAT_MESSAGE_VS</Tag>
+        <English>vs</English>
+        <Italian>contro</Italian>
+        <Spanish>contra</Spanish>
+        <Hungarian>vs.</Hungarian>
+        <Polish>przeciwko</Polish>
+        <Russian>против</Russian>
+        <Japanese>対</Japanese>
+        <Korean>대</Korean>
+        <ChineseSimp>对</ChineseSimp>
+        <Portuguese>vs.</Portuguese>
+        <Brazilian>vs.</Brazilian>
+        <Danish>mod</Danish>
+        <Catalan>contra</Catalan>
+        <Turkish>karşı</Turkish>
+        <Dutch>tegen</Dutch>
+        <Ukrainian>проти</Ukrainian>
+        <Arabic>ضد</Arabic>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_COMBAT_PLOT_AMPHIB_MOD</Tag>
+        <English>[ICON_BULLET]%D1_Bonus%% from Amphibious Landing</English>
+        <French>[ICON_BULLET]%D1_Bonus%% en raison de débarquement amphibie</French>
+        <German>[ICON_BULLET]%D1_Bonus%% durch amphibische Landung</German>
+        <Italian>[ICON_BULLET]%D1_Bonus%% per lo sbarco anfibio</Italian>
+        <Spanish>[ICON_BULLET]%D1_Bonus%% por desembarco anfibio</Spanish>
+        <Finnish>[ICON_BULLET]%D1_Bonus%% maihinnoususta</Finnish>
+        <Hungarian>[ICON_BULLET]%D1_Bonus%% a vízrõl való támadás miatt</Hungarian>
+        <Polish>[ICON_BULLET]%D1_Bonus%% za Desant</Polish>
+        <Russian>[ICON_BULLET]%D1_Bonus%% от высадки амфибий</Russian>
+        <Japanese>[ICON_BULLET]上陸作戦により%D1_Bonus%%</Japanese>
+        <Korean>[ICON_BULLET]상륙작전으로 인해 %D1_Bonus%%</Korean>
+        <ChineseSimp>[ICON_BULLET]%D1_Bonus%% 来自两栖登陆</ChineseSimp>
+        <Portuguese>[ICON_BULLET]%D1_Bonus%% de Desembarque Anfíbio</Portuguese>
+        <Brazilian>[ICON_BULLET]%D1_Bonus%% de Desembarque Anfíbio</Brazilian>
+        <Czech>[ICON_BULLET]%D1_Bonus%% za vylodění z moře</Czech>
+        <Catalan>[ICON_BULLET]%D1_Bonus%% per desambarcament amfibi</Catalan>
+        <Danish>[ICON_BULLET]%D1_Bonus%% fra amfibie landing</Danish>
+        <Ukrainian>[ICON_BULLET]%D1_Bonus%% від висадки десанту</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_COMBAT_PLOT_CITY_MOD</Tag>
+        <English>[ICON_BULLET]%D1_Bonus%% from City (Unit Ability)</English>
+        <French>[ICON_BULLET]%D1_Bonus%% dans la ville (compétence unité)</French>
+        <German>[ICON_BULLET]%D1_Bonus%% durch Stadt (Einheitenfähigkeit)</German>
+        <Italian>[ICON_BULLET]%D1_Bonus%% dalla città (abilità dell'unità)</Italian>
+        <Spanish>[ICON_BULLET]%D1_Bonus%% por ciudad (capacidad de unidad)</Spanish>
+        <Finnish>[ICON_BULLET]%D1_Bonus%% kaupungista (yksikön ominaisuus)</Finnish>
+        <Hungarian>[ICON_BULLET]%D1_Bonus%% elõny város védésekor (az egység képessége)</Hungarian>
+        <Polish>[ICON_BULLET]%D1_Bonus%% za miasto (zdolnoäâ Jednostki)</Polish>
+        <Russian>[ICON_BULLET]%D1_Bonus%% от города (Способность отряда)</Russian>
+        <Japanese>[ICON_BULLET]都市により%D1_Bonus%%（ユニットの能力）</Japanese>
+        <Korean>[ICON_BULLET]도시 전투시 %D1_Bonus%%(유닛의 능력)</Korean>
+        <ChineseSimp>[ICON_BULLET]%D1_Bonus%% 来自城市 (单位能力)</ChineseSimp>
+        <Portuguese>[ICON_BULLET]%D1_Bonus%% de Cidade (Capacidade da Unidade)</Portuguese>
+        <Brazilian>[ICON_BULLET]%D1_Bonus%% de Cidade (Capacidade da Unidade)</Brazilian>
+        <Czech>[ICON_BULLET]%D1_Bonus%% z města (schopnost jednotky)</Czech>
+        <Catalan>[ICON_BULLET]%D1_Bonus%% per ciutat (capacitat de la unitat)</Catalan>
+        <Danish>[ICON_BULLET]%D1_Bonus%% fra by (Enheds evne)</Danish>
+        <Ukrainian>[ICON_BULLET]%D1_Bonus%% від міста (здібність підрозділу)</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_COMBAT_PLOT_EXTRA_STRENGTH</Tag>
+        <English>[ICON_BULLET]%D1_Bonus%% Strength</English>
+        <French>[ICON_BULLET]%D1_Bonus%% de force</French>
+        <German>[ICON_BULLET]%D1_Bonus%% Stärke</German>
+        <Italian>[ICON_BULLET]%D1_Bonus%% di forza</Italian>
+        <Spanish>[ICON_BULLET]%D1_Bonus%% a la fuerza</Spanish>
+        <Finnish>[ICON_BULLET]%D1_Bonus%% voima</Finnish>
+        <Hungarian>[ICON_BULLET]%D1_Bonus%% ütõerõ</Hungarian>
+        <Polish>[ICON_BULLET]%D1_Bonus%% do siły</Polish>
+        <Russian>[ICON_BULLET]%D1_Bonus%% Силы</Russian>
+        <Japanese>[ICON_BULLET]戦闘力により%D1_Bonus%%</Japanese>
+        <Korean>[ICON_BULLET]전투력 %D1_Bonus%%</Korean>
+        <ChineseSimp>[ICON_BULLET]%D1_Bonus%% 战斗力</ChineseSimp>
+        <Portuguese>[ICON_BULLET]%D1_Bonus%% Força</Portuguese>
+        <Brazilian>[ICON_BULLET]%D1_Bonus%% Força</Brazilian>
+        <Czech>[ICON_BULLET]%D1_Bonus%% Síla</Czech>
+        <Catalan>[ICON_BULLET]%D1_Bonus%% de força</Catalan>
+        <Danish>[ICON_BULLET]%D1_Bonus%% Styrke</Danish>
+        <Dutch>[ICON_BULLET]%D1_Bonus%% Kracht</Dutch>
+        <Ukrainian>[ICON_BULLET]%D1_Bonus%% сила</Ukrainian>
+        <Turkish>[ICON_BULLET]%D1_Bonus%% Güç</Turkish>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_COMBAT_PLOT_FORTIFY_MOD</Tag>
+        <English>[ICON_BULLET]%D1_Bonus%% from Unit Fortify</English>
+        <French>[ICON_BULLET]%D1_Bonus%% en raison du retranchement</French>
+        <German>[ICON_BULLET]%D1_Bonus%% durch Einheitenverschanzung</German>
+        <Italian>[ICON_BULLET]%D1_Bonus%% per la fortificazione dell'unità</Italian>
+        <Spanish>[ICON_BULLET]%D1_Bonus%% por fortificación de unidades</Spanish>
+        <Finnish>[ICON_BULLET]%D1_Bonus%% linnottautumisesta</Finnish>
+        <Hungarian>[ICON_BULLET]%D1_Bonus%% erõsítésbõl származó elõny</Hungarian>
+        <Polish>[ICON_BULLET]%D1_Bonus%% za ufortyfikowanie</Polish>
+        <Russian>[ICON_BULLET]%D1_Bonus%% от укрепленности отряда</Russian>
+        <Japanese>[ICON_BULLET]ユニットが守りを固めたことにより%D1_Bonus%%</Japanese>
+        <Korean>[ICON_BULLET]유닛이 요새화로 %D1_Bonus%%</Korean>
+        <ChineseSimp>[ICON_BULLET]%D1_Bonus%% 来自单位驻防</ChineseSimp>
+        <Portuguese>[ICON_BULLET]%D1_Bonus%% de Fortificação da Unidade</Portuguese>
+        <Brazilian>[ICON_BULLET]%D1_Bonus%% de Fortificação da Unidade</Brazilian>
+        <Czech>[ICON_BULLET]%D1_Bonus%% z opevnění jednotky</Czech>
+        <Catalan>[ICON_BULLET]%D1_Bonus%% per atrinxerament d'unitats</Catalan>
+        <Danish>[ICON_BULLET]%D1_Bonus%% fra enhedens forsvarsposition</Danish>
+        <Dutch>[ICON_BULLET]%D1_Bonus%% voor het versterken van een eenheid</Dutch>
+        <Ukrainian>[ICON_BULLET]%D1_Bonus%% від закріплення підрозділу</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_COMBAT_PLOT_HILLS_MOD</Tag>
+        <English>[ICON_BULLET]%D1_Bonus%% from Hills (Unit Ability)</English>
+        <French>[ICON_BULLET]%D1_Bonus%% dans les collines (compétence unité)</French>
+        <German>[ICON_BULLET]%D1_Bonus%% durch Hügel (Einheitenfähigkeit)</German>
+        <Italian>[ICON_BULLET]%D1_Bonus%% dalle colline (abilità dell'unità)</Italian>
+        <Spanish>[ICON_BULLET]%D1_Bonus%% por colinas (capacidad de unidad)</Spanish>
+        <Finnish>[ICON_BULLET]%D1_Bonus%% mäistä (yksikön ominaisuus)</Finnish>
+        <Hungarian>[ICON_BULLET]%D1_Bonus%% magaslati elõny (az egység képessége)</Hungarian>
+        <Polish>[ICON_BULLET]%D1_Bonus%% za wzgórza (zdolnoäâ Jednostki)</Polish>
+        <Russian>[ICON_BULLET]%D1_Bonus%% от холмов (Способности отряда)</Russian>
+        <Japanese>[ICON_BULLET]丘陵により%D1_Bonus%%（ユニットの能力）</Japanese>
+        <Korean>[ICON_BULLET]언덕에 의해 %D1_Bonus%%(유닛의 능력)</Korean>
+        <ChineseSimp>[ICON_BULLET]%D1_Bonus%% 来自丘陵 (单位能力)</ChineseSimp>
+        <Portuguese>[ICON_BULLET]%D1_Bonus%% de Colinas (Capacidade da Unidade)</Portuguese>
+        <Brazilian>[ICON_BULLET]%D1_Bonus%% de Colinas (Capacidade da Unidade)</Brazilian>
+        <Czech>[ICON_BULLET]%D1_Bonus%% z kopců (schopnost jednotky)</Czech>
+        <Catalan>[ICON_BULLET]%D1_Bonus%% als turons (capacitat de la unitat)</Catalan>
+        <Danish>[ICON_BULLET]%D1_Bonus%% fra bagge (Enhedsevne)</Danish>
+        <Ukrainian>[ICON_BULLET]%D1_Bonus%% від пагорбів (здібність підрозділу)</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_COMBAT_PLOT_HP</Tag>
+        <English>%[d1]/%[d2]HP</English>
+        <French>%[d1]/%[d2]PV</French>
+        <German>%[d1]/%[d2]TP</German>
+        <Italian>%[d1]/%[d2]PV</Italian>
+        <Spanish>%[d1]/%[d2]PG</Spanish>
+        <Hungarian>%[d1]/%[d2]ÜE</Hungarian>
+        <Polish>%[d1]/%[d2] punktów zdrowia</Polish>
+        <Russian>%[d1]/%[d2]ХП</Russian>
+        <ChineseSimp>%[d1]/%[d2]战力</ChineseSimp>
+        <Portuguese>%[d1]/%[d2]CV</Portuguese>
+        <Brazilian>%[d1]/%[d2]CV</Brazilian>
+        <Catalan>%[d1]/%[d2]PV</Catalan>
+        <Ukrainian>%[d1]/%[d2]Балів здоров'я</Ukrainian>
+        <Arabic>%[d1]/%[d2]نقاط الصحة</Arabic>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_COMBAT_PLOT_MOD_VS_TYPE</Tag>
+        <English>[ICON_BULLET]%D1_Bonus%% vs. %s2_Type</English>
+        <French>[ICON_BULLET]%D1_Bonus%% contre %s2_Type</French>
+        <German>[ICON_BULLET]%D1_Bonus%% gegen %s2_Type</German>
+        <Italian>[ICON_BULLET]%D1_Bonus%% contro %s2_Type</Italian>
+        <Spanish>[ICON_BULLET]%D1_Bonus%% contra %s2:2_Type</Spanish>
+        <Finnish>[ICON_BULLET]%D1_Bonus%% %s2:3_Type vastaan</Finnish>
+        <Hungarian>[ICON_BULLET]%D1_Bonus%% minden %s2_Type ellen</Hungarian>
+        <Polish>[ICON_BULLET]%D1_Bonus%% do siły przeciw %s2_Type</Polish>
+        <Russian>[ICON_BULLET]%D1_Bonus%% против %s2:3_Type</Russian>
+        <Japanese>[ICON_BULLET] %D1_Bonus%% 対  %s2_Type</Japanese>
+        <Korean>[ICON_BULLET]%s2_Type에 대해 %D1_Bonus%%</Korean>
+        <ChineseSimp>[ICON_BULLET]%D1_Bonus%% 对 %s2_Type</ChineseSimp>
+        <Czech>[ICON_BULLET]%D1_Bonus%% vs %s2_Type</Czech>
+        <Catalan>[ICON_BULLET]%D1_Bonus%% contra %s2_Type</Catalan>
+        <Danish>[ICON_BULLET]%D1_Bonus%% mod. %s2_Type</Danish>
+        <Ukrainian>[ICON_BULLET]%D1_Bonus%% проти %s2_Type</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_COMBAT_PLOT_ODDS</Tag>
+        <English>Combat Odds: %s1%%</English>
+        <French>Probabilité de victoire : %s1%%</French>
+        <German>Kampfchancen: %s1%%</German>
+        <Italian>Probabilità di combattimento: %s1%%</Italian>
+        <Spanish>Probabilidades del combate: %s1%%</Spanish>
+        <Finnish>Taistelulaskelmat: %s1%%</Finnish>
+        <Hungarian>Esélyek: %s1%%</Hungarian>
+        <Polish>Szanse w walce: %s1%%</Polish>
+        <Russian>Шансы боя: %s1%%</Russian>
+        <Japanese>戦闘オッズ:%s1%%</Japanese>
+        <Korean>전투 확률 :%s1%%</Korean>
+        <ChineseSimp>战斗胜率: %s1%%</ChineseSimp>
+        <Portuguese>Probabilidades de Combate: %s1%%</Portuguese>
+        <Brazilian>Probabilidades de Combate: %s1%%</Brazilian>
+        <Czech>Bojová statistika: %s1%%</Czech>
+        <Catalan>Probabilitats de victòria: %s1%%</Catalan>
+        <Greek>Πιθανότητες Μάχης: %s1%%</Greek>
+        <Danish>Kamp Odds: %s1%%</Danish>
+        <Ukrainian>Бойові шанси: %s1%%</Ukrainian>
+        <Turkish>Savaş Oranları: %s1%%</Turkish>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_COMBAT_PLOT_ODDS_RETREAT</Tag>
+        <English>Retreat odds: %s1%%</English>
+        <French>Chances de retraite : %s1 %%</French>
+        <German>Rückzugschance: %s1%%</German>
+        <Italian>Probabilità di ritirata: %s1%%</Italian>
+        <Spanish>Probabilidades de retirada: %s1%%</Spanish>
+        <Finnish>Pakomahdollisuus: %s1%%</Finnish>
+        <Polish>Szanse na odwrót: %s1%%</Polish>
+        <Russian>Шанс отступления: %s1%%</Russian>
+        <Japanese>退却成功確率：%s1%%</Japanese>
+        <Korean>퇴각 기회: %s1%%</Korean>
+        <ChineseSimp>撤退几率: %s1%%</ChineseSimp>
+        <Brazilian>Probabilidades de Retirada: %s1%%</Brazilian>
+        <Czech>Šance na útěk: %s1%%</Czech>
+        <Greek>Πιθανότητες Υποχώρησης: %s1%%</Greek>
+        <Portuguese>Probabilidades de Retirada: %s1%%</Portuguese>
+        <Danish>Tilbagetræknings odds: %s1%%</Danish>
+        <Ukrainian>Шанси відступу: %s1%%</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_COMBAT_PLOT_ODDS_VS</Tag>
+        <English>[COLOR_POSITIVE_TEXT]%s1[COLOR_REVERT] vs. [COLOR_NEGATIVE_TEXT]%s2[COLOR_REVERT]</English>
+        <French>[COLOR_POSITIVE_TEXT]%s1[COLOR_REVERT] contre [COLOR_NEGATIVE_TEXT]%s2[COLOR_REVERT]</French>
+        <German>[COLOR_POSITIVE_TEXT]%s1[COLOR_REVERT] gegen [COLOR_NEGATIVE_TEXT]%s2[COLOR_REVERT]</German>
+        <Italian>[COLOR_POSITIVE_TEXT]%s1[COLOR_REVERT] contro [COLOR_NEGATIVE_TEXT]%s2[COLOR_REVERT]</Italian>
+        <Spanish>[COLOR_POSITIVE_TEXT]%s1[COLOR_REVERT] / [COLOR_NEGATIVE_TEXT]%s2[COLOR_REVERT]</Spanish>
+        <Finnish>[COLOR_POSITIVE_TEXT]%s1[COLOR_REVERT] vs. [COLOR_NEGATIVE_TEXT]%s2:3[COLOR_REVERT]</Finnish>
+        <Hungarian>[COLOR_POSITIVE_TEXT]%s1[COLOR_REVERT] ha az ellenség egy [COLOR_NEGATIVE_TEXT]%s2[COLOR_REVERT]</Hungarian>
+        <Polish>[COLOR_POSITIVE_TEXT]%s1[COLOR_REVERT] przeciw [COLOR_NEGATIVE_TEXT]%s2[COLOR_REVERT]</Polish>
+        <Russian>[COLOR_POSITIVE_TEXT]%s1[COLOR_REVERT] против [COLOR_NEGATIVE_TEXT]%s2:3[COLOR_REVERT]</Russian>
+        <Japanese>[COLOR_POSITIVE_TEXT]%s1[COLOR_REVERT] 対 [COLOR_NEGATIVE_TEXT]%s2[COLOR_REVERT]</Japanese>
+        <Korean>[COLOR_NEGATIVE_TEXT]%s2[COLOR_REVERT]에 대해 [COLOR_POSITIVE_TEXT]%s1[COLOR_REVERT]</Korean>
+        <ChineseSimp>[COLOR_POSITIVE_TEXT]%s1[COLOR_REVERT] 对 [COLOR_NEGATIVE_TEXT]%s2[COLOR_REVERT]</ChineseSimp>
+        <Catalan>[COLOR_POSITIVE_TEXT]%s1[COLOR_REVERT] contra [COLOR_NEGATIVE_TEXT]%s2[COLOR_REVERT]</Catalan>
+        <Danish>[COLOR_POSITIVE_TEXT]%s1[COLOR_REVERT] mod [COLOR_NEGATIVE_TEXT]%s2[COLOR_REVERT]</Danish>
+        <Ukrainian>[COLOR_POSITIVE_TEXT]%s1[COLOR_REVERT] проти [COLOR_NEGATIVE_TEXT]%s2[COLOR_REVERT]</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_COMBAT_PLOT_RIVER_MOD</Tag>
+        <English>[ICON_BULLET]%D1_Bonus%% from Crossing River</English>
+        <French>[ICON_BULLET]%D1_Bonus%% en raison de franchissement de rivière</French>
+        <German>[ICON_BULLET]%D1_Bonus%% durch Flussüberquerung</German>
+        <Italian>[ICON_BULLET]%D1_Bonus%% per il guado del fiume</Italian>
+        <Spanish>[ICON_BULLET]%D1_Bonus%% por cruzar un río</Spanish>
+        <Finnish>[ICON_BULLET]%D1_Bonus%% joen ylittämisestä</Finnish>
+        <Hungarian>[ICON_BULLET]%D1_Bonus%% a folyón való átkelés miatt</Hungarian>
+        <Polish>[ICON_BULLET]%D1_Bonus%% za przekroczenie rzeki</Polish>
+        <Russian>[ICON_BULLET]%D1_Bonus%% от пересечения реки</Russian>
+        <Japanese>[ICON_BULLET]渡河により%D1_Bonus%%</Japanese>
+        <Korean>[ICON_BULLET]강 횡단에 인해 %D1_Bonus%%</Korean>
+        <ChineseSimp>[ICON_BULLET]%D1_Bonus%% 来自横渡河流</ChineseSimp>
+        <Portuguese>[ICON_BULLET]%D1_Bonus%% por Travessia de Rio</Portuguese>
+        <Brazilian>[ICON_BULLET]%D1_Bonus%% por Travessia de Rio</Brazilian>
+        <Czech>[ICON_BULLET]%D1_Bonus%% za překročení řeky</Czech>
+        <Catalan>[ICON_BULLET]%D1_Bonus%% per creuar un riu</Catalan>
+        <Danish>[ICON_BULLET]%D1_Bonus%% for at krydse flod</Danish>
+        <Dutch>[ICON_BULLET]%D1_Bonus%% voor het oversteken van een rivier</Dutch>
+        <Ukrainian>[ICON_BULLET]%D1_Bonus%% від перетину ріки</Ukrainian>
+        <Arabic>[ICON_BULLET]%D1_Bonus%% من عبور البحر</Arabic>
+        <Turkish>[ICON_BULLET]Nehir Geçişinden %D1_Bonus%%</Turkish>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_COMBAT_PLOT_TILE_MOD</Tag>
+        <English>[ICON_BULLET]%D1_Bonus%% from Tile Defense</English>
+        <French>[ICON_BULLET]%D1_Bonus%% (défense terrain)</French>
+        <German>[ICON_BULLET]%D1_Bonus%% durch Geländefeld-Verteidigung</German>
+        <Italian>[ICON_BULLET]%D1_Bonus%% dalla difesa della casella</Italian>
+        <Spanish>[ICON_BULLET]%D1_Bonus%% por defensa de la casilla</Spanish>
+        <Finnish>[ICON_BULLET]%D1_Bonus%% ruudun puolustuksesta</Finnish>
+        <Hungarian>[ICON_BULLET]%D1_Bonus%% pozícióelõny védekezéskor</Hungarian>
+        <Polish>[ICON_BULLET]%D1_Bonus%% za premię obronná terenu</Polish>
+        <Russian>[ICON_BULLET]%D1_Bonus%% от защиты клетки</Russian>
+        <Japanese>[ICON_BULLET]スクエアの防御により%D1_Bonus%%</Japanese>
+        <Korean>[ICON_BULLET]타일 방어에 의해 %D1_Bonus%%</Korean>
+        <ChineseSimp>[ICON_BULLET]%D1_Bonus%% 来自区域防御</ChineseSimp>
+        <Portuguese>[ICON_BULLET]%D1_Bonus%% por Defesa de Terreno</Portuguese>
+        <Brazilian>[ICON_BULLET]%D1_Bonus%% por Defesa de Terreno</Brazilian>
+        <Czech>[ICON_BULLET]%D1_Bonus%% z obrany pole</Czech>
+        <Catalan>[ICON_BULLET]%D1_Bonus%% per defensa de la casella</Catalan>
+        <Danish>[ICON_BULLET]%D1_Bonus%% for felt forsvar</Danish>
+        <Dutch>[ICON_BULLET]%D1_Bonus%% voor tegelverdediging</Dutch>
+        <Ukrainian>[ICON_BULLET]%D1_Bonus%% від захисту клітини</Ukrainian>
+        <Arabic>[ICON_BULLET]%D1_Bonus%% من دفاع المنطقة</Arabic>
+        <Turkish>[ICON_BULLET]Alan Savunmasından%D1_Bonus%%</Turkish>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_COMBAT_PLOT_UNIT_MOD</Tag>
+        <English>[ICON_BULLET]%D1_Bonus%% from %s2_TerrOrFeat (Unit Ability)</English>
+        <French>[ICON_BULLET]%D1_Bonus%% sur les cases de %s2_TerrOrFeat (compétence unité)</French>
+        <German>[ICON_BULLET]%D1_Bonus%% durch %s2_TerrOrFeat (Einheitenfähigkeit)</German>
+        <Italian>[ICON_BULLET]%D1_Bonus%% per %s2_TerrOrFeat (abilità dell'unità)</Italian>
+        <Spanish>[ICON_BULLET]%D1_Bonus%% por %s2_TerrOrFeat (capacidad de unidad)</Spanish>
+        <Finnish>[ICON_BULLET]%D1_Bonus%% %s2:4_TerrOrFeat (yksikön ominaisuus)</Finnish>
+        <Hungarian>[ICON_BULLET]%D1_Bonus%% - %s2_TerrOrFeat (Az egység képessége)</Hungarian>
+        <Polish>[ICON_BULLET]%D1_Bonus%% za: %s2_TerrOrFeat (zdolnoäâ Jednostki)</Polish>
+        <Russian>[ICON_BULLET]%D1_Bonus%% с %s2:3_TerrOrFeat (Способность отряда)</Russian>
+        <Japanese>[ICON_BULLET] %s2_TerrOrFeatにより%D1_Bonus%% （ユニットの能力）</Japanese>
+        <Korean>[ICON_BULLET] %s2_TerrOrFeat에 의해 %D1_Bonus%% (유닛의 능력)</Korean>
+        <ChineseSimp>[ICON_BULLET]%D1_Bonus%% 来自%s2_TerrOrFeat (单位能力)</ChineseSimp>
+        <Portuguese>[ICON_BULLET]%D1_Bonus%% de %s2_TerrOrFeat (Unit Ability)</Portuguese>
+        <Brazilian>[ICON_BULLET]%D1_Bonus%% de %s2_TerrOrFeat (Unit Ability)</Brazilian>
+        <Czech>[ICON_BULLET]%D1_Bonus%% z %s2_TerrOrFeat (schopnost jednotky)</Czech>
+        <Catalan>[ICON_BULLET]%D1_Bonus%% per %s2_TerrOrFeat (capacitat de la unitat)</Catalan>
+        <Danish>[ICON_BULLET]%D1_Bonus%% for %s2_TerrOrFeat (Enhedsevne)</Danish>
+        <Ukrainian>[ICON_BULLET]%D1_Bonus%% від %s2_TerrOrFeat (здібність підрозділу)</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_COMBAT_SURROUNDED_DEFENSE_MOD</Tag>
+        <English>[ICON_BULLET]%D1_Change%% for surrounding the enemy</English>
+        <French>[ICON_BULLET]%D1_Change%% pour encerclement de l'ennemi</French>
+        <Polish>[ICON_BULLET]%D1_Change%% dla otoczenia wroga</Polish>
+        <German>[ICON_BULLET]%D1_Change%% für das Umzingeln des Feindes</German>
+        <Korean>[ICON_BULLET]적 포위로 %D1_Change%%</Korean>
+        <Spanish>[ICON_BULLET]%D1_Change%% para rodear al enemigo</Spanish>
+        <Italian>[ICON_BULLET]%D1_Change%% per nemico circondato</Italian>
+        <Brazilian>[ICON_BULLET]%D1_Change%% por Cerco ao Inimigo</Brazilian>
+        <Czech>[ICON_BULLET]%D1_Change%% za obklíčení protivníka</Czech>
+        <Hungarian>[ICON_BULLET]%D1_Change%% az ellenség bekerítésére</Hungarian>
+        <Portuguese>[ICON_BULLET]%D1_Change%% por Cerco ao Inimigo</Portuguese>
+        <Russian>[ICON_BULLET]%D1_Change%% за окружение противника.</Russian>
+        <Danish>[ICON_BULLET]%D1_Change%% for at omringe fjenden</Danish>
+        <Finnish>[ICON_BULLET]%D1_Change%% , kun sai vihollisen antautumaan</Finnish>
+        <Dutch>[ICON_BULLET]%D1_Change%% voor het omsingelen van een vijand</Dutch>
+        <Ukrainian>[ICON_BULLET]%D1_Change%% від оточення суперника</Ukrainian>
+        <Arabic>[ICON_BULLET]%D1_Change%% من إحاطة الأعداء</Arabic>
+        <ChineseSimp>[ICON_BULLET]%D1_Change%% 向敌人投降</ChineseSimp>
+    </TEXT>
+</Civ4GameText>

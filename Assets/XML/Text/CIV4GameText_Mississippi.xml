@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- edited with XMLSPY v2004 rel. 2 U (http://www.xmlspy.com) by Soren Johnson (Firaxis Games) -->
+<!-- Sid Meier's Civilization 4 -->
+<!-- Copyright Firaxis Games 2005 -->
+<!-- -->
+<!--
+-->	
+<!-- Game Text Objects -->
+<Civ4GameText xmlns="http://www.firaxis.com">
+	<TEXT>
+		<Tag>TXT_KEY_CIV_MISSISSIPPI_DESC</Tag>
+		<English>Mississippan Empire</English>
+	</TEXT>	
+	<TEXT>
+		<Tag>TXT_KEY_CIV_MISSISSIPPI_SHORT_DESC</Tag>
+		<English>Mississippi</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_CIV_MISSISSIPPI_ADJECTIVE</Tag>
+		<English>Mississippan</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_LEADER_TUSKALOOSA</Tag>
+		<English>Tuskaloosa</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_UNIT_MISSISSIPPI_NATCHEZ</Tag>
+		<English>Natchez</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_BUILDING_MISSISSIPPI_MOUND</Tag>
+		<English>Mound</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_CIV_MISSISSIPPI_PEDIA</Tag>
+		<English>[BOLD]Strategy:[\BOLD] Enemies near and far have much to fear when it comes to the Mississipans. Few other civs have such military capabilties, and the Mississipans can easily put up a good fight offensively and defensively, as reflected in Tuskaloosa's traits, Aggressive and Protective. The Mound UB further increases defenses in Mississippan cities, making all of the Mississipan empire an impenetrable fortress until the advent of gunpowder. Even until then, the Mississippans can count on their Natchez to bring victories against whatever enemy forces come their way; the Natchez can later provide a future backbone for a self-healing army with their Medic I promotions. With state-of-the-art defenses and a resilient army, no rival in their right mind would dare to offend the Mississipans early on![PARAGRAPH:1][NEWLINE][NEWLINE][BOLD]Background:[\BOLD][PARAGRAPH:1]The last great prehistoric culture in what is now the United States was the Mississippian. Beginning in about AD 700 it spread throughout the Southeast and much of the Northeast. The Mississippian culture was based mainly on the production of corn.[PARAGRAPH:2]The people lived in large towns governed by priest-rulers. Each town had one or more huge, flat-topped mounds that supported temples or the houses of rulers. These mounds often rose to a height of several stories. They were generally set around a plaza that served as the community's ceremonial and social center. The largest Mississippian town was at Cahokia, near present-day St. Louis, Mo. At its peak, it housed 10,000 to 20,000 people. Monk's Mound, the largest mound at Cahokia, is about 1,000 feet (300 meters) long, 700 feet (200 meters) wide, and 100 feet (30 meters) high.[PARAGRAPH:2]Mississippian peoples were united by a common religion focusing on worship of the sun and a variety of ancestral figures. An organized priesthood conducted elaborate religious rituals and probably also controlled the distribution of surplus food and other goods. Fine craftwork in copper, shell, stone, wood, and clay often displayed religious symbols. The elaborate designs included feathered serpents, winged warriors, spiders, human faces with weeping or falcon eyes, as well as human figures and many geometric motifs. These elements were delicately engraved, embossed, carved, and molded.[PARAGRAPH:2]Mississippian people in the Southeast were among those who met the first European explorers. Many Mississippian practices continued among their descendants, the Northeast Indians and Southeast Indians. Some Mississippian groups, such as the Natchez, have maintained their ethnic identities into the 21st century.[PARAGRAPH:2]</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_LEADER_TUSKALOOSA_PEDIA</Tag>
+		<English>[H1]Tuskaloosa[\H1][NEWLINE][BOLD]Paramount Chief of Tuskaloosa[\BOLD][NEWLINE][BOLD]Lived: [\BOLD]? - c. 1540s CE[NEWLINE]Tuskaloosa (aka Tuskalusa, Tastaluca, Tuskaluza) was a paramount chief of a Mississippian group, the possible ancestors of the several southern Native American tribes (the Choctaw and Creek peoples), in what is now the U.S. state of Alabama. The modern-day city of Tuscaloosa, Alabama, is named for this Native American chief. He is famous for leading a battle against the Spanish conquistador Hernando de Soto. His name is of western Muskogean origin (taska, losa), meaning "Black Warrior". He is described as being very tall and well built, with some of the chroniclers saying he stood a foot and a half taller than the Spaniards.[PARAGRAPH:2]Hernando de Soto was appointed Governor of Cuba by Carlos I of Spain and was directed to conquer what is now the Southern United States. In 1539, De Soto landed near Tampa, Florida with 600-1,000 men and 200 horses and began a circuitous and often violent exploration of modern-day Florida, Georgia, South Carolina and Alabama. By October of 1540 the Expedition had reached the middle of modern day Alabama. Along the way the expedition kidnapped members of the native population to act as bearers and to function as translators amongst the many different language families (Muskogean, Yamasee, Cherokee, and others) of the southeast. Another technique of the conquistadors was to take a local chief hostage to guarantee their safe passage through his territory. Chief Tuskalusa was held captive as the Spaniards passed through his territory, until reaching the village of Mabila. There the chief's people mounted a surprise attack on the Spanish expedition.[PARAGRAPH:2]</English>
+	</TEXT>
+	<TEXT>
+		<Tag>AI_DIPLO_FIRST_CONTACT_LEADER_TUSKALOOSA</Tag>
+		<English>Do not fear us, [CT_NAME]. The [OUR_CIV_ADJ] tribes only war with those who have wronged us.</English>
+	</TEXT>	
+	<TEXT>
+		<Tag>AI_DIPLO_REFUSE_TO_TALK_LEADER_TUSKALOOSA</Tag>
+		<English>Your existence is a bother to me. Let my men show you the way out, [CT_NAME].</English>
+	</TEXT>
+	<TEXT>
+		<Tag>AI_DIPLO_NO_PEACE_LEADER_TUSKALOOSA</Tag>
+		<English>You loot our villages, defile our women, enslave our children, and otherwise wage unjust war against us. Do you believe I will sit still and remain passive, that our children and grandchildren mourn our losses? No!</English>
+	</TEXT>
+	<TEXT>
+		<Tag>AI_DIPLO_GREETINGS_ATT_FR_LEADER_TUSKALOOSA</Tag>
+		<English>It is good to see our brothers and sisters from [CT_CIV_SHORT] once again.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>AI_DIPLO_GREETINGS_ATT_FUR_LEADER_TUSKALOOSA</Tag>
+		<English>Let us hear your lies again, [CT_NAME].</English>
+	</TEXT>
+	<TEXT>
+		<Tag>AI_DIPLO_DEMAND_TRIBUTE_POWER_WEAKER_TUSKALOOSA</Tag>
+		<English>[CT_NAME], I know of your great generosity and fellowship with your brothers and sisters. Please show it this time!</English>
+	</TEXT>
+	<TEXT>
+		<Tag>AI_DIPLO_DEMAND_TRIBUTE_POWER_EQUAL_TUSKALOOSA</Tag>
+		<English>You are our brothers and sisters, so why not share a bit?</English>
+	</TEXT>
+	<TEXT>
+		<Tag>AI_DIPLO_DEMAND_TRIBUTE_POWER_STRONGER_TUSKALOOSA</Tag>
+		<English>The great [OUR_CIV_ADJ] tribes scoff at the pathetic people of [CT_CIV_SHORT]. Come, show us the goods you have!</English>
+	</TEXT>	
+	<TEXT>
+		<Tag>TXT_KEY_UNIT_MISSISSIPPI_NATCHEZ_STRATEGY</Tag>
+		<English>This Mississippan replacement for the [COLOR_UNIT_TEXT]Arquebusier[COLOR_REVERT] receives the [COLOR_UNIT_TEXT]Medic I[COLOR_REVERT] promotion for free.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_UNIT_MISSISSIPPI_NATCHEZ_PEDIA</Tag>
+		<English>[TAB]The Natchez are a Native American people who originally lived in the Natchez Bluffs area, near the present-day city of Natchez, Mississippi. The Natchez are noted for being the only Mississippian culture with complex chiefdom characteristics to have survived long into the period after the European colonization of America began. Others had generally declined a century or two before European encounter. Around 1730, after several wars with the French, the Natchez were defeated and dispersed. Most survivors were sold by the French into slavery in the West Indies; others took refuge with other tribes, such as the Muskogean Chickasaw and Creek, and the Iroquoian-speaking Cherokee. Today, most Natchez families and communities are found in Oklahoma, where the Natchez Nation is a treaty tribe. Members are also enrolled in the federally recognized Cherokee and Muscogee (Creek) nations. Two Natchez communities are recognized by the state of South Carolina.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_BUILDING_MISSISSIPPI_MOUND_PEDIA</Tag>
+		<English>[TAB]The group of cultures collectively called Mound Builders were prehistoric inhabitants of North America who constructed various styles of earthen mounds for burial, residential and ceremonial purposes. These included the Pre-Columbian cultures of the Archaic period; Woodland period (Adena and Hopewell cultures); and Mississippian period; dating from roughly 3000 BCE to the 16th century CE, and living in regions of the Great Lakes, the Ohio River valley, and the Mississippi River valley and its tributaries. The namesake cultural trait of the mound builders was the building of mounds and other earthworks. These burial and ceremonial structures were typically flat-topped pyramids or platform mounds, flat-topped or rounded cones, elongated ridges, and sometimes a variety of other forms. They were built as part of complex villages that attracted more dense populations, with a specialization of skills and knowledge. The best-known, flat-topped pyramidal structure, which at over 100 feet (30 m) tall is the largest pre-Columbian earthwork north of Mexico, is Monks Mound at Cahokia Indian Mounds in Collinsville, Illinois. Some effigy mounds were constructed in the shapes or outlines of culturally significant animals. The most famous effigy mound, Serpent Mound in southern Ohio, is 5 feet (1.5 m) tall, 20 feet (6 m) wide, over 1,330 feet (405 m) long, and shaped as an undulating serpent.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_BUILDING_MISSISSIPPI_MOUND_STRATEGY</Tag>
+		<English>[TAB]This Mississippi replacement for the [COLOR_BUILDING_TEXT]Graveyard[COLOR_REVERT] is better at maintaining a city's defenses and helps it grow faster.</English>
+	</TEXT>													
+</Civ4GameText>

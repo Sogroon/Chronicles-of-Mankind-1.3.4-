@@ -1,0 +1,16 @@
+<?xml version="1.0"?>
+<!-- Sid Meier's Civilization 4 Beyond the Sword -->
+<!-- Modified by the Civ Gold Team -->
+<!-- -->
+<Civ4ArtDefines xmlns="x-schema:Mstislav_CIV4ArtDefinesSchema.xml">
+	<LeaderheadArtInfos>
+		<LeaderheadArtInfo>
+			<Type>ART_DEF_LEADER_MSTISLAV</Type>
+			<Button>Art\leaderheads\mstislav/mstislav.dds</Button>
+			<NIF>Art\leaderheads\mstislav/alexander.nif</NIF>
+			<KFM>Art\leaderheads\mstislav/alexander.kfm</KFM>
+			<NoShaderNIF>Art\leaderheads\mstislav/alexander.nif</NoShaderNIF>
+			<BackgroundKFM>Art\leaderheads\mstislav/alexander_bg.kfm</BackgroundKFM>
+		</LeaderheadArtInfo>
+	</LeaderheadArtInfos>
+</Civ4ArtDefines>

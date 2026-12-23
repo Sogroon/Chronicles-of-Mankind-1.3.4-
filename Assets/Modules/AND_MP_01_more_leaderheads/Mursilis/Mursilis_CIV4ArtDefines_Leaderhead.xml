@@ -1,0 +1,16 @@
+<?xml version="1.0"?>
+<!-- Sid Meier's Civilization 4 Beyond the Sword -->
+<!-- Modified by the Civ Gold Team -->
+<!-- -->
+<Civ4ArtDefines xmlns="x-schema:Mursilis_CIV4ArtDefinesSchema.xml">
+	<LeaderheadArtInfos>
+		<LeaderheadArtInfo>
+			<Type>ART_DEF_LEADER_MURSILIS</Type>
+			<Button>art/Mursilis/Btn_LH_Mursilis.dds</Button>
+			<NIF>art/Mursilis/mursilis.nif</NIF>
+			<KFM>art/Mursilis/peter.kfm</KFM>
+			<NoShaderNIF>art/Mursilis/mursilis.nif</NoShaderNIF>
+			<BackgroundKFM>art/Mursilis/mursilis_bg.kfm</BackgroundKFM>
+		</LeaderheadArtInfo>
+	</LeaderheadArtInfos>
+</Civ4ArtDefines>

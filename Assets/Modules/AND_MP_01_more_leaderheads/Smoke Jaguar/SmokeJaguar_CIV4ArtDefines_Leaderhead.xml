@@ -1,0 +1,16 @@
+<?xml version="1.0"?>
+<!-- Sid Meier's Civilization 4 Beyond the Sword -->
+<!-- Modified by the Civ Gold Team -->
+<!-- -->
+<Civ4ArtDefines xmlns="x-schema:SmokeJaguar_CIV4ArtDefinesSchema.xml">
+	<LeaderheadArtInfos>
+		<LeaderheadArtInfo>
+			<Type>ART_DEF_LEADER_SMOKE_JAGUAR</Type>
+			<Button>art/Smoke Jaguar/smokejaguar.dds</Button>
+			<NIF>art/Smoke Jaguar/SmokeJaguar.nif</NIF>
+			<KFM>art/Smoke Jaguar/gilgamesh.kfm</KFM>
+			<NoShaderNIF>art/Smoke Jaguar/SmokeJaguar.nif</NoShaderNIF>
+			<BackgroundKFM>art/Smoke Jaguar/Gilgamesh_Backgrnd.kfm</BackgroundKFM>
+		</LeaderheadArtInfo>
+	</LeaderheadArtInfos>
+</Civ4ArtDefines>

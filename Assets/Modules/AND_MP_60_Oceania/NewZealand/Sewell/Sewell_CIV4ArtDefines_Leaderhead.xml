@@ -1,0 +1,16 @@
+<?xml version="1.0"?>
+<!-- Sid Meier's Civilization 4 Beyond the Sword -->
+<!-- Modified by the Civ Gold Team -->
+<!-- -->
+<Civ4ArtDefines xmlns="x-schema:Sewell_CIV4ArtDefinesSchema.xml">
+	<LeaderheadArtInfos>
+		<LeaderheadArtInfo>
+			<Type>ART_DEF_LEADER_SEWELL</Type>
+			<Button>art/Leaderheads/Sewell/houston_button.dds</Button>
+			<NIF>art/Leaderheads/Sewell/houston.nif</NIF>
+			<KFM>art/Leaderheads/Sewell/fdr.kfm</KFM>
+			<NoShaderNIF>art/Leaderheads/Sewell/Earp_Noshader.nif</NoShaderNIF>
+			<BackgroundKFM>art/Leaderheads/Sewell/fdr_bg.kfm</BackgroundKFM>
+		</LeaderheadArtInfo>
+	</LeaderheadArtInfos>
+</Civ4ArtDefines>

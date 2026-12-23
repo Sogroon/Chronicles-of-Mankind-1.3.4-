@@ -1,0 +1,26 @@
+<?xml version="1.0"?>
+<!-- edited with XMLSPY v2004 rel. 2 U (http://www.xmlspy.com) by Firaxis Games (Firaxis Games) -->
+<!-- Sid Meier's Civilization 4 -->
+<!-- Copyright Firaxis Games 2005 -->
+<!-- -->
+<!-- Leaderhead art path information -->
+<Civ4ArtDefines xmlns="x-schema:CIV4ArtDefinesSchema.xml">
+	<LeaderheadArtInfos>
+		<LeaderheadArtInfo>
+			<Type>ART_DEF_LEADER_CLOVIS</Type>
+			<Button>art/LeaderHeads/ClovisFINAL/Btn_Clovis.dds</Button>
+			<NIF>art/LeaderHeads/ClovisFINAL/alexander.nif</NIF>
+			<KFM>art/LeaderHeads/ClovisFINAL/alexander.kfm</KFM>
+			<NoShaderNIF>art/LeaderHeads/ClovisFINAL/alexander_noshader.nif</NoShaderNIF>
+			<BackgroundKFM>art/LeaderHeads/ClovisFINAL/alexander_BG.kfm</BackgroundKFM>
+		</LeaderheadArtInfo>
+		<LeaderheadArtInfo>
+			<Type>ART_DEF_LEADER_CHARLES_MARTEL</Type>
+			<Button>art/LeaderHeads/Bohemond/Martel_Button.dds</Button>
+			<NIF>art/Leaderheads/Bohemond/Bohemond.nif</NIF>
+			<KFM>art/Leaderheads/Bohemond/peter.kfm</KFM>
+			<NoShaderNIF>art/Leaderheads/Bohemond/Bohemond.nif</NoShaderNIF>
+			<BackgroundKFM>art/LeaderHeads/Bohemond/alexander_BG.kfm</BackgroundKFM>
+		</LeaderheadArtInfo>
+	</LeaderheadArtInfos>
+</Civ4ArtDefines>

@@ -1,0 +1,16 @@
+<?xml version="1.0"?>
+<!-- Sid Meier's Civilization 4 Beyond the Sword -->
+<!-- Modified by the Civ Gold Team -->
+<!-- -->
+<Civ4ArtDefines xmlns="x-schema:Shammuramat_CIV4ArtDefinesSchema.xml">
+	<LeaderheadArtInfos>
+		<LeaderheadArtInfo>
+			<Type>ART_DEF_LEADER_SHAMMURAMAT</Type>
+			<Button>art/Shammuramat/Shammuramat.dds</Button>
+			<NIF>art/Shammuramat/Hippo.nif</NIF>
+			<KFM>art/Shammuramat/isabella.kfm</KFM>
+			<NoShaderNIF>art/Shammuramat/Hippo.nif</NoShaderNIF>
+			<BackgroundKFM>art/Shammuramat/isabella_bg.kfm</BackgroundKFM>
+		</LeaderheadArtInfo>
+	</LeaderheadArtInfos>
+</Civ4ArtDefines>

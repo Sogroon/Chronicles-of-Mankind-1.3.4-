@@ -1,0 +1,16 @@
+<?xml version="1.0"?>
+<!-- Sid Meier's Civilization 4 Beyond the Sword -->
+<!-- Modified by the Civ Gold Team -->
+<!-- -->
+<Civ4ArtDefines xmlns="x-schema:Adenauer_CIV4ArtDefinesSchema.xml">
+	<LeaderheadArtInfos>
+		<LeaderheadArtInfo>
+			<Type>ART_DEF_LEADER_ADENAUER</Type>
+			<Button>art/Adenauer/Chancelor_button.dds</Button>
+			<NIF>art/Adenauer/Chancelor.nif</NIF>
+			<KFM>art/Adenauer/Chancelor.kfm</KFM>
+			<NoShaderNIF>art/Adenauer/Chancelor_noshader.nif</NoShaderNIF>
+			<BackgroundKFM>art/Adenauer/Chancelor_bg.kfm</BackgroundKFM>
+		</LeaderheadArtInfo>
+	</LeaderheadArtInfos>
+</Civ4ArtDefines>

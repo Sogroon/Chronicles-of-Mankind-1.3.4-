@@ -1,0 +1,16 @@
+<?xml version="1.0"?>
+<!-- Sid Meier's Civilization 4 Beyond the Sword -->
+<!-- Modified by the Civ Gold Team -->
+<!-- -->
+<Civ4ArtDefines xmlns="x-schema:Hselassie_CIV4ArtDefinesSchema.xml">
+	<LeaderheadArtInfos>
+		<LeaderheadArtInfo>
+			<Type>ART_DEF_LEADER_SELASSIE</Type>
+			<Button>art/Selassie/hselassie.dds</Button>
+			<NIF>art/Selassie/Hselassie.nif</NIF>
+			<KFM>art/Selassie/saladin.kfm</KFM>
+			<NoShaderNIF>art/Selassie/Hselassie.nif</NoShaderNIF>
+			<BackgroundKFM>art/Selassie/saladin_bg.kfm</BackgroundKFM>
+		</LeaderheadArtInfo>
+	</LeaderheadArtInfos>
+</Civ4ArtDefines>

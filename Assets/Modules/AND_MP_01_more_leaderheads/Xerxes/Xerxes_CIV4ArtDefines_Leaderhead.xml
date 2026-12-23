@@ -1,0 +1,16 @@
+<?xml version="1.0"?>
+<!-- Sid Meier's Civilization 4 Beyond the Sword -->
+<!-- Modified by the Civ Gold Team -->
+<!-- -->
+<Civ4ArtDefines xmlns="x-schema:Xerxes_CIV4ArtDefinesSchema.xml">
+	<LeaderheadArtInfos>
+		<LeaderheadArtInfo>
+			<Type>ART_DEF_LEADER_XERXES</Type>
+			<Button>art/Xerxes/Xerxes.dds</Button>
+			<NIF>art/Xerxes/xerxes.nif</NIF>
+			<KFM>art/Xerxes/ramassesii.kfm</KFM>
+			<NoShaderNIF>art/Xerxes/xerxes.nif</NoShaderNIF>
+			<BackgroundKFM>art/Xerxes/cyrus_bg.kfm</BackgroundKFM>
+		</LeaderheadArtInfo>
+	</LeaderheadArtInfos>
+</Civ4ArtDefines>

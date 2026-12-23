@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+<!-- Sid Meier's Civilization 4 Beyond the Sword -->
+<!-- Modified by the Civ Gold Team -->
+<!-- -->
+<!-- edited with XML Marker 1.1 -->
+<!-- In The WayBack -->
+<!-- Modified by the Barbarian Graphics Shop (2009)-->
+<!-- this space available -->
+<!-- -->
+<Civ4ArtDefines xmlns="x-schema:Kug-Bau_CIV4ArtDefinesSchema.xml">
+	<LeaderheadArtInfos>
+		<LeaderheadArtInfo>
+			<Type>ART_DEF_LEADER_KUG-BAU</Type>
+			<Button>art/KugBau/BTN_LH_Kalem_Kug-Bau.dds</Button>
+			<NIF>art/KugBau/Zenobia.nif</NIF>
+			<KFM>art/KugBau/Zenobia.kfm</KFM>
+			<NoShaderNIF>art/KugBau/Zenobia.nif</NoShaderNIF>
+			<BackgroundKFM>art/KugBau/Zenobia_bg.kfm</BackgroundKFM>
+		</LeaderheadArtInfo>
+	</LeaderheadArtInfos>
+</Civ4ArtDefines>

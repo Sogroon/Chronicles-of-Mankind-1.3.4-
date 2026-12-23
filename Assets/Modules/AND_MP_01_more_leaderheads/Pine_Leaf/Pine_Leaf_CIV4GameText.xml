@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+<!-- Sid Meier's Civilization 4 Beyond the Sword -->
+<!-- Modified by the Civ Gold Team -->
+<!-- -->
+<Civ4GameText xmlns="http://www.firaxis.com">
+
+	<TEXT>
+		<Tag>TXT_KEY_LEADER_PINE_LEAF</Tag>
+		<English>Pine Leaf</English>
+		<French>
+			<Text>Pine Leaf</Text>
+			<Gender>Female</Gender>
+			<Plural>0</Plural>
+		</French>
+		<German>
+			<Text>Pine Leaf</Text>
+			<Gender>Female</Gender>
+			<Plural>0</Plural>
+		</German>
+		<Italian>
+			<Text>Pine Leaf</Text>
+			<Gender>Female</Gender>
+			<Plural>0</Plural>
+		</Italian>
+		<Spanish>
+			<Text>Pine Leaf</Text>
+			<Gender>Female</Gender>
+			<Plural>0</Plural>
+		</Spanish>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_LEADER_PINE_LEAF_PEDIA</Tag>
+		<English>[H1]Pine Leaf[\H1][NEWLINE][BOLD]War chief of the Crow[NEWLINE]Lived: [\BOLD]1806 -1858[PARAGRAPH:2][BOLD]Background:[\BOLD][NEWLINE][TAB] Pine Leaf was born a member of the Gros Ventres tribe, but at the age of 10 she was captured and taken prisoner by a Crow raiding party. Although she was very feminine in her dress and appearance, Pine Leaf demonstrated a strong partiality towards masculine habits, often besting her male counterparts in shooting, hunting and horse riding. Accounts state that as a child her twin brother had been killed by the Blackfoot and subsequently she vowed to take no husband until she had killed 100 enemy warriors with her own hands. She achieved the status of a warrior when she single handedly turned back a Blackfoot attack upon a fort that was sheltering Crow and white families. Pine Leaf continued to increase her standing within her village often raiding Blackfoot villages, and adding to her collection of scalps and horses.[PARAGRAPH:1] Made part of the Council of Chiefs, there she became known as Woman Chief, earning a strong voice in the tribes council, ranking the third most prominent person in the whole tribe of 160 lodges. She gave up her position as Chief at age forty-five after over two decades of brave leadership into battle. In 1858, visiting the Gros Ventre tribe, Pine Leaf was ambushed and killed by Gros Ventre warriors.</English>
+		<French>[H1]Pine Leaf[\H1][NEWLINE][BOLD]Chef guerri&#232;re des Crows[NEWLINE]Dates : [\BOLD]1806 -1858[PARAGRAPH:2][BOLD]Biographie :[\BOLD][NEWLINE][TAB] Pine Leaf, ou Feuille de Pin, est n&#233; dans la tribu des Gros Ventres, mais &#224; l'&#226;ge de 10 ans, elle a &#233;t&#233; captur&#233; et fait prisonni&#232;re lors d'un raid crow. Bien qu'elle &#233;tait tr&#232;s f&#233;minine et faisait attention &#224; son apparence, Pine Leaf a tr&#232;s vite fait preuve d'une grande habilit&#233; dans les t&#226;ches traditionnellement plus masculines come le tir, la chasse ou l'&#233;quitation. On raconte que dans son enfance son fr&#232;re jumeau a &#233;t&#233; tu&#233; par les Pieds-Noirs (ou Blackfoot). En cons&#233;quence, elle se serait promis de ne prendre un mari qu'apr&#232;s avoir tu&#233; plus d'une centaine de soldats ennemis. Elle gagna ses galons de chef guerri&#232;re lorsqu'elle repoussera seuls l'attaque d'un fort par des Pieds-Noirs. Elle aurait par ailleurs r&#233;alis&#233; de nombreux raids contre les villages Pieds-Noirs. [PARAGRAPH:1] Apr&#232;s avoir obtenu le droit de rentrer dans le Conseil des Chefs, elle obtiendra le surnom de la Femme Chef et deviendra une voix influente dans le Conseil. Elle quittera le Conseil au bout de vingt ann&#233;es de combats courageux, &#224; l'&#226;ge de 45 ans. En 1858, en visite dans la tribu des Gros-Ventres, Pine Leaf a &#233;t&#233; victime d'une embuscade. Elle y trouvera la mort.</French>
+		<German>[H1]Pine Leaf[\H1][NEWLINE][BOLD]Kriegsh&#228;uptling der Crow[NEWLINE]Lebte: [\BOLD]1806 -1858[PARAGRAPH:2][BOLD]Hintergrund:[\BOLD][NEWLINE][TAB] Pine Leaf wurde als Mitglied des Gros Ventres Stammes geboren aber im Alter von 10 Jahren von einer Crow &#252;berfallsgruppe gefangen genommen. Obwohl sie in ihrer Erscheinung sehr weiblich war, demonstrierte Pine Leaf eine starke Neigung f&#252;r m&#228;nnliche T&#228;tigkeiten und &#252;berfl&#252;gelte oft gleichaltrige Jungen und M&#228;nner beim Bogenschiessen, Jagen oder Reiten. Berichte bezeugen, dass ihr Zwillingsbruder als Kind von Blackfoot Indianern get&#246;tet wurde, worauf sie schwor keinen Ehemann zu nehmen bis sie 100 feindliche Krieger mit ihren eigenen H&#228;nden get&#246;tet h&#228;tte. Sie erreichte den Status eines Krieger als sie einen Angriff der Blackfoot auf ein Fort abwehrte, welches Crow und weisse Familien beherbergte. Pine Leaf fuhr fort ihren Stand als Krieger auszubauen, indem sie Blackfoot D&#246;rfer angriff und ihrer Sammlung weitere Skalps und Pferde hinzuf&#252;gte.[PARAGRAPH:1] Als sie Teil des Rates der H&#228;uptlinge wurde, erlangte sie eine starke Stimme im und hielt den dritt h&#246;chsten Rang innerhalb des Stammes. Im Alter von 45 Jahren gab sie die Position des H&#228;uptlings, nach &#252;ber zwei Dekaden mutiger F&#252;hrung im Kampf, auf. 1858 bei einem Besuch des Gros Ventre Stammes geriet Pine Leaf in eine Hinterhalt durch deren Krieger und wurde get&#246;tet.</German>
+		<Italian>[H1]Pine Leaf[\H1][NEWLINE][BOLD]War chief of the Crow[NEWLINE]Lived: [\BOLD]1806 -1858[PARAGRAPH:2][BOLD]Background:[\BOLD][NEWLINE][TAB] Pine Leaf was born a member of the Gros Ventres tribe, but at the age of 10 she was captured and taken prisoner by a Crow raiding party. Although she was very feminine in her dress and appearance, Pine Leaf demonstrated a strong partiality towards masculine habits, often besting her male counterparts in shooting, hunting and horse riding. Accounts state that as a child her twin brother had been killed by the Blackfoot and subsequently she vowed to take no husband until she had killed 100 enemy warriors with her own hands. She achieved the status of a warrior when she single handedly turned back a Blackfoot attack upon a fort that was sheltering Crow and white families. Pine Leaf continued to increase her standing within her village often raiding Blackfoot villages, and adding to her collection of scalps and horses.[PARAGRAPH:1] Made part of the Council of Chiefs, there she became known as Woman Chief, earning a strong voice in the tribes council, ranking the third most prominent person in the whole tribe of 160 lodges. She gave up her position as Chief at age forty-five after over two decades of brave leadership into battle. In 1858, visiting the Gros Ventre tribe, Pine Leaf was ambushed and killed by Gros Ventre warriors.</Italian>
+		<Spanish>[H1]Pine Leaf[\H1][NEWLINE][BOLD]War chief of the Crow[NEWLINE]Lived: [\BOLD]1806 -1858[PARAGRAPH:2][BOLD]Background:[\BOLD][NEWLINE][TAB] Pine Leaf was born a member of the Gros Ventres tribe, but at the age of 10 she was captured and taken prisoner by a Crow raiding party. Although she was very feminine in her dress and appearance, Pine Leaf demonstrated a strong partiality towards masculine habits, often besting her male counterparts in shooting, hunting and horse riding. Accounts state that as a child her twin brother had been killed by the Blackfoot and subsequently she vowed to take no husband until she had killed 100 enemy warriors with her own hands. She achieved the status of a warrior when she single handedly turned back a Blackfoot attack upon a fort that was sheltering Crow and white families. Pine Leaf continued to increase her standing within her village often raiding Blackfoot villages, and adding to her collection of scalps and horses.[PARAGRAPH:1] Made part of the Council of Chiefs, there she became known as Woman Chief, earning a strong voice in the tribes council, ranking the third most prominent person in the whole tribe of 160 lodges. She gave up her position as Chief at age forty-five after over two decades of brave leadership into battle. In 1858, visiting the Gros Ventre tribe, Pine Leaf was ambushed and killed by Gros Ventre warriors.</Spanish>
+	</TEXT>
+	<TEXT>
+		<Tag>AI_DIPLO_FIRST_CONTACT_LEADER_PINE_LEAF_1</Tag>
+		<English>The [OUR_CIV_ADJ] welcome the bearded visitors to their camps. We are a peaceful people, and if you treat us honorably, you will enjoy our enduring friendship. My name is [OUR_NAME], war chief of the [OUR_CIV_ADJ]. Let us share the songs of our ancestors at the communal fire tonight.</English>
+		<French>Les [OUR_CIV_ADJ] vous souhaite la bienvenue dans ses campements. Mon nom est [OUR_NAME], chef guerri&#232;re et membre du Conseil des tribus [OUR_CIV_ADJ:3].</French>
+		<German>Fremder, ich bin [OUR_NAME], Oberhaupt der Crow. W&#228;rmt euch an unseren Feuern, doch achtet die Regeln der Gastfreundschaft.</German>
+		<Italian>Salve. Mi chiamo [OUR_NAME], capo e protettore del popolo [OUR_CIV_ADJ]. Ti considero un amico. &#200; nel tuo migliore interesse che io non cambi mai idea.</Italian>
+		<Spanish>Hola. Soy [OUR_NAME], jefe y protector del pueblo [OUR_CIV_ADJ:1]. Os considero mis amigos. Y m&#225;s os vale que nunca cambie de opini&#243;n.</Spanish>
+	</TEXT>
+	<TEXT>
+		<Tag>AI_DIPLO_REFUSE_TO_TALK_LEADER_PINE_LEAF_1</Tag>
+		<English>Your past treacheries have filled the [OUR_CIV_ADJ] with a great sadness. We do not want to speak with you anymore.</English>
+		<French>Vos trahisons pass&#233;es ont rempli de d&#233;ception le coeur des [OUR_CIV_ADJ]. Nous ne voulons plus vous parler.</French>
+		<German>Ihr wollt reden, [CT_NAME]? Nein. Handelt lieber und verschwindet aus dieser Welt.</German>
+		<Italian>Vuoi parlare? &#200; un po' troppo tardi per farlo.</Italian>
+		<Spanish>&#191;Ahora quer&#233;is hablar? Es un poco tarde para eso.</Spanish>
+	</TEXT>
+	<TEXT>
+		<Tag>AI_DIPLO_NO_PEACE_LEADER_PINE_LEAF_1</Tag>
+		<English>There is nothing to be gained by making peace with you again. We will drive you off the cliffs of this life like bisons.</English>
+		<French>La paix avec vous ne nous apporterait rien. Nous vous jeterons de la falaise comme un vulgaire troupeau de bisons.</French>
+		<German>Nein, Frieden kann es zwischen uns nach euren Taten nicht mehr geben.</German>
+		<Italian>Pace? Mai!</Italian>
+		<Spanish>&#191;Paz? &#161;Jam&#225;s!</Spanish>
+	</TEXT>
+	<TEXT>
+		<Tag>AI_DIPLO_GREETINGS_ATT_FR_LEADER_PINE_LEAF_1</Tag>
+		<English>I have always time to speak with my good friends of the [CT_EMPIRE]. How can the [OUR_CIV_ADJ] aid you?</English>
+		<French>J'ai toujours le temps qu'il faut pour parler &#224; mes amis de l'[CT_EMPIRE]. En quoi les [OUR_CIV_ADJ] peuvent-ils vous aider ?</French>
+		<German>Nehmt Platz am Feuer, Freund. Auch wenn Ihr es an Weisheit nicht mit der gro&#223;en Pine Leaf aufnehmen k&#246;nnt, so begegnen wir Euch doch mit Respekt.</German>
+		<Italian>&#200; bello avere notizie da [CT_EMPIRE]. A cosa debbo quest'onore?</Italian>
+		<Spanish>Es un placer o&#237;r al [CT_EMPIRE]. &#191;A qu&#233; debo este honor?</Spanish>
+	</TEXT>
+	<TEXT>
+		<Tag>AI_DIPLO_GREETINGS_ATT_FUR_LEADER_PINE_LEAF_1</Tag>
+		<English>I'm sorry to inform you that the [CT_CIV_ADJ] are not welcome visitors to our lands, as the [OUR_CIV_ADJ] are greatly troubled by your actions of late. Why do you disturb our peace?</English>
+		<French>J'ai le regret de vous annoncer que les [CT_CIV_ADJ] ne sont plus la bienvenue dans nos plaines. Pourquoi vous ne nous laissez pas tranquille ?</French>
+		<German>Der Gro&#223;e Kriegsrat unseres Bundes ber&#228;t bereits &#252;ber Euer weiteres Schicksal, [CT_NAME]. F&#252;gt Euch seinem weisen Ratschluss, und Ihr werdet im Augenblick Eures Todes mehr W&#252;rde zeigen als in Eurem ganzen Leben zuvor.</German>
+		<Italian>Ti sei avviato lungo un cammino che porter&#224; alla tua distruzione. Prova pure a cercare di spiegarti.</Italian>
+		<Spanish>Hab&#233;is hollado una senda que os llevar&#225; a la destrucci&#243;n. Intentad explicaros como quer&#225;is.</Spanish>
+	</TEXT>
+	<TEXT>
+		<Tag>AI_DIPLO_DEMAND_TRIBUTE_POWER_WEAKER_PINE_LEAF_1</Tag>
+		<English>My tribe is in need, will the [CT_EMPIRE] prove true friends and help?</English>
+		<French>Ma tribu est dans le besoin, l'[CT_EMPIRE] peut-il nous aider ?</French>
+		<German>Mein Stamm ist in Not. Teilt Eure Vorr&#228;te mit uns, wei&#223;er Mann, und unsere Enkel werden ihren Enkeln von Euren milden Taten Geschichten erz&#228;hlen.</German>
+		<Italian>La mia trib&#249; ha bisogno di aiuto, potete aiutarci?</Italian>
+		<Spanish>Mi tribu est&#225; necesitada. &#191;Podr&#225; ayudarnos el [CT_EMPIRE]?</Spanish>
+	</TEXT>
+	<TEXT>
+		<Tag>AI_DIPLO_DEMAND_TRIBUTE_POWER_EQUAL_PINE_LEAF_1</Tag>
+		<English>I come in peace to ask for assistance. What do you say?</English>
+		<French>Je suis venu en paix vous demander de l'aide. Qu'avez-vous &#224; r&#233;pondre ?</French>
+		<German>Ich komme in Frieden und bitte um Unterst&#252;tzung. Wie lautet Eure Antwort?</German>
+		<Italian>Vengo in pace alla ricerca di aiuto. Cosa mi rispondi?</Italian>
+		<Spanish>Vengo en son de paz a pedir ayuda. &#191;Qu&#233; me dec&#237;s?</Spanish>
+	</TEXT>
+	<TEXT>
+		<Tag>AI_DIPLO_DEMAND_TRIBUTE_POWER_STRONGER_PINE_LEAF_1</Tag>
+		<English>I could wipe the seed of the [CT_EMPIRE] from this land at will. Give me what I demand and I may allow you to live a while longer.</English>
+		<French>Je tiens le destin de l'[CT_EMPIRE] dans ma main. Donnez-moi ce que j'exige.</French>
+		<German>Ich halte Euer Schicksal in meinen H&#228;nden. Gebt mir, was ich verlange.</German>
+		<Italian>Ho nelle mani il destino di [CT_EMPIRE]. Dammi ci&#242; che chiedo.</Italian>
+		<Spanish>Tengo el destino del [CT_EMPIRE] en mis manos. Dadme lo que os exijo.</Spanish>
+	</TEXT>
+</Civ4GameText>

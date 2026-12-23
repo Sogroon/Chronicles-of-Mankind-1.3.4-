@@ -1,0 +1,19 @@
+<?xml version='1.0'?>
+<!-- This file contains a list of some known third-party AND modules -->
+<root>
+    <module>
+        <name>Mega Civ. pack</name>
+        <icon>checker/icons/mcp.png</icon>        
+        <url>https://github.com/dbkblk/civ4_and2_civmegapack</url>
+    </module>
+    <module>
+        <name>More music</name>
+        <icon>checker/icons/music.png</icon>        
+        <url>http://forums.civfanatics.com/showthread.php?t=523763</url>
+    </module>
+    <module>
+        <name>Chronicles</name>
+        <icon>checker/icons/svn.png</icon>        
+        <url>https://forums.civfanatics.com/threads/chronicles-modmod.608517/</url>
+    </module>
+</root>

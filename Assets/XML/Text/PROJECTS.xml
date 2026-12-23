@@ -1,0 +1,1484 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Civ4GameText>
+    <TEXT>
+        <Tag>TXT_KEY_PROJECT_APOLLO_PROGRAM</Tag>
+        <English>Apollo Program</English>
+        <French>
+            <Text>Programme Apollo</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </French>
+        <German>
+            <Text>Apollo-Programm</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </German>
+        <Italian>
+            <Text>Programma Apollo</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Italian>
+        <Spanish>
+            <Text>el Programa Apollo</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Spanish>
+        <Finnish>Apollo-ohjelma:Apollo-ohjelman:Apollo-ohjelmaa</Finnish>
+        <Polish>Program Apollo</Polish>
+        <Russian>Программа Аполлон:Программу Аполлон:Программы Аполлон:Программой Аполлон:Программе Аполлон:Программы Аполлон:Программу Аполлон</Russian>
+        <Japanese>アポロ計画</Japanese>
+        <Korean>아폴로 우주 계획</Korean>
+        <ChineseSimp>阿波罗计划</ChineseSimp>
+        <Czech>Program Apollo</Czech>
+        <Portuguese>
+            <Text>Programa Apolo</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Portuguese>
+        <Brazilian>Programa Apolo</Brazilian>
+        <Catalan>el Programa Apollo</Catalan>
+        <Greek>Πρόγραμμα Apollo</Greek>
+        <Danish>Apollo-programmet</Danish>
+        <Ukrainian>Програма Аполлон</Ukrainian>
+        <Turkish>Apollo Programı</Turkish>
+        <Arabic>برنامج أبولو</Arabic>
+        <Hungarian>Apollo-program</Hungarian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_PROJECT_BUILDS_FASTER_WITH</Tag>
+        <English>Builds %d1_Mod%% Faster with [LINK=literal]%s2_Bonus[\LINK]</English>
+        <French>Construit %d1_Mod%% plus vite avec : [LINK=literal]%s2_Bonus[\LINK]</French>
+        <German>Baut %d1_Mod%% schneller mit Bonusgut [LINK=literal]%s2_Bonus[\LINK]</German>
+        <Italian>Realizza %d1_Mod%% più velocemente con [LINK=literal]%s2_Bonus[\LINK]</Italian>
+        <Spanish>Construye un %d1_Mod%% más rápido con [LINK=literal]%s2_Bonus[\LINK]</Spanish>
+        <Finnish>Rakentaa %d1_Mod%% nopeammin [LINK=literal]%s2:2_Bonus[\LINK] avulla</Finnish>
+        <Hungarian>%d1_Mod%%-kal gyorsabban épül, ha van [LINK=literal]%s2_Bonus[\LINK]</Hungarian>
+        <Polish>Zbuduje %d1_Mod%% szybciej z: [LINK=literal]%s2_Bonus[\LINK]</Polish>
+        <Russian>Наличие [LINK=literal]%s2:3_Bonus[\LINK] ускоряет строительство на %d1_Mod%%</Russian>
+        <Japanese>[LINK=literal]%s2_Bonus[\LINK]があれば、建設速度が%d1_Mod%%向上</Japanese>
+        <Korean>[LINK=literal]%s2_Bonus[\LINK] 자원이 있으면 건설 속도 %d1_Mod%% 향상</Korean>
+        <ChineseSimp>建造速度%d1_Mod%%, 如果有[LINK=literal]%s2_Bonus[\LINK]</ChineseSimp>
+        <Czech>Staví se o %d1_Mod%% rychleji s [LINK=literal]%s2_Bonus[\LINK]</Czech>
+        <Portuguese>É Construído %d1_Mod%% Mais Rápido com [LINK=literal]%s2_Bonus[\LINK]</Portuguese>
+        <Brazilian>É Construído %d1_Mod%% Mais Rapidamente com: [LINK=literal]%s2_Bonus[\LINK]</Brazilian>
+        <Catalan>Construeix un %d1_Mod%% més de pressa amb [LINK=literal]%s2_Bonus[\LINK]</Catalan>
+        <Greek>Φτιάχνει %d1_Mod%% γρηγορότερα με [LINK=literal]%s2_Bonus[\LINK]</Greek>
+        <Dutch>Bouwt %d1_Mod%% Sneller met [LINK=literal]%s2_Bonus[\LINK]</Dutch>
+        <Ukrainian>Наявність [LINK=literal]%s2:3_Bonus[\LINK] прискорює будівництво на %d1_Mod%%</Ukrainian>
+        <Turkish>[LINK=literal]%s2_Bonus[\LINK] ile %d1_Mod%%'nın daha hızlı inşaası</Turkish>
+        <Arabic>يبني %d1_Mod%% أسرع مع [LINK=literal]%s2_Bonus[\LINK]</Arabic>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_PROJECT_CHANCE_INTERCEPT_NUKES</Tag>
+        <English>[ICON_BULLET]%D1_Mod%% Chance of Intercepting [LINK=CONCEPT_NUKES]Nukes[\LINK]</English>
+        <French>[ICON_BULLET]%D1_Mod%% de chance d'intercepter les [LINK=CONCEPT_NUKES]missiles nucléaires[\LINK]</French>
+        <German>[ICON_BULLET]Wahrscheinlichkeit von %D1_Mod%% zum Abfangen von [LINK=CONCEPT_NUKES]Atomraketen[\LINK]</German>
+        <Italian>[ICON_BULLET]%D1_Mod%% probabilità di intercettare [LINK=CONCEPT_NUKES]missili[\LINK]</Italian>
+        <Spanish>[ICON_BULLET]Probabilidad del %D1_Mod%% de interceptar [LINK=CONCEPT_NUKES]armas nucleares[\LINK]</Spanish>
+        <Finnish>[ICON_BULLET]%D1_Mod%% mahdollisuus torjua [LINK=CONCEPT_NUKES]atomipommit[\LINK]</Finnish>
+        <Hungarian>[ICON_BULLET]%D1_Mod%% esély [LINK=CONCEPT_NUKES]Atombomba[\LINK] elhárítására</Hungarian>
+        <Polish>[ICON_BULLET]%D1_Mod%% do szansy przechwycenia Pocisków Jádrowych</Polish>
+        <Russian>[ICON_BULLET]%D1_Mod%% Шанс перехвата [LINK=CONCEPT_NUKES]балистической ракеты[\LINK]</Russian>
+        <Japanese>[ICON_BULLET][LINK=CONCEPT_NUKES]核兵器[\LINK]に対する迎撃のチャンス%D1_Mod%%</Japanese>
+        <Korean>[ICON_BULLET][LINK=CONCEPT_NUKES]핵무기[\LINK] 요격 확률 %D1_Mod%% </Korean>
+        <ChineseSimp>[ICON_BULLET][LINK=CONCEPT_NUKES]核弹[\LINK]拦载几率%D1_Mod%%</ChineseSimp>
+        <Czech>[ICON_BULLET]%D1_Mod%% pravděpodobnost sestřelu [LINK=CONCEPT_NUKES]jaderných hlavic[\LINK]</Czech>
+        <Portuguese>[ICON_BULLET]Chance de Interceptação de [LINK=CONCEPT_NUKES]Armas Nucleares[\LINK]: %D1_Mod%%</Portuguese>
+        <Brazilian>[ICON_BULLET]Chance de Interceptação de [LINK=CONCEPT_NUKES]Armas Nucleares[\LINK]: %D1_Mod%%</Brazilian>
+        <Catalan>[ICON_BULLET]Probabilitat del %D1_Mod%% d'interceptar [LINK=CONCEPT_NUKES]míssils nuclears[\LINK]</Catalan>
+        <Ukrainian>[ICON_BULLET]%D1_Mod%% Шанс перехоплення [LINK=CONCEPT_NUKES]балістичної ракети[\LINK]</Ukrainian>
+        <Turkish>[ICON_BULLET][LINK=CONCEPT_NUKES]Atom Bombası[\LINK]'nı %D1_Mod%% Engelleme Şansı</Turkish>
+        <Arabic>[ICON_BULLET]%D1_Mod%% فرصة الاعتراض [LINK=CONCEPT_NUKES]Nukes[\LINK]</Arabic>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_PROJECT_DISTANCE_MAINT_MOD</Tag>
+        <English>[ICON_BULLET]%D1_Mod%% Maintenance Costs from Distance to Palace</English>
+        <French>[ICON_BULLET]%D1_Mod%% de coût d'entretien lié à la distance du Palais</French>
+        <Polish>[ICON_BULLET]%D1_Mod%% do kosztów utrzymania za odległoäâ od pałacu</Polish>
+        <German>[ICON_BULLET]%D1_Mod%% Unterhaltskosten wegen Entfernung zum Palast</German>
+        <Spanish>[ICON_BULLET]%D1_Mod%% a los costes de mantenimiento por lejanía con palacio</Spanish>
+        <Finnish>[ICON_BULLET]%D1_Mod%% huoltokustannuksia etäisyydestä palatsiin</Finnish>
+        <Hungarian>[ICON_BULLET]%D1_Mod%% fenntartási költség a palotától való távolság miatt</Hungarian>
+        <Italian>[ICON_BULLET]%D1_Mod%% costi di mantenimento per la distanza dal palazzo</Italian>
+        <Russian>[ICON_BULLET]Стоимость содержания %D1_Mod%%, из-за удаленности от Дворца</Russian>
+        <Japanese>[ICON_BULLET]地方維持管理費%D1_Mod%%</Japanese>
+        <Korean>[ICON_BULLET]지방 유지 관리비 %D1_Mod%%</Korean>
+        <ChineseSimp>[ICON_BULLET]%D1_Mod%%远离首都导致的城市维护费</ChineseSimp>
+        <Czech>[ICON_BULLET]%D1_Mod%% Náklady na údržbu ze vzdálenosti od paláce</Czech>
+        <Portuguese>[ICON_BULLET]Custos de Manutenção pela Distância até o Palácio: %D1_Mod%%</Portuguese>
+        <Brazilian>[ICON_BULLET]Custos de Manutenção pela Distância até o Palácio: %D1_Mod%%</Brazilian>
+        <Catalan>[ICON_BULLET]%D1_Mod%% als costos de manteniment per llunyania amb el palau</Catalan>
+        <Danish>CON_BULLET]%D1_Mod%% Vedligeholdelsesomkostninger for afstand til paladset</Danish>
+        <Greek>[ICON_BULLET]%D1_Mod%% κόστη συντήρησης λόγω απόστασης από το παλάτι</Greek>
+        <Dutch>[ICON_BULLET]%D1_Mod%% Onderhoudskosten van Afstand tot Paleis</Dutch>
+        <Ukrainian>[ICON_BULLET]%D1_Mod%% Вартість утримання через віддаленість від палацу</Ukrainian>
+        <Turkish>[ICON_BULLET]Saray Olan Mesafe %D1_Mod%% Bakım Ücreti </Turkish>
+        <Arabic>[ICON_BULLET]%D1_Mod%% سعر الصيانة من مسافة إلي قصر </Arabic>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_PROJECT_DOUBLE_SPEED_WITH</Tag>
+        <English>Double Production Speed with [LINK=literal]%s1_Bonus[\LINK]</English>
+        <French>Vitesse de production doublée avec : [LINK=literal]%s1_Bonus[\LINK]</French>
+        <German>Doppelte Produktionsgeschwindigkeit mit Bonusgut [LINK=literal]%s1_Bonus[\LINK]</German>
+        <Italian>Raddoppia la velocità di produzione con [LINK=literal]%s1_Bonus[\LINK]</Italian>
+        <Spanish>Dobla la velocidad de producción con [LINK=literal]%s1_Bonus[\LINK]</Spanish>
+        <Finnish>Kaksinkertainen rakentamisnopeus [LINK=literal]%s1:2_Bonus[\LINK] avulla</Finnish>
+        <Hungarian>Kétszer olyan gyorsan készül el, ha van [LINK=literal]%s1_Bonus[\LINK]</Hungarian>
+        <Polish>Podwojona produkcja z: [LINK=literal]%s1_Bonus[\LINK]</Polish>
+        <Russian>Наличие [LINK=literal]%s1:3_Bonus[\LINK] удваивает скорость производства</Russian>
+        <Japanese>[LINK=literal]%s1_Bonus[\LINK]があれば生産速度2倍</Japanese>
+        <Korean>[LINK=literal]%s1_Bonus[\LINK] 자원이 있으면 생산 속도 2배</Korean>
+        <ChineseSimp>建造速度加倍, 如果有[LINK=literal]%s1_Bonus[\LINK]</ChineseSimp>
+        <Czech>Staví se dvakrát rychleji s [LINK=literal]%s1_Bonus[\LINK]</Czech>
+        <Portuguese>Velocidade de Produção Dobrada com: [LINK=literal]%s1_Bonus[\LINK]</Portuguese>
+        <Brazilian>Velocidade de Produção Dobrada com: [LINK=literal]%s1_Bonus[\LINK]</Brazilian>
+        <Catalan>Se'n duplica la velocitat de producció amb [LINK=literal]%s1_Bonus[\LINK]</Catalan>
+        <Greek>Διπλάσια ταχύτητα παραγωγής με [LINK=literal]%s1_Bonus[\LINK]</Greek>
+        <Dutch>Verdubbel productiesnelheid met [LINK=literal]%s1_Bonus[\LINK]</Dutch>
+        <Ukrainian>Наявність [LINK=literal]%s1_Bonus[\LINK] подвоює швидкість будівництва</Ukrainian>
+        <Turkish>Duble Üretim hızı ile [LINK=literal]%s1_Bonus[\LINK]</Turkish>
+        <Arabic>سرعة بناء مضاعفة مع [LINK=literal]%s1_Bonus[\LINK]</Arabic>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_PROJECT_EDEN</Tag>
+        <English>Eden Project</English>
+        <French>Projet Eden</French>
+        <German>Eden-Projekt</German>
+        <Polish>Projekt Eden</Polish>
+        <Russian>Проект Эдем</Russian>
+        <Korean>에덴 프로젝트</Korean>
+        <Czech>Projekt Eden</Czech>
+        <Spanish>Proyecto Eden</Spanish>
+        <Brazilian>Projeto Éden</Brazilian>
+        <Greek>Πρόγραμμα  Eden </Greek>
+        <Italian>Progetto Eden</Italian>
+        <Portuguese>Projeto Éden</Portuguese>
+        <ChineseSimp>伊甸园计划</ChineseSimp>
+        <Ukrainian>Проект Едем</Ukrainian>
+        <Turkish>Eden Projesi</Turkish>
+        <Hungarian>Éden-projekt</Hungarian>
+        <Arabic>مشروع عدن</Arabic>
+        <Japanese>エデン計画</Japanese>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_PROJECT_ENABLES_NUKES</Tag>
+        <English>Enables Nuclear Weapons for the Player that builds this.</English>
+        <French>Activer les armes atomiques pour le joueur qui le construit.</French>
+        <German>[ICON_BULLET]Aktiviert Atomangriffe (für alle Spieler)</German>
+        <Italian>[ICON_BULLET]Attiva gli attacchi nucleari (per tutti i giocatori)</Italian>
+        <Spanish>[ICON_BULLET]Activa los ataques nucleares (para todos los jugadores)</Spanish>
+        <Finnish>[ICON_BULLET]Enables Nuclear Attacks (For all Players)</Finnish>
+        <Hungarian>Engedélyezi az atomfegyvereket a megépítő játékos számára</Hungarian>
+        <Polish>Pozwala budowaâ Broń Nuklearná graczowi który to wybudował.</Polish>
+        <Russian>[ICON_BULLET]Позволяет атомные бомбардировки (для всех игроков)</Russian>
+        <Japanese>[ICON_BULLET]核攻撃が可能になります（全プレイヤーに適用）</Japanese>
+        <Korean>[ICON_BULLET]핵 공격을 사용할 수 있습니다. (모든 플레이어에게 적용)</Korean>
+        <ChineseSimp>[ICON_BULLET]启用核武器(所有玩家)</ChineseSimp>
+        <Czech>Zpřístupní Jaderné zbraně každému hráči, který postavil tento projekt.</Czech>
+        <Brazilian>Permite Armas Nucleares ao jogador que construí-lo.</Brazilian>
+        <Portuguese>Permite Armas Nucleares ao jogador que construí-lo.</Portuguese>
+        <Ukrainian>Після будівництва відкриває можливість здійснення ядерних бомбардувань.</Ukrainian>
+        <Turkish>Bunu kuran oyuncu için Nükleer Silah sağlar.</Turkish>
+        <Arabic>يُفعل الاسلحة النووية لمن يبنية.</Arabic>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_PROJECT_ENABLES_SPECIAL</Tag>
+        <English>[ICON_BULLET]Enables %s1_Name (For all Players)</English>
+        <French>[ICON_BULLET]Permet : %s1_Name (pour tous les joueurs)</French>
+        <German>[ICON_BULLET]Ermöglicht: %s1_Name (für alle Spieler)</German>
+        <Italian>[ICON_BULLET]Attiva %s1_Name (per tutti i giocatori)</Italian>
+        <Spanish>[ICON_BULLET]Permite a todos los jugadores: %s1_Name</Spanish>
+        <Finnish>[ICON_BULLET]Mahdollistaa %s1:2_Name teon (kaikille pelaajille)</Finnish>
+        <Hungarian>[ICON_BULLET]Engedélyezi ezt: %s1_Name (minden játékos számára)</Hungarian>
+        <Polish>[ICON_BULLET]Umoëliwia: %s1_Name (wszystkim graczom)</Polish>
+        <Russian>[ICON_BULLET]Делает доступн[NUM1:ым:ой:ым:ыми] %s1:6_Name (для всех игроков)</Russian>
+        <Japanese>[ICON_BULLET]使用可能（全プレイヤー）：%s1_Name</Japanese>
+        <Korean>[ICON_BULLET]%s1_Name의 사용 가능(모든 플레이어들)</Korean>
+        <ChineseSimp>[ICON_BULLET]启用%s1_Name (所有玩家)</ChineseSimp>
+        <Czech>[ICON_BULLET]Zpřístupní %s1_Name (všem hráčům)</Czech>
+        <Portuguese>[ICON_BULLET]Permite: %s1_Name (a Todos os Jogadores)</Portuguese>
+        <Brazilian>[ICON_BULLET]Permite: %s1_Name (a Todos os Jogadores)</Brazilian>
+        <Catalan>[ICON_BULLET]Activa per a tots els jugadors: %s1_Name</Catalan>
+        <Ukrainian>[ICON_BULLET]Робить доступним %s1_Name (для всіх гравців)</Ukrainian>
+        <Turkish>[ICON_BULLET]%s1_Name'i etkinleştirir (Tüm Oyuncular için)</Turkish>
+        <Arabic>[ICON_BULLET]يٌفعل %s1_Name (لكل اللاعبيين)</Arabic>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_PROJECT_ENCYCLOPEDIE</Tag>
+        <English>Encyclopedia</English>
+        <French>
+            <Text>Encyclopédie</Text>
+            <Gender>Female</Gender>
+            <Plural>0</Plural>
+        </French>
+        <German>Enzyklopädie</German>
+        <Polish>Encyklopedia</Polish>
+        <French>
+            <Text>Encyclopédie</Text>
+            <Gender>Female</Gender>
+            <Plural>0</Plural>
+        </French>
+        <Russian>Энциклопедия</Russian>
+        <Japanese>百科事典</Japanese>
+        <Korean>백과사전</Korean>
+        <Czech>Encyklopedie</Czech>
+        <Spanish>Enciclopedia</Spanish>
+        <Brazilian>Enciclopédia</Brazilian>
+        <Greek>Εγκυκλοπαίδεια</Greek>
+        <Italian>Enciclopedia</Italian>
+        <Bulgarian>Енциклопедия</Bulgarian>
+        <Portuguese>Enciclopédia</Portuguese>
+        <ChineseSimp>百科全书</ChineseSimp>
+        <Ukrainian>Енциклопедія</Ukrainian>
+        <Turkish>Ansiklopedi</Turkish>
+        <Hungarian>Enciklopédia</Hungarian>
+        <Dutch>Encyclopedie</Dutch>
+        <Arabic>الموسوعة</Arabic>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_PROJECT_FIRST_CLONED_MAMMAL</Tag>
+        <English>First Cloned Mammal</English>
+        <French>Premier clonage de mammifère</French>
+        <German>Erstes Klon-Säugetier</German>
+        <Polish>Pierwszy Sklonowany Ssak</Polish>
+        <Russian>Первая клонированная овца</Russian>
+        <Japanese>哺乳動物のクローン</Japanese>
+        <Korean>최초 복제 포유동물</Korean>
+        <Czech>První naklonovaný savec</Czech>
+        <Spanish>Primer mamífero clonado</Spanish>
+        <Brazilian>Primeiro Mamífero Clonado</Brazilian>
+        <Greek>Πρώτο κλωνοποιημένο θηλαστικό</Greek>
+        <Italian>Clonazione del Primo Mammifero</Italian>
+        <Bulgarian>Първия клониран бозайник</Bulgarian>
+        <Portuguese>Primeiro Mamífero Clonado</Portuguese>
+        <ChineseSimp>第一只克隆哺乳动物</ChineseSimp>
+        <Ukrainian>Перша клонована вівця</Ukrainian>
+        <Turkish>İlk Klonlanan Memeli</Turkish>
+        <Hungarian>Első klónozott emlős</Hungarian>
+        <Arabic>أول حيوان ثديي مستنستخ</Arabic>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_PROJECT_GLOBAL_MAINT_MOD</Tag>
+        <English>[ICON_BULLET]%D1_MOD%% Maintenance Costs in All Cities</English>
+        <French>[ICON_BULLET]%D1_MOD%% de coût d'entretien dans toutes les villes</French>
+        <Polish>[ICON_BULLET]%D1_MOD%% do kosztów utrzymania we wszystkich miastach</Polish>
+        <Korean>[ICON_BULLET]모든 도시에 %D1_MOD%% 유지 관리비</Korean>
+        <Czech>[ICON_BULLET]%D1_MOD%% údržby ve všech městech</Czech>
+        <Spanish>[ICON_BULLET]%D1_MOD%% a los costos de mantenimiento en todas las ciudades</Spanish>
+        <Brazilian>[ICON_BULLET]Custos de Manutenção em Todas as Cidades: %D1_MOD%%</Brazilian>
+        <German>[ICON_BULLET]%D1_MOD%% Wartungskosten in allen Städten</German>
+        <Italian>[ICON_BULLET]%D1_MOD%% Costi di manutenzione in tutte le città</Italian>
+        <Portuguese>[ICON_BULLET]Custos de Manutenção em Todas as Cidades: %D1_MOD%%</Portuguese>
+        <Russian>[ICON_BULLET]%D1_MOD%% Затраты на содержание во Всех городах</Russian>
+        <ChineseSimp>[ICON_BULLET]%D1_MOD%% 所有城市的维护费</ChineseSimp>
+        <Greek>[ICON_BULLET]%D1_MOD%% Κόστος συντήρησης σε όλες τις πόλεις</Greek>
+        <Dutch>[ICON_BULLET]%D1_MOD%% Onderhoudskosten in Alle Steden</Dutch>
+        <Ukrainian>[ICON_BULLET]%D1_MOD%% від затрат на утримання у всіх містах</Ukrainian>
+        <Turkish>[ICON_BULLET]Tüm Şehirlerde %D1_MOD%% Bakım Masrafı</Turkish>
+        <Finnish>[ICON_BULLET]%D1_MOD%% ylläpitokustannuksista kaikissa kaupungeissa</Finnish>
+        <Hungarian>[ICON_BULLET]%D1_MOD%% fenntartási költség miden városban</Hungarian>
+        <Arabic>[ICON_BULLET]%D1_MOD%% أسعار الصيانة في كل المدن</Arabic>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_PROJECT_HAPPINESS</Tag>
+        <English>[ICON_BULLET]All of the player's cities receive +%d1 [ICON_HAPPY]</English>
+        <French>[ICON_BULLET]+%d1 [ICON_HAPPY] dans toutes les villes du joueur</French>
+        <German>[ICON_BULLET]Alle Städte des Spielers erhalten +%d1 [ICON_HAPPY]</German>
+        <Polish>[ICON_BULLET]Wszystkie miasta gracza otrzymujá +%d1 [ICON_HAPPY]</Polish>
+        <Korean>[ICON_BULLET]모든 도시에 +%d1 [ICON_HAPPY]</Korean>
+        <Czech>[ICON_BULLET]Všechna hráčova města obdrží +%d1 [ICON_HAPPY]</Czech>
+        <Spanish>[ICON_BULLET]Todas las ciudades del jugador recibirán +%d1 [ICON_HAPPY]</Spanish>
+        <Brazilian>[ICON_BULLET]Todas as Cidades do Jogador Recebem: +%d1 [ICON_HAPPY]</Brazilian>
+        <Italian>[ICON_BULLET]Tutte le città del giocatore ricevono +%d1 [ICON_HAPPY]</Italian>
+        <Portuguese>[ICON_BULLET]Todas as Cidades do Jogador Recebem: +%d1 [ICON_HAPPY]</Portuguese>
+        <Russian>[ICON_BULLET]Все города цивилизации получают +%d1 [ICON_HAPPY]</Russian>
+        <ChineseSimp>[ICON_BULLET]该玩家的所有城市获得 +%d1 [ICON_HAPPY]</ChineseSimp>
+        <Ukrainian>[ICON_BULLET]Всі міста цивілізації отримують +%d1 [ICON_HAPPY]</Ukrainian>
+        <Hungarian>[ICON_BULLET]Minden városodban +%d1 [ICON_HAPPY]</Hungarian>
+        <Dutch>[ICON_BULLET]Alle steden van de speler ontvangen +%d1 [ICON_HAPPY]</Dutch>
+        <Turkish>[ICON_BULLET]Bütün oyuncuların şehirleri +%d1 [ICON_HAPPY] alır</Turkish>
+        <Arabic>[ICON_BULLET]كل مدن اللاعبيين يحصلون علي +%d1 [ICON_HAPPY]</Arabic>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_PROJECT_HEALTH</Tag>
+        <English>[ICON_BULLET]All of the player's cities receive +%d1 [ICON_HEALTHY]</English>
+        <French>[ICON_BULLET]+%d1 [ICON_HEALTHY] dans toutes les villes du joueur</French>
+        <German>[ICON_BULLET]Alle Städte des Spielers erhalten +%d1 [ICON_HEALTHY]</German>
+        <Polish>[ICON_BULLET]Wszystkie miasta gracza otrzymujá +%d1 [ICON_HEALTHY]</Polish>
+        <Korean>[ICON_BULLET]모든 도시에 +%d1 [ICON_HEALTHY]</Korean>
+        <Czech>[ICON_BULLET]Všechna hráčova města obdrží +%d1 [ICON_HEALTHY]</Czech>
+        <Spanish>[ICON_BULLET]Todas las ciudades del jugador recibirán +%d1 [ICON_HEALTHY]</Spanish>
+        <Brazilian>[ICON_BULLET]Todas as Cidades do Jogador Recebem: +%d1 [ICON_HEALTHY]</Brazilian>
+        <Italian>[ICON_BULLET]Tutte le città del giocatore ricevono +%d1 [ICON_HEALTHY]</Italian>
+        <Portuguese>[ICON_BULLET]Todas as Cidades do Jogador Recebem: +%d1 [ICON_HEALTHY]</Portuguese>
+        <Russian>[ICON_BULLET]Все города цивилизации получают +%d1 [ICON_HEALTHY]</Russian>
+        <ChineseSimp>[ICON_BULLET]该玩家的所有城市获得 +%d1 [ICON_HEALTHY]</ChineseSimp>
+        <Ukrainian>[ICON_BULLET]Всі міста цивілізації отримують +%d1 [ICON_HEALTHY]</Ukrainian>
+        <Hungarian>[ICON_BULLET]Minden városodban +%d1 [ICON_HEALTHY]</Hungarian>
+        <Dutch>[ICON_BULLET]Alle steden van de speler ontvangen +%d1 [ICON_HEALTHY]</Dutch>
+        <Turkish>[ICON_BULLET]Bütün oyuncuların şehirleri +%d1 [ICON_HEALTHY] alır</Turkish>
+        <Arabic>[ICON_BULLET]كل مدن اللاعبيين يحصلون علي +%d1 [ICON_HEALTHY]</Arabic>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_PROJECT_HUBBLE</Tag>
+        <English>Hubble Space Telescope</English>
+        <French>Téléscope spatial Hubble</French>
+        <German>Hubble-Weltraumteleskop</German>
+        <Polish>Teleskop Hubble'a</Polish>
+        <Russian>Космический телескоп Хабл</Russian>
+        <Japanese>ハッブル宇宙望遠鏡&#xd;
+</Japanese>
+        <Korean>허블 우주 망원경</Korean>
+        <Czech>Hubbleův vesmírný dalekohled</Czech>
+        <Spanish>Telescopio espacial Hubble</Spanish>
+        <Brazilian>Telescópio Espacial Hubble</Brazilian>
+        <Greek>Διαστημικό τηλεσκόπιο  Χάμπλ</Greek>
+        <Italian>Telescopio Spaziale Hubble</Italian>
+        <Portuguese>Telescópio Espacial Hubble</Portuguese>
+        <ChineseSimp>哈勃太空望远镜</ChineseSimp>
+        <Ukrainian>Космічний телескоп Хаббл</Ukrainian>
+        <Turkish>Hubble Uzay Teleskopu</Turkish>
+        <Hungarian>Hubble űrtávcső</Hungarian>
+        <Arabic>مرصد هابل الفضائي</Arabic>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_PROJECT_IMF</Tag>
+        <English>International Monetary Fund</English>
+        <French>Fond Monétaire International (FMI)</French>
+        <German>Internationaler Währungsfonds</German>
+        <Polish>Międzynarodowy Fundusz Walutowy</Polish>
+        <Russian>Международный валютный фонд</Russian>
+        <Japanese>国際通貨基金</Japanese>
+        <Korean>국제통화기금</Korean>
+        <Czech>Mezinárodní měnový fond</Czech>
+        <Spanish>Fondo Monetario Internacional</Spanish>
+        <Brazilian>Fundo Monetário Internacional</Brazilian>
+        <Italian>Fondo Monetario Internazionale</Italian>
+        <Portuguese>Fundo Monetário Internacional</Portuguese>
+        <ChineseSimp>国际货币基金组织</ChineseSimp>
+        <Ukrainian>Міжнародний валютний фонд</Ukrainian>
+        <Hungarian>Nemzetközi Valutaalap</Hungarian>
+        <Turkish>Uluslararası Para Fonu</Turkish>
+        <Arabic>صندوق النقد الدولي</Arabic>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_PROJECT_IST</Tag>
+        <English>International Space Station</English>
+        <French>
+            <Text>Station spatiale internationale</Text>
+            <Gender>Female</Gender>
+            <Plural>0</Plural>
+        </French>
+        <German>Internationale Raumstation</German>
+        <Polish>Stacja Kosmiczna</Polish>
+        <Russian>Международная космическая станция</Russian>
+        <Japanese>国際宇宙ステーション</Japanese>
+        <Korean>국제 우주 정거장</Korean>
+        <Czech>Mezinárodní vesmírná stanice</Czech>
+        <Spanish>Estación espacial internacional</Spanish>
+        <Brazilian>Estação Espacial Internacional</Brazilian>
+        <Greek>Διεθνές πρόγραμμα διαστήματος</Greek>
+        <Italian>Stazione Spaziale Internazionale</Italian>
+        <Portuguese>Estação Espacial Internacional</Portuguese>
+        <ChineseSimp>国际空间站</ChineseSimp>
+        <Ukrainian>Міжнародна космічна станція</Ukrainian>
+        <Turkish>Uluslararası Uzay İstasyonu</Turkish>
+        <Hungarian>Nemzetközi Űrállomás</Hungarian>
+        <Arabic>محطة الفضاء الدولية</Arabic>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_PROJECT_ITER</Tag>
+        <English>International Thermonuclear Experimental Reactor</English>
+        <French>Réacteur rhermonucléaire expérimental international</French>
+        <German>Internationaler Thermonuklearer Versuchsreaktor</German>
+        <Polish>ITER</Polish>
+        <Russian>Международный исследовательский ядерный реактор</Russian>
+        <Japanese>核融合実験炉</Japanese>
+        <Korean>국제 열 핵융합 실험로</Korean>
+        <Czech>Mezinárodní pokusný termonukleární reaktor</Czech>
+        <Spanish>Reactor Termonuclear Experimental Internacional</Spanish>
+        <Brazilian>Reator Termonuclear Experimental Internacional</Brazilian>
+        <Italian>Reattore sperimentale termonucleare internazionale</Italian>
+        <Portuguese>Reator Termonuclear Experimental Internacional</Portuguese>
+        <ChineseSimp>国际热核试验反应堆</ChineseSimp>
+        <Ukrainian>Міжнародний дослідницький термоядерний реактор</Ukrainian>
+        <Turkish>Uluslararası Termonükleer Deney Reaktörü</Turkish>
+        <Hungarian> Nemzetközi Kísérleti Termonukleáris Reaktor</Hungarian>
+        <Arabic>المفاعل النووي الحراري التجريبي الدولي</Arabic>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_PROJECT_MANHATTAN_PROJECT</Tag>
+        <English>Manhattan Project</English>
+        <French>
+            <Text>Projet Manhattan</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </French>
+        <German>
+            <Text>Manhattan-Projekt</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </German>
+        <Italian>
+            <Text>Progetto Manhattan</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Italian>
+        <Spanish>
+            <Text>Proyecto Manhattan</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Spanish>
+        <Finnish>Manhattan-projekti:Manhattan-projektin:Manhattan-projektia</Finnish>
+        <Hungarian>Manhattan terv</Hungarian>
+        <Polish>Projekt Manhattan</Polish>
+        <Russian>Манхэттенский проект</Russian>
+        <Japanese>マンハッタン計画</Japanese>
+        <Korean>맨해튼 프로젝트</Korean>
+        <ChineseSimp>曼哈顿计划</ChineseSimp>
+        <Czech>Projekt Manhattan</Czech>
+        <Portuguese>
+            <Text>Projeto Manhattan</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Portuguese>
+        <Brazilian>Projeto Manhattan</Brazilian>
+        <Catalan>el Projecte Manhattan</Catalan>
+        <Greek>Το σχέδιο Μαχνάταν</Greek>
+        <Turkish>Manhattan Projesi</Turkish>
+        <Arabic>مشروع مانهاتن</Arabic>
+        <Ukrainian>Проект Манхеттен</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_PROJECT_MISSILE_DEFENCE_I</Tag>
+        <English>AA Missile Defenses</English>
+        <French>Défense anti-missile I</French>
+        <German>AA Raketenabwehr</German>
+        <Italian>Di Difesa I</Italian>
+        <Spanish>Defensa Contra Misiles I</Spanish>
+        <Polish>Obrona Anyt-Rakietowa </Polish>
+        <Korean>공대공 미사일 방어</Korean>
+        <Czech>Protivzdušný raketový štít</Czech>
+        <Brazilian>Defesa AA contra Mísseis</Brazilian>
+        <Greek>AA Άμυνες Πυραύλων</Greek>
+        <Portuguese>Defesa AA contra Mísseis</Portuguese>
+        <ChineseSimp>AA导弹防御</ChineseSimp>
+        <Russian>AA противоракетной обороны</Russian>
+        <Ukrainian>AA протиракетної оборони</Ukrainian>
+        <Hungarian>AA rakéta védelem</Hungarian>
+        <Turkish>AA Füze Savunmaları</Turkish>
+        <Arabic>دفاعات صواريخ جو - جو</Arabic>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_PROJECT_MISSILE_DEFENCE_II</Tag>
+        <English>Laser Auto-Defenses</English>
+        <French>Défense anti-missile II</French>
+        <German>Laser-Raketenabwehr</German>
+        <Italian>Di Difesa II</Italian>
+        <Spanish>Defensa Contra Misiles II</Spanish>
+        <Polish>Automatyczna Obrona Laserowa</Polish>
+        <Korean>레이저 자동 방어</Korean>
+        <Czech>Automatická laserová obrana</Czech>
+        <Brazilian>Auto-Defesas contra Lazer</Brazilian>
+        <Portuguese>Auto-Defesas contra Lazer</Portuguese>
+        <ChineseSimp>激光自动防御系统</ChineseSimp>
+        <Russian>Лазерная авто защита</Russian>
+        <Turkish>Lazer Oto-Savunması</Turkish>
+        <Ukrainian>Лазерний автозахист</Ukrainian>
+        <Hungarian>Laser autómata-védelem</Hungarian>
+        <Arabic>دفاعات ليزيرية تلقائية</Arabic>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_PROJECT_MISSILE_DEFENCE_NEW_I</Tag>
+        <English>Anti-Ballistic Missiles</English>
+        <Italian>Missili antibalistici</Italian>
+        <Korean>미사일 요격 미사일</Korean>
+        <Brazilian>Mísseis Anti-Balísticos</Brazilian>
+        <Russian>Ракетная ПРО</Russian>
+        <German>Anti-Raketen Raketen</German>
+        <Spanish>Misiles Anti-Balísticos</Spanish>
+        <Polish>Rakiety Antybalistyczne</Polish>
+        <Turkish>Anti Balistik Füzeler</Turkish>
+        <Arabic>دفاعات الصاوريخ الباليستية</Arabic>
+        <Ukrainian>Протибалістичні ракети</Ukrainian>
+        <ChineseSimp>反弹道导弹工程</ChineseSimp>
+        <Hungarian>Anti-Ballisztikus rakéták</Hungarian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_PROJECT_MISSILE_DEFENCE_NEW_II</Tag>
+        <English>Anti-Ballistic Lasers</English>
+        <Italian>Laser antibalistici</Italian>
+        <Korean>미사일 요격 레이저</Korean>
+        <Brazilian>Laser Anti-Balístico</Brazilian>
+        <Russian>Лазерная ПРО</Russian>
+        <German>Anti-Raketen Laser</German>
+        <Spanish>Lasers Anti-Balísticos</Spanish>
+        <Polish>Lasery Antybalistyczne</Polish>
+        <Turkish>Anti-Balistik Lazerler</Turkish>
+        <Ukrainian>Протибалістичні лазери</Ukrainian>
+        <ChineseSimp>反弹道激光工程</ChineseSimp>
+        <Arabic>دفاعات ليزيرية للصاوريخ الباليستية</Arabic>
+        <Hungarian>Anti-Ballisztikus lézerek</Hungarian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_PROJECT_MISSILE_DEFENCE_NEW_III</Tag>
+        <English>Integrated Defenses</English>
+        <Italian>Difese integrate</Italian>
+        <Korean>통합 방어</Korean>
+        <Czech>Integrovaná obrana</Czech>
+        <Brazilian>Defesas Integradas</Brazilian>
+        <Russian>Интегрированная оборона</Russian>
+        <Spanish>Defensas Integradas</Spanish>
+        <Polish>Zintegrowany System Obronny</Polish>
+        <Turkish>Bütünleşik Savunmalar</Turkish>
+        <Ukrainian>Інтегрована оборона</Ukrainian>
+        <ChineseSimp>综合防御系统</ChineseSimp>
+        <Arabic>دفاعات متضمنة</Arabic>
+        <German>Integrierte Verteidigung</German>
+        <Hungarian>Integrált védelmek</Hungarian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_PROJECT_MISSILE_RAILGUN</Tag>
+        <English>Anti-Missile Railgun</English>
+        <French>Défense anti-missile II</French>
+        <German>Antiraketen-Schienenkanone</German>
+        <Italian>Di Difesa II</Italian>
+        <Spanish>Defensa Contra Misiles II</Spanish>
+        <Polish>Działko Anty-Rakietowe</Polish>
+        <Korean>대미사일 레일건</Korean>
+        <Czech>Protiraketové kolejnicové dělo</Czech>
+        <Brazilian>Canhão Eletromagnético Anti-Mísseis</Brazilian>
+        <Portuguese>Canhão Eletromagnético Anti-Mísseis</Portuguese>
+        <ChineseSimp>反导轨道炮</ChineseSimp>
+        <Russian>ПРО рейлган</Russian>
+        <Ukrainian>ПРО рейлган</Ukrainian>
+        <Hungarian>Anti-rakéta sínágyú</Hungarian>
+        <Turkish>Anti-Füze Railgun</Turkish>
+        <Arabic>ريلغان مضاد الصواريخ</Arabic>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_PROJECT_NO_NUKES</Tag>
+        <English>[COLOR_WARNING_TEXT][LINK=CONCEPT_NUKES]Nuclear Weapons[\LINK] are Banned[COLOR_REVERT]</English>
+        <French>[COLOR_WARNING_TEXT][LINK=CONCEPT_NUKES]Armes nucléaires[\LINK] interdites[COLOR_REVERT]</French>
+        <German>[COLOR_WARNING_TEXT][LINK=CONCEPT_NUKES]Atomwaffen[\LINK] sind verboten[COLOR_REVERT]</German>
+        <Italian>[COLOR_WARNING_TEXT]Le [LINK=CONCEPT_NUKES]armi nucleari[\LINK] sono proibite[COLOR_REVERT]</Italian>
+        <Spanish>[COLOR_WARNING_TEXT]Las [LINK=CONCEPT_NUKES]armas nucleares[\LINK] están prohibidas[COLOR_REVERT]</Spanish>
+        <Finnish>[COLOR_WARNING_TEXT][LINK=CONCEPT_NUKES]Ydinaseet[\LINK] on kielletty[COLOR_REVERT]</Finnish>
+        <Hungarian>[COLOR_WARNING_TEXT]A [LINK=CONCEPT_NUKES]nukleáris fegyverek[\LINK]be vannak tiltva[COLOR_REVERT]</Hungarian>
+        <Polish>[COLOR_WARNING_TEXT][LINK=CONCEPT_NUKES]Broń Atomowa[\LINK] zablokowana[COLOR_REVERT]</Polish>
+        <Russian>[COLOR_WARNING_TEXT]Ядерное оружие запрещено[COLOR_REVERT]</Russian>
+        <Japanese>[COLOR_WARNING_TEXT][LINK=CONCEPT_NUKES]核兵器[\LINK]の使用が禁止されました[COLOR_REVERT]</Japanese>
+        <Korean>[COLOR_WARNING_TEXT][LINK=CONCEPT_NUKES] 핵무기[\LINK]의 사용이 금지[COLOR_REVERT]</Korean>
+        <ChineseSimp>[COLOR_WARNING_TEXT]禁止[LINK=CONCEPT_NUKES]核武器[\LINK][COLOR_REVERT]</ChineseSimp>
+        <Czech>[COLOR_WARNING_TEXT][LINK=CONCEPT_NUKES]Jaderné zbraně[\LINK] jsou zakázané[COLOR_REVERT]</Czech>
+        <Portuguese>[COLOR_WARNING_TEXT][LINK=CONCEPT_NUKES]Armas Nucleares[\LINK] estão proibidas[COLOR_REVERT]</Portuguese>
+        <Brazilian>[COLOR_WARNING_TEXT][LINK=CONCEPT_NUKES]Armas Nucleares[\LINK] estão proibidas[COLOR_REVERT]</Brazilian>
+        <Catalan>[COLOR_WARNING_TEXT]Les [LINK=CONCEPT_NUKES]bombes atòmiques[\LINK] estan prohibides[COLOR_REVERT]</Catalan>
+        <Greek>[COLOR_WARNING_TEXT][LINK=CONCEPT_NUKES]Πυρηνικά Όπλα[\LINK] Απαγορεύονται[COLOR_REVERT]</Greek>
+        <Ukrainian>[COLOR_WARNING_TEXT][LINK=CONCEPT_NUKES]Ядерна зброя[\LINK] заборонена[COLOR_REVERT]</Ukrainian>
+        <Dutch>[COLOR_WARNING_TEXT][LINK=CONCEPT_NUKES]Nucleaire wapens[\LINK] zijn verbannen[COLOR_REVERT]</Dutch>
+        <Turkish>[COLOR_WARNING_TEXT][LINK=CONCEPT_NUKES]Nükleer Silahlar[\LINK] Yasak[COLOR_REVERT]</Turkish>
+        <Arabic>[COLOR_WARNING_TEXT][LINK=CONCEPT_NUKES]الأسلحة النووية[\LINK] are محظورة[COLOR_REVERT]</Arabic>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_PROJECT_NUM_CITIES_MAINT_MOD</Tag>
+        <English>[ICON_BULLET]%D1_Mod%% Maintenance Costs from Number of Cities</English>
+        <French>[ICON_BULLET]%D1_Mod%% de coût d'entretien lié au nombre de villes</French>
+        <Polish>[ICON_BULLET]%D1_Mod%% do kosztów utrzymania za iloäâ miast</Polish>
+        <German>[ICON_BULLET]%D1_Mod%% Unterhaltskosten von Anzahl der Städte</German>
+        <Spanish>[ICON_BULLET]%D1_Mod%% a los costes de mantenimiento por cantidad de ciudades</Spanish>
+        <Finnish>[ICON_BULLET]%D1_Mod%% huoltomaksua kaupunkimäärästä</Finnish>
+        <Hungarian>[ICON_BULLET]%D1_Mod%% fenntartási költség a városok száma miatt</Hungarian>
+        <Italian>[ICON_BULLET]%D1_Mod%% costo di mantenimento per il numero di città</Italian>
+        <Russian>[ICON_BULLET]%D1_Mod%% цена содержания от числа городов </Russian>
+        <Japanese>[ICON_BULLET]各都市から維持費%D1_Mod%%</Japanese>
+        <Korean>[ICON_BULLET]각 도시로부터 유지비 %D1_Mod%%</Korean>
+        <ChineseSimp>[ICON_BULLET]城市数目导致的维持费%D1_Mod%%</ChineseSimp>
+        <Czech>[ICON_BULLET]%D1_Mod%% údržby z počtu měst</Czech>
+        <Portuguese>[ICON_BULLET]Custos de Manutenção pelo número de cidades: %D1_Mod%%</Portuguese>
+        <Brazilian>[ICON_BULLET]Custos de Manutenção pelo número de cidades: %D1_Mod%%</Brazilian>
+        <Catalan>[ICON_BULLET]%D1_Mod%% de costos de manteniment per unitats</Catalan>
+        <Ukrainian>[ICON_BULLET]%D1_Mod%% ціна за утримання від кількості міст</Ukrainian>
+        <Greek>[ICON_BULLET]%D1_Mod%% κόστος συντήρησης λόγω αριθμού πόλεων</Greek>
+        <Turkish>[ICON_BULLET]Şehir Sayısı Masrafı %D1_Mod%%</Turkish>
+        <Arabic>[ICON_BULLET]%D1_Mod%% أسعار الإصلاح من عدد المدن</Arabic>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_PROJECT_NUM_TURNS</Tag>
+        <English>[COLOR_HIGHLIGHT_TEXT]%d1_Num Turns[COLOR_REVERT]</English>
+        <French>[COLOR_HIGHLIGHT_TEXT]%d1_Num tours[COLOR_REVERT]</French>
+        <German>[COLOR_HIGHLIGHT_TEXT]%d1_Num Runden[COLOR_REVERT]</German>
+        <Italian>[COLOR_HIGHLIGHT_TEXT]%d1_Num turni[COLOR_REVERT]</Italian>
+        <Spanish>[COLOR_HIGHLIGHT_TEXT]%d1_Num [NUM1:turno:turnos][COLOR_REVERT]</Spanish>
+        <Finnish>[COLOR_HIGHLIGHT_TEXT]%d1_Num vuoroa[COLOR_REVERT]</Finnish>
+        <Hungarian>[COLOR_HIGHLIGHT_TEXT]%d1_Num kör[COLOR_REVERT]</Hungarian>
+        <Polish>[COLOR_HIGHLIGHT_TEXT]%d1_Num Tur[COLOR_REVERT]</Polish>
+        <Russian>[COLOR_HIGHLIGHT_TEXT]%d1_Num хо[NUM1:д:дов][COLOR_REVERT]</Russian>
+        <Japanese>[COLOR_HIGHLIGHT_TEXT]%d1_Num ターン[COLOR_REVERT]</Japanese>
+        <Korean>[COLOR_HIGHLIGHT_TEXT]%d1_Num 턴[COLOR_REVERT]</Korean>
+        <ChineseSimp>[COLOR_HIGHLIGHT_TEXT]%d1_Num回合[COLOR_REVERT]</ChineseSimp>
+        <Czech>[COLOR_HIGHLIGHT_TEXT]%d1_Num Kol[COLOR_REVERT]</Czech>
+        <Portuguese>[COLOR_HIGHLIGHT_TEXT]%d1_Num Turnos[COLOR_REVERT]</Portuguese>
+        <Brazilian>[COLOR_HIGHLIGHT_TEXT]%d1_Num Turnos[COLOR_REVERT]</Brazilian>
+        <Catalan>[COLOR_HIGHLIGHT_TEXT]%d1_Num [NUM1:torn:torns][COLOR_REVERT]</Catalan>
+        <Ukrainian>[COLOR_HIGHLIGHT_TEXT]%d1_Num ходів[COLOR_REVERT]</Ukrainian>
+        <Greek>[COLOR_HIGHLIGHT_TEXT]%d1_Num γύροι[COLOR_REVERT]</Greek>
+        <Turkish>[COLOR_HIGHLIGHT_TEXT]%d1_Num Tur[COLOR_REVERT]</Turkish>
+        <Arabic>[COLOR_HIGHLIGHT_TEXT]%d1_Num أدوار[COLOR_REVERT]</Arabic>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_PROJECT_PENICILLIN</Tag>
+        <English>Penicillin</English>
+        <French>Pénicilline</French>
+        <Polish>Fabryka Penicyliny</Polish>
+        <Czech>Penicilín</Czech>
+        <Spanish>Penicilina</Spanish>
+        <Brazilian>Penicilina</Brazilian>
+        <Greek>Πενικιλίνη</Greek>
+        <Italian>Penicillina</Italian>
+        <Portuguese>Penicilina</Portuguese>
+        <Russian>Пенициллин</Russian>
+        <ChineseSimp>青霉素</ChineseSimp>
+        <Korean>페니실린</Korean>
+        <Turkish>Penisilin</Turkish>
+        <Ukrainian>Пеніцилін</Ukrainian>
+        <Hungarian>Penicilin</Hungarian>
+        <Dutch>Penicilline</Dutch>
+        <Arabic>بنسلين</Arabic>
+        <Japanese>ペニシリン</Japanese>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_PROJECT_REQUIRED_FOR_VICTORY</Tag>
+        <English>[ICON_BULLET]%s1 Required for %s2_victory Victory</English>
+        <French>[ICON_BULLET]%s1 requis pour victoire %s2_victory</French>
+        <German>[ICON_BULLET]%s1 für den Siegtyp %s2_victory erforderlich</German>
+        <Italian>[ICON_BULLET]Richiesto %s1 per la vittoria %s2_victory</Italian>
+        <Spanish>[ICON_BULLET]Se necesita %s1 para la victoria %s2_victory</Spanish>
+        <Hungarian>[ICON_BULLET]%s1 szükséges a %s2_victory győzelemhez</Hungarian>
+        <Polish>[ICON_BULLET]Potrzebny %s1, aby odnieäâ zwycięstwo: %s2_victory</Polish>
+        <Russian>[ICON_BULLET]%s1 требу[NUM1:ется:ется:ется:ются] для %s2:3_victory</Russian>
+        <Japanese>[ICON_BULLET]%s2_victoryの勝利には%s1が必要</Japanese>
+        <Korean>[ICON_BULLET]%s1는 %s2_victory 승리하는 데 필요합니다.</Korean>
+        <ChineseSimp>[ICON_BULLET]需要%s1以赢得%s2_victory胜利</ChineseSimp>
+        <Czech>[ICON_BULLET]%s1 požadováno na %s2_victory vítězství</Czech>
+        <Brazilian>[ICON_BULLET]Quantidade deste Projeto Requerida para Vitória %s2_victory: %s1</Brazilian>
+        <Portuguese>[ICON_BULLET]Quantidade deste Projeto Requerida para Vitória %s2_victory: %s1</Portuguese>
+        <Ukrainian>[ICON_BULLET]%s1 необхідно для %s2_victory перемоги</Ukrainian>
+        <Turkish>[ICON_BULLET]%s1 %s2_victory Zaferi için gereklidir</Turkish>
+        <Arabic>[ICON_BULLET]%s1 مطلوب لـ %s2_victory نصر</Arabic>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_PROJECT_REQUIRED_STRING</Tag>
+        <English>[COLOR_WARNING_TEXT]Required for %s1_Name Victory (%d2_Num Total)[COLOR_REVERT]</English>
+        <French>[COLOR_WARNING_TEXT]Requis pour une victoire de type : %s1_Name (%d2_NumTotal au total)[COLOR_REVERT]</French>
+        <German>[COLOR_WARNING_TEXT]Erforderlich für Siegvariante %s1_Name (%d2_Num gesamt)[COLOR_REVERT]</German>
+        <Italian>[COLOR_WARNING_TEXT]Richiesto per la vittoria %s1_Name (%d2_Num totali)[COLOR_REVERT]</Italian>
+        <Spanish>[COLOR_WARNING_TEXT]Se requiere para una victoria %s1_Name (%d2_NumTotal en total)[COLOR_REVERT]</Spanish>
+        <Finnish>[COLOR_WARNING_TEXT]Tarvitaan %s1:3_Name[COLOR_REVERT][COLOR_WARNING_TEXT]voittoon (%d2_Num yhteensä)[COLOR_REVERT]</Finnish>
+        <Hungarian>[COLOR_WARNING_TEXT]Szükséges a "%s1_Name" győzelemhez (%d2_Num összesen)[COLOR_REVERT]</Hungarian>
+        <Polish>[COLOR_WARNING_TEXT]Wymagane do zwycięstwa: %s1_Name (razem: %d2_NumTotal)[COLOR_REVERT]</Polish>
+        <Russian>[COLOR_WARNING_TEXT]Требуется для %s1:3_Name (Нужно: %d2_Num)[COLOR_REVERT]</Russian>
+        <Japanese>[COLOR_WARNING_TEXT]%s1_Name勝利に必要（合計%d2_Num）[COLOR_REVERT]</Japanese>
+        <Korean>[ICON_BULLET][COLOR_WARNING_TEXT]%s1_Name의 승리가 필요함(합계 %d2_Num)[COLOR_REVERT]</Korean>
+        <ChineseSimp>[COLOR_WARNING_TEXT]触发%s1_Name胜利所必须 (总计%d2_Num)[COLOR_REVERT]</ChineseSimp>
+        <Czech>[COLOR_WARNING_TEXT]požadováno na %s1_Name vítězství (%d2_Num Celkem)[COLOR_REVERT]</Czech>
+        <Portuguese>[COLOR_WARNING_TEXT]Requerido para Vitória %s1_Name (%d2_Num Total)[COLOR_REVERT]</Portuguese>
+        <Brazilian>[COLOR_WARNING_TEXT]Requerido para Vitória %s1_Name (%d2_Num Total)[COLOR_REVERT]</Brazilian>
+        <Catalan>[COLOR_WARNING_TEXT]Necessari per assolir una victòria %s1_Name (%d2_Num en total)[COLOR_REVERT]</Catalan>
+        <Ukrainian>[COLOR_WARNING_TEXT]Необхідно для %s1_Name перемоги (%d2_Num Total)[COLOR_REVERT]</Ukrainian>
+        <Turkish>[COLOR_WARNING_TEXT]%s1_Name Zaferi için gereklidir (Toplam %d2_Num) [COLOR_REVERT]</Turkish>
+        <Arabic>[COLOR_WARNING_TEXT]مطلوب لـ %s1_Name نصر (%d2_Num المجموع)[COLOR_REVERT]</Arabic>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_PROJECT_REQUIRED_TO_CREATE</Tag>
+        <English>Required to Create[SPACE]</English>
+        <French>Requis pour Créer :[SPACE]</French>
+        <German>Erforderlich zur Errichtung von[SPACE]</German>
+        <Italian>Richiesto per Creare[SPACE]</Italian>
+        <Spanish>Se requiere para Crear[SPACE]</Spanish>
+        <Finnish>Tarvitaan, jotta voi luoda:[SPACE]</Finnish>
+        <Hungarian>Hiányában nem állítható elő[SPACE]</Hungarian>
+        <Polish>Potrzebne do stworzenia:[SPACE]</Polish>
+        <Russian>Требуется, чтобы Создать:[SPACE]</Russian>
+        <Japanese>[ICON_BULLET]建造可能：[SPACE]</Japanese>
+        <Korean>[ICON_BULLET]다음 부품 제조에 필요함 :[SPACE]</Korean>
+        <ChineseSimp>需要用以建立[SPACE]</ChineseSimp>
+        <Czech>požadováno na vytvoření[SPACE]</Czech>
+        <Portuguese>Requerido para Criar:[SPACE]</Portuguese>
+        <Brazilian>Requerido para Criar:[SPACE]</Brazilian>
+        <Catalan>Necessari per poder crear[SPACE]</Catalan>
+        <Greek>Απαραίτητο για να Δημιουργηθεί[SPACE]</Greek>
+        <Ukrainian>Необхідно для створення[SPACE]</Ukrainian>
+        <Turkish>Yaratmak İçin Gerekli[SPACE] </Turkish>
+        <Arabic>مطلوب لصنع [SPACE]</Arabic>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_PROJECT_REQUIRED_TO_CREATE_ANYONE</Tag>
+        <English>Required for Anyone to Create[SPACE]</English>
+        <French>Requis pour créer[SPACE]</French>
+        <German>Von jedem benötigt zur Erstellung von[SPACE]</German>
+        <Italian>Richiesto da tutti per creare[SPACE]</Italian>
+        <Spanish>Necesario para que cualquiera pueda crear:[SPACE]</Spanish>
+        <Finnish>Tarvitaan, jotta kuka vain voi luoda[SPACE]</Finnish>
+        <Polish>Wymagany dla wszystkich, aby wytworzyâ[SPACE]</Polish>
+        <Russian>Требуется всем для создания[SPACE]</Russian>
+        <Japanese>全プレイヤーが作成可能：</Japanese>
+        <Korean>[ICON_BULLET]누군가가 획득하면 개발 가능함 :[SPACE]</Korean>
+        <ChineseSimp>作为任何一方建造以下工程的前提条件:[SPACE]</ChineseSimp>
+        <Czech>požadováno pro všechny na vytvoření[SPACE]</Czech>
+        <Portuguese>Requerido para Qualquer Pessoa Criar:[SPACE]</Portuguese>
+        <Brazilian>Requerido para Qualquer Pessoa Criar:[SPACE]</Brazilian>
+        <Catalan>Necessaria per a que qualsevol jugador pugui crear:</Catalan>
+        <Ukrainian>Необхідне всім для створення[SPACE]</Ukrainian>
+        <Hungarian>Hiányában senki által nem állítható elő[SPACE]</Hungarian>
+        <Turkish>Herkesin Yaratması İçin Gerekli[SPACE]</Turkish>
+        <Arabic>مطلوب لأي أحد لصنع [SPACE]</Arabic>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_PROJECT_REQUIRED_TYPE_VICTORY</Tag>
+        <English>[COLOR_WARNING_TEXT]Required for %s1_Name Victory (%d2_NumCurr/%d3_NumTotal Total)[COLOR_REVERT]</English>
+        <French>[COLOR_WARNING_TEXT]Requis pour une victoire de type : %s1_Name (%d2_NumCurr/%d3_NumTotal au total)[COLOR_REVERT]</French>
+        <German>[COLOR_WARNING_TEXT]Erforderlich für Siegvariante %s1_Name (%d2_NumCurr/%d3_NumTotal gesamt)[COLOR_REVERT]</German>
+        <Italian>[COLOR_WARNING_TEXT]Richiesto per la vittoria %s1_Name (%d2_NumCurr/%d3_NumTotal totali)[COLOR_REVERT]</Italian>
+        <Spanish>[COLOR_WARNING_TEXT]Se requiere para una victoria %s1_Name (%d2_NumCurr de un total de %d3_NumTotal)[COLOR_REVERT]</Spanish>
+        <Finnish>[COLOR_WARNING_TEXT]Tarvitaan %s1:3_Name[COLOR_REVERT][COLOR_WARNING_TEXT]voittoon (%d2_NumCurr/%d3_NumTotal yhteensä)[COLOR_REVERT]</Finnish>
+        <Hungarian>[COLOR_WARNING_TEXT]Szükséges a %s1_Name győzelemhez (%d2_NumCurr/%d3_NumTotal)[COLOR_REVERT]</Hungarian>
+        <Polish>[COLOR_WARNING_TEXT]Wymagane do zwycięstwa: %s1_Name (razem: %d2_NumCurr/%d3_NumTotal)[COLOR_REVERT]</Polish>
+        <Russian>[COLOR_WARNING_TEXT]Требуется для %s1:3_Name (%d2_NumCurr из %d3_NumTotal необходимых)[COLOR_REVERT]</Russian>
+        <Japanese>[COLOR_WARNING_TEXT]%s1_Name勝利に必要 （%d2_NumCurr/%d3_NumTotal）[COLOR_REVERT]</Japanese>
+        <Korean>[ICON_BULLET][COLOR_WARNING_TEXT]%s1_Name의 승리가 필요함(%d2_NumCurr/%d3_NumTotal Total)[COLOR_REVERT]</Korean>
+        <ChineseSimp>[COLOR_WARNING_TEXT]触发%s1_Name胜利所必须 (%d2_NumCurr/总计%d3_NumTotal)[COLOR_REVERT]</ChineseSimp>
+        <Czech>[COLOR_WARNING_TEXT]požadováno na %s1_Name vítězství (%d2_NumCurr/%d3_NumTotal celkem)[COLOR_REVERT]</Czech>
+        <Portuguese>[COLOR_WARNING_TEXT]Requerido para Vitória %s1_Name (%d2_NumCurr/%d3_NumTotal Total)[COLOR_REVERT]</Portuguese>
+        <Brazilian>[COLOR_WARNING_TEXT]Requerido para Vitória %s1_Name (%d2_NumCurr/%d3_NumTotal Total)[COLOR_REVERT]</Brazilian>
+        <Catalan>[COLOR_WARNING_TEXT]Necessari per assolir una victòria %s1_Name (%d2_NumCurr d'un total de %d3_NumTotal)[COLOR_REVERT]</Catalan>
+        <Ukrainian>[COLOR_WARNING_TEXT]Необхідно для %s1_Name перемоги (%d2_NumCurr/%d3_NumTotal загалом) [COLOR_REVERT]</Ukrainian>
+        <Turkish>[COLOR_WARNING_TEXT]%s1_Name Zaferi için gerekli (Toplam %d2_NumCurr/%d3_NumTotal)[COLOR_REVERT]</Turkish>
+        <Arabic>[COLOR_WARNING_TEXT]مطلوب من أجل %s1_Name نصر (%d2_NumCurr/%d3_NumTotal مجموع)[COLOR_REVERT]</Arabic>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_PROJECT_REQUIRES</Tag>
+        <English>[COLOR_WARNING_TEXT]Requires [LINK=literal]%s1[\LINK] (%d2/%d3)[COLOR_REVERT]</English>
+        <French>[COLOR_WARNING_TEXT]Requiert : [LINK=literal]%s1[\LINK] (%d2/%d3)[COLOR_REVERT]</French>
+        <German>[COLOR_WARNING_TEXT]Erfordert: [LINK=literal]%s1[\LINK] (%d2/%d3)[COLOR_REVERT]</German>
+        <Italian>[COLOR_WARNING_TEXT]Richiede [LINK=literal]%s1[\LINK] (%d2/%d3)[COLOR_REVERT]</Italian>
+        <Spanish>[COLOR_WARNING_TEXT]Requiere [LINK=literal]%s1[\LINK] (%d2/%d3)[COLOR_REVERT]</Spanish>
+        <Finnish>[COLOR_WARNING_TEXT]Tarvitaan [LINK=literal]%s1[\LINK] (%d2/%d3)[COLOR_REVERT]</Finnish>
+        <Hungarian>[COLOR_WARNING_TEXT][LINK=literal]%s1[\LINK] szükséges (%d2/%d3)[COLOR_REVERT]</Hungarian>
+        <Polish>[COLOR_WARNING_TEXT]Potrzebne: [LINK=literal]%s1[\LINK] (%d2/%d3)[COLOR_REVERT]</Polish>
+        <Russian>[COLOR_WARNING_TEXT]Требу[NUM1:е:е:е:ю]тся: [LINK=literal]%s1[\LINK] (%d2 из %d3)[COLOR_REVERT]</Russian>
+        <Japanese>[COLOR_WARNING_TEXT] [LINK=literal]%s1[\LINK] （%d2/%d3）が必要[COLOR_REVERT]</Japanese>
+        <Korean>[ICON_BULLET][COLOR_WARNING_TEXT][LINK=literal]%s1[\LINK] (%d2/%d3)이 필요함[COLOR_REVERT]</Korean>
+        <ChineseSimp>[COLOR_WARNING_TEXT]需要[LINK=literal]%s1[\LINK](%d2/%d3)[COLOR_REVERT]</ChineseSimp>
+        <Czech>[COLOR_WARNING_TEXT]Požaduje [LINK=literal]%s1[\LINK] (%d2/%d3)[COLOR_REVERT]</Czech>
+        <Portuguese>[COLOR_WARNING_TEXT]Requer: [LINK=literal]%s1[\LINK] (%d2/%d3)[COLOR_REVERT]</Portuguese>
+        <Brazilian>[COLOR_WARNING_TEXT]Requer: [LINK=literal]%s1[\LINK] (%d2/%d3)[COLOR_REVERT]</Brazilian>
+        <Catalan>[COLOR_WARNING_TEXT]Requereix [LINK=literal]%s1[\LINK] (%d2/%d3)[COLOR_REVERT]</Catalan>
+        <Ukrainian>[COLOR_WARNING_TEXT]Необхідно [LINK=literal]%s1[\LINK] (%d2/%d3)[COLOR_REVERT]</Ukrainian>
+        <Turkish>[COLOR_WARNING_TEXT][LINK=literal]%s1[\LINK] Gerekir (%d2/%d3)[COLOR_REVERT]</Turkish>
+        <Arabic>[COLOR_WARNING_TEXT]مطلوب [LINK=literal]%s1[\LINK] (%d2/%d3)[COLOR_REVERT]</Arabic>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_PROJECT_REQUIRES_ANYONE</Tag>
+        <English>[COLOR_WARNING_TEXT]Requires Someone to Create [LINK=literal]%s1_Name[\LINK][COLOR_REVERT]</English>
+        <French>[COLOR_WARNING_TEXT]Quelqu'un est requis pour créer [LINK=literal]%s1_Name[\LINK][COLOR_REVERT]</French>
+        <German>[COLOR_WARNING_TEXT]Jemand muss Folgendes erstellen: [LINK=literal]%s1_Name[\LINK][COLOR_REVERT]</German>
+        <Italian>[COLOR_WARNING_TEXT]Richiede qualcuno per creare [LINK=literal]%s1_Name[\LINK][COLOR_REVERT]</Italian>
+        <Spanish>[COLOR_WARNING_TEXT]Se requiere que alguien cree: [LINK=literal]%s1_Name[\LINK][COLOR_REVERT]</Spanish>
+        <Finnish>[COLOR_WARNING_TEXT]Jonkun pitää luoda [LINK=literal]%s1_Name[\LINK][COLOR_REVERT]</Finnish>
+        <Hungarian>[COLOR_WARNING_TEXT]Ehhez valakinek elõbb [LINK=literal]%s1_Name[\LINK][COLOR_REVERT] épületét kell létrehozni.</Hungarian>
+        <Polish>[COLOR_WARNING_TEXT]Wymaga, aby ktoä wytworzył [LINK=literal]%s1_Name[\LINK][COLOR_REVERT]</Polish>
+        <Russian>[COLOR_WARNING_TEXT]Требуется, чтобы кто-то создал [LINK=literal]%s1:2_Name[\LINK][COLOR_REVERT]</Russian>
+        <Japanese>[COLOR_WARNING_TEXT]誰かが[LINK=literal]%s1_Name[\LINK]を作成する必要があります[COLOR_REVERT]</Japanese>
+        <Korean>[ICON_BULLET][COLOR_WARNING_TEXT]누군가가 [LINK=literal]%s1_Name[\LINK]를 개발해야 합니다.[COLOR_REVERT]</Korean>
+        <ChineseSimp>[COLOR_WARNING_TEXT]需要以下前提条件: 任何一方完成[LINK=literal]%s1_Name[\LINK][COLOR_REVERT]</ChineseSimp>
+        <Czech>[COLOR_WARNING_TEXT]Požaduje, aby někdo vytvořil [LINK=literal]%s1_Name[\LINK][COLOR_REVERT]</Czech>
+        <Portuguese>[COLOR_WARNING_TEXT]Requer que Alguém Crie [LINK=literal]%s1_Name[\LINK][COLOR_REVERT]</Portuguese>
+        <Brazilian>[COLOR_WARNING_TEXT]Requer que Alguém Crie [LINK=literal]%s1_Name[\LINK][COLOR_REVERT]</Brazilian>
+        <Catalan>[COLOR_WARNING_TEXT]Cal que algú hagi creat:[LINK=literal]%s1_Name[\LINK][COLOR_REVERT]</Catalan>
+        <Ukrainian>[COLOR_WARNING_TEXT]Необхідно щоб хтось створив [LINK=literal]%s1_Name[\LINK][COLOR_REVERT]</Ukrainian>
+        <Turkish>[COLOR_WARNING_TEXT]Birisinin [LINK=literal]%s1_Name[\LINK] Yaratması Gerekir[COLOR_REVERT]</Turkish>
+        <Arabic>[COLOR_WARNING_TEXT]مطلوب أحد ما لكي يُنتج [LINK=literal]%s1_Name[\LINK][COLOR_REVERT]</Arabic>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_PROJECT_REQUIRES_NO_CITY</Tag>
+        <English>[COLOR_WARNING_TEXT]Requires [LINK=literal]%s1[\LINK] (%d2)[COLOR_REVERT]</English>
+        <French>[COLOR_WARNING_TEXT]Requiert : [LINK=literal]%s1[\LINK] (%d2)[COLOR_REVERT]</French>
+        <German>[COLOR_WARNING_TEXT]Erfordert: [LINK=literal]%s1[\LINK] (%d2)[COLOR_REVERT]</German>
+        <Italian>[COLOR_WARNING_TEXT]Richiede [LINK=literal]%s1[\LINK] (%d2)[COLOR_REVERT]</Italian>
+        <Spanish>[COLOR_WARNING_TEXT]Requiere [LINK=literal]%s1[\LINK] (%d2)[COLOR_REVERT]</Spanish>
+        <Finnish>[COLOR_WARNING_TEXT]Tarvitaan [LINK=literal]%s1[\LINK] (%d2)[COLOR_REVERT]</Finnish>
+        <Hungarian>[COLOR_WARNING_TEXT][LINK=literal]%s1[\LINK] szükséges (%d2)[COLOR_REVERT]</Hungarian>
+        <Polish>[COLOR_WARNING_TEXT]Potrzebne: [LINK=literal]%s1[\LINK] (%d2)[COLOR_REVERT]</Polish>
+        <Russian>[COLOR_WARNING_TEXT]Требу[NUM1:е:е:е:ю]тся: [LINK=literal]%s1[\LINK] (%d2)[COLOR_REVERT]</Russian>
+        <Japanese>[COLOR_WARNING_TEXT][LINK=literal]%s1[\LINK] （%d2）が必要[COLOR_REVERT]</Japanese>
+        <Korean>[ICON_BULLET][COLOR_WARNING_TEXT][LINK=literal]%s1[\LINK] (%d2) 필요함[COLOR_REVERT]</Korean>
+        <ChineseSimp>[COLOR_WARNING_TEXT]需要[LINK=literal]%s1[\LINK](%d2)[COLOR_REVERT]</ChineseSimp>
+        <Czech>[COLOR_WARNING_TEXT]Požaduje [LINK=literal]%s1[\LINK] (%d2)[COLOR_REVERT]</Czech>
+        <Portuguese>[COLOR_WARNING_TEXT]Requer [LINK=literal]%s1[\LINK] (%d2)[COLOR_REVERT]</Portuguese>
+        <Brazilian>[COLOR_WARNING_TEXT]Requer: [LINK=literal]%s1[\LINK] (%d2)[COLOR_REVERT]</Brazilian>
+        <Catalan>[COLOR_WARNING_TEXT]Requereix [LINK=literal]%s1[\LINK] (%d2)[COLOR_REVERT]</Catalan>
+        <Ukrainian>[COLOR_WARNING_TEXT]Необхідно [LINK=literal]%s1[\LINK] (%d2)[COLOR_REVERT]</Ukrainian>
+        <Turkish>[COLOR_WARNING_TEXT][LINK=literal]%s1[\LINK] Gerekir (%d2)[COLOR_REVERT]</Turkish>
+        <Arabic>[COLOR_WARNING_TEXT]مطلوب [LINK=literal]%s1[\LINK] (%d2)[COLOR_REVERT]</Arabic>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_PROJECT_REQUIRES_STRING_VICTORY</Tag>
+        <English>[ICON_BULLET]%s1_Name Victory must be Enabled</English>
+        <French>[ICON_BULLET]Requiert une victoire de type : %s1_Name</French>
+        <German>[ICON_BULLET]Erfordert Siegvariante %s1_Name</German>
+        <Italian>[ICON_BULLET]Richiede la vittoria %s1_Name</Italian>
+        <Spanish>[ICON_BULLET]Requiere una victoria %s1_Name</Spanish>
+        <Finnish>[ICON_BULLET]Sallittava %s1:3_Name[COLOR_RED][COLOR_REVERT]voitto</Finnish>
+        <Hungarian>[ICON_BULLET]%s1_Name győzelem engedélyezése szükséges</Hungarian>
+        <Polish>[ICON_BULLET]Zwycięstwo: %s1_Name musi byâ dostępne</Polish>
+        <Russian>[ICON_BULLET]Должна быть разрешена %s1:2_Name</Russian>
+        <Japanese>[ICON_BULLET]%s1_Name勝利を有効にする必要あり</Japanese>
+        <Korean>[ICON_BULLET]설정에서 %s1_Name의 승리를 체크해야 합니다.</Korean>
+        <ChineseSimp>[ICON_BULLET]%s1_Name胜利必须启用</ChineseSimp>
+        <Czech>[ICON_BULLET]%s1_Name vítězství musí být aktivní</Czech>
+        <Portuguese>[ICON_BULLET]Requer que a Vitória %s1_Name Esteja Habilitada</Portuguese>
+        <Brazilian>[ICON_BULLET]Requer que a Vitória %s1_Name Esteja Habilitada</Brazilian>
+        <Catalan>[ICON_BULLET]Necessari per assolir una victòria %s1_Name</Catalan>
+        <Ukrainian>[ICON_BULLET]Повинна бути дозволена %s1:2_Name</Ukrainian>
+        <Greek>[ICON_BULLET]%s1_Name Νίκη πρέπει να είναι ενεργοποιημένη</Greek>
+        <Turkish>[ICON_BULLET]%s1_Name Zaferi Etkin Olmalıdır</Turkish>
+        <Arabic>[ICON_BULLET]%s1_Name نصر يجب أن يُفعل</Arabic>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_PROJECT_SDI</Tag>
+        <English>SDI</English>
+        <French>
+            <Text>IDS</Text>
+            <Gender>Female</Gender>
+            <Plural>0</Plural>
+        </French>
+        <Spanish>
+            <Text>la SDI</Text>
+            <Gender>Female</Gender>
+            <Plural>0</Plural>
+        </Spanish>
+        <Finnish>SDI:SDIin:SDItä</Finnish>
+        <Hungarian>Csillagháború Program</Hungarian>
+        <Russian>СОИ</Russian>
+        <Japanese>戦略防衛構想</Japanese>
+        <Korean>전략 방위 구상</Korean>
+        <ChineseSimp>战略导弹防御系统</ChineseSimp>
+        <Portuguese>
+            <Text>IED</Text>
+            <Gender>Female</Gender>
+            <Plural>0</Plural>
+        </Portuguese>
+        <Brazilian>IED</Brazilian>
+        <Catalan>la IDE</Catalan>
+        <Ukrainian>ПЦІ</Ukrainian>
+        <Arabic>الواجهة الرقمية التسلسلية</Arabic>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_PROJECT_SPACE_PROGRAM</Tag>
+        <English>Space Program</English>
+        <Italian>Programma spaziale</Italian>
+        <Korean>우주 프로그램</Korean>
+        <Czech>Vesmírný program</Czech>
+        <Brazilian>Programa Espacial</Brazilian>
+        <Russian>Космическая программа</Russian>
+        <German>Raumfahrtprogramm</German>
+        <Spanish>Programa Espacial</Spanish>
+        <Polish>Program Kosmiczny</Polish>
+        <Turkish>Uzay Programı</Turkish>
+        <Hungarian>Űrprogram</Hungarian>
+        <Ukrainian>Космічна програма</Ukrainian>
+        <ChineseSimp>太空计划</ChineseSimp>
+        <Arabic>برنامج الفضاء</Arabic>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_PROJECT_SS_CASING</Tag>
+        <English>SS Casing</English>
+        <French>
+            <Text>Vaisseau spatial - fuselage</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </French>
+        <German>
+            <Text>RS-Ummantelung</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </German>
+        <Italian>
+            <Text>Scafi dell'astronave</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Italian>
+        <Spanish>
+            <Text>Revestimiento para naves espaciales</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Spanish>
+        <Finnish>aluksen runko:aluksen rungon:aluksen runkoa</Finnish>
+        <Hungarian>Ûrhajóburkolat</Hungarian>
+        <Polish>Osłona SK</Polish>
+        <Russian>Компонент фюзеляжа КК:Компонент фюзеляжа КК:Компонента фюзеляжа КК:Компонентом фюзеляжа КК:Компоненту фюзеляжа КК:Компонентов фюзеляжа КК:(5) Компонентов фюзеляжа КК</Russian>
+        <Japanese>宇宙船の外殻</Japanese>
+        <Korean>SS 외피</Korean>
+        <ChineseSimp>飞船外壳</ChineseSimp>
+        <Czech>VL Plášť</Czech>
+        <Portuguese>
+            <Text>Revestimento (NE)</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Portuguese>
+        <Brazilian>Revestimento (NE)</Brazilian>
+        <Catalan>Fusellatge de la nau espacial</Catalan>
+        <Turkish>SS Kaplaması</Turkish>
+        <Ukrainian>Компонент фюзеляжа</Ukrainian>
+        <Arabic>أس أس غطاء</Arabic>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_PROJECT_SS_COCKPIT</Tag>
+        <English>SS Cockpit</English>
+        <French>
+            <Text>Vaisseau spatial - cabine</Text>
+            <Gender>Female</Gender>
+            <Plural>0</Plural>
+        </French>
+        <German>
+            <Text>RS-Cockpit</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </German>
+        <Italian>
+            <Text>Abitacolo dell'astronave</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Italian>
+        <Spanish>
+            <Text>Cabina para naves espaciales</Text>
+            <Gender>Female</Gender>
+            <Plural>0</Plural>
+        </Spanish>
+        <Finnish>aluksen ohjaamo:aluksen ohjaamon:aluksen ohjaamoa</Finnish>
+        <Hungarian>Űrhajó pilótafülke</Hungarian>
+        <Polish>Kokpit SK</Polish>
+        <Russian>Рубка КК:Рубку КК:Рубки КК:Рубкой КК:Рубке КК:Рубки КК:Рубку КК</Russian>
+        <Japanese>宇宙船のコクピット</Japanese>
+        <Korean>SS 조종실</Korean>
+        <ChineseSimp>飞船驾驶舱</ChineseSimp>
+        <Czech>VL Kokpit</Czech>
+        <Portuguese>
+            <Text>Cabine (NE)</Text>
+            <Gender>Female</Gender>
+            <Plural>0</Plural>
+        </Portuguese>
+        <Brazilian>Cabine (NE)</Brazilian>
+        <Catalan>Cabina de la nau espacial</Catalan>
+        <Greek>SS Πιλοτήριο</Greek>
+        <Turkish>SS Kokpiti</Turkish>
+        <Ukrainian>Рубка КК</Ukrainian>
+        <Arabic>أس أس مقصورة الطيار</Arabic>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_PROJECT_SS_DOCKING_BAY</Tag>
+        <English>SS Docking Bay</English>
+        <French>
+            <Text>Vaisseau spatial - module d'amarrage</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </French>
+        <German>
+            <Text>RS-Andockbucht</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </German>
+        <Italian>
+            <Text>Modulo d'attracco dell'astronave</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Italian>
+        <Spanish>
+            <Text>Muelle de acoplamiento para naves espaciales</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Spanish>
+        <Finnish>aluksen telakoitumismoduuli:aluksen telakoitumismoduulin:aluksen telakoitumismoduulia</Finnish>
+        <Hungarian>Űrhajó dokkoló</Hungarian>
+        <Polish>Miejsce Dokowania SK</Polish>
+        <Russian>Стыковочный блок КК:Стыковочный блок КК:Стыковочного блока КК:Стыковочным блоком КК:Стыковочному блоку КК:Стыковочного блока КК:Стыковочный блок КК</Russian>
+        <Japanese>宇宙船のドッキングベイ</Japanese>
+        <Korean>SS 결합용 격실</Korean>
+        <ChineseSimp>飞船对接舱</ChineseSimp>
+        <Czech>VL Dok</Czech>
+        <Portuguese>
+            <Text>Módulo de Atracamento (NE)</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Portuguese>
+        <Brazilian>Módulo de Atracamento (NE)</Brazilian>
+        <Catalan>Moll d'amarratge de la nau espacial</Catalan>
+        <Turkish>SS Yerleştirme Alanı</Turkish>
+        <Ukrainian>Стикувальний блок КК</Ukrainian>
+        <Arabic>أس أس منطقة الرسو</Arabic>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_PROJECT_SS_ENGINE</Tag>
+        <English>SS Engine</English>
+        <French>
+            <Text>Vaisseau spatial - moteur</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </French>
+        <German>
+            <Text>RS-Motor</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </German>
+        <Italian>
+            <Text>Motore dell'astronave</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Italian>
+        <Spanish>
+            <Text>Motor para naves espaciales</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Spanish>
+        <Finnish>aluksen moottori:aluksen moottorin:aluksen moottoria</Finnish>
+        <Hungarian>Űrhajó hajtómű</Hungarian>
+        <Polish>Silnik SK</Polish>
+        <Russian>Двигатель КК:Двигатель КК:Двигателя КК:Двигателем КК:Двигателю КК:Двигателя КК:Двигатель КК</Russian>
+        <Japanese>宇宙船のエンジン</Japanese>
+        <Korean>SS 엔진</Korean>
+        <ChineseSimp>飞船发动机</ChineseSimp>
+        <Czech>VL motor</Czech>
+        <Portuguese>
+            <Text>Motor (NE)</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Portuguese>
+        <Brazilian>Motor (NE)</Brazilian>
+        <Catalan>Motor de la nau espacial</Catalan>
+        <Greek>SS Μηχανή</Greek>
+        <Turkish>SS Motoru</Turkish>
+        <Ukrainian>Двигун КК</Ukrainian>
+        <Arabic>أس أس محرك</Arabic>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_PROJECT_SS_LIFE_SUPPORT</Tag>
+        <English>SS Life Support</English>
+        <French>
+            <Text>Vaisseau spatial - système de survie</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </French>
+        <German>
+            <Text>RS-Lebenserhaltung</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </German>
+        <Italian>
+            <Text>Sistema di supporto vitale dell'astronave</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Italian>
+        <Spanish>
+            <Text>Soporte vital para naves espaciales</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Spanish>
+        <Finnish>aluksen elossapitojärjestelmä:aluksen elossapitojärjestelmän:aluksen elossapitojärjestelmää</Finnish>
+        <Hungarian>Űrhajó létfenntartó egység</Hungarian>
+        <Polish>Moduł Podtrzymywania Ëycia Na SK</Polish>
+        <Russian>Система жизнеобеспечения КК:Систему жизнеобеспечения КК:Системы жизнеобеспечения КК:Системой жизнеобеспечения КК:Системе жизнеобеспечения КК:Системы жизнеобеспечения КК:Системe жизнеобеспечения КК</Russian>
+        <Japanese>宇宙船の生命維持装置</Japanese>
+        <Korean>SS 생명유지 장치</Korean>
+        <ChineseSimp>飞船服务舱</ChineseSimp>
+        <Czech>VL Podpora života</Czech>
+        <Portuguese>
+            <Text>Sistema de Suporte a Vida (NE)</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Portuguese>
+        <Brazilian>Sistema de Suporte a Vida (NE)</Brazilian>
+        <Catalan>Suport vital de la nau espacial</Catalan>
+        <Greek>SS Υποστήριξη Ζωής</Greek>
+        <Turkish>SS Yaşam Desteği</Turkish>
+        <Ukrainian>Система життєзабезпечення КК</Ukrainian>
+        <Arabic>أس أس دعم الحياة</Arabic>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_PROJECT_SS_STASIS_CHAMBER</Tag>
+        <English>SS Stasis Chamber</English>
+        <French>
+            <Text>Vaisseau spatial - module de stase</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </French>
+        <German>
+            <Text>RS-Stasekammer</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </German>
+        <Italian>
+            <Text>Camera di stasi dell'astronave</Text>
+            <Gender>Female</Gender>
+            <Plural>0</Plural>
+        </Italian>
+        <Spanish>
+            <Text>Cámara criogénica para naves espaciales</Text>
+            <Gender>Female</Gender>
+            <Plural>0</Plural>
+        </Spanish>
+        <Finnish>aluksen salpauskammio:aluksen salpauskammion:aluksen salpauskammiota</Finnish>
+        <Hungarian>Űrhajó hibernáló kamra</Hungarian>
+        <Polish>Komora Hibernacyjna SK</Polish>
+        <Russian>Стазисная Камера КК:Стазисную Камеру КК:Стазисной Камеры КК:Стазисной Камерой КК:Стазисной Камеры КК:Стазисную Камеру КК</Russian>
+        <Japanese>宇宙船の冷凍睡眠室</Japanese>
+        <Korean>SS 수면실</Korean>
+        <ChineseSimp>飞船休眠舱</ChineseSimp>
+        <Czech>VL Stázová komora</Czech>
+        <Portuguese>
+            <Text>Câmara Criogênica (NE)</Text>
+            <Gender>Female</Gender>
+            <Plural>0</Plural>
+        </Portuguese>
+        <Brazilian>Câmara Criogênica (NE)</Brazilian>
+        <Catalan>Cambra d'estasi de la nau espacial</Catalan>
+        <Ukrainian>Стазисна камера КК</Ukrainian>
+        <Turkish>SS Stasis Odası</Turkish>
+        <Arabic>أس أس غرفة الركود</Arabic>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_PROJECT_SS_THRUSTERS</Tag>
+        <English>SS Thrusters</English>
+        <French>
+            <Text>Vaisseau spatial - propulseurs</Text>
+            <Gender>Male</Gender>
+            <Plural>1</Plural>
+        </French>
+        <German>
+            <Text>RS-Triebwerk</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </German>
+        <Italian>
+            <Text>Propulsori dell'astronave</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Italian>
+        <Spanish>
+            <Text>Propulsores para naves espaciales</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Spanish>
+        <Finnish>aluksen työntövoima:aluksen työntövoiman:aluksen työntövoimaa</Finnish>
+        <Hungarian>Űrhajó fékező hajtómű</Hungarian>
+        <Polish>Silnik Manewrowy SK</Polish>
+        <Russian>Рулевые двигатели КК:Рулевые двигатели КК:Рулевых двигателей КК:Рулевыми двигателями КК:Рулевым двигателям КК:Рулевых двигателей КК:(3) Рулевых двигателя КК</Russian>
+        <Japanese>宇宙船のスラスター</Japanese>
+        <Korean>SS 추진기</Korean>
+        <ChineseSimp>飞船推进器</ChineseSimp>
+        <Czech>VL Trysky</Czech>
+        <Portuguese>
+            <Text>Propulsor (NE)</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Portuguese>
+        <Brazilian>Propulsor (NE)</Brazilian>
+        <Catalan>Propulsor de la nau espacial</Catalan>
+        <Greek>SS Κινητήρες</Greek>
+        <Turkish>SS İticileri</Turkish>
+        <Ukrainian>Кермові двигуни КК</Ukrainian>
+        <Arabic>أس أس المسرعات</Arabic>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_PROJECT_TEAM_NUM_ALLOWED</Tag>
+        <English>[ICON_BULLET]Team Project (%d1_Num Allowed)</English>
+        <French>[ICON_BULLET]Projet d'équipe (limite : %d1_Num)</French>
+        <German>[ICON_BULLET]Teamprojekt: (%d1_Num zulässig)</German>
+        <Italian>[ICON_BULLET]Progetto di squadra (%d1_Num [NUM1:consentito:consentiti])</Italian>
+        <Spanish>[ICON_BULLET]Proyecto de equipo (%d1_Num [NUM1:permitido:permitidos])</Spanish>
+        <Finnish>[ICON_BULLET]Joukkueprojekti (%d1_Num sallitaan)</Finnish>
+        <Hungarian>[ICON_BULLET]Csapatprojekt (%d1_Num engedélyezett)</Hungarian>
+        <Polish>[ICON_BULLET]Projekt zespołowy (moëliwych: %d1_Num)</Polish>
+        <Russian>[ICON_BULLET]Командный проект (Доступ[NUM1:ен:но]: %d1_Num)</Russian>
+        <Japanese>[ICON_BULLET]チームプロジェクト （%d1_Numか所まで）</Japanese>
+        <Korean>[ICON_BULLET]팀 프로젝트 (%d1_Num개 허용)</Korean>
+        <ChineseSimp>[ICON_BULLET]组队级工程 (允许数量: %d1_Num)</ChineseSimp>
+        <Czech>[ICON_BULLET]Týmový projekt (max: %d1_Num)</Czech>
+        <Portuguese>[ICON_BULLET]Projeto de Equipe (%d1_Num Permitidos)</Portuguese>
+        <Brazilian>[ICON_BULLET]Projeto de Equipe (%d1_Num Permitidos)</Brazilian>
+        <Catalan>[ICON_BULLET]Projecte d'equip (%d1_Num [NUM1:permès:permesos])</Catalan>
+        <Ukrainian>[ICON_BULLET]Командний проект (%d1_Num Allowed)</Ukrainian>
+        <Dutch>[ICON_BULLET]Groepsproject (%d1_Num Allowed)</Dutch>
+        <Turkish>[ICON_BULLET]Takım Projesi (İzin Verilen %d1_Num)</Turkish>
+        <Arabic>[ICON_BULLET]فريق المشروع (%d1_Num مسموح)</Arabic>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_PROJECT_TEAM_NUM_LEFT</Tag>
+        <English>[SPACE](Team Project: %d1_Num Left)</English>
+        <French>[SPACE](Projet d'équipe : reste %d1_Num)</French>
+        <German>[SPACE](Teamprojekt: %d1_Num übrig)</German>
+        <Italian>[SPACE](Progetto di squadra: %d1_Num [NUM1:rimanente:rimanenti])</Italian>
+        <Spanish>[SPACE](Proyecto de equipo: %d1_Num [NUM1:restante:restantes])</Spanish>
+        <Finnish>[SPACE](Joukkueprojekti: %d1_Num jäljellä)</Finnish>
+        <Hungarian>[SPACE](Csapatprojekt: még %d1_Num állítható elõ)</Hungarian>
+        <Polish>[SPACE](Projekt zespołowy - pozostało: %d1_Num)</Polish>
+        <Russian>[SPACE](Командный проект: %d1_Num остал[NUM1:ся:ось])</Russian>
+        <Japanese>[SPACE]（チームプロジェクト: 残り%d1_Numか所）</Japanese>
+        <Korean>[SPACE](팀 프로젝트: %d1_Num 남음)</Korean>
+        <ChineseSimp>[SPACE](组队级工程: %d1_Num 剩余)</ChineseSimp>
+        <Czech>[SPACE](Týmový projekt, zbývá: %d1_Num)</Czech>
+        <Portuguese>[SPACE](Projeto de Equipe: %d1_Num Restantes)</Portuguese>
+        <Brazilian>[SPACE](Projeto de Equipe: %d1_Num Restantes)</Brazilian>
+        <Catalan>[SPACE](Projecte d'equip: %d1_Num [NUM1:restant:restants])</Catalan>
+        <Ukrainian>[SPACE](Командний проект: %d1_Num залишилось)</Ukrainian>
+        <Turkish>[SPACE](Takım Projesi: %d1_Num Kaldı)</Turkish>
+        <Arabic>[SPACE](Tفريق المشروع: %d1_Num تبقي)</Arabic>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_PROJECT_TECH_SHARE</Tag>
+        <English>[ICON_BULLET]Grants all Technologies acquired by any %d1_Num Known [NUM1:Civilization:Civilizations]</English>
+        <French>[ICON_BULLET]Octroie toutes les technologies acquises par %d1_Num [NUM1:civilisation connue:civilisations connues]</French>
+        <German>[ICON_BULLET]Stellt alle von %d1_Num bekannten [NUM1:Zivilisation:Zivilisationen] erworbenen Technologien zur Verfügung</German>
+        <Italian>[ICON_BULLET]Concede tutte le tecnologie scoperte da %d1_Num civiltà [NUM1:conosciuta:conosciute]</Italian>
+        <Spanish>[ICON_BULLET]Otorga todas las tecnologías adquiridas por %d1_Num [NUM1:civilización cualquiera conocida:civilizaciones cualesquiera conocidas]</Spanish>
+        <Finnish>[ICON_BULLET]Antaa kaikki %d1_Num sivilisaation tuntemat teknologiat</Finnish>
+        <Hungarian>[ICON_BULLET]Biztosítja az összes, ismert %d1_Num által megszerzett technológiát [NUM1:civilizáció:civilizáció]</Hungarian>
+        <Polish>[ICON_BULLET]Udostępnia wszystkie technologie znane %d1_Num innym [NUM1:cywilizacjom:cywilizacjom]</Polish>
+        <Russian>[ICON_BULLET]Позволяет узнать все технологии, уже изученные любыми %d1_Num другими известными Цивилизациями</Russian>
+        <Japanese>[ICON_BULLET]既知の%d1_Num[NUM1:文明:文明]が取得した全テクノロジーを共有</Japanese>
+        <Korean>[ICON_BULLET]알려진 %d1_Num개의 [NUM1:문명:문명들]이 획득한 모든 기술을 받습니다.</Korean>
+        <ChineseSimp>[ICON_BULLET]获得所有已被%d1_Num个文明掌握的科技</ChineseSimp>
+        <Czech>[ICON_BULLET]Poskytne všechny technologie vyzkoumané [NUM1:jakoukoli:jakýmikoli %d1_Num [NUM1:známou civilizací:známými civilizacemi]</Czech>
+        <Portuguese>[ICON_BULLET]Concede Todas as Tecnologias Adquiridas por Qualquer %d1_Num[NUM1:Civilização:Civilizações] Conhecidas</Portuguese>
+        <Brazilian>[ICON_BULLET]Concede Todas as Tecnologias Adquiridas por Qualquer %d1_Num[NUM1:Civilização:Civilizações] Conhecidas</Brazilian>
+        <Catalan>[ICON_BULLET]Atorga totes les tecnologies adquirides per %d1_Num [NUM1:civilització qualsevol coneguda:civilitzacions qualssevol conegudes]</Catalan>
+        <Ukrainian>[ICON_BULLET]Дозволяє відкрити всі технології, вивчені будь-якими %d1_Num іншими відомими Цивілізаціями[NUM1:Civilization:Civilizations]</Ukrainian>
+        <Turkish>[ICON_BULLET]Herhangi bir %d1_Num tarafından edinilen tüm Teknolojiler hibe edilir[NUM1: Civilization: Civilizations]</Turkish>
+        <Arabic>[ICON_BULLET]إمنح كل التقنيات بأي %d1_Num معروفة[NUM1:Civilization:حضارات]</Arabic>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_PROJECT_THE_INTERNET</Tag>
+        <English>The Internet</English>
+        <French>
+            <Text>Internet</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </French>
+        <German>
+            <Text>Das Internet</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </German>
+        <Italian>
+            <Text>Internet</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Italian>
+        <Spanish>
+            <Text>Internet</Text>
+            <Gender>Female</Gender>
+            <Plural>0</Plural>
+        </Spanish>
+        <Finnish>Internet:Internetin:Internetiä</Finnish>
+        <Hungarian>Az Internet</Hungarian>
+        <Polish>Internet</Polish>
+        <Russian>Интернет:Интернет:Интернета:Интернетом:Интернету:Интернета:Интернет</Russian>
+        <Japanese>インターネット</Japanese>
+        <Korean>인터넷</Korean>
+        <ChineseSimp>因特网</ChineseSimp>
+        <Czech>Internet</Czech>
+        <Portuguese>
+            <Text>Internet</Text>
+            <Gender>Female</Gender>
+            <Plural>0</Plural>
+        </Portuguese>
+        <Brazilian>Internet</Brazilian>
+        <Catalan>Internet</Catalan>
+        <Greek>Το Διαδίκτυο</Greek>
+        <Turkish>İnternet</Turkish>
+        <Ukrainian>Інтернет</Ukrainian>
+        <Dutch>Het internet</Dutch>
+        <Arabic>الإنترنت</Arabic>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_PROJECT_UNHAPPINESS</Tag>
+        <English>[ICON_BULLET]All of the player's cities receive +%d1 [ICON_UNHAPPY]</English>
+        <French>[ICON_BULLET]+%d1 [ICON_UNHAPPY] dans toutes les villes du joueur</French>
+        <German>[ICON_BULLET]Alle Städte des Spielers erhalten +%d1 [ICON_UNHAPPY]</German>
+        <Polish>[ICON_BULLET]Wszystkie miasta gracza otrzymujá +%d1 [ICON_UNHAPPY]</Polish>
+        <Korean>[ICON_BULLET]모든 도시에 +%d1 [ICON_UNHAPPY]</Korean>
+        <Czech>[ICON_BULLET]Všechna hráčova města obdrží +%d1 [ICON_UNHAPPY]</Czech>
+        <Spanish>[ICON_BULLET]Todas las ciudades del jugador recibirán +%d1 [ICON_UNHAPPY]</Spanish>
+        <Brazilian>[ICON_BULLET]Todas as Cidades no Mundo Recebem: +%d1 [ICON_UNHAPPY]</Brazilian>
+        <Italian>[ICON_BULLET]Tutte le città del giocatore ricevono +%d1 [ICON_UNHAPPY]</Italian>
+        <Portuguese>[ICON_BULLET]Todas as Cidades no Mundo Recebem: +%d1 [ICON_UNHAPPY]</Portuguese>
+        <Russian>[ICON_BULLET]Все города страны получают +%d1 [ICON_UNHAPPY]</Russian>
+        <ChineseSimp>[ICON_BULLET]该玩家的所有城市获得 +%d1 [ICON_UNHAPPY]</ChineseSimp>
+        <Ukrainian>[ICON_BULLET]Всі міста країни отримують +%d1 [ICON_UNHAPPY]</Ukrainian>
+        <Hungarian>[ICON_BULLET]Minden városodban +%d1 [ICON_UNHAPPY]</Hungarian>
+        <Dutch>[ICON_BULLET]Alle steden van de speler ontvangen +%d1 [ICON_UNHAPPY]</Dutch>
+        <Turkish>[ICON_BULLET]Bütün oyuncuların şehirleri +%d1 [ICON_UNHAPPY] alır</Turkish>
+        <Arabic>[ICON_BULLET]كل مدن اللاعب يحصلون علي +%d1 [ICON_UNHAPPY]</Arabic>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_PROJECT_UNHEALTH</Tag>
+        <English>[ICON_BULLET]All of the player's cities receive +%d1 [ICON_UNHEALTHY]</English>
+        <French>[ICON_BULLET]+%d1 [ICON_UNHEALTHY] dans toutes les villes du joueur</French>
+        <German>[ICON_BULLET]Alle Städte des Spielers erhalten +%d1 [ICON_UNHEALTHY]</German>
+        <Polish>[ICON_BULLET]Wszystkie miasta gracza otrzymujá +%d1 [ICON_UNHEALTHY]</Polish>
+        <Korean>[ICON_BULLET]모든 도시에 +%d1 [ICON_UNHEALTHY]</Korean>
+        <Czech>[ICON_BULLET]Všechna hráčova města obdrží +%d1 [ICON_UNHEALTHY]</Czech>
+        <Spanish>[ICON_BULLET]Todas las ciudades del jugador recibirán +%d1 [ICON_UNHEALTHY]</Spanish>
+        <Brazilian>[ICON_BULLET]Todas as Cidades no Mundo Recebem: +%d1 [ICON_UNHEALTHY]</Brazilian>
+        <Italian>[ICON_BULLET]Tutte le città del giocatore ricevono +%d1 [ICON_UNHEALTHY]</Italian>
+        <Portuguese>[ICON_BULLET]Todas as Cidades no Mundo Recebem: +%d1 [ICON_UNHEALTHY]</Portuguese>
+        <Russian>[ICON_BULLET]Все города страны получают +%d1 [ICON_UNHEALTHY]</Russian>
+        <ChineseSimp>[ICON_BULLET]该玩家的所有城市获得 +%d1 [ICON_UNHEALTHY]</ChineseSimp>
+        <Ukrainian>[ICON_BULLET]Всі міста країни отримують +%d1 [ICON_UNHEALTHY]</Ukrainian>
+        <Hungarian>[ICON_BULLET]Minden városodban +%d1 [ICON_UNHEALTHY]</Hungarian>
+        <Dutch>[ICON_BULLET]Alle steden van de speler ontvangen +%d1 [ICON_UNHEALTHY]</Dutch>
+        <Turkish>[ICON_BULLET]Bütün oyuncuların şehirleri +%d1 [ICON_UNHEALTHY] alır</Turkish>
+        <Arabic>[ICON_BULLET]كل مدن اللاعب يحصلون علي +%d1 [ICON_UNHEALTHY]</Arabic>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_PROJECT_WORLD_HAPPINESS</Tag>
+        <English>[ICON_BULLET]All cities in the world receive +%d1 [ICON_HAPPY]</English>
+        <French>[ICON_BULLET]+%d1 [ICON_HAPPY] dans toutes les villes du monde</French>
+        <German>[ICON_BULLET]Alle Städte in der Welt erhalten +%d1 [ICON_HAPPY]</German>
+        <Polish>[ICON_BULLET]Wszystkie miasta na planecie otrzymujá +%d1 [ICON_HAPPY]</Polish>
+        <Korean>[ICON_BULLET]세계 모든 도시에 +%d1 [ICON_HAPPY]</Korean>
+        <Czech>[ICON_BULLET]Všechna města ve světě obdrží +%d1 [ICON_HAPPY]</Czech>
+        <Spanish>[ICON_BULLET]Todas las ciudades en el mundo recibirán +%d1 [ICON_HAPPY]</Spanish>
+        <Brazilian>[ICON_BULLET]Todas as Cidades no Mundo Recebem: +%d1 [ICON_HAPPY]</Brazilian>
+        <Italian>[ICON_BULLET]Tutte le città del mondo ricevono +%d1 [ICON_HAPPY]</Italian>
+        <Portuguese>[ICON_BULLET]Todas as Cidades no Mundo Recebem: +%d1 [ICON_HAPPY]</Portuguese>
+        <Russian>[ICON_BULLET]Все города в мире получают +%d1 [ICON_HAPPY]</Russian>
+        <ChineseSimp>[ICON_BULLET]全世界所有城市获得 +%d1 [ICON_HAPPY]</ChineseSimp>
+        <Ukrainian>[ICON_BULLET]Всі міста у світі отримують +%d1 [ICON_HAPPY]</Ukrainian>
+        <Hungarian>[ICON_BULLET]A világon minden városban +%d1 [ICON_HAPPY]</Hungarian>
+        <Dutch>[ICON_BULLET]Alle steden in de wereld ontvangen +%d1 [ICON_HAPPY]</Dutch>
+        <Turkish>[ICON_BULLET]Dünyadaki bütün şehirler +%d1 [ICON_HAPPY] alır</Turkish>
+        <Arabic>[ICON_BULLET]كل المدن في العالم تحصل علي +%d1 [ICON_HAPPY]</Arabic>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_PROJECT_WORLD_HEALTH</Tag>
+        <English>[ICON_BULLET]All cities in the world receive +%d1 [ICON_HEALTHY]</English>
+        <French>[ICON_BULLET]+%d1 [ICON_HEALTHY] dans toutes les villes du monde</French>
+        <German>[ICON_BULLET]Alle Städte in der Welt erhalten +%d1 [ICON_HEALTHY]</German>
+        <Polish>[ICON_BULLET]Wszystkie miasta na planecie otrzymujá +%d1 [ICON_HEALTHY]</Polish>
+        <Korean>[ICON_BULLET]세계 모든 도시에 +%d1 [ICON_HEALTHY]</Korean>
+        <Czech>[ICON_BULLET]Všechna města ve světě obdrží +%d1 [ICON_HEALTHY]</Czech>
+        <Spanish>[ICON_BULLET]Todas las ciudades en el mundo recibirán +%d1 [ICON_HEALTHY]</Spanish>
+        <Brazilian>[ICON_BULLET]Todas as Cidades no Mundo Recebem: +%d1 [ICON_HEALTHY]</Brazilian>
+        <Italian>[ICON_BULLET]Tutte le città del mondo ricevono +%d1 [ICON_HEALTHY]</Italian>
+        <Portuguese>[ICON_BULLET]Todas as Cidades no Mundo Recebem: +%d1 [ICON_HEALTHY]</Portuguese>
+        <Russian>[ICON_BULLET]Все города в мире получают +%d1 [ICON_HEALTHY]</Russian>
+        <ChineseSimp>[ICON_BULLET]全世界所有城市获得 +%d1 [ICON_HEALTHY]</ChineseSimp>
+        <Ukrainian>[ICON_BULLET]Всі міста у світі отримують +%d1 [ICON_HEALTHY]</Ukrainian>
+        <Hungarian>[ICON_BULLET]A világon minden városban +%d1 [ICON_HEALTHY]</Hungarian>
+        <Dutch>[ICON_BULLET]All steden van de wereld ontvangen +%d1 [ICON_HEALTHY]</Dutch>
+        <Turkish>[ICON_BULLET]Dünyadaki bütün şehirler +%d1 [ICON_HEALTHY] alır</Turkish>
+        <Arabic>[ICON_BULLET]كل المدن في العالم تحصل علي +%d1 [ICON_HEALTHY]</Arabic>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_PROJECT_WORLD_NUM_ALLOWED</Tag>
+        <English>[ICON_BULLET]World Project (%d1_Num Allowed)</English>
+        <French>[ICON_BULLET]Projet mondial (limite : %d1_Num)</French>
+        <German>[ICON_BULLET]Weltprojekt: (%d1_Num zulässig)</German>
+        <Italian>[ICON_BULLET]Progetto globale (%d1_Num [NUM1:consentito:consentiti])</Italian>
+        <Spanish>[ICON_BULLET]Proyecto mundial (%d1_Num [NUM1:permitido:permitidos])</Spanish>
+        <Finnish>[ICON_BULLET]Maailmanprojekti (%d1_Num sallitaan)</Finnish>
+        <Hungarian>[ICON_BULLET]Világprojekt (%d1_Num engedélyezett)</Hungarian>
+        <Polish>[ICON_BULLET]Projekt äwiatowy (dozwolonych: %d1_Num)</Polish>
+        <Russian>[ICON_BULLET]Мировой Проект (Доступ[NUM1:ен:но]: %d1_Num)</Russian>
+        <Japanese>[ICON_BULLET]世界プロジェクト（%d1_Num件まで）</Japanese>
+        <Korean>[ICON_BULLET]세계 프로젝트(%d1_Num 까지)</Korean>
+        <ChineseSimp>[ICON_BULLET]世界级工程 (允许数量: %d1_Num)</ChineseSimp>
+        <Czech>[ICON_BULLET]Světový projekt (%d1_Num povolen)</Czech>
+        <Portuguese>[ICON_BULLET]Projeto Mundial (%d1_Num Permitidos)</Portuguese>
+        <Brazilian>[ICON_BULLET]Projeto Mundial (%d1_Num Permitidos)</Brazilian>
+        <Catalan>[ICON_BULLET]Projecte mundial (%d1_Num [NUM1:permès:permesos])</Catalan>
+        <Ukrainian>[ICON_BULLET]Світовий проект (%d1_Num доступно)</Ukrainian>
+        <Dutch>[ICON_BULLET]Wereldproject (%d1_Num Allowed)</Dutch>
+        <Turkish>[ICON_BULLET]Dünya Projesi (İzin Verilen %d1_Num)</Turkish>
+        <Arabic>[ICON_BULLET]مشروع عالمي (%d1_Num مسموح)</Arabic>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_PROJECT_WORLD_NUM_LEFT</Tag>
+        <English>[SPACE](World Project: %d1_Num Left)</English>
+        <French>[SPACE](Projet mondial : reste %d1_Num)</French>
+        <German>[SPACE](Weltprojekt: %d1_Num übrig)</German>
+        <Italian>[SPACE](Progetto globale: %d1_Num [NUM1:rimasto:rimasti])</Italian>
+        <Spanish>[SPACE](Proyecto mundial: %d1_Num [NUM1:restante:restantes])</Spanish>
+        <Finnish>[SPACE](Maailmanprojekti: %d1_Num jäljellä)</Finnish>
+        <Hungarian>[SPACE](Világprojekt: még %d1_Num állítható elõ)</Hungarian>
+        <Polish>[SPACE](Projekt äwiatowy - pozostało: %d1_Num)</Polish>
+        <Russian>[SPACE](Мировой Проект: %d1_Num остал[NUM1:ся:ось])</Russian>
+        <Japanese>[SPACE]（世界プロジェクト: 残り%d1_Num件）</Japanese>
+        <Korean>[SPACE](세계 프로젝트: 나머지 %d1_Num 까지)</Korean>
+        <ChineseSimp>[SPACE](世界级工程: %d1_Num 剩余)</ChineseSimp>
+        <Czech>[SPACE](Světový projekt: %d1_Num zbývá)</Czech>
+        <Portuguese>[SPACE](Projeto Mundial: %d1_Num Restantes)</Portuguese>
+        <Brazilian>[SPACE](Projeto Mundial: %d1_Num Restantes)</Brazilian>
+        <Catalan>[SPACE](Projecte mundial: %d1_Num [NUM1:restant:restants])</Catalan>
+        <Ukrainian>[SPACE](Світовий проект: %d1_Num залишилось)</Ukrainian>
+        <Turkish>[SPACE](Dünya Projesi: %d1_Num Kaldı)</Turkish>
+        <Arabic>[SPACE](مشروع عالمي: %d1_Num متبقي)</Arabic>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_PROJECT_WORLD_UNHAPPINESS</Tag>
+        <English>[ICON_BULLET]All cities in the world receive +%d1 [ICON_UNHAPPY]</English>
+        <French>[ICON_BULLET]+%d1 [ICON_UNHAPPY] dans toutes les villes du monde</French>
+        <German>[ICON_BULLET]Alle Städte in der Welt erhalten +%d1 [ICON_UNHAPPY]</German>
+        <Polish>[ICON_BULLET]Wszystkie miasta na planecie otrzymujá +%d1 [ICON_UNHAPPY]</Polish>
+        <Korean>[ICON_BULLET]세계 모든 도시에 +%d1 [ICON_UNHAPPY]</Korean>
+        <Czech>[ICON_BULLET]Všechna města ve světě obdrží +%d1 [ICON_UNHAPPY]</Czech>
+        <Spanish>[ICON_BULLET]Todas las ciudades en el mundo recibirán +%d1 [ICON_UNHAPPY]</Spanish>
+        <Brazilian>[ICON_BULLET]Todas as Cidades no Mundo Recebem: +%d1 [ICON_UNHAPPY]</Brazilian>
+        <Italian>[ICON_BULLET]Tutte le città del mondo ricevono +%d1 [ICON_UNHAPPY]</Italian>
+        <Portuguese>[ICON_BULLET]Todas as Cidades no Mundo Recebem: +%d1 [ICON_UNHAPPY]</Portuguese>
+        <Russian>[ICON_BULLET]Все города в мире получают +%d1 [ICON_UNHAPPY]</Russian>
+        <ChineseSimp>[ICON_BULLET]全世界所有城市获得+%d1 [ICON_UNHAPPY]</ChineseSimp>
+        <Ukrainian>[ICON_BULLET]Всі міста у світі отримують +%d1 [ICON_UNHAPPY]</Ukrainian>
+        <Hungarian>[ICON_BULLET]A világon minden városban +%d1 [ICON_UNHAPPY]</Hungarian>
+        <Dutch>[ICON_BULLET]Alle steden in de wereld ontvangen +%d1 [ICON_UNHAPPY]</Dutch>
+        <Turkish>[ICON_BULLET]Dünyadaki bütün şehirler +%d1 [ICON_UNHAPPY] alır</Turkish>
+        <Arabic>[ICON_BULLET]ل المدن في العالم تحصل علي +%d1 [ICON_UNHAPPY]</Arabic>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_PROJECT_WORLD_UNHEALTH</Tag>
+        <English>[ICON_BULLET]All cities in the world receive +%d1 [ICON_UNHEALTHY]</English>
+        <French>[ICON_BULLET]+%d1 [ICON_UNHEALTHY] dans toutes les villes du monde</French>
+        <German>[ICON_BULLET]Alle Städte in der Welt erhalten +%d1 [ICON_UNHEALTHY]</German>
+        <Polish>[ICON_BULLET]Wszystkie miasta na planecie otrzymujá +%d1 [ICON_UNHEALTHY]</Polish>
+        <Korean>[ICON_BULLET]세계 모든 도시에 +%d1 [ICON_UNHEALTHY]</Korean>
+        <Czech>[ICON_BULLET]Všechna města ve světě obdrží +%d1 [ICON_UNHEALTHY]</Czech>
+        <Spanish>[ICON_BULLET]Todas las ciudades en el mundo recibirán +%d1 [ICON_UNHEALTHY]</Spanish>
+        <Brazilian>[ICON_BULLET]Todas as Cidades no Mundo Recebem: +%d1 [ICON_UNHEALTHY]</Brazilian>
+        <Italian>[ICON_BULLET]Tutte le città del mondo ricevono +%d1 [ICON_UNHEALTHY]</Italian>
+        <Portuguese>[ICON_BULLET]Todas as Cidades no Mundo Recebem: +%d1 [ICON_UNHEALTHY]</Portuguese>
+        <Russian>[ICON_BULLET]Все города в мире получают +%d1 [ICON_UNHEALTHY]</Russian>
+        <ChineseSimp>[ICON_BULLET]全世界所有城市获得 +%d1 [ICON_UNHEALTHY]</ChineseSimp>
+        <Ukrainian>[ICON_BULLET]Всі міста у світі отримують +%d1 [ICON_UNHEALTHY]</Ukrainian>
+        <Hungarian>[ICON_BULLET]A világon minden városban +%d1 [ICON_UNHEALTHY]</Hungarian>
+        <Dutch>[ICON_BULLET]Alle steden in de wereld ontvangen +%d1 [ICON_UNHEALTHY]</Dutch>
+        <Turkish>[ICON_BULLET]Dünyadaki bütün şehirler +%d1 [ICON_UNHEALTHY] alır</Turkish>
+        <Arabic>[ICON_BULLET]ل المدن في العالم تحصل علي +%d1 [ICON_UNHEALTHY]</Arabic>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_PROJECT_ZURICH_ORBITAL</Tag>
+        <English>Zurich-Orbital</English>
+        <French>Zurich-orbital</French>
+        <Czech>Curych-Orbital</Czech>
+        <Brazilian>Zurique-Orbital</Brazilian>
+        <German>Zürich-Orbital</German>
+        <Portuguese>Zurique-Orbital</Portuguese>
+        <ChineseSimp>苏黎世轨道</ChineseSimp>
+        <Russian>Цюрих орбиталь</Russian>
+        <Korean>취리히 궤도 정거장</Korean>
+        <Turkish>Zürih Orbital</Turkish>
+        <Ukrainian>Цюрих орбіталь</Ukrainian>
+        <Arabic>زوريخ-المداري</Arabic>
+        <Hungarian>Zürich-Orbital</Hungarian>
+    </TEXT>
+</Civ4GameText>

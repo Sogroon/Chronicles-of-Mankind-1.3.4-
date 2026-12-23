@@ -1,0 +1,1235 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Civ4GameText>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_ABLAY</Tag>
+        <English>Ablai</English>
+        <Turkish>Ablay</Turkish>
+        <Arabic>ابلاى</Arabic>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_AGAMEMNON</Tag>
+        <English>Agamemnon</English>
+        <German>Agamenon</German>
+        <Italian>Agamennone</Italian>
+        <Spanish>Agamenón</Spanish>
+        <Arabic>أجاممنون</Arabic>
+        <Bulgarian>Агамемнон</Bulgarian>
+        <Czech>Agamemnón</Czech>
+        <Greek>Αγαμέμνων</Greek>
+        <Korean>아가멤논</Korean>
+        <Russian>Агамемнон</Russian>
+        <ChineseSimp>阿伽门农国王</ChineseSimp>
+        <Hungarian>Agamemnón
+ </Hungarian>
+        <Brazilian>Agamenon</Brazilian>
+        <Portuguese>Agamenon</Portuguese>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_AHMADINEJAD</Tag>
+        <English>Ahmadinejad</English>
+        <Turkish>Ahmedinecad</Turkish>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_AJATASHATRU</Tag>
+        <English>Ajatashatru</English>
+        <Spanish>Áyata Shatru</Spanish>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_ALAKSANDU</Tag>
+        <English>Paris</English>
+        <Arabic>باريس</Arabic>
+        <Catalan>París</Catalan>
+        <Czech>Paříž</Czech>
+        <Greek>Πάρις</Greek>
+        <Spanish>París</Spanish>
+        <Finnish>Pariisi</Finnish>
+        <Hungarian>Párizs</Hungarian>
+        <Italian>Parigi</Italian>
+        <Japanese>パリ</Japanese>
+        <Korean>파리</Korean>
+        <Polish>Paryë</Polish>
+        <Russian>Париж</Russian>
+        <ChineseSimp>巴黎</ChineseSimp>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_ALARIC</Tag>
+        <English>Alaric</English>
+        <Spanish>Alarico</Spanish>
+        <Italian>Alarico</Italian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_ALBOIN</Tag>
+        <English>Alboin</English>
+        <Italian>Alboino</Italian>
+        <Spanish>Alboino</Spanish>
+        <French>Alboïn</French>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_ALFRED</Tag>
+        <English>Alfred</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_ALOOMA</Tag>
+        <English>Alooma</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_AMANISHABHETO</Tag>
+        <English>Amanishakheto</English>
+        <French>Amanishakhéto</French>
+        <Spanish>Amanishajeto</Spanish>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_AMINA</Tag>
+        <English>Amina</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_ANDRANIK</Tag>
+        <English>Andranik</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_ANDREA_GRITTI</Tag>
+        <English>Andrea Gritti</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_ANTIOCHUS</Tag>
+        <English>Antiochus</English>
+        <Turkish>Antiokus</Turkish>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_ARPAD</Tag>
+        <English>Arpad</English>
+        <Arabic>أرباد</Arabic>
+        <Hungarian>Árpád</Hungarian>
+        <Japanese>アルパド</Japanese>
+        <Korean>아르파드</Korean>
+        <Brazilian>Árpád</Brazilian>
+        <Russian>Арпад</Russian>
+        <ChineseSimp>亚珥拔</ChineseSimp>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_ARSACES</Tag>
+        <English>Arsaces I</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_ASKIA</Tag>
+        <English>Askia</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_ATHEAS</Tag>
+        <English>Atheas</English>
+        <Spanish>Ateas</Spanish>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_ATTILA</Tag>
+        <English>
+            <Text>Attila</Text>
+            <Gender>Female</Gender>
+            <Plural>0</Plural>
+        </English>
+        <French>
+            <Text>Attila</Text>
+            <Gender>Female</Gender>
+            <Plural>0</Plural>
+        </French>
+        <German>
+            <Text>Attila</Text>
+            <Gender>Female</Gender>
+            <Plural>0</Plural>
+        </German>
+        <Italian>
+            <Text>Attila</Text>
+            <Gender>Female</Gender>
+            <Plural>0</Plural>
+        </Italian>
+        <Spanish>
+            <Text>Attila</Text>
+            <Gender>Female</Gender>
+            <Plural>0</Plural>
+        </Spanish>
+        <Turkish>
+            <Text>Attila</Text>
+            <Gender>Female</Gender>
+            <Plural>0</Plural>
+        </Turkish>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_AYAPEC</Tag>
+        <English>Sipan</English>
+        <Japanese>シパン</Japanese>
+        <Russian>Сипан</Russian>
+        <ChineseSimp>西潘</ChineseSimp>
+        <Czech>Sipán</Czech>
+        <Arabic>سيبان</Arabic>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_AYUB_KHAN</Tag>
+        <English>Ayub Khan</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_BADUR</Tag>
+        <English>Badur</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_BAIBARS</Tag>
+        <English>Baibars</English>
+        <French>Baybars</French>
+        <Italian>Baybars</Italian>
+        <Turkish>Baybars</Turkish>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_BAYANCHUR</Tag>
+        <English>Bayanchur</English>
+        <Italian>Bayanchur Khan</Italian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_BEN_GURION</Tag>
+        <English>Ben Gurion</English>
+        <French>Ben Gourion</French>
+        <Spanish>Ben Gurión</Spanish>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_BHADRAVARMAN</Tag>
+        <English>Bhadravarman</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_BOLIVAR</Tag>
+        <English>Bolivar</English>
+        <Spanish>Bolívar</Spanish>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_BORU</Tag>
+        <English>Boru</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_BOTHA</Tag>
+        <English>Botha</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_BRIDEI</Tag>
+        <English>Bridei</English>
+        <French>Brude</French>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_BRINNO</Tag>
+        <English>Brinno</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_BULAN</Tag>
+        <English>Bulan</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_BUREBISTA</Tag>
+        <English>Burebista</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_CAKSTE</Tag>
+        <English>Cakste</English>
+        <French>Čakste</French>
+        <Italian>Čakste</Italian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_CALGACUS</Tag>
+        <English>Calgacus</English>
+        <French>Calgacos</French>
+        <Spanish>Calgaco</Spanish>
+        <Italian>Calgaco</Italian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_CANUTE</Tag>
+        <English>Canute the Great</English>
+        <French>Canute le magnifique</French>
+        <German>Canute der Große</German>
+        <Spanish>Canuto el Grande</Spanish>
+        <Italian>Canuto il Grande</Italian>
+        <Turkish>Büyük Knud</Turkish>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_CARDENAS</Tag>
+        <English>Cardenas</English>
+        <Spanish>Cárdenas</Spanish>
+        <Italian>Cárdenas del Río</Italian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_CASIMIR</Tag>
+        <English>Casimir</English>
+        <Spanish>Casimiro</Spanish>
+        <Polish>Kazimierz III Wielki</Polish>
+        <Italian>Casimiro</Italian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_CASTRO</Tag>
+        <English>Castro</English>
+        <French>Fidel Castro</French>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_CHALCHIUHTLATONAC</Tag>
+        <English>Chalchiuhtlatonac</English>
+        <Spanish>Chalchiuhtlicue</Spanish>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_CHANGAMIRE</Tag>
+        <English>Changamire</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_CHARLES_XII</Tag>
+        <English>Charles XII</English>
+        <German>Karl der Große</German>
+        <Italian>Carlo XII</Italian>
+        <Spanish>Carlos XII</Spanish>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_CHAVEZ</Tag>
+        <English>Chavez</English>
+        <Spanish>Chávez</Spanish>
+        <Italian>Chávez</Italian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_CHE_BONG_NGA</Tag>
+        <English>Che Bong Nga</English>
+        <Italian>Chế Bồng Nga</Italian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_CHRISTIAN_IV</Tag>
+        <English>Christian IV</English>
+        <Italian>Cristiano IV</Italian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_CIVILIS</Tag>
+        <English>Julius Civilis</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_CLARK</Tag>
+        <English>Clark</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_COCHISE</Tag>
+        <English>Cochise</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_COLLINS</Tag>
+        <English>Collins</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_COLOCOLO</Tag>
+        <English>Colocolo</English>
+        <Turkish>Pampa kedisi</Turkish>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_CUNHAMBEBE</Tag>
+        <English>Cunhambebe</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_CUNNE_SHOTE</Tag>
+        <English>Oconostota</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_CURTIN</Tag>
+        <English>Curtin</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_CUZA</Tag>
+        <English>Cuza</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_DAAR</Tag>
+        <English>Daar</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_DAVID</Tag>
+        <English>David</English>
+        <Italian>Davide</Italian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_DAVID_IV</Tag>
+        <English>David IV</English>
+        <Italian>Davide IV</Italian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_DECEBALUS</Tag>
+        <English>Decebalus</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_DEMETRIUS</Tag>
+        <English>Demetrius</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_DIODOTUS</Tag>
+        <English>Diodotus I</English>
+        <Turkish>Diodotus ben</Turkish>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_DONNACONA</Tag>
+        <English>Donnacona</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_DUFOUR</Tag>
+        <English>Dufour</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_DUSAN</Tag>
+        <English>Dusan</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_DUVALIER</Tag>
+        <English>Duvalier</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_ENHEDUANNA</Tag>
+        <English>Enheduanna</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_ENRICO_DANDOLO</Tag>
+        <English>Enrico Dandolo</English>
+        <Arabic>إنريكو Dandolo</Arabic>
+        <Japanese>エンリコ・ダンドロ</Japanese>
+        <Korean>엔리코 단돌로</Korean>
+        <Portuguese>Henrique Dândolo</Portuguese>
+        <Brazilian>Henrique Dândolo</Brazilian>
+        <Russian>Энрико Дандоло</Russian>
+        <ChineseSimp>创业者恩里克·丹多洛</ChineseSimp>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_EUCRATIDES</Tag>
+        <English>Eucratides</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_EWUARE</Tag>
+        <English>Ewuare</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_FAISAL</Tag>
+        <English>Faisal</English>
+        <Turkish>Faysal</Turkish>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_FRANZ</Tag>
+        <English>Franz Josef</English>
+        <Italian>Francesco Giuseppe</Italian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_FSFORZA</Tag>
+        <English>Francesco Sforza</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_GAJAH_MADA</Tag>
+        <English>Gajah Mada</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_GARIBALDI</Tag>
+        <English>Garibaldi</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_GERONIMO</Tag>
+        <English>Geronimo</English>
+        <Arabic>جيرونيمو</Arabic>
+        <German>Geromino</German>
+        <Spanish>Jerónimo</Spanish>
+        <Japanese>ジェロニモ</Japanese>
+        <Korean>제로니모</Korean>
+        <Russian>Джеронимо</Russian>
+        <ChineseSimp>杰罗尼莫</ChineseSimp>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_GJERGJ_KASTRIOTI</Tag>
+        <English>Kastrioti</English>
+        <Italian>Scanderbeg</Italian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_GODWINSON</Tag>
+        <English>Harold Godwinson</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_GUSTAV</Tag>
+        <English>Gustavus Adolphus</English>
+        <Italian>Gustavo Adolfo</Italian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_HAAKON</Tag>
+        <English>Haakon VII</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_HAAKONSON</Tag>
+        <English>Haakonsson</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_HASINA</Tag>
+        <English>Hasina</English>
+        <Italian>Sheikh Hasina</Italian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_HASSAN</Tag>
+        <English>Hassan II</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_HECTOR</Tag>
+        <English>Hector</English>
+        <Spanish>Héctor</Spanish>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_HIDALGO</Tag>
+        <English>Hidalgo</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_HIRAM</Tag>
+        <English>Hiram</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_HO_CHI_MINH</Tag>
+        <English>Ho Chi Minh</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_HUS</Tag>
+        <English>Jan Hus</English>
+        <Arabic>يان Hus</Arabic>
+        <Korean>얀 후스</Korean>
+        <Russian>Ян Гус</Russian>
+        <ChineseSimp>扬·胡斯</ChineseSimp>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_HUSSEIN</Tag>
+        <English>Hussein</English>
+        <French>Saddam Hussein</French>
+        <Turkish>Hüseyin</Turkish>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_IDRIS</Tag>
+        <English>Idris II</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_ITHOBAAL</Tag>
+        <English>Ithobaal</English>
+        <Spanish>Itobaal</Spanish>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_JANYBEK</Tag>
+        <English>Janybek</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_JEZEBEL</Tag>
+        <English>Jezebel</English>
+        <French>Jézabel</French>
+        <Italian>Gezabele</Italian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_JINNAH</Tag>
+        <English>Jinnah</English>
+        <Turkish>Cinnah</Turkish>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_JOGAILA</Tag>
+        <English>Jogaila</English>
+        <French>Ladislas II Jagellon</French>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_KAMEHAMEHA</Tag>
+        <English>Kamehameha</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_KANEMI</Tag>
+        <English>al-Kanemi</English>
+        <French>
+            <Text>Al-Kanemi</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </French>
+        <Turkish>Al-Kanemi</Turkish>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_KEKKONEN</Tag>
+        <English>Kekkonen</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_KHOMEINI</Tag>
+        <English>Khomeini</English>
+        <Spanish>Jomeini</Spanish>
+        <Turkish>Humeyni</Turkish>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_KITRA</Tag>
+        <English>Kitra</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_KOSSUTH</Tag>
+        <English>Kossuth</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_KRUGER</Tag>
+        <English>Kruger</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_LANGE</Tag>
+        <English>Lange</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_LAOSHANG</Tag>
+        <English>Laoshang</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_LAPU</Tag>
+        <English>Lapu-Lapu</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_LARS_PORSENA</Tag>
+        <English>Lars Porsena</English>
+        <Italian>Porsenna</Italian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_LARS_TOLUMNIUS</Tag>
+        <English>Lars Tolumnius</English>
+        <Italian>Tolumnio</Italian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_LEOPOLD_I</Tag>
+        <English>Leopold I</English>
+        <French>Léopold I</French>
+        <Spanish>Leopoldo I</Spanish>
+        <Italian>Leopoldo I</Italian>
+        <Turkish>Leopold ben</Turkish>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_LEOPOLD_II</Tag>
+        <English>Leopold II</English>
+        <French>Léopold II</French>
+        <Spanish>Leopoldo II</Spanish>
+        <Italian>Leopoldo II</Italian>
+        <Turkish>II. Leopold</Turkish>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_LLYWELYN</Tag>
+        <English>Llywelyn</English>
+        <German>Llywelin</German>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_LORENZO</Tag>
+        <English>Lorenzo</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_MACDONALD</Tag>
+        <English>MacDonald</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_MACKENZIEKING</Tag>
+        <English>King</English>
+        <Turkish>Kral</Turkish>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_MAGNUS</Tag>
+        <English>Magnus</English>
+        <Italian>il Grande</Italian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_MAKEDA</Tag>
+        <English>Makeda</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_MALIK</Tag>
+        <English>Malik Shah</English>
+        <Turkish>Malik Şah</Turkish>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_MANDELA</Tag>
+        <English>Mandela</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_MANNERHEIM</Tag>
+        <English>Mannerheim</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_MARCOS</Tag>
+        <English>Marcos</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_MARGRETE</Tag>
+        <English>Margrete I</English>
+        <Spanish>Margarita I</Spanish>
+        <Italian>Margherita I</Italian>
+        <Turkish>Margrete ben</Turkish>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_MARIA_THERESA</Tag>
+        <English>Maria Theresa</English>
+        <French>Marie-Thérèse</French>
+        <German>Maria Theresia</German>
+        <Italian>Maria Teresa</Italian>
+        <Spanish>María Teresa</Spanish>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_MARTI</Tag>
+        <English>Marti</English>
+        <Spanish>Martí</Spanish>
+        <Italian>José Martí</Italian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_MARY_STUART</Tag>
+        <English>Mary Stuart</English>
+        <Italian>Maria Stuarda</Italian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_MASARYK</Tag>
+        <English>Masaryk</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_MATTHIAS</Tag>
+        <English>Matthias</English>
+        <Italian>Mattia</Italian>
+        <Spanish>Matías</Spanish>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_MEHAI</Tag>
+        <English>Mihai</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_MENZIES</Tag>
+        <English>Menzies</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_MIKHEIL</Tag>
+        <English>Saakashvili</English>
+        <French>Saakachvili</French>
+        <Italian>Mikhail Saakashvili</Italian>
+        <Turkish>Saakaşvili</Turkish>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_MINDAUGAS</Tag>
+        <English>Mindaugas</English>
+        <Turkish>Mindaugas taç</Turkish>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_MINOS</Tag>
+        <English>Minos</English>
+        <Italian>Minosse</Italian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_MITHRIDATES</Tag>
+        <English>Mithridates</English>
+        <French>Mithridate</French>
+        <Spanish>Mitrídates</Spanish>
+        <Italian>Mitridate</Italian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_MOBUTU</Tag>
+        <English>Mobutu</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_MODU</Tag>
+        <English>Modu</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_MUHAMMAD_REZA</Tag>
+        <English>Muhammad Reza Shah</English>
+        <Italian>Scià Reza Pahlavi</Italian>
+        <Turkish>Muhammed Rıza Şah</Turkish>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_MUJIB</Tag>
+        <English>Mujibur</English>
+        <Italian>Mujibur Rahman</Italian>
+        <Turkish>Mucibur</Turkish>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_MURADBEY</Tag>
+        <English>Murad Bey</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_MUSSOLINI</Tag>
+        <English>Mussolini</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_MUTOTA</Tag>
+        <English>Mutota</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_NAMPOINA</Tag>
+        <English>Nampoina</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_NARBONA</Tag>
+        <English>Narbona</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_NASSER</Tag>
+        <English>Nasser</English>
+        <Turkish>Nasır</Turkish>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_NAUNG</Tag>
+        <English>Naung</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_NESTOR</Tag>
+        <English>Nestor</English>
+        <Spanish>Néstor</Spanish>
+        <Italian>Nestore</Italian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_NIALL</Tag>
+        <English>Niall Noigiallach</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_NIMI</Tag>
+        <English>Nimi</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_NUWAS</Tag>
+        <English>Dhu Nuwas</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_OBASANJO</Tag>
+        <English>Obasanjo</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_OHIGGINS</Tag>
+        <English>O'Higgins</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_OSEI</Tag>
+        <English>Tutu I</English>
+        <Italian>Osei Tutu I</Italian>
+        <Turkish>Tutu ben</Turkish>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_OSTENACO</Tag>
+        <English>Ostenaco</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_OVONRAMWEN</Tag>
+        <English>Ovonramwen</English>
+        <Italian>Overami</Italian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_OWAIN_GLYNDWR</Tag>
+        <English>Owain Glyndwr</English>
+        <Italian>Owain Glyndŵr</Italian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_PAEZ</Tag>
+        <English>Páez</English>
+        <Italian>José Antonio Páez</Italian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_PASTRANA</Tag>
+        <English>Pastrana</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_PATTERSON</Tag>
+        <English>Patterson</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_PEARSON</Tag>
+        <English>Pearson</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_PEDRO_II</Tag>
+        <English>Dom Pedro II</English>
+        <Spanish>Pedro II</Spanish>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_PERON</Tag>
+        <English>Peron</English>
+        <Spanish>Perón</Spanish>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_PINOCHET</Tag>
+        <English>Pinochet</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_PIYE</Tag>
+        <English>Piye</English>
+        <French>Piankhy</French>
+        <German>Pije</German>
+        <Spanish>Pianjy</Spanish>
+        <Italian>Piankhi</Italian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_PO_NGBE</Tag>
+        <English>Po Ngbe</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_PONTIAC</Tag>
+        <English>Pontiac</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_POPAY</Tag>
+        <English>Po'pay</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_PREMPEH</Tag>
+        <English>Prempeh</English>
+        <Italian>Prempeh I</Italian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_RADAMA</Tag>
+        <English>Radama</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_RADEN_WIJAYA</Tag>
+        <English>Raden Wijaya</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_RAJENDRA</Tag>
+        <English>Rajendra</English>
+        <Turkish>Ersin</Turkish>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_RISHI</Tag>
+        <English>Rishi</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_ROBERT_I</Tag>
+        <English>Robert I</English>
+        <French>Robert Ier</French>
+        <German>Robert I.</German>
+        <Italian>Roberto I</Italian>
+        <Spanish>Roberto I</Spanish>
+        <Turkish>Robert ben</Turkish>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_RUGA</Tag>
+        <English>Ruga</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_SAAD</Tag>
+        <English>Sa'ad ad-Din II</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_SALAMASINA</Tag>
+        <English>Salamasina</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_SAN_MARTIN</Tag>
+        <English>San Martin</English>
+        <Russian>Сан-Мартин</Russian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_SANTA_ANNA</Tag>
+        <English>Santa Anna</English>
+        <Spanish>Santa Ana</Spanish>
+        <Italian>Sant'Anna</Italian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_SARGON</Tag>
+        <English>Sargon</English>
+        <Arabic>سرجون</Arabic>
+        <Spanish>Sargón</Spanish>
+        <Hungarian>Szargon</Hungarian>
+        <Japanese>サルゴン</Japanese>
+        <Korean>사르곤 2세</Korean>
+        <Russian>Саргон</Russian>
+        <ChineseSimp>萨尔贡</ChineseSimp>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_SATUR</Tag>
+        <English>Satur</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_SELEUCUS</Tag>
+        <English>Seleucus</English>
+        <Turkish>Selevkos</Turkish>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_SEPE_TIARAJU</Tag>
+        <English>Sepe Tiaraju</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_SHAMBARA</Tag>
+        <English>Shambara</English>
+        <Italian>Sambara</Italian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_SHAUSHTATAR</Tag>
+        <English>Shaushtatar</English>
+        <Italian>Shaushtatar II</Italian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_SHINSAWBU</Tag>
+        <English>Shin Sawbu</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_SHISHUNAGA</Tag>
+        <English>Shishunaga</English>
+        <French>Shaishunâga</French>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_SIMEON_I</Tag>
+        <English>Simeon I</English>
+        <French>Siméon Ier</French>
+        <German>Simeon I.</German>
+        <Italian>Simeone I</Italian>
+        <Spanish>Simeón I</Spanish>
+        <Turkish>Simeon ben</Turkish>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_SKILURUS</Tag>
+        <English>Skilurus</English>
+        <French>Scilurus</French>
+        <Spanish>Escíloro</Spanish>
+        <Italian>Skules</Italian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_SOBIESKI</Tag>
+        <English>Sobieski</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_SOLOMON</Tag>
+        <English>Solomon</English>
+        <French>Salomon</French>
+        <German>Salomo</German>
+        <Italian>Salomone</Italian>
+        <Spanish>Salomón</Spanish>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_SONGTSEN</Tag>
+        <English>Songtsen</English>
+        <Italian>Songtsen Gampo</Italian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_STAMBOLOV</Tag>
+        <English>Stambolov</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_STEPHEN</Tag>
+        <English>Stephen I</English>
+        <Spanish>Esteban I</Spanish>
+        <Italian>Stefano I</Italian>
+        <Turkish>Stephen Ben</Turkish>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_SUHARTO</Tag>
+        <English>Suharto</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_SUKARNO</Tag>
+        <English>Sukarno</English>
+        <French>Soekarno</French>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_SUNNI_ALI</Tag>
+        <English>Sunni Ali</English>
+        <French>
+            <Text>Sonni Ali</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </French>
+        <German>
+            <Text>Sonni Ali</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </German>
+        <Italian>
+            <Text>Sonni Ali</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Italian>
+        <Spanish>
+            <Text>Sonni Ali</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Spanish>
+        <Turkish>Sünni Ali</Turkish>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_SVIATOSLAV_I</Tag>
+        <English>Sviatoslav I</English>
+        <French>Sviatoslav Ier</French>
+        <German>Swjatoslaw I.</German>
+        <Turkish>Sviatoslav ben</Turkish>
+        <Italian>Svjatoslav I</Italian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_TAHARQA</Tag>
+        <English>Taharqa</English>
+        <Spanish>Taharqo</Spanish>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_TAMERLANE</Tag>
+        <English>Tamerlane</English>
+        <Arabic>تيمورلنك</Arabic>
+        <Czech>Tamerlán</Czech>
+        <German>Tamerlan</German>
+        <Spanish>Tamerlán</Spanish>
+        <French>Tamerlan</French>
+        <Italian>Tamerlano</Italian>
+        <Korean>태멀레인</Korean>
+        <Polish>Timur Wielki</Polish>
+        <Russian>Тамерлан</Russian>
+        <ChineseSimp>瘸子帖木儿</ChineseSimp>
+        <Dutch>Timoer Lenk</Dutch>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_TECUMSEH</Tag>
+        <English>Tecumseh</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_TENGRI_BOGU</Tag>
+        <English>Tengri Bogu</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_TENZIN</Tag>
+        <English>Tenzin Gyatso</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_TEUTA</Tag>
+        <English>Teuta</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_THEODORIC</Tag>
+        <English>Theodoric</English>
+        <French>Théodoric</French>
+        <Spanish>Teodorico</Spanish>
+        <Italian>Teodorico</Italian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_TIGRANES</Tag>
+        <English>Tigranes</English>
+        <French>Tigrane</French>
+        <Italian>Tigrane il Grande</Italian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_TITO</Tag>
+        <English>Tito</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_TOGHRUL</Tag>
+        <English>Toghrul</English>
+        <Turkish>Tuğrul</Turkish>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_TOMISLAV</Tag>
+        <English>Tomislav</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_TOPILTZIN</Tag>
+        <English>Topiltzin</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_TOQUI_LAUTARO</Tag>
+        <English>Toqui Lautaro</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_TOUSSAINT</Tag>
+        <English>L'ouverture</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_TRUDEAU</Tag>
+        <English>Trudeau</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_TRUNG</Tag>
+        <English>Trung</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_TUDJMAN</Tag>
+        <English>Tudjman</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_TUSHRATTA</Tag>
+        <English>Tushratta</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_TYMOSHENKO</Tag>
+        <English>Tymoshenko</English>
+        <Turkish>Timoşenko</Turkish>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_U_KIX_CHAN</Tag>
+        <English>U-Kix-Chan</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_UCUPE</Tag>
+        <English>Ucupe</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_VARGAS</Tag>
+        <English>Vargas</English>
+        <Italian>Getúlio Vargas</Italian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_VIJAYALAYA</Tag>
+        <English>Vijayalaya</English>
+        <French>Temple</French>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_VITTORIO_EMANUELE_II</Tag>
+        <English>Vittorio</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_VLAD</Tag>
+        <English>Vlad III</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_WALESA</Tag>
+        <English>Walesa</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_WENCESLAUS</Tag>
+        <English>Wenceslaus</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_WETTSTEIN</Tag>
+        <English>Wettstein</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_WILLIAMS</Tag>
+        <English>Williams</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_WINNEMUCCA</Tag>
+        <English>Winnemucca</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_WOVOKA</Tag>
+        <English>Wovoka</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_YAGAN</Tag>
+        <English>Yagan</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_YUNUPINGU</Tag>
+        <English>Yunupingu</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_ZIEBEL</Tag>
+        <English>Ziebel</English>
+    </TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_LEADER_TAMAR</Tag>
+		<English>Tamar</English>
+		<French>Tamar</French>
+		<German>Tamar</German>
+		<Italian>Tamar</Italian>
+		<Spanish>Tamar</Spanish>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_LEADER_LOBSANG</Tag>
+		<English>Lobsang Gyatso</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_LEADER_SEWELL</Tag>
+		<English>Henry Sewell</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_LEADER_KRISHNACHANDRA</Tag>
+		<English>Krishnachandra</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_LEADER_MSTISLAV</Tag>
+		<English>Mstislav</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_LEADER_ATATURK</Tag>
+		<English>Atatürk</English>
+		<French>Atatürk</French>
+		<German>Atatürk</German>
+		<Italian>Atatürk</Italian>
+		<Spanish>Atatürk</Spanish>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_LEADER_MOSQUERA</Tag>
+		<English>Mosquera</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_LEADER_AWOLOWO</Tag>
+		<English>Awolowo</English>
+	</TEXT>
+</Civ4GameText>

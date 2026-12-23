@@ -1,0 +1,116 @@
+<?xml version="1.0"?>
+<!-- edited with XMLSPY v2004 rel. 2 U (http://www.xmlspy.com) by Firaxis Games (Firaxis Games) -->
+<!-- Sid Meier's Civilization 4 -->
+<!-- Copyright Firaxis Games 2005 -->
+<!-- -->
+<!-- Civilization Infos -->
+<Civ4CivilizationInfos xmlns="x-schema:CIV4CivilizationsSchema.xml">
+	<CivilizationInfos>
+		<CivilizationInfo>
+			<Type>CIVILIZATION_SLOVAKIA</Type>
+			<Description>TXT_KEY_CIV_SLOVAKIA_DESC</Description>
+			<ShortDescription>TXT_KEY_CIV_SLOVAKIA_SHORT_DESC</ShortDescription>
+			<Adjective>TXT_KEY_CIV_SLOVAKIA_ADJECTIVE</Adjective>
+			<Civilopedia>TXT_KEY_CIV_SLOVAKIA_PEDIA</Civilopedia>
+			<DefaultPlayerColor>PLAYERCOLOR_SLOVAK</DefaultPlayerColor>
+			<ArtDefineTag>ART_DEF_CIVILIZATION_SLOVAKIA</ArtDefineTag>
+			<ArtStyleType>ARTSTYLE_EUROPEAN</ArtStyleType>
+			<bPlayable>1</bPlayable>
+			<bAIPlayable>1</bAIPlayable>
+			<Cities>
+				<City>Bratislava</City>
+				<City>Kosice</City>
+				<City>Banská Stiavnica</City>
+				<City>Zvolen</City>
+				<City>Banská Bystrica</City>
+				<City>Trnava</City>
+				<City>Kremnica</City>
+				<City>Liptovsky Mikulas</City>
+				<City>Poprad</City>
+				<City>Ruzomberok</City>
+				<City>Banská Stiavnica</City>
+				<City>Sturovo</City>
+				<City>Trencin</City>
+				<City>Nitra</City>
+				<City>Presov</City>
+				<City>Zilina</City>
+				<City>Brezno</City>
+				<City>Povázská Bystrica</City>
+				<City>Detva</City>
+				<City>Sala</City>
+				<City>Cadca</City>
+				<City>Martin</City>
+				<City>Lucenec</City>
+				<City>Levice</City>
+				<City>Krompachy</City>
+				<City>Lucenec</City>
+				<City>Bardejov</City>
+				<City>Svidnik</City>
+				<City>Hlohovec</City>
+				<City>Humenné</City>
+				<City>Donovaly</City>
+				<City>Vrutky</City>
+				<City>Rajec</City>
+				<City>Puchov</City>
+				<City>Dubnica</City>
+				<City>Piestany</City>
+			</Cities>
+			<Buildings>
+				<Building>
+					<BuildingClassType>BUILDINGCLASS_GROCER</BuildingClassType>
+					<BuildingType>BUILDING_SLOVAK_KRCMA</BuildingType>
+				</Building>
+			</Buildings>
+			<Units>
+				<Unit>
+					<UnitClassType>UNITCLASS_ADVENTURER</UnitClassType>
+					<UnitType>UNIT_SLOVAK_ZBOJNIK</UnitType>
+				</Unit>
+			</Units>
+			<FreeUnitClasses>
+				<FreeUnitClass>
+					<UnitClassType>UNITCLASS_SETTLER</UnitClassType>
+					<iFreeUnits>1</iFreeUnits>
+				</FreeUnitClass>
+			</FreeUnitClasses>
+			<FreeBuildingClasses>
+				<FreeBuildingClass>
+					<BuildingClassType>BUILDINGCLASS_PALACE</BuildingClassType>
+					<bFreeBuildingClass>1</bFreeBuildingClass>
+				</FreeBuildingClass>
+			</FreeBuildingClasses>
+			<FreeTechs>
+				<FreeTech>
+					<TechType>TECH_AGRICULTURE</TechType>
+					<bFreeTech>1</bFreeTech>
+				</FreeTech>
+				<FreeTech>
+					<TechType>TECH_STORYTELLING</TechType>
+					<bFreeTech>1</bFreeTech>
+				</FreeTech>
+			</FreeTechs>
+			<DisableTechs/>
+			<!--InitialCivics>
+				<CivicType>CIVIC_CHIEFDOM</CivicType>
+				<CivicType>CIVIC_OLIGARCHY</CivicType>
+				<CivicType>CIVIC_TRIBAL</CivicType>
+				<CivicType>CIVIC_BARTER</CivicType>
+				<CivicType>CIVIC_FOLKLORE</CivicType>
+				<CivicType>CIVIC_SURVIVAL</CivicType>
+			</InitialCivics-->
+			<Leaders>
+				<Leader>
+					<LeaderName>LEADER_STEFANIK</LeaderName>
+					<bLeaderAvailability>1</bLeaderAvailability>
+				</Leader>
+				<Leader>
+					<LeaderName>LEADER_STUR</LeaderName>
+					<bLeaderAvailability>1</bLeaderAvailability>
+				</Leader>
+			</Leaders>
+			<DerivativeCiv>NONE</DerivativeCiv>
+			<CivilizationSelectionSound>AS3D_ENGLAND_SELECT</CivilizationSelectionSound>
+			<CivilizationActionSound>AS3D_ENGLAND_ORDER</CivilizationActionSound>
+		</CivilizationInfo>
+	</CivilizationInfos>
+</Civ4CivilizationInfos>

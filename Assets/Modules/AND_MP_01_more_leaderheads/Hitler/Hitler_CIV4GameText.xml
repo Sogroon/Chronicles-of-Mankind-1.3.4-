@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+<!-- Sid Meier's Civilization 4 -->
+<!-- Copyright Firaxis Games 2005 -->
+<!-- Joan of Arc v1.0 by bmarnz -->
+<!-- Game Text Infos -->
+<Civ4GameText xmlns="http://www.firaxis.com">
+<!-- ##### Hitler Game Info - Begin ##### -->
+	<TEXT>
+		<Tag>TXT_KEY_LEADER_HITLER</Tag>
+		<English>Hitler</English>
+		<French>Hitler</French>
+		<German>Hitler</German>
+		<Italian>Hitler</Italian>
+		<Spanish>Hitler</Spanish>
+		<Russian>Hitler</Russian>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_LEADER_HITLER_PEDIA</Tag>
+		<English>[H1]Adolf Hitler[\H1][NEWLINE][BOLD]Reichskanzler and Führer of Germany [NEWLINE]Lived: [\BOLD] 1889 - 1945[PARAGRAPH:2]Adolf Hitler was an Austrian-born German politician and the leader of the National Socialist German Workers Party (German: Nationalsozialistische Deutsche Arbeiterpartei, abbreviated NSDAP), popularly known as the Nazi Party. He was the dictator of Germany from 1933 to 1945, serving as chancellor from 1933 to 1945 and as head of state (Führer und Reichskanzler) from 1934 to 1945.  A decorated veteran of World War I, Hitler joined the Nazi Party in 1920 and became its leader in 1921. Following his imprisonment after a failed coup in 1923, he gained support by promoting German nationalism, anti-Semitism, and anti-communism with charismatic oratory and propaganda. He was appointed chancellor in 1933, and quickly established and made reality his vision of a totalitarian, autocratic, single party, national socialist dictatorship. Hitler pursued a foreign policy with the declared goal of seizing Lebensraum ("living space") for Germany, directing the resources of the state toward this goal. His rebuilt Wehrmacht invaded Poland in 1939, leading to the outbreak of World War II in Europe.  Within three years, Germany and the Axis powers occupied most of Europe and a part of northern Africa, East and Southeast Asia and the Pacific Ocean. However, the Allies gained the upper hand from 1942 onward and in 1945 Allied armies invaded Germany from all sides. His forces committed numerous atrocities during the war, including the systematic killing of as many as 17 million civilians including the genocide of an estimated six million Jews, known as the Holocaust.  During the final days of the war in 1945, Hitler married his long-time mistress Eva Braun. Less than two days later, the two committed suicide.</English>
+		<French>[H1]Adolf Hitler[\H1][NEWLINE][BOLD]Reichskanzler and Führer of Germany [NEWLINE]Lived: [\BOLD] 1889 - 1945[PARAGRAPH:2]Adolf Hitler was an Austrian-born German politician and the leader of the National Socialist German Workers Party (German: Nationalsozialistische Deutsche Arbeiterpartei, abbreviated NSDAP), popularly known as the Nazi Party. He was the dictator of Germany from 1933 to 1945, serving as chancellor from 1933 to 1945 and as head of state (Führer und Reichskanzler) from 1934 to 1945.  A decorated veteran of World War I, Hitler joined the Nazi Party in 1920 and became its leader in 1921. Following his imprisonment after a failed coup in 1923, he gained support by promoting German nationalism, anti-Semitism, and anti-communism with charismatic oratory and propaganda. He was appointed chancellor in 1933, and quickly established and made reality his vision of a totalitarian, autocratic, single party, national socialist dictatorship. Hitler pursued a foreign policy with the declared goal of seizing Lebensraum ("living space") for Germany, directing the resources of the state toward this goal. His rebuilt Wehrmacht invaded Poland in 1939, leading to the outbreak of World War II in Europe.  Within three years, Germany and the Axis powers occupied most of Europe and a part of northern Africa, East and Southeast Asia and the Pacific Ocean. However, the Allies gained the upper hand from 1942 onward and in 1945 Allied armies invaded Germany from all sides. His forces committed numerous atrocities during the war, including the systematic killing of as many as 17 million civilians including the genocide of an estimated six million Jews, known as the Holocaust.  During the final days of the war in 1945, Hitler married his long-time mistress Eva Braun. Less than two days later, the two committed suicide.</French>
+		<German>[H1]Adolf Hitler[\H1][NEWLINE][BOLD]Reichskanzler and Führer of Germany [NEWLINE]Lived: [\BOLD] 1889 - 1945[PARAGRAPH:2]Adolf Hitler was an Austrian-born German politician and the leader of the National Socialist German Workers Party (German: Nationalsozialistische Deutsche Arbeiterpartei, abbreviated NSDAP), popularly known as the Nazi Party. He was the dictator of Germany from 1933 to 1945, serving as chancellor from 1933 to 1945 and as head of state (Führer und Reichskanzler) from 1934 to 1945.  A decorated veteran of World War I, Hitler joined the Nazi Party in 1920 and became its leader in 1921. Following his imprisonment after a failed coup in 1923, he gained support by promoting German nationalism, anti-Semitism, and anti-communism with charismatic oratory and propaganda. He was appointed chancellor in 1933, and quickly established and made reality his vision of a totalitarian, autocratic, single party, national socialist dictatorship. Hitler pursued a foreign policy with the declared goal of seizing Lebensraum ("living space") for Germany, directing the resources of the state toward this goal. His rebuilt Wehrmacht invaded Poland in 1939, leading to the outbreak of World War II in Europe.  Within three years, Germany and the Axis powers occupied most of Europe and a part of northern Africa, East and Southeast Asia and the Pacific Ocean. However, the Allies gained the upper hand from 1942 onward and in 1945 Allied armies invaded Germany from all sides. His forces committed numerous atrocities during the war, including the systematic killing of as many as 17 million civilians including the genocide of an estimated six million Jews, known as the Holocaust.  During the final days of the war in 1945, Hitler married his long-time mistress Eva Braun. Less than two days later, the two committed suicide.</German>
+		<Italian>[H1]Adolf Hitler[\H1][NEWLINE][BOLD]Reichskanzler and Führer of Germany [NEWLINE]Lived: [\BOLD] 1889 - 1945[PARAGRAPH:2]Adolf Hitler was an Austrian-born German politician and the leader of the National Socialist German Workers Party (German: Nationalsozialistische Deutsche Arbeiterpartei, abbreviated NSDAP), popularly known as the Nazi Party. He was the dictator of Germany from 1933 to 1945, serving as chancellor from 1933 to 1945 and as head of state (Führer und Reichskanzler) from 1934 to 1945.  A decorated veteran of World War I, Hitler joined the Nazi Party in 1920 and became its leader in 1921. Following his imprisonment after a failed coup in 1923, he gained support by promoting German nationalism, anti-Semitism, and anti-communism with charismatic oratory and propaganda. He was appointed chancellor in 1933, and quickly established and made reality his vision of a totalitarian, autocratic, single party, national socialist dictatorship. Hitler pursued a foreign policy with the declared goal of seizing Lebensraum ("living space") for Germany, directing the resources of the state toward this goal. His rebuilt Wehrmacht invaded Poland in 1939, leading to the outbreak of World War II in Europe.  Within three years, Germany and the Axis powers occupied most of Europe and a part of northern Africa, East and Southeast Asia and the Pacific Ocean. However, the Allies gained the upper hand from 1942 onward and in 1945 Allied armies invaded Germany from all sides. His forces committed numerous atrocities during the war, including the systematic killing of as many as 17 million civilians including the genocide of an estimated six million Jews, known as the Holocaust.  During the final days of the war in 1945, Hitler married his long-time mistress Eva Braun. Less than two days later, the two committed suicide.</Italian>
+		<Spanish>[H1]Adolf Hitler[\H1][NEWLINE][BOLD]Reichskanzler and Führer of Germany [NEWLINE]Lived: [\BOLD] 1889 - 1945[PARAGRAPH:2]Adolf Hitler was an Austrian-born German politician and the leader of the National Socialist German Workers Party (German: Nationalsozialistische Deutsche Arbeiterpartei, abbreviated NSDAP), popularly known as the Nazi Party. He was the dictator of Germany from 1933 to 1945, serving as chancellor from 1933 to 1945 and as head of state (Führer und Reichskanzler) from 1934 to 1945.  A decorated veteran of World War I, Hitler joined the Nazi Party in 1920 and became its leader in 1921. Following his imprisonment after a failed coup in 1923, he gained support by promoting German nationalism, anti-Semitism, and anti-communism with charismatic oratory and propaganda. He was appointed chancellor in 1933, and quickly established and made reality his vision of a totalitarian, autocratic, single party, national socialist dictatorship. Hitler pursued a foreign policy with the declared goal of seizing Lebensraum ("living space") for Germany, directing the resources of the state toward this goal. His rebuilt Wehrmacht invaded Poland in 1939, leading to the outbreak of World War II in Europe.  Within three years, Germany and the Axis powers occupied most of Europe and a part of northern Africa, East and Southeast Asia and the Pacific Ocean. However, the Allies gained the upper hand from 1942 onward and in 1945 Allied armies invaded Germany from all sides. His forces committed numerous atrocities during the war, including the systematic killing of as many as 17 million civilians including the genocide of an estimated six million Jews, known as the Holocaust.  During the final days of the war in 1945, Hitler married his long-time mistress Eva Braun. Less than two days later, the two committed suicide.</Spanish>
+		<Russian>[H1]Adolf Hitler[\H1][NEWLINE][BOLD]Reichskanzler and Führer of Germany [NEWLINE]Lived: [\BOLD] 1889 - 1945[PARAGRAPH:2]Adolf Hitler was an Austrian-born German politician and the leader of the National Socialist German Workers Party (German: Nationalsozialistische Deutsche Arbeiterpartei, abbreviated NSDAP), popularly known as the Nazi Party. He was the dictator of Germany from 1933 to 1945, serving as chancellor from 1933 to 1945 and as head of state (Führer und Reichskanzler) from 1934 to 1945.  A decorated veteran of World War I, Hitler joined the Nazi Party in 1920 and became its leader in 1921. Following his imprisonment after a failed coup in 1923, he gained support by promoting German nationalism, anti-Semitism, and anti-communism with charismatic oratory and propaganda. He was appointed chancellor in 1933, and quickly established and made reality his vision of a totalitarian, autocratic, single party, national socialist dictatorship. Hitler pursued a foreign policy with the declared goal of seizing Lebensraum ("living space") for Germany, directing the resources of the state toward this goal. His rebuilt Wehrmacht invaded Poland in 1939, leading to the outbreak of World War II in Europe.  Within three years, Germany and the Axis powers occupied most of Europe and a part of northern Africa, East and Southeast Asia and the Pacific Ocean. However, the Allies gained the upper hand from 1942 onward and in 1945 Allied armies invaded Germany from all sides. His forces committed numerous atrocities during the war, including the systematic killing of as many as 17 million civilians including the genocide of an estimated six million Jews, known as the Holocaust.  During the final days of the war in 1945, Hitler married his long-time mistress Eva Braun. Less than two days later, the two committed suicide.</Russian>
+	</TEXT>
+	<TEXT>
+		<Tag>AI_DIPLO_FIRST_CONTACT_LEADER_HITLER_1</Tag>
+		<English>Are you a powerful leader, or a spineless worm?  As long as you do not wrong [OUR_CIV_SHORT], I think we can fight side by side.</English>
+		<French>Are you a powerful leader, or a spineless worm?  As long as you do not wrong [OUR_CIV_SHORT], I think we can fight side by side.</French>
+		<German>Are you a powerful leader, or a spineless worm?  As long as you do not wrong [OUR_CIV_SHORT], I think we can fight side by side.</German>
+		<Italian>Are you a powerful leader, or a spineless worm?  As long as you do not wrong [OUR_CIV_SHORT], I think we can fight side by side.</Italian>
+		<Spanish>Are you a powerful leader, or a spineless worm?  As long as you do not wrong [OUR_CIV_SHORT], I think we can fight side by side.</Spanish>
+	</TEXT>
+	<TEXT>
+		<Tag>AI_DIPLO_REFUSE_TO_TALK_LEADER_HITLER_1</Tag>
+		<English>No! I absolutely refuse to speak with you!</English>
+		<French>Non !</French>
+		<German>Nein!</German>
+		<Italian>No!</Italian>
+		<Spanish>¡No!</Spanish>
+	</TEXT>
+	<TEXT>
+		<Tag>AI_DIPLO_NO_PEACE_LEADER_HITLER_1</Tag>
+		<English>No!  This war will continue until you are crushed under the heel of my boot.</English>
+		<French>No!  This war will continue until you are crushed under the heel of my boot.</French>
+		<German>No!  This war will continue until you are crushed under the heel of my boot.</German>
+		<Italian>No!  This war will continue until you are crushed under the heel of my boot.</Italian>
+		<Spanish>No!  This war will continue until you are crushed under the heel of my boot..</Spanish>
+	</TEXT>
+	<TEXT>
+		<Tag>AI_DIPLO_GREETINGS_ATT_FR_LEADER_HITLER_1</Tag>
+		<English>Welcome, [CT_NAME]. I can always spare a few moments to converse with friends and allies.</English>
+		<French>Bienvenue, [CT_NAME]. Je suis toujours disponible pour discuter avec mes amis et alliés.</French>
+		<German>Willkommen, [CT_NAME]. Für Freunde und Verbündete habe ich doch immer ein paar Minuten Zeit.</German>
+		<Italian>Benvenuto, [CT_NAME]. Ho sempre un momento da dedicare ad amici e alleati.</Italian>
+		<Spanish>Saludos, [CT_NAME]. Siempre tengo un momento libre para charlar con amigos y aliados como vos.</Spanish>
+	</TEXT>
+	<TEXT>
+		<Tag>AI_DIPLO_GREETINGS_ATT_FUR_LEADER_HITLER_1</Tag>
+		<English>I'm listening.</English>
+		<French>Je vous écoute.</French>
+		<German>Ich höre!</German>
+		<Italian>Sto ascoltando.</Italian>
+		<Spanish>Os escuchamos.</Spanish>
+	</TEXT>
+	<TEXT>
+		<Tag>AI_DIPLO_DEMAND_TRIBUTE_POWER_WEAKER_HITLER_1</Tag>
+		<English>Can you spare us this, [CT_NAME]? I would be extremely grateful for your assistance.</English>
+		<French>Pouvez-vous nous donner ceci, [CT_NAME] ? Je vous serais extrêmement reconnaissant de votre aide.</French>
+		<German>Könnt Ihr das hier erübrigen, [CT_NAME]? Ich wäre Euch wirklich außerordentlich verbunden.</German>
+		<Italian>Puoi darci ciò che chiediamo, [CT_NAME]? Sarei molto riconoscente per la tua assistenza.</Italian>
+		<Spanish>¿Podrías darnos esto, [CT_NAME]? Os estaríamos tremendamente agradecidos por vuestra ayuda.</Spanish>
+	</TEXT>
+	<TEXT>
+		<Tag>AI_DIPLO_DEMAND_TRIBUTE_POWER_EQUAL_HITLER_1</Tag>
+		<English>The [OUR_CIV_ADJ] people deserve this, don't you agree, [CT_NAME]?</English>
+		<French>The [OUR_CIV_ADJ] people deserve this, don't you agree, [CT_NAME]?</French>
+		<German>The [OUR_CIV_ADJ] people deserve this, don't you agree, [CT_NAME]?</German>
+		<Italian>The [OUR_CIV_ADJ] people deserve this, don't you agree, [CT_NAME]?</Italian>
+		<Spanish>¿The [OUR_CIV_ADJ] people deserve this, don't you agree, [CT_NAME]?</Spanish>
+	</TEXT>
+	<TEXT>
+		<Tag>AI_DIPLO_DEMAND_TRIBUTE_POWER_STRONGER_HITLER_1</Tag>
+		<English>Give me what I want or my armies will bury you, [CT_NAME].</English>
+		<French>Give me what I want or my armies will bury you, [CT_NAME].</French>
+		<German>Give me what I want or my armies will bury you, [CT_NAME].</German>
+		<Italian>Give me what I want or my armies will bury you, [CT_NAME].</Italian>
+		<Spanish>Give me what I want or my armies will bury you, [CT_NAME].</Spanish>
+	</TEXT>
+</Civ4GameText>

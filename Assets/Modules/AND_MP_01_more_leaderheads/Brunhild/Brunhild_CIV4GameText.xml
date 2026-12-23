@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+<Civ4GameText xmlns="http://www.firaxis.com">
+	<TEXT>
+		<Tag>TXT_KEY_LEADER_BRUNHILD</Tag>
+		<English>Brunhild</English>
+		<French>
+			<Text>Brunhild</Text>
+			<Gender>Female</Gender>
+			<Plural>0</Plural>
+		</French>
+		<German>
+			<Text>Brünhild</Text>
+			<Gender>female</Gender>
+			<Plural>0</Plural>
+		</German>
+		<Italian>
+			<Text>Brunhild</Text>
+			<Gender>Female</Gender>
+			<Plural>0</Plural>
+		</Italian>
+		<Spanish>
+			<Text>Brunhild</Text>
+			<Gender>Female</Gender>
+			<Plural>0</Plural>
+		</Spanish>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_LEADER_BRUNHILD_PEDIA</Tag>
+		<English>[H1]Brunhild[\H1][NEWLINE][BOLD]Queen of Iceland[NEWLINE]Mythological figure[\BOLD][NEWLINE][PARAGRAPH:2][BOLD]Background:[\BOLD][PARAGRAPH:1]Brunhild (also spelled Brynhildr, Brünnhilde, Brynhild) is a shieldmaiden and a valkyrie in Germanic mythology, where she appears as a main character in the Völsunga saga and some Eddic poems treating the same events. Under the name Brünnhilde she appears in the Nibelungenlied and therefore also in Richard Wagner's opera cycle Der Ring des Nibelungen. She may be inspired by the Visigothic princess Brunhilda of Austrasia. The history of Brynhildr includes fratricide, a long battle between brothers, and dealings with the Huns. She is also known as Sigrdrífa, as written in the poem Sigrdrífumál.
+	
+	In the Nibelungenlied, Brunhild (or Prunhilt) is instead the queen of Iceland. Gunther here overpowers her in three warlike games with the help of Siegfried - equipped with an invisibility cloak. Firstly, Brunhild throws a spear towards Gunther that three men only barely can lift, but the invisible Siegfried diverts it. Secondly, she throws twelve fathoms a boulder that requires the strength of twelve men to lift. Lastly, she leaps over the same boulder. Gunther, however, defeats her with Siegfried's help also in these games, and takes her as his wife.
+
+	On their wedding night, Brunhild, refuses to yield her virginity to Gunther, and instead ties him up and suspends him from the ceiling of their chamber. Siegfried (again invisible) violently subdues Brunhild, by cracking her bones and taking from her her girdle and ring. Following this episode Brunhild loses her supernatural strength and becomes a devoted wife to Gunther.
+
+	Later, in front of the Worms Cathedral, Brunhild enters into an argument with Siegfried's wife Kriemhild regarding their husbands' relative prestige. Brunhild believes Siegfried to be nothing more than a lowly vassal of Gunther's, but Kriemhild reveals the deception and humiliates Brunhild by showing her the ring and girdle.
+
+	The Nibelungenlied also differs from Scandinavian sources in its silence on Brunhild's fate; she fails to kill herself at Siegfried's funeral, and presumably survives Kriemhild and her brothers.</English>
+		<French></French>
+		<German>[H1]Brünhild[\H1][NEWLINE][BOLD]Königin von Island[\BOLD][NEWLINE][BOLD]mythologische Figur[\BOLD][PARAGRAPH:2:0]Brünhild, auch Brynhild, ist eine mythologische Figur aus dem nordischen Sagenkreis.
+
+Die früheste bekannte reale Trägerin des Namens war die westgotische Prinzessin und Merowinger-Königin Brunichildis (so die häufigsten Schreibungen in den zeitgenössischen Quellen), die Sigibert I. (535-575), den König des fränkischen Ostreichs heiratete. Ab ca. dem 8. bis 10. Jahrhundert bewirkte das i der 2. Silbe des Namens Brunichildis den Umlaut des u der 1. Silbe zu ü. Alle Werke der Nibelungensage schreiben die Trägerin dieses Namens daher mit ü, sofern es deutsche Texte sind, die nordischen Texte mit y. In neuhochdeutscher Orthographie daher Brünhild. In altnordischen Texten schreibt sie sich Brynhildr; wenn man in modernem Kontext den Namen nennt, lässt man die alte Nominativendung -r weg und schreibt Brynhild.
+
+Brünhild trägt im Nibelungenlied wesentlich zur Entwicklung der Handlung bis zu Siegfrieds Tod bei, verschwindet dann bis auf zwei kleinere Erwähnungen gänzlich aus dem Epos. Erst in der Klage, die eine Art Fortsetzung des Nibelungenliedes darstellt, tritt sie wieder auf, als man ihr den Tod Gunthers meldet. Ihre Figur wird immer mehr in einen höfischen Kontext gedrängt, man könnte sogar sagen, sie würde innerhalb desselben gezähmt. In der Klage ist nichts mehr von der Wildheit einer kriegerischen Königin zu spüren.</German>
+	</TEXT>
+</Civ4GameText>	

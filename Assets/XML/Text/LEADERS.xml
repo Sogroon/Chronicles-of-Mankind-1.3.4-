@@ -1,0 +1,2358 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Civ4GameText>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_ABUBAKR</Tag>
+        <English>Abu Bakr</English>
+        <Hungarian>Abu Bachar</Hungarian>
+        <Russian>Абу Бакр</Russian>
+        <Japanese>アブー・バクル</Japanese>
+        <Korean>아부 바크르</Korean>
+        <ChineseSimp>哈里发阿布·巴克尔</ChineseSimp>
+        <Czech>Abú Bakr</Czech>
+        <Arabic>أبو بكر</Arabic>
+        <Turkish>Ebu Bekir</Turkish>
+        <Ukrainian>Абу-Бакр</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_AFONSO</Tag>
+        <English>Afonso I</English>
+        <German>Alfons I.</German>
+        <Polish>Alfonso I</Polish>
+        <Czech>Alfons I</Czech>
+        <Hungarian>I. Alfonz</Hungarian>
+        <Korean>아폰수 1세</Korean>
+        <ChineseSimp>阿方索一世</ChineseSimp>
+        <Italian>Alfonso I</Italian>
+        <Russian>Альфонсо I</Russian>
+        <Ukrainian>Альфонс І</Ukrainian>
+        <Arabic>ألفونسو الأول</Arabic>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_ALEXANDER</Tag>
+        <English>Alexander</English>
+        <French>
+            <Text>Alexandre le Grand</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </French>
+        <Italian>
+            <Text>Alessandro</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Italian>
+        <Spanish>
+            <Text>Alejandro</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Spanish>
+        <Finnish>Aleksanteri</Finnish>
+        <Hungarian>Nagy Sándor</Hungarian>
+        <Polish>Aleksander</Polish>
+        <Russian>Александр</Russian>
+        <Japanese>アレクサンドロス</Japanese>
+        <Korean>알렉산드로스</Korean>
+        <ChineseSimp>亚历山大</ChineseSimp>
+        <Portuguese>
+            <Text>Alexandre</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Portuguese>
+        <Brazilian>Alexandre</Brazilian>
+        <Czech>Alexandr Veliký</Czech>
+        <Arabic>ألكسندر</Arabic>
+        <Catalan>Alexandre</Catalan>
+        <Bulgarian>Александър</Bulgarian>
+        <Ukrainian>Александр</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_ASHUR</Tag>
+        <English>Ashurbanipal</English>
+        <French>Assurbanipal</French>
+        <German>Assurbanipal</German>
+        <Polish>Aszurbanipal</Polish>
+        <Russian>Ашшурбанапал</Russian>
+        <Japanese>アッシュールバニパル</Japanese>
+        <Korean>아슈르바니팔</Korean>
+        <Spanish>Asurbanipal</Spanish>
+        <Czech>Aššurbanipal</Czech>
+        <Hungarian>Assur-bán-apli</Hungarian>
+        <Italian>Assurbanipal</Italian>
+        <Arabic>آشوربانيبال</Arabic>
+        <Portuguese>Assurbanípal</Portuguese>
+        <Brazilian>Assurbanípal</Brazilian>
+        <ChineseSimp>亚述巴尼拔</ChineseSimp>
+        <Turkish>Asurbanipal</Turkish>
+        <Ukrainian>Ашшурбаніпал</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_ASOKA</Tag>
+        <English>Asoka</English>
+        <French>
+            <Text>Ashoka</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </French>
+        <German>
+            <Text>Ashoka</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </German>
+        <Hungarian>Asóka</Hungarian>
+        <Polish>Ashoka</Polish>
+        <Russian>Ашока:Ашоку:Ашоки:Ашокой:Ашоке</Russian>
+        <Japanese>アショーカ</Japanese>
+        <Korean>아소카</Korean>
+        <ChineseSimp>阿育</ChineseSimp>
+        <Czech>Ašóka</Czech>
+        <Arabic>أسوكا</Arabic>
+        <Portuguese>Asoca</Portuguese>
+        <Brazilian>Asoca</Brazilian>
+        <Ukrainian>Асока</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_ATOTOZTLI</Tag>
+        <English>Atotoztli</English>
+        <Korean>아타토슬리</Korean>
+        <Arabic>أتوتوزتلي</Arabic>
+        <ChineseSimp>阿托托兹特利</ChineseSimp>
+        <Russian>Атоточтли</Russian>
+        <Ukrainian>Атотозтли</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_AUGUSTUS</Tag>
+        <English>Augustus Caesar</English>
+        <French>
+            <Text>Auguste César</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </French>
+        <German>
+            <Text>Augustus Cäsar</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </German>
+        <Italian>
+            <Text>Cesare Augusto</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Italian>
+        <Spanish>
+            <Text>César Augusto</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Spanish>
+        <Finnish>Augustus</Finnish>
+        <Polish>August Cezar</Polish>
+        <Russian>Август Цезарь:Августа Цезаря:Августа Цезаря:Августом Цезарем:Августу Цезарю</Russian>
+        <Japanese>アウグストゥス</Japanese>
+        <Korean>아우구스투스 카이사르</Korean>
+        <ChineseSimp>奥古斯都·恺撒</ChineseSimp>
+        <Portuguese>César Augusto</Portuguese>
+        <Brazilian>César Augusto</Brazilian>
+        <Danish>Augustus Cæsar</Danish>
+        <Arabic>أوغسطس قيصر</Arabic>
+        <Catalan>Cèsar August</Catalan>
+        <Bulgarian>Октавиан Август</Bulgarian>
+        <Turkish>Augustus Sezar</Turkish>
+        <Ukrainian>Октавіан Август</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_BARBARIAN</Tag>
+        <English>Barbarian</English>
+        <French>
+            <Text>Barbare</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </French>
+        <German>
+            <Text>Barbar</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </German>
+        <Italian>
+            <Text>Barbarico</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Italian>
+        <Spanish>
+            <Text>Bárbaro</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Spanish>
+        <Finnish>Barbaari</Finnish>
+        <Hungarian>Barbár</Hungarian>
+        <Polish>Barbarzyńca</Polish>
+        <Russian>Варвар:Варвара:Варвара:Варваром:Варвару</Russian>
+        <Japanese>蛮族</Japanese>
+        <Korean>야만족</Korean>
+        <ChineseSimp>野蛮人</ChineseSimp>
+        <Portuguese>
+            <Text>Bárbaro</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Portuguese>
+        <Brazilian>Bárbaro</Brazilian>
+        <Danish>Barbar</Danish>
+        <Arabic>البربري</Arabic>
+        <Catalan>Bàrbar</Catalan>
+        <Czech>Barbar</Czech>
+        <Bulgarian>Варвар</Bulgarian>
+        <Turkish>Barbar</Turkish>
+        <Ukrainian>Варвар</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_BASIL</Tag>
+        <English>Basil</English>
+        <German>
+            <Text>Basilius</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </German>
+        <Italian>
+            <Text>Basilio</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Italian>
+        <Spanish>
+            <Text>Basilio</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Spanish>
+        <Finnish>Basileios</Finnish>
+        <Hungarian>Basileus</Hungarian>
+        <Polish>Bazyli</Polish>
+        <Russian>Василий:Василия:Василия:Василием:Василию</Russian>
+        <Japanese>バシリウス</Japanese>
+        <Korean>바실</Korean>
+        <ChineseSimp>巴齐尔</ChineseSimp>
+        <Portuguese>
+            <Text>Basílio</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Portuguese>
+        <Brazilian>Basílio</Brazilian>
+        <Arabic>باسيل</Arabic>
+        <Catalan>Basili II</Catalan>
+        <Ukrainian>Безіл</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_BISMARCK</Tag>
+        <English>Bismarck</English>
+        <Finnish>Otto von Bismarck</Finnish>
+        <Russian>Бисмарк:Бисмарка:Бисмарка:Бисмарком:Бисмарку</Russian>
+        <Japanese>ビスマルク</Japanese>
+        <Korean>비스마르크</Korean>
+        <ChineseSimp>俾斯麦</ChineseSimp>
+        <Arabic>بسمارك</Arabic>
+        <Bulgarian>Бисмарк</Bulgarian>
+        <Ukrainian>Бісмарк</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_BOUDICA</Tag>
+        <English>Boudica</English>
+        <French>
+            <Text>Boadicée</Text>
+            <Gender>Female</Gender>
+            <Plural>0</Plural>
+        </French>
+        <German>
+            <Text>Boudicca</Text>
+            <Gender>Female</Gender>
+            <Plural>0</Plural>
+        </German>
+        <Italian>
+            <Text>Budicca</Text>
+            <Gender>Female</Gender>
+            <Plural>0</Plural>
+        </Italian>
+        <Spanish>
+            <Text>Boadicea</Text>
+            <Gender>Female</Gender>
+            <Plural>0</Plural>
+        </Spanish>
+        <Polish>Boudika</Polish>
+        <Russian>Боудика:Боудику:Боудики:Боудикой:Боудике</Russian>
+        <Japanese>ブーディカ</Japanese>
+        <Korean>부디카</Korean>
+        <ChineseSimp>布狄卡</ChineseSimp>
+        <Czech>Boudicca</Czech>
+        <Danish>Boudicca</Danish>
+        <Arabic>بوديكا</Arabic>
+        <Portuguese>Boadiceia</Portuguese>
+        <Brazilian>Boadiceia</Brazilian>
+        <Ukrainian>Боудіка</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_BRENNUS</Tag>
+        <English>Brennus</English>
+        <Italian>
+            <Text>Brenno</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Italian>
+        <Spanish>
+            <Text>Breno</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Spanish>
+        <Russian>Бренн:Бренна:Бренна:Бренном:Бренну</Russian>
+        <Japanese>ブレヌス</Japanese>
+        <Korean>브레누스</Korean>
+        <ChineseSimp>布雷努斯</ChineseSimp>
+        <Portuguese>Breno</Portuguese>
+        <Brazilian>Breno</Brazilian>
+        <Turkish>Iwa</Turkish>
+        <Ukrainian>Бренн</Ukrainian>
+        <Arabic>برينوس</Arabic>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_CATHERINE</Tag>
+        <English>
+            <Text>Catherine</Text>
+            <Gender>Female</Gender>
+            <Plural>0</Plural>
+        </English>
+        <French>
+            <Text>Catherine</Text>
+            <Gender>Female</Gender>
+            <Plural>0</Plural>
+        </French>
+        <German>
+            <Text>Katharina</Text>
+            <Gender>Female</Gender>
+            <Plural>0</Plural>
+        </German>
+        <Italian>
+            <Text>Caterina</Text>
+            <Gender>Female</Gender>
+            <Plural>0</Plural>
+        </Italian>
+        <Spanish>
+            <Text>Catalina</Text>
+            <Gender>Female</Gender>
+            <Plural>0</Plural>
+        </Spanish>
+        <Finnish>
+            <Text>Katariina</Text>
+            <Gender>Female</Gender>
+            <Plural>0</Plural>
+        </Finnish>
+        <Hungarian>
+            <Text>Nagy Katalin</Text>
+            <Gender>Female</Gender>
+            <Plural>0</Plural>
+        </Hungarian>
+        <Polish>
+            <Text>Katarzyna</Text>
+            <Gender>Female</Gender>
+            <Plural>0</Plural>
+        </Polish>
+        <Russian>
+            <Text>Екатерина:Екатерину:Екатерины:Екатериной:Екатерине</Text>
+            <Gender>Female</Gender>
+            <Plural>0</Plural>
+        </Russian>
+        <Japanese>
+            <Text>エカテリーナ</Text>
+            <Gender>Female</Gender>
+            <Plural>0</Plural>
+        </Japanese>
+        <Korean>
+            <Text>예카테리나 2세</Text>
+            <Gender>Female</Gender>
+            <Plural>0</Plural>
+        </Korean>
+        <ChineseSimp>
+            <Text>叶卡捷琳娜</Text>
+            <Gender>Female</Gender>
+            <Plural>0</Plural>
+        </ChineseSimp>
+        <Portuguese>
+            <Text>Catarina</Text>
+            <Gender>Female</Gender>
+            <Plural>0</Plural>
+        </Portuguese>
+        <Brazilian>
+            <Text>Catarina</Text>
+            <Gender>Female</Gender>
+            <Plural>0</Plural>
+        </Brazilian>
+        <Czech>
+            <Text>Kateřina Veliká</Text>
+            <Gender>Female</Gender>
+            <Plural>0</Plural>
+        </Czech>
+        <Danish>
+            <Text>Catherine</Text>
+            <Gender>Female</Gender>
+            <Plural>0</Plural>
+        </Danish>
+        <Arabic>
+            <Text>كاترين</Text>
+            <Gender>Female</Gender>
+            <Plural>0</Plural>
+        </Arabic>
+        <Catalan>
+            <Text>Caterina</Text>
+            <Gender>Female</Gender>
+            <Plural>0</Plural>
+        </Catalan>
+        <Turkish>
+            <Text>Catherine</Text>
+            <Gender>Female</Gender>
+            <Plural>0</Plural>
+        </Turkish>
+        <Ukrainian>
+            <Text>Катерина II</Text>
+            <Gender>Female</Gender>
+            <Plural>0</Plural>
+        </Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_CETSHWAYO</Tag>
+        <English>Cetshwayo</English>
+        <Spanish>Cetewayo</Spanish>
+        <Korean>세테와요</Korean>
+        <Arabic>سيتشوايو</Arabic>
+        <ChineseSimp>塞奇瓦约</ChineseSimp>
+        <Russian>Кечвайо</Russian>
+        <Ukrainian>Четшвайо</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_CHARLEMAGNE</Tag>
+        <English>Charlemagne</English>
+        <German>
+            <Text>Karl der Große</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </German>
+        <Italian>
+            <Text>Carlo Magno</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Italian>
+        <Spanish>
+            <Text>Carlomagno</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Spanish>
+        <Finnish>Kaarle Suuri</Finnish>
+        <Hungarian>Nagy Károly</Hungarian>
+        <Polish>Karol Wielki</Polish>
+        <Russian>Карл Великий:Карла Великого:Карла Великого:Карлом Великим:Карлу Великому</Russian>
+        <Japanese>シャルルマーニュ</Japanese>
+        <Korean>샤를마뉴</Korean>
+        <ChineseSimp>查理曼</ChineseSimp>
+        <Portuguese>Carlos Magno</Portuguese>
+        <Brazilian>Carlos Magno</Brazilian>
+        <Czech>Karel Veliký</Czech>
+        <Arabic>شارلمان</Arabic>
+        <Catalan>Carlemany</Catalan>
+        <Bulgarian>Карл Велики</Bulgarian>
+        <Ukrainian>Карл I Великий</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_CHARLES_V</Tag>
+        <English>Charles V</English>
+        <French>Charles Quint</French>
+        <German>Charles V.</German>
+        <Italian>Carlo V</Italian>
+        <Spanish>Carlos V</Spanish>
+        <Polish>Karol V</Polish>
+        <Czech>Karel V</Czech>
+        <Danish>Karl V</Danish>
+        <Hungarian>V. Károly</Hungarian>
+        <Korean>샤를 5세</Korean>
+        <Arabic>شارل الخامس</Arabic>
+        <Bulgarian>Карл V</Bulgarian>
+        <Portuguese>Carlos V</Portuguese>
+        <Brazilian>Carlos V</Brazilian>
+        <ChineseSimp>查理五世</ChineseSimp>
+        <Russian>Карл V</Russian>
+        <Turkish>V. Charles</Turkish>
+        <Ukrainian>Карл V</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_CHINESE_LEADER</Tag>
+        <English>Mao Zedong</English>
+        <French>
+            <Text>Mao Tsé-Tung</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </French>
+        <German>
+            <Text>Mao Tse-tung</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </German>
+        <Italian>
+            <Text>Mao Tse Tung</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Italian>
+        <Hungarian>Mao Ce-tung</Hungarian>
+        <Russian>Мао Цзе-дун:Мао Цзе-дуна:Мао Цзе-дуна:Мао Цзе-дуном:Мао Цзе-дуну</Russian>
+        <Japanese>毛沢東</Japanese>
+        <Korean>마오 쩌둥</Korean>
+        <ChineseSimp>毛泽东</ChineseSimp>
+        <Portuguese>
+            <Text>Mao Tsé-Tung</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Portuguese>
+        <Brazilian>Mao Tsé-Tung</Brazilian>
+        <Czech>Mao Ce-tung</Czech>
+        <Arabic>ماو تسي تونغ</Arabic>
+        <Bulgarian>Мао Цзедун</Bulgarian>
+        <Ukrainian>Мао Цзедун</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_CHURCHILL</Tag>
+        <English>Churchill</English>
+        <Russian>Черчилль:Черчилля:Черчиллю:Черчиллем:Черчиллю</Russian>
+        <Japanese>チャーチル</Japanese>
+        <Korean>처칠</Korean>
+        <ChineseSimp>丘吉尔</ChineseSimp>
+        <Arabic>تشرشل</Arabic>
+        <Bulgarian>Чърчил</Bulgarian>
+        <Ukrainian>Черчилль</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_CIV_DESCRIPTION</Tag>
+        <English>%s1_leader of %s2_civ_short_name</English>
+        <French>%s1_leader des %s2_civ_short_name</French>
+        <German>%s1_leader von %s2_civ_short_name</German>
+        <Italian>%s1_leader della civiltà %s2:2_civ_short_name</Italian>
+        <Spanish>%s1_leader de %s2_civ_short_name</Spanish>
+        <Finnish>%s1_leader valtiosta %s2_civ_short_name</Finnish>
+        <Hungarian>%s1_leader, %s2_civ_short_name vezetõje</Hungarian>
+        <Polish>%s1_leader: %s2_civ_short_name</Polish>
+        <Russian>%s1_leader (%s2_civ_short_name)</Russian>
+        <Japanese>%s2_civ_short_nameの%s1_leader</Japanese>
+        <Korean>%s2_civ_short_name의 %s1_leader</Korean>
+        <ChineseSimp>%s2_civ_short_name的%s1_领导</ChineseSimp>
+        <Portuguese>%s1_leader do %s2_civ_short_name</Portuguese>
+        <Brazilian>%s1_leader do %s2_civ_short_name</Brazilian>
+        <Arabic>s1_leader % من % s2_civ_short_name</Arabic>
+        <Catalan>%s1_leader de %s2_civ_short_name</Catalan>
+        <Czech>%s1_leader z %s2_civ_short_name</Czech>
+        <Danish>%s1_leader af %s2_civ_short_name</Danish>
+        <Ukrainian>%s1_leader з %s2_civ_short_name</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_CLEOPATRA</Tag>
+        <English>Cleopatra</English>
+        <German>Kleopatra</German>
+        <Polish>Kleopatra</Polish>
+        <French>Cléopâtre</French>
+        <Czech>Kleopatra</Czech>
+        <Danish>Kleopatra</Danish>
+        <Hungarian>Kleopátra</Hungarian>
+        <Korean>클레오파트라</Korean>
+        <Arabic>كليوباترا</Arabic>
+        <Bulgarian>Клеопатра</Bulgarian>
+        <Portuguese>Cleópatra</Portuguese>
+        <Brazilian>Cleópatra</Brazilian>
+        <ChineseSimp>克里欧佩特拉</ChineseSimp>
+        <Russian>Клеопатра</Russian>
+        <Turkish>Kleopatra</Turkish>
+        <Ukrainian>Клеопатра</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_CYRUS</Tag>
+        <English>Cyrus</English>
+        <French>
+            <Text>Cyrus II</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </French>
+        <German>
+            <Text>Kyrus</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </German>
+        <Italian>
+            <Text>Ciro</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Italian>
+        <Spanish>
+            <Text>Ciro</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Spanish>
+        <Finnish>Kyyros II</Finnish>
+        <Hungarian>Kürosz</Hungarian>
+        <Russian>Кир:Кира:Кира:Киром:Киру</Russian>
+        <Japanese>大キュロス</Japanese>
+        <Korean>키루스</Korean>
+        <ChineseSimp>居鲁士</ChineseSimp>
+        <Portuguese>
+            <Text>Ciro</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Portuguese>
+        <Brazilian>Ciro</Brazilian>
+        <Czech>Kýros</Czech>
+        <Arabic>سايروس</Arabic>
+        <Catalan>Cir</Catalan>
+        <Greek>Κύρος</Greek>
+        <Ukrainian>Кир Великий</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_DARIUS</Tag>
+        <English>Darius I</English>
+        <French>
+            <Text>Darios Ier</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </French>
+        <German>
+            <Text>Dareios I.</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </German>
+        <Italian>
+            <Text>Dario I</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Italian>
+        <Spanish>
+            <Text>Darío I</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Spanish>
+        <Finnish>Dareios I</Finnish>
+        <Hungarian>Dareiosz</Hungarian>
+        <Polish>Dariusz I</Polish>
+        <Russian>Дарий I:Дария I:Дария I:Дарием I:Дарию I</Russian>
+        <Japanese>ダレイオス1世</Japanese>
+        <Korean>다리우스 1세</Korean>
+        <ChineseSimp>大流士一世</ChineseSimp>
+        <Czech>Dareios I.</Czech>
+        <Arabic>داريوس أنا</Arabic>
+        <Greek>Δαρίος ο πρώτος</Greek>
+        <Portuguese>Dario I</Portuguese>
+        <Brazilian>Dario I</Brazilian>
+        <Ukrainian>Дарій I</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_DE_GAULLE</Tag>
+        <English>De Gaulle</English>
+        <Russian>де Голль:де Голля:де Голля:де Голлем:де Голлю</Russian>
+        <Japanese>ド・ゴール</Japanese>
+        <Korean>드 골</Korean>
+        <ChineseSimp>戴高乐</ChineseSimp>
+        <Arabic>ديغول</Arabic>
+        <Ukrainian>Шарль де Голль</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_DEGANAWIDA</Tag>
+        <English>Deganawida</English>
+        <Russian>Деганавида</Russian>
+        <Japanese>デガナウィダ</Japanese>
+        <Korean>데카나위다</Korean>
+        <Arabic>ديجاناويدا</Arabic>
+        <ChineseSimp>德坎纳维达</ChineseSimp>
+        <Ukrainian>Деганавіда</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_DESC_GENERIC</Tag>
+        <English>Leader Description</English>
+        <French>Description du dirigeant</French>
+        <German>Beschreibung Staatsoberhaupt</German>
+        <Italian>Descrizione del leader</Italian>
+        <Spanish>Descripción del líder</Spanish>
+        <Finnish>Johtajan kuvaus</Finnish>
+        <Hungarian>Vezetõ leírása</Hungarian>
+        <Polish>Opis przywódcy</Polish>
+        <Russian>Описание Лидера</Russian>
+        <Japanese>指導者の詳細</Japanese>
+        <Korean>지도자 설명</Korean>
+        <ChineseSimp>领袖详述</ChineseSimp>
+        <Portuguese>Descrição do Líder</Portuguese>
+        <Brazilian>Descrição do Líder</Brazilian>
+        <Danish>Leder beskrivelse</Danish>
+        <Arabic>وصف الزعيم</Arabic>
+        <Catalan>Descripció del líder</Catalan>
+        <Czech>Popis vůdce</Czech>
+        <Turkish>Lider açıklama</Turkish>
+        <Ukrainian>Опис лідера</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_DIDO</Tag>
+        <English>Dido</English>
+        <Czech>Dídó</Czech>
+        <Italian>Didone</Italian>
+        <Korean>디도</Korean>
+        <Arabic>ديدو</Arabic>
+        <Portuguese>Elissa</Portuguese>
+        <Brazilian>Elissa</Brazilian>
+        <ChineseSimp>狄多</ChineseSimp>
+        <Russian>Дидо</Russian>
+        <Ukrainian>Дідо</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_ELIZABETH</Tag>
+        <English>
+            <Text>Elizabeth</Text>
+            <Gender>Female</Gender>
+            <Plural>0</Plural>
+        </English>
+        <French>
+            <Text>Elizabeth</Text>
+            <Gender>Female</Gender>
+            <Plural>0</Plural>
+        </French>
+        <German>
+            <Text>Elizabeth</Text>
+            <Gender>Female</Gender>
+            <Plural>0</Plural>
+        </German>
+        <Italian>
+            <Text>Elisabetta</Text>
+            <Gender>Female</Gender>
+            <Plural>0</Plural>
+        </Italian>
+        <Spanish>
+            <Text>Isabel I</Text>
+            <Gender>Female</Gender>
+            <Plural>0</Plural>
+        </Spanish>
+        <Finnish>
+            <Text>Elisabet I</Text>
+            <Gender>Female</Gender>
+            <Plural>0</Plural>
+        </Finnish>
+        <Hungarian>
+            <Text>I. Erzsébet</Text>
+            <Gender>Female</Gender>
+            <Plural>0</Plural>
+        </Hungarian>
+        <Polish>
+            <Text>Elżbieta</Text>
+            <Gender>Female</Gender>
+            <Plural>0</Plural>
+        </Polish>
+        <Russian>
+            <Text>Елизавета:Елизавету:Елизаветы:Елизаветой:Елизавете</Text>
+            <Gender>Female</Gender>
+            <Plural>0</Plural>
+        </Russian>
+        <Japanese>
+            <Text>エリザベス</Text>
+            <Gender>Female</Gender>
+            <Plural>0</Plural>
+        </Japanese>
+        <Korean>
+            <Text>엘리자베스 1세</Text>
+            <Gender>Female</Gender>
+            <Plural>0</Plural>
+        </Korean>
+        <ChineseSimp>
+            <Text>伊丽莎白</Text>
+            <Gender>Female</Gender>
+            <Plural>0</Plural>
+        </ChineseSimp>
+        <Portuguese>
+            <Text>Elizabete</Text>
+            <Gender>Female</Gender>
+            <Plural>0</Plural>
+        </Portuguese>
+        <Brazilian>
+            <Text>Elizabete</Text>
+            <Gender>Female</Gender>
+            <Plural>0</Plural>
+        </Brazilian>
+        <Czech>
+            <Text>Alžběta</Text>
+            <Gender>Female</Gender>
+            <Plural>0</Plural>
+        </Czech>
+        <Danish>
+            <Text>Elizabeth</Text>
+            <Gender>Female</Gender>
+            <Plural>0</Plural>
+        </Danish>
+        <Arabic>
+            <Text>إليزابيث</Text>
+            <Gender>Female</Gender>
+            <Plural>0</Plural>
+        </Arabic>
+        <Catalan>
+            <Text>Elisabet</Text>
+            <Gender>Female</Gender>
+            <Plural>0</Plural>
+        </Catalan>
+        <Turkish>
+            <Text>Elizabeth</Text>
+            <Gender>Female</Gender>
+            <Plural>0</Plural>
+        </Turkish>
+        <Ukrainian>
+            <Text>Єлизавета II</Text>
+            <Gender>Female</Gender>
+            <Plural>0</Plural>
+        </Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_FRANCO</Tag>
+        <English>Franco</English>
+        <Korean>프랑코</Korean>
+        <Arabic>فرانكو</Arabic>
+        <ChineseSimp>佛朗哥</ChineseSimp>
+        <Russian>Франко</Russian>
+        <Ukrainian>Франко</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_FREDERICK</Tag>
+        <English>Frederick</English>
+        <French>
+            <Text>Frédéric II</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </French>
+        <German>
+            <Text>Friedrich</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </German>
+        <Italian>
+            <Text>Federico</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Italian>
+        <Spanish>
+            <Text>Federico</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Spanish>
+        <Finnish>Fredrik II</Finnish>
+        <Hungarian>I. Frigyes</Hungarian>
+        <Polish>Fryderyk</Polish>
+        <Russian>Фридрих II:Фридриха II:Фридриха II:Фридрихом II:Фридриху II</Russian>
+        <Japanese>フリードリッヒ</Japanese>
+        <Korean>프리드리히 2세</Korean>
+        <ChineseSimp>腓特烈</ChineseSimp>
+        <Portuguese>
+            <Text>Frederico</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Portuguese>
+        <Brazilian>Frederico</Brazilian>
+        <Czech>Fridrich</Czech>
+        <Danish>Frederik</Danish>
+        <Arabic>فريدريك</Arabic>
+        <Catalan>Frederic</Catalan>
+        <Ukrainian>Фредерік</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_GANDHI</Tag>
+        <English>Gandhi</English>
+        <Russian>Ганди:Ганди:Ганди:Ганди:Ганди</Russian>
+        <Japanese>ガンジー</Japanese>
+        <Korean>간디</Korean>
+        <ChineseSimp>甘地</ChineseSimp>
+        <Czech>Gándhí</Czech>
+        <Arabic>غاندي</Arabic>
+        <Greek>Γκάντι</Greek>
+        <Turkish>Gandi</Turkish>
+        <Ukrainian>Ґанді</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_GENGHIS_KHAN</Tag>
+        <English>Genghis Khan</English>
+        <French>
+            <Text>Gengis</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </French>
+        <German>
+            <Text>Dschinghis Khan</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </German>
+        <Spanish>
+            <Text>Gengis Kan</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Spanish>
+        <Finnish>Tsingis-kaani</Finnish>
+        <Hungarian>Dzsingisz kán</Hungarian>
+        <Polish>Czyngis-Chan</Polish>
+        <Russian>Чингисхан:Чингисхана:Чингисхана:Чингисханом:Чингисхану</Russian>
+        <Japanese>チンギス・ハーン</Japanese>
+        <Korean>징기스 칸</Korean>
+        <ChineseSimp>铁木真</ChineseSimp>
+        <Portuguese>
+            <Text>Gengis Khan</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Portuguese>
+        <Brazilian>Gengis Khan</Brazilian>
+        <Czech>Čingischán</Czech>
+        <Danish>Djengis Khan</Danish>
+        <Arabic>جنكيز خان</Arabic>
+        <Catalan>Genguis Khan</Catalan>
+        <Greek>Τζέκινς Χαν</Greek>
+        <Turkish>Cengiz Han</Turkish>
+        <Ukrainian>Чингісхан</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_GILGAMESH</Tag>
+        <English>Gilgamesh</English>
+        <German>
+            <Text>Gilgamesch</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </German>
+        <Hungarian>Gilgames</Hungarian>
+        <Polish>Gilgamesz</Polish>
+        <Russian>Гильгамеш:Гильгамеша:Гильгамеша:Гильгамешем:Гильгамешу</Russian>
+        <Japanese>ギルガメッシュ</Japanese>
+        <Korean>길가메시</Korean>
+        <ChineseSimp>吉尔伽美什</ChineseSimp>
+        <Czech>Gilgameš</Czech>
+        <Arabic>جلجامش</Arabic>
+        <Turkish>Gılgamış</Turkish>
+        <Ukrainian>Гільгамеш</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_HAMMURABI</Tag>
+        <English>Hammurabi</English>
+        <French>
+            <Text>Hammourabi</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </French>
+        <Hungarian>Hammurapi</Hungarian>
+        <Russian>Хаммурапи</Russian>
+        <Japanese>ハンムラビ大王</Japanese>
+        <Korean>함무라비</Korean>
+        <ChineseSimp>汉谟拉比</ChineseSimp>
+        <Portuguese>Hamurabi</Portuguese>
+        <Brazilian>Hamurabi</Brazilian>
+        <Czech>Chammurabi</Czech>
+        <Arabic>حمورابي</Arabic>
+        <Ukrainian>Хамурапі</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_HANNIBAL</Tag>
+        <English>Hannibal</English>
+        <Italian>
+            <Text>Annibale</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Italian>
+        <Spanish>
+            <Text>Aníbal</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Spanish>
+        <Hungarian>Hannibál</Hungarian>
+        <Russian>Ганнибал:Ганнибала:Ганнибала:Ганнибалом:Ганнибалу</Russian>
+        <Japanese>ハンニバル</Japanese>
+        <Korean>한니발</Korean>
+        <ChineseSimp>汉尼拔</ChineseSimp>
+        <Arabic>هانيبال</Arabic>
+        <Portuguese>Haníbal</Portuguese>
+        <Brazilian>Haníbal</Brazilian>
+        <Ukrainian>Ганнібал</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_HATSHEPSUT</Tag>
+        <English>
+            <Text>Hatshepsut</Text>
+            <Gender>Female</Gender>
+            <Plural>0</Plural>
+        </English>
+        <French>
+            <Text>Hatchepsout</Text>
+            <Gender>Female</Gender>
+            <Plural>0</Plural>
+        </French>
+        <German>
+            <Text>Hatshepsut</Text>
+            <Gender>Female</Gender>
+            <Plural>0</Plural>
+        </German>
+        <Italian>
+            <Text>Hatshepsut</Text>
+            <Gender>Female</Gender>
+            <Plural>0</Plural>
+        </Italian>
+        <Spanish>
+            <Text>Hatshepsut</Text>
+            <Gender>Female</Gender>
+            <Plural>0</Plural>
+        </Spanish>
+        <Finnish>
+            <Text>Hatsepsut</Text>
+            <Gender>Female</Gender>
+            <Plural>0</Plural>
+        </Finnish>
+        <Hungarian>
+            <Text>Hatsepszut</Text>
+            <Gender>Female</Gender>
+            <Plural>0</Plural>
+        </Hungarian>
+        <Polish>
+            <Text>Hatszepsut</Text>
+            <Gender>Female</Gender>
+            <Plural>0</Plural>
+        </Polish>
+        <Russian>
+            <Text>Хатшепсут:Хатшепсут:Хатшепсут:Хатшепсут:Хатшепсут</Text>
+            <Gender>Female</Gender>
+            <Plural>0</Plural>
+        </Russian>
+        <Japanese>
+            <Text>ハトシェプスト</Text>
+            <Gender>Female</Gender>
+            <Plural>0</Plural>
+        </Japanese>
+        <Korean>
+            <Text>하트셉수트</Text>
+            <Gender>Female</Gender>
+            <Plural>0</Plural>
+        </Korean>
+        <ChineseSimp>
+            <Text>哈特谢普苏特</Text>
+            <Gender>Female</Gender>
+            <Plural>0</Plural>
+        </ChineseSimp>
+        <Portuguese>
+            <Text>Hatshepsut</Text>
+            <Gender>Female</Gender>
+            <Plural>0</Plural>
+        </Portuguese>
+        <Brazilian>
+            <Text>Hatshepsut</Text>
+            <Gender>Female</Gender>
+            <Plural>0</Plural>
+        </Brazilian>
+        <Czech>
+            <Text>Hatšepsut</Text>
+            <Gender>Female</Gender>
+            <Plural>0</Plural>
+        </Czech>
+        <Danish>
+            <Text>Hatshepsut</Text>
+            <Gender>Female</Gender>
+            <Plural>0</Plural>
+        </Danish>
+        <Arabic>
+            <Text>حتشبسوت</Text>
+            <Gender>Female</Gender>
+            <Plural>0</Plural>
+        </Arabic>
+        <Catalan>
+            <Text>Hatshepsut</Text>
+            <Gender>Female</Gender>
+            <Plural>0</Plural>
+        </Catalan>
+        <Turkish>
+            <Text>Başına</Text>
+            <Gender>Female</Gender>
+            <Plural>0</Plural>
+        </Turkish>
+        <Ukrainian>
+            <Text>Хатшепсут</Text>
+            <Gender>Female</Gender>
+            <Plural>0</Plural>
+        </Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_HENRY_VIII</Tag>
+        <English>Henry VIII</English>
+        <German>Heinrich VIII.</German>
+        <Polish>Henryk VIII</Polish>
+        <Spanish>Enrique VIII</Spanish>
+        <Finnish>Henrik VIII</Finnish>
+        <Hungarian>VIII. Henrik</Hungarian>
+        <Italian>Enrico VIII</Italian>
+        <Russian>Генрих VIII</Russian>
+        <Japanese>ヘンリー8世</Japanese>
+        <Korean>헨리 8세</Korean>
+        <ChineseSimp>亨利八世</ChineseSimp>
+        <Portuguese>Henrique VIII</Portuguese>
+        <Brazilian>Henrique VIII</Brazilian>
+        <Czech>Jindřich VIII</Czech>
+        <Arabic>هنري الثامن</Arabic>
+        <Catalan>Enric VIII</Catalan>
+        <Ukrainian>Генріх VIII</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_HIROHITO</Tag>
+        <English>Hirohito</English>
+        <Korean>쇼와 일왕</Korean>
+        <Arabic>هيروهيتو</Arabic>
+        <ChineseSimp>裕仁天皇</ChineseSimp>
+        <Russian>Хирохито</Russian>
+        <Ukrainian>Хірохіто</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_HUAYNA_CAPAC</Tag>
+        <English>Huayna Capac</English>
+        <Spanish>
+            <Text>Huayna Cápac</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Spanish>
+        <Russian>Уайна Капак:Уайна Капака:Уайна Капака:Уайна Капаком:Уайна Капаке</Russian>
+        <Japanese>ワイナ・カパック</Japanese>
+        <Korean>우아이나 카팍</Korean>
+        <ChineseSimp>怀那·卡帕</ChineseSimp>
+        <Catalan>Huayna Cápac</Catalan>
+        <Portuguese>Huyna Cápac</Portuguese>
+        <Brazilian>Huyna Cápac</Brazilian>
+        <Ukrainian>Уайна Капак</Ukrainian>
+        <Arabic>هواينا كاباك</Arabic>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_ISABELLA</Tag>
+        <English>
+            <Text>Isabella</Text>
+            <Gender>Female</Gender>
+            <Plural>0</Plural>
+        </English>
+        <French>
+            <Text>Isabelle</Text>
+            <Gender>Female</Gender>
+            <Plural>0</Plural>
+        </French>
+        <German>
+            <Text>Isabella</Text>
+            <Gender>Female</Gender>
+            <Plural>0</Plural>
+        </German>
+        <Italian>
+            <Text>Isabella</Text>
+            <Gender>Female</Gender>
+            <Plural>0</Plural>
+        </Italian>
+        <Spanish>
+            <Text>Isabel la Católica</Text>
+            <Gender>Female</Gender>
+            <Plural>0</Plural>
+        </Spanish>
+        <Finnish>
+            <Text>Isabella Katolilainen</Text>
+            <Gender>Female</Gender>
+            <Plural>0</Plural>
+        </Finnish>
+        <French>
+            <Text>Isabella</Text>
+            <Gender>Female</Gender>
+            <Plural>0</Plural>
+        </French>
+        <Hungarian>
+            <Text>Izabella</Text>
+            <Gender>Female</Gender>
+            <Plural>0</Plural>
+        </Hungarian>
+        <Polish>
+            <Text>Izabela</Text>
+            <Gender>Female</Gender>
+            <Plural>0</Plural>
+        </Polish>
+        <Russian>
+            <Text>Изабелла:Изабеллу:Изабеллы:Изабеллой:Изабелле</Text>
+            <Gender>Female</Gender>
+            <Plural>0</Plural>
+        </Russian>
+        <Japanese>
+            <Text>イザベル</Text>
+            <Gender>Female</Gender>
+            <Plural>0</Plural>
+        </Japanese>
+        <Korean>
+            <Text>이사벨라</Text>
+            <Gender>Female</Gender>
+            <Plural>0</Plural>
+        </Korean>
+        <ChineseSimp>
+            <Text>伊莎贝拉</Text>
+            <Gender>Female</Gender>
+            <Plural>0</Plural>
+        </ChineseSimp>
+        <Portuguese>
+            <Text>Isabel</Text>
+            <Gender>Female</Gender>
+            <Plural>0</Plural>
+        </Portuguese>
+        <Brazilian>
+            <Text>Isabel</Text>
+            <Gender>Female</Gender>
+            <Plural>0</Plural>
+        </Brazilian>
+        <Czech>
+            <Text>Isabella</Text>
+            <Gender>Female</Gender>
+            <Plural>0</Plural>
+        </Czech>
+        <Danish>
+            <Text>Isabella</Text>
+            <Gender>Female</Gender>
+            <Plural>0</Plural>
+        </Danish>
+        <Arabic>
+            <Text>إيزابيلا</Text>
+            <Gender>Female</Gender>
+            <Plural>0</Plural>
+        </Arabic>
+        <Catalan>
+            <Text>Isabel la Catòlica</Text>
+            <Gender>Female</Gender>
+            <Plural>0</Plural>
+        </Catalan>
+        <Turkish>
+            <Text>Isabella</Text>
+            <Gender>Female</Gender>
+            <Plural>0</Plural>
+        </Turkish>
+        <Ukrainian>
+            <Text>Ізабелла</Text>
+            <Gender>Female</Gender>
+            <Plural>0</Plural>
+        </Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_IVAN</Tag>
+        <English>Ivan IV</English>
+        <German>Ivan IV.</German>
+        <Polish>Iwan IV Groźny</Polish>
+        <Hungarian>IV. Iván</Hungarian>
+        <Korean>이반 4세</Korean>
+        <Greek>Ιβάν ο τέταρτος</Greek>
+        <ChineseSimp>伊凡四世</ChineseSimp>
+        <Russian>Иван IV Грозный</Russian>
+        <Ukrainian>Іван IV</Ukrainian>
+        <Arabic>إيفان الرابع</Arabic>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_JAYAVARMAN</Tag>
+        <English>Jayavarman VII</English>
+        <German>Jayavarman VII.</German>
+        <Czech>Džajavarman VII.</Czech>
+        <Korean>자야바르만 7세</Korean>
+        <ChineseSimp>闍耶跋摩七世</ChineseSimp>
+        <Russian>Джаяварман VII</Russian>
+        <Ukrainian>Джаяварман VII</Ukrainian>
+        <Arabic>جيافارمان السابع</Arabic>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_JOANOFARC</Tag>
+        <English>Joan of Arc</English>
+        <French>Jeanne d'Arc</French>
+        <German>Jeanne d’Arc</German>
+        <Polish>Joanna d'Arc</Polish>
+        <Spanish>Juana de arco</Spanish>
+        <Czech>Johanka z Arku</Czech>
+        <Danish>Joan D'Arc</Danish>
+        <Hungarian>Jeanne d'Arc</Hungarian>
+        <Italian>Giovanna d'Arco</Italian>
+        <Korean>잔다르크</Korean>
+        <Arabic>جان دارك</Arabic>
+        <Portuguese>Joana d'Arc</Portuguese>
+        <Brazilian>Joana d'Arc</Brazilian>
+        <ChineseSimp>圣女贞德</ChineseSimp>
+        <Russian>Жанна д ' Арк</Russian>
+        <Dutch>Jeanne d'Arc</Dutch>
+        <Ukrainian>Жанна д'Арк</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_JOAO</Tag>
+        <English>Joao II</English>
+        <French>
+            <Text>Jean II de Portugal</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </French>
+        <German>
+            <Text>Joao II.</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </German>
+        <Italian>
+            <Text>Giovanni II</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Italian>
+        <Spanish>
+            <Text>Juan II</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Spanish>
+        <Hungarian>II. János</Hungarian>
+        <Polish>Jan II</Polish>
+        <Russian>Жуан II:Жуана II:Жуана II:Жуаном II:Жуану II</Russian>
+        <Japanese>ジョアン2世</Japanese>
+        <Korean>후앙 2세</Korean>
+        <ChineseSimp>若昂二世</ChineseSimp>
+        <Czech>Jan II.</Czech>
+        <Portuguese>João II</Portuguese>
+        <Brazilian>João II</Brazilian>
+        <Ukrainian>Жуан II</Ukrainian>
+        <Arabic>جواو الثاني</Arabic>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_JULIUS_CAESAR</Tag>
+        <English>Julius Caesar</English>
+        <French>
+            <Text>Jules César</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </French>
+        <German>
+            <Text>Julius Cäsar</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </German>
+        <Italian>
+            <Text>Giulio Cesare</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Italian>
+        <Spanish>
+            <Text>Julio César</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Spanish>
+        <Polish>Juliusz Cezar</Polish>
+        <Russian>Юлий Цезарь:Юлия Цезаря:Юлия Цезаря:Юлием Цезарем:Юлию Цезарю</Russian>
+        <Japanese>ユリウス・カエサル</Japanese>
+        <Korean>율리우스 카이사르</Korean>
+        <ChineseSimp>朱利乌斯·恺撒</ChineseSimp>
+        <Portuguese>
+            <Text>Júlio César</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Portuguese>
+        <Brazilian>Júlio César</Brazilian>
+        <Danish>Julius Cæsar</Danish>
+        <Arabic>يوليوس قيصر</Arabic>
+        <Catalan>Juli Cèsar</Catalan>
+        <Ukrainian>Юлій Цезар</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_JUSTINIAN</Tag>
+        <English>Justinian I</English>
+        <French>
+            <Text>Justinien Ier</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </French>
+        <German>
+            <Text>Justinian I.</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </German>
+        <Italian>
+            <Text>Giustiniano I</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Italian>
+        <Spanish>
+            <Text>Justiniano I</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Spanish>
+        <Finnish>Justinianus I</Finnish>
+        <Hungarian>I. Justinianus</Hungarian>
+        <Polish>Justynian I</Polish>
+        <Russian>Юстиниан I:Юстиниана I:Юстиниана I:Юстинианом I:Юстиниану I</Russian>
+        <Japanese>ユスティニアヌス1世</Japanese>
+        <Korean>유스티니아누스 1세</Korean>
+        <ChineseSimp>查士丁尼一世</ChineseSimp>
+        <Czech>Justinián I.</Czech>
+        <Portuguese>Justiniano I</Portuguese>
+        <Brazilian>Justiniano I</Brazilian>
+        <Turkish>Justinian ben</Turkish>
+        <Ukrainian>Юстініан I</Ukrainian>
+        <Arabic>جستينيان الأول</Arabic>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_KANGXI</Tag>
+        <English>Kangxi</English>
+        <Czech>Kchang-si</Czech>
+        <Korean>강희</Korean>
+        <Arabic>كانغشى</Arabic>
+        <ChineseSimp>康熙</ChineseSimp>
+        <Russian>Канси</Russian>
+        <Ukrainian>Сюаньє</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_KUBLAI_KHAN</Tag>
+        <English>Kublai Khan</English>
+        <French>
+            <Text>Kubilay Khan</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </French>
+        <Spanish>
+            <Text>Kublai Kan</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Spanish>
+        <Finnish>Kublai-kaani</Finnish>
+        <Hungarian>Kubiláj kán</Hungarian>
+        <Polish>Kubilaj Chan</Polish>
+        <Russian>Хубилай-Хан:Хубилай-Хан:Хубилай-Хана:Хубилай-Ханом:Хубилай-Хану</Russian>
+        <Japanese>フビライ・ハーン</Japanese>
+        <Korean>쿠빌라이 칸</Korean>
+        <ChineseSimp>忽必烈</ChineseSimp>
+        <Czech>Kublaj-chán</Czech>
+        <Arabic>قوبلاي خان</Arabic>
+        <Turkish>Kubilay Han</Turkish>
+        <Ukrainian>Хубілай I</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_LENIN</Tag>
+        <English>Lenin</English>
+        <French>Lénine</French>
+        <Korean>레닌</Korean>
+        <Arabic>لينين</Arabic>
+        <Greek>Λένιν</Greek>
+        <ChineseSimp>列宁</ChineseSimp>
+        <Russian>Ленин</Russian>
+        <Ukrainian>Ленін</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_LEONIDAS</Tag>
+        <English>Leonidas I</English>
+        <French>
+            <Text>Léonidas Ier</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </French>
+        <German>
+            <Text>Leonidas I.</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </German>
+        <Italian>
+            <Text>Leonida I</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Italian>
+        <Polish>Leonidas</Polish>
+        <Czech>Leónidás I.</Czech>
+        <Hungarian>I. Leónidasz</Hungarian>
+        <Korean>레오니다스 1세</Korean>
+        <Arabic>ليونيداس الأول</Arabic>
+        <Portuguese>Leônidas I</Portuguese>
+        <Brazilian>Leônidas I</Brazilian>
+        <ChineseSimp>列奥尼达一世</ChineseSimp>
+        <Russian>Леонид I</Russian>
+        <Turkish>Leonidas ben</Turkish>
+        <Ukrainian>Леонід I</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_LINCOLN</Tag>
+        <English>Lincoln</English>
+        <Russian>Линкольн:Линкольна:Линкольна:Линкольном:Линкольну</Russian>
+        <Japanese>リンカーン</Japanese>
+        <Korean>링컨</Korean>
+        <ChineseSimp>林肯</ChineseSimp>
+        <Arabic>لينكولن</Arabic>
+        <Ukrainian>Лінкольн</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_LOUISXIV</Tag>
+        <English>Louis XIV</English>
+        <German>
+            <Text>Ludwig XIV.</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </German>
+        <Italian>
+            <Text>Luigi XIV</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Italian>
+        <Spanish>
+            <Text>Luis XIV</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Spanish>
+        <Finnish>Ludvig XIV</Finnish>
+        <Hungarian>XIV. Lajos</Hungarian>
+        <Polish>Ludwik XIV</Polish>
+        <Russian>Людовик XIV:Людовика XIV:Людовика XIV:Людовиком XIV:Людовику XIV</Russian>
+        <Japanese>ルイ14世</Japanese>
+        <Korean>루이 14세</Korean>
+        <ChineseSimp>路易十四</ChineseSimp>
+        <Portuguese>
+            <Text>Luís XIV</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Portuguese>
+        <Brazilian>Luís XIV</Brazilian>
+        <Czech>Ludvík XIV.</Czech>
+        <Catalan>Lluís XIV</Catalan>
+        <Ukrainian>Людовик XIV</Ukrainian>
+        <Arabic>لويس الرابع عشر</Arabic>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_MANSA_MUSA</Tag>
+        <English>Mansa Musa</English>
+        <French>
+            <Text>Kankan Moussa</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </French>
+        <Spanish>
+            <Text>Kankan Musa</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Spanish>
+        <Russian>Манса Муса:Манса Мусу:Манса Мусы:Манса Мусой:Манса Мусе</Russian>
+        <Japanese>マンサ・ムサ</Japanese>
+        <Korean>만사 무사</Korean>
+        <ChineseSimp>曼沙·穆萨</ChineseSimp>
+        <Arabic>مانسا موسى</Arabic>
+        <Ukrainian>Манса Муса</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_MARCUS</Tag>
+        <English>Marcus Aurelius</English>
+        <Polish>Marek Aureliusz</Polish>
+        <French>Marc Aurèle</French>
+        <Italian>Marco Aurelio</Italian>
+        <Korean>마르쿠스 아우렐리우스</Korean>
+        <Arabic>ماركوس اوريليوس</Arabic>
+        <Portuguese>Marco Aurélio</Portuguese>
+        <Brazilian>Marco Aurélio</Brazilian>
+        <ChineseSimp>马可·奥勒留</ChineseSimp>
+        <Russian>Марк Аврелий</Russian>
+        <Ukrainian>Марк Аврелій</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_MASINISSA</Tag>
+        <English>Masinissa</English>
+        <Spanish>Masinisa</Spanish>
+        <Czech>Massinissa</Czech>
+        <French>Massinissa</French>
+        <Italian>Massinissa</Italian>
+        <Korean>마시니사</Korean>
+        <Arabic>ماسينيسا</Arabic>
+        <ChineseSimp>马西尼萨</ChineseSimp>
+        <Russian>Массинисса</Russian>
+        <Ukrainian>Масинісса</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_MEHMED</Tag>
+        <English>Mehmed II</English>
+        <French>
+            <Text>Mehmet II</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </French>
+        <German>
+            <Text>Mehmet II.</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </German>
+        <Italian>
+            <Text>Maometto II</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Italian>
+        <Spanish>
+            <Text>Mehmet II</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Spanish>
+        <Hungarian>II. Mehmed</Hungarian>
+        <Russian>Мехмед II:Мехмеда II:Мехмеда II:Мехмедом II:Мехмеду II</Russian>
+        <Japanese>メフメド２世</Japanese>
+        <Korean>메메트 2세</Korean>
+        <ChineseSimp>穆罕默德二世</ChineseSimp>
+        <Arabic>محمد الفاتح الثاني</Arabic>
+        <Portuguese>Maomé II</Portuguese>
+        <Brazilian>Maomé II</Brazilian>
+        <Ukrainian>Мехмед II</Ukrainian>
+        <Czech>Mehmed II.</Czech>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_MENELIK</Tag>
+        <English>Menelik II</English>
+        <German>Menelik II.</German>
+        <Russian>Менелик II</Russian>
+        <Japanese>メネリク2世</Japanese>
+        <Korean>메넬리크 2세</Korean>
+        <Arabic>منليك الثاني</Arabic>
+        <Czech>Menelik II.</Czech>
+        <ChineseSimp>孟利尼克二世</ChineseSimp>
+        <Ukrainian>Менелік II</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_MONGKUT</Tag>
+        <English>Mongkut</English>
+        <Russian>Монгкут</Russian>
+        <Japanese>モンクット</Japanese>
+        <Korean>몽쿠트</Korean>
+        <Arabic>منغوكوت</Arabic>
+        <ChineseSimp>拉玛四世</ChineseSimp>
+        <Ukrainian>Монгкут</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_MONTEZUMA</Tag>
+        <English>Montezuma</English>
+        <French>
+            <Text>Moctezuma II</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </French>
+        <Spanish>
+            <Text>Moctezuma</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Spanish>
+        <Hungarian>Montecuma</Hungarian>
+        <Russian>Монтесума:Монтесуму:Монтесумы:Монтесумой:Монтесуме</Russian>
+        <Japanese>モンテスマ</Japanese>
+        <Korean>몬테수마 2세</Korean>
+        <ChineseSimp>蒙特祖玛</ChineseSimp>
+        <Arabic>مونتيزوما</Arabic>
+        <Catalan>Moctezuma</Catalan>
+        <Ukrainian>Монтесума II</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_NAPOLEON</Tag>
+        <English>Napoleon</English>
+        <French>
+            <Text>Napoléon</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </French>
+        <Italian>
+            <Text>Napoleone</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Italian>
+        <Spanish>
+            <Text>Napoleón</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Spanish>
+        <Hungarian>Napóleon</Hungarian>
+        <Russian>Наполеон:Наполеона:Наполеона:Наполеоном:Наполеону</Russian>
+        <Japanese>ナポレオン</Japanese>
+        <Korean>나폴레옹</Korean>
+        <ChineseSimp>拿破仑</ChineseSimp>
+        <Portuguese>
+            <Text>Napoleão</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Portuguese>
+        <Brazilian>Napoleão</Brazilian>
+        <Arabic>نابليون</Arabic>
+        <Catalan>Napoleó</Catalan>
+        <Turkish>Napolyon</Turkish>
+        <Ukrainian>Наполеон</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_NEBUCHADREZZAR</Tag>
+        <English>Nebuchadrezzar II</English>
+        <French>Nabuchodonosor II</French>
+        <German>Nebukadnezar II.</German>
+        <Italian>Nabuccodonosor II</Italian>
+        <Spanish>Nabucodonosor II</Spanish>
+        <Polish>Nabuchodonozor II</Polish>
+        <Finnish>Nebukadnessar II</Finnish>
+        <Hungarian>II. Nabukodonozor</Hungarian>
+        <Russian>Навуходоносор II</Russian>
+        <Japanese>ネブカドネザル２世</Japanese>
+        <Korean>네부카드네자르 2세</Korean>
+        <ChineseSimp>尼布甲尼撒二世</ChineseSimp>
+        <Czech>Nebukadnesar II.</Czech>
+        <Arabic>نيبوتشادريزار الثاني</Arabic>
+        <Portuguese>Nabucodonosor II</Portuguese>
+        <Brazilian>Nabucodonosor II</Brazilian>
+        <Dutch>Nebukadnezar II II</Dutch>
+        <Ukrainian>Навуходоносор II</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_NEFERTITI</Tag>
+        <English>Nefertiti</English>
+        <French>Néfertiti</French>
+        <German>Nofretete</German>
+        <Korean>네페르티티</Korean>
+        <Arabic>نفرتيتي</Arabic>
+        <ChineseSimp>纳费提提</ChineseSimp>
+        <Russian>Нефертити</Russian>
+        <Ukrainian>Нефертіті</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_PACAL</Tag>
+        <English>Pacal II</English>
+        <German>
+            <Text>Pacal II.</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </German>
+        <Italian>
+            <Text>Pakal II</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Italian>
+        <Hungarian>Nagy Pacal</Hungarian>
+        <Polish>Pakal Wielki</Polish>
+        <Russian>Пакаль II:Пакаля II:Пакаля II:Пакалем II:Пакалю II</Russian>
+        <Japanese>パカル2世</Japanese>
+        <Korean>파칼 2세</Korean>
+        <ChineseSimp>帕卡尔二世</ChineseSimp>
+        <Arabic>باسكال الثاني</Arabic>
+        <Czech>Pakal II.</Czech>
+        <Turkish>Paçal II</Turkish>
+        <Ukrainian>Пакаль II</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_PERICLES</Tag>
+        <English>Pericles</English>
+        <French>
+            <Text>Périclès</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </French>
+        <German>
+            <Text>Perikles</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </German>
+        <Italian>
+            <Text>Pericle</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Italian>
+        <Finnish>Perikles</Finnish>
+        <Hungarian>Periklész</Hungarian>
+        <Polish>Perykles</Polish>
+        <Russian>Перикл:Перикла:Перикла:Периклом:Периклу</Russian>
+        <Japanese>ペリクレス</Japanese>
+        <Korean>페리클레스</Korean>
+        <ChineseSimp>伯里克利</ChineseSimp>
+        <Czech>Periklés</Czech>
+        <Arabic>بريكليس</Arabic>
+        <Portuguese>Péricles</Portuguese>
+        <Brazilian>Péricles</Brazilian>
+        <Turkish>Perikles</Turkish>
+        <Ukrainian>Перикл</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_PETER</Tag>
+        <English>Peter</English>
+        <French>
+            <Text>Pierre le Grand</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </French>
+        <Italian>
+            <Text>Pietro</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Italian>
+        <Spanish>
+            <Text>Pedro</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Spanish>
+        <Finnish>Pietari</Finnish>
+        <Hungarian>Nagy Péter</Hungarian>
+        <Polish>Piotr</Polish>
+        <Russian>Петр:Петра:Петра:Петром:Петру</Russian>
+        <Japanese>ピョートル</Japanese>
+        <Korean>표트르 1세</Korean>
+        <ChineseSimp>彼得</ChineseSimp>
+        <Portuguese>
+            <Text>Pedro</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Portuguese>
+        <Brazilian>Pedro</Brazilian>
+        <Arabic>بيتر</Arabic>
+        <Catalan>Pere</Catalan>
+        <Czech>Petr Veliký</Czech>
+        <Ukrainian>Петро</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_QIN_SHI_HUANG</Tag>
+        <English>Qin Shi Huang</English>
+        <French>
+            <Text>Qin Shi Huangdi</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </French>
+        <German>
+            <Text>Qin Shi Huangdi</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </German>
+        <Spanish>
+            <Text>Qin Shi Huangdi</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Spanish>
+        <Finnish>Qin Shi Huangdi</Finnish>
+        <Hungarian>Csin Si Huang-ti</Hungarian>
+        <Russian>Цинь Ши-хуан-ди:Цинь Ши-хуан-ди:Цинь Ши-хуан-ди:Цинь Ши-хуан-ди:Цинь Ши-хуан-ди</Russian>
+        <Japanese>始皇帝</Japanese>
+        <Korean>진시황</Korean>
+        <ChineseSimp>嬴政</ChineseSimp>
+        <Czech>Čchin Š'-chuang-ti</Czech>
+        <Arabic>تشين شي هوانغ</Arabic>
+        <Catalan>Qin Shi Huangdi</Catalan>
+        <Ukrainian>Цінь Ши Хуан-ді</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_RAGNAR</Tag>
+        <English>Ragnar</English>
+        <Russian>Рагнар:Рагнара:Рагнара:Рагнаром:Рагнару</Russian>
+        <Japanese>ラグナル</Japanese>
+        <Korean>라그나르</Korean>
+        <ChineseSimp>雷格那</ChineseSimp>
+        <Danish>Regnar</Danish>
+        <Arabic>راغنار</Arabic>
+        <Ukrainian>Рагнар</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_RAMESSES</Tag>
+        <English>Ramesses II</English>
+        <French>
+            <Text>Ramsès II</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </French>
+        <German>
+            <Text>Ramses II.</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </German>
+        <Italian>
+            <Text>Ramses II</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Italian>
+        <Spanish>
+            <Text>Ramsés II</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Spanish>
+        <Finnish>Ramses II</Finnish>
+        <Hungarian>II. Ramszesz </Hungarian>
+        <Polish>Ramzes II</Polish>
+        <Russian>Рамзес II:Рамзеса II:Рамзеса II:Рамзесом II:Рамзесу II</Russian>
+        <Japanese>ラムセス２世</Japanese>
+        <Korean>람세스 2세</Korean>
+        <ChineseSimp>拉美西斯二世</ChineseSimp>
+        <Czech>Ramesse II</Czech>
+        <Danish>Ramses II</Danish>
+        <Arabic>رمسيس الثاني</Arabic>
+        <Portuguese>Ramsés II</Portuguese>
+        <Brazilian>Ramsés II</Brazilian>
+        <Turkish>Ramses II</Turkish>
+        <Ukrainian>Рамсес II</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_RAMKHAM</Tag>
+        <English>Ramkhamhaeng</English>
+        <Russian>Рама Камхенг</Russian>
+        <Japanese>ラムカムヘーン</Japanese>
+        <Korean>람캄행</Korean>
+        <Arabic>بامخامهانغ</Arabic>
+        <ChineseSimp>兰坎亨</ChineseSimp>
+        <Ukrainian>Рамакхамхаенг</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_RICHELIEU</Tag>
+        <English>Richelieu</English>
+        <German>Duc de Richelieu</German>
+        <Korean>리슐리외</Korean>
+        <Arabic>ريشيليو</Arabic>
+        <ChineseSimp>黎塞留</ChineseSimp>
+        <Russian>Ришелье</Russian>
+        <Ukrainian>Рішельє</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_ROOSEVELT</Tag>
+        <English>Roosevelt</English>
+        <Russian>Рузвельт:Рузвельта:Рузвельта:Рузвельтом:Рузвельту</Russian>
+        <Japanese>ルーズヴェルト</Japanese>
+        <Korean>루즈벨트</Korean>
+        <ChineseSimp>罗斯福</ChineseSimp>
+        <Arabic>روزفلت</Arabic>
+        <Ukrainian>Рузвельт</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_SALADIN</Tag>
+        <English>Saladin</English>
+        <Italian>
+            <Text>Saladino</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Italian>
+        <Spanish>
+            <Text>Saladino</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Spanish>
+        <Hungarian>Szaladin</Hungarian>
+        <Polish>Saladyn</Polish>
+        <Russian>Салах ад-Дин:Салах ад-Дина:Салах ад-Дина:Салах ад-Дином:Салах ад-Дину</Russian>
+        <Japanese>サラディン</Japanese>
+        <Korean>살라흐 앗 딘</Korean>
+        <ChineseSimp>萨拉丁</ChineseSimp>
+        <Portuguese>
+            <Text>Saladino</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Portuguese>
+        <Brazilian>Saladino</Brazilian>
+        <Arabic>صلاح الدين</Arabic>
+        <Catalan>Saladí</Catalan>
+        <Turkish>Selahaddin Eyyubi</Turkish>
+        <Ukrainian>Саладін</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_SEJONG</Tag>
+        <English>Sejong</English>
+        <Czech>Sedžong</Czech>
+        <French>Sejong le Grand</French>
+        <Korean>세종대왕</Korean>
+        <Arabic>سيجونغ</Arabic>
+        <Polish>Sejong Wielki</Polish>
+        <ChineseSimp>世宗大王</ChineseSimp>
+        <Russian>Сечжон</Russian>
+        <Ukrainian>Седжон</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_SELASSIE</Tag>
+        <English>Selassie I</English>
+        <German>Selassie I.</German>
+        <French>Sélassié I</French>
+        <Russian>Селасси I</Russian>
+        <Japanese>セラシエ1世</Japanese>
+        <Korean>셀라시에 1세</Korean>
+        <Italian>Hailé Selassié</Italian>
+        <ChineseSimp>海尔·塞拉西一世</ChineseSimp>
+        <Ukrainian>Селассіє I</Ukrainian>
+        <Arabic>هيلا سيلاسي</Arabic>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_SHAKA</Tag>
+        <English>Shaka</English>
+        <French>
+            <Text>Chaka</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </French>
+        <Spanish>
+            <Text>Chaka</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Spanish>
+        <Polish>Czaka</Polish>
+        <Russian>Шака:Шаку:Шаки:Шакой:Шаке</Russian>
+        <Japanese>シャカ</Japanese>
+        <Korean>샤카</Korean>
+        <ChineseSimp>沙卡</ChineseSimp>
+        <Czech>Šaka</Czech>
+        <Arabic>شاكا</Arabic>
+        <Ukrainian>Шака</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_SITTING_BULL</Tag>
+        <English>Sitting Bull</English>
+        <Italian>
+            <Text>Toro Seduto</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Italian>
+        <Spanish>
+            <Text>Toro Sentado</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Spanish>
+        <Finnish>Istuva Härkä</Finnish>
+        <Hungarian>Ülõ Bika</Hungarian>
+        <Polish>Siedzácy Byk</Polish>
+        <Russian>Сидящий Бык:Сидящего Быка:Сидящего Быка:Сидящим Быком:Сидящему Быку</Russian>
+        <Japanese>シッティング・ブル</Japanese>
+        <Korean>타탕카 이요타케</Korean>
+        <ChineseSimp>坐牛</ChineseSimp>
+        <Czech>Sedící Býk</Czech>
+        <Portuguese>Touro Sentado</Portuguese>
+        <Brazilian>Touro Sentado</Brazilian>
+        <Turkish>Oturan Boğa</Turkish>
+        <Ukrainian>Сидячий Бик</Ukrainian>
+        <Arabic>الثور الجالس</Arabic>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_STALIN</Tag>
+        <English>Stalin</English>
+        <French>
+            <Text>Staline</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </French>
+        <Hungarian>Sztálin</Hungarian>
+        <Russian>Иосиф Сталин</Russian>
+        <Japanese>スターリン</Japanese>
+        <Korean>스탈린</Korean>
+        <ChineseSimp>斯大林</ChineseSimp>
+        <Arabic>ستالين</Arabic>
+        <Ukrainian>Сталін</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_SULEIMAN</Tag>
+        <English>Suleiman</English>
+        <French>
+            <Text>Soliman</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </French>
+        <German>
+            <Text>Süleyman I.</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </German>
+        <Italian>
+            <Text>Solimano</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Italian>
+        <Spanish>
+            <Text>Solimán</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Spanish>
+        <Hungarian>Szulejmán</Hungarian>
+        <Polish>Sulejman</Polish>
+        <Russian>Сулейман:Сулеймана:Сулеймана:Сулейманом:Сулейману</Russian>
+        <Japanese>スレイマン</Japanese>
+        <Korean>쉴레이만 1세</Korean>
+        <ChineseSimp>苏莱曼</ChineseSimp>
+        <Czech>Sulejman</Czech>
+        <Arabic>سليمان</Arabic>
+        <Portuguese>Solimão</Portuguese>
+        <Brazilian>Solimão</Brazilian>
+        <Turkish>Kanuni Sultan Süleyman</Turkish>
+        <Ukrainian>Сулейман</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_SUPPI</Tag>
+        <English>Suppiluliuma</English>
+        <Russian>Суппилулиума</Russian>
+        <Japanese>スッピルリウマ</Japanese>
+        <Korean>수필률리우마</Korean>
+        <Spanish>Shubiluliuma</Spanish>
+        <Arabic>سوبيلوليوما</Arabic>
+        <ChineseSimp>苏庇路里乌玛一世</ChineseSimp>
+        <Ukrainian>Суппілуліума</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_SURYAVARMAN</Tag>
+        <English>Suryavarman II</English>
+        <German>
+            <Text>Suryavarman II.</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </German>
+        <Hungarian>II. Szurjavarman</Hungarian>
+        <Polish>Surjawarman II</Polish>
+        <Russian>Сурьяварман II:Сурьявармана II:Сурьявармана II:Сурьяварманом II:Сурьяварману II</Russian>
+        <Japanese>スーリヤヴァルマン2世</Japanese>
+        <Korean>수리야바르만 2세</Korean>
+        <ChineseSimp>苏耶跋摩二世</ChineseSimp>
+        <Czech>Súrjavarman II.</Czech>
+        <Arabic>سوريافارمان الثاني</Arabic>
+        <Ukrainian>Сур'яварман II</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_SVEIN</Tag>
+        <English>Svein Forkbeard</English>
+        <French>
+            <Text>Sweyn à la barbe-fourchue</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </French>
+        <German>
+            <Text>Sven Gabelbart</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </German>
+        <Italian>
+            <Text>Sven Barbaforcuta</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Italian>
+        <Spanish>
+            <Text>Svein Barba Bifurcada</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Spanish>
+        <Finnish>Sven Haaraparta</Finnish>
+        <Hungarian>Villásszakállú Svend</Hungarian>
+        <Polish>Svein Widłobrody</Polish>
+        <Russian>Свейн Вилобородый:Свейна Вилобородого:Свейна Вилобородого:Свейном Вилобородым:Свейну Вилобородому</Russian>
+        <Japanese>スヴェン・フォークビアード</Japanese>
+        <Korean>스베인 포트비어드</Korean>
+        <ChineseSimp>八字胡斯维因</ChineseSimp>
+        <Portuguese>
+            <Text>Svein Barba Bifurcada</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Portuguese>
+        <Brazilian>Svein Barba Bifurcada</Brazilian>
+        <Danish>Svend Tveskæg</Danish>
+        <Arabic>سفين فوركبيرد</Arabic>
+        <Catalan>Svein Barba Bifurcada</Catalan>
+        <Czech>Sven Vidlí vous</Czech>
+        <Ukrainian>Свен I Вилобородий</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_THEODORA</Tag>
+        <English>Theodora</English>
+        <French>Théodora</French>
+        <Italian>Teodora</Italian>
+        <Polish>Teodora</Polish>
+        <Korean>테오도라</Korean>
+        <Arabic>ثيودورا</Arabic>
+        <Portuguese>Teodora</Portuguese>
+        <Brazilian>Teodora</Brazilian>
+        <ChineseSimp>狄奥多拉皇后</ChineseSimp>
+        <Russian>Феодора</Russian>
+        <Ukrainian>Феодора</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_TOKUGAWA</Tag>
+        <English>Tokugawa</English>
+        <French>
+            <Text>Tokugawa Ieyasu</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </French>
+        <Finnish>Tokugawa Ieyasu</Finnish>
+        <Russian>Токугава:Токугавы:Токугавы:Токугавой:Токугаве</Russian>
+        <Japanese>徳川家康</Japanese>
+        <Korean>도쿠가와</Korean>
+        <ChineseSimp>德川家康</ChineseSimp>
+        <Arabic>توكوغاوا</Arabic>
+        <Catalan>Tokugawa Ieyasu</Catalan>
+        <Ukrainian>Токуґава</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_VICTORIA</Tag>
+        <English>
+            <Text>Victoria</Text>
+            <Gender>Female</Gender>
+            <Plural>0</Plural>
+        </English>
+        <French>
+            <Text>Victoria</Text>
+            <Gender>Female</Gender>
+            <Plural>0</Plural>
+        </French>
+        <German>
+            <Text>Victoria</Text>
+            <Gender>Female</Gender>
+            <Plural>0</Plural>
+        </German>
+        <Italian>
+            <Text>Vittoria</Text>
+            <Gender>Female</Gender>
+            <Plural>0</Plural>
+        </Italian>
+        <Spanish>
+            <Text>Victoria</Text>
+            <Gender>Female</Gender>
+            <Plural>0</Plural>
+        </Spanish>
+        <Finnish>
+            <Text>Viktoria</Text>
+            <Gender>Female</Gender>
+            <Plural>0</Plural>
+        </Finnish>
+        <Hungarian>
+            <Text>Viktória</Text>
+            <Gender>Female</Gender>
+            <Plural>0</Plural>
+        </Hungarian>
+        <Polish>
+            <Text>Wiktoria</Text>
+            <Gender>Female</Gender>
+            <Plural>0</Plural>
+        </Polish>
+        <Russian>
+            <Text>Виктория:Викторию:Виктории:Викторией:Виктории</Text>
+            <Gender>Female</Gender>
+            <Plural>0</Plural>
+        </Russian>
+        <Japanese>
+            <Text>ヴィクトリア</Text>
+            <Gender>Female</Gender>
+            <Plural>0</Plural>
+        </Japanese>
+        <Korean>
+            <Text>빅토리아</Text>
+            <Gender>Female</Gender>
+            <Plural>0</Plural>
+        </Korean>
+        <ChineseSimp>
+            <Text>维多利亚</Text>
+            <Gender>Female</Gender>
+            <Plural>0</Plural>
+        </ChineseSimp>
+        <Portuguese>
+            <Text>Vitória</Text>
+            <Gender>Female</Gender>
+            <Plural>0</Plural>
+        </Portuguese>
+        <Brazilian>
+            <Text>Vitória</Text>
+            <Gender>Female</Gender>
+            <Plural>0</Plural>
+        </Brazilian>
+        <Danish>
+            <Text>Victoria</Text>
+            <Gender>Female</Gender>
+            <Plural>0</Plural>
+        </Danish>
+        <Arabic>
+            <Text>فيكتوريا</Text>
+            <Gender>Female</Gender>
+            <Plural>0</Plural>
+        </Arabic>
+        <Catalan>
+            <Text>Victòria</Text>
+            <Gender>Female</Gender>
+            <Plural>0</Plural>
+        </Catalan>
+        <Czech>
+            <Text>Viktorie</Text>
+            <Gender>Female</Gender>
+            <Plural>0</Plural>
+        </Czech>
+        <Turkish>
+            <Text>Victoria</Text>
+            <Gender>Female</Gender>
+            <Plural>0</Plural>
+        </Turkish>
+        <Ukrainian>
+            <Text>Вікторія</Text>
+            <Gender>Female</Gender>
+            <Plural>0</Plural>
+        </Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_WANGKON</Tag>
+        <English>Wang Kon</English>
+        <French>
+            <Text>Wang Geon</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </French>
+        <Hungarian>Vang Kon</Hungarian>
+        <Russian>Ван Гон:Ван Гона:Ван Гона:Ван Гоном:Ван Гону</Russian>
+        <Japanese>王建</Japanese>
+        <Korean>왕건</Korean>
+        <ChineseSimp>王建</ChineseSimp>
+        <Arabic>كون وانغ</Arabic>
+        <Ukrainian>Ван Гон</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_WASHINGTON</Tag>
+        <English>Washington</English>
+        <Polish>Waszyngton</Polish>
+        <Russian>Вашингтон:Вашингтона:Вашингтона:Вашингтоном:Вашингтону</Russian>
+        <Japanese>ワシントン</Japanese>
+        <Korean>워싱턴</Korean>
+        <ChineseSimp>华盛顿</ChineseSimp>
+        <Arabic>واشنطن</Arabic>
+        <Portuguese>George Washington</Portuguese>
+        <Brazilian>George Washington</Brazilian>
+        <Ukrainian>Вашингтон</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_WILHELMINA</Tag>
+        <English>Wilhelmina</English>
+        <French>Wilhelmine</French>
+        <Italian>Guglielmina</Italian>
+        <Korean>빌헬미나</Korean>
+        <Arabic>ويلهلمينا</Arabic>
+        <Czech>Vilemína</Czech>
+        <Portuguese>Guilhermina</Portuguese>
+        <Brazilian>Guilhermina</Brazilian>
+        <ChineseSimp>威廉明娜</ChineseSimp>
+        <Russian>Вильгельмина</Russian>
+        <Ukrainian>Вільгельміна</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_WILLEM_VAN_ORANJE</Tag>
+        <English>Willem van Oranje</English>
+        <French>
+            <Text>Guillaume d'Orange</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </French>
+        <German>
+            <Text>Wilhelm von Oranien</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </German>
+        <Italian>
+            <Text>Guglielmo d'Orange</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Italian>
+        <Spanish>
+            <Text>Guillermo de Orange</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Spanish>
+        <Finnish>Vilhelm I Vaitelias</Finnish>
+        <Hungarian>Orániai Vilmos</Hungarian>
+        <Polish>Wilhelm I Orański</Polish>
+        <Russian>Вильгельм Оранский:Вильгельма Оранского:Вильгельма Оранского:Вильгельмом Оранским:Вильгельму Оранскому</Russian>
+        <Japanese>オラニエ公ヴィレム1世</Japanese>
+        <Korean>빌렘 반 오라녜</Korean>
+        <ChineseSimp>威廉·奥兰治</ChineseSimp>
+        <Czech>Vilém Oranžský</Czech>
+        <Arabic>ويليم فإن أورنج</Arabic>
+        <Portuguese>Guilherme I de Orange</Portuguese>
+        <Brazilian>Guilherme I de Orange</Brazilian>
+        <Ukrainian>Вільгельм I Оранський</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_WU</Tag>
+        <English>Wu</English>
+        <Korean>우</Korean>
+        <Arabic>وو</Arabic>
+        <ChineseSimp>武则天</ChineseSimp>
+        <Russian>Ву</Russian>
+        <Ukrainian>Ву</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_LEADER_ZARA_YAQOB</Tag>
+        <English>Zara Yaqob</English>
+        <French>
+            <Text>Zara Yacoub</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </French>
+        <Spanish>
+            <Text>Zara Yakub</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Spanish>
+        <Polish>Zera Jaykob</Polish>
+        <Russian>Зара Якуб:Зара Якуба:Зара Якуба:Зара Якубом:Зара Якубу</Russian>
+        <Japanese>ザラ･ヤコブ</Japanese>
+        <Korean>자라 야콥</Korean>
+        <ChineseSimp>札拉·雅各布</ChineseSimp>
+        <Arabic>زارا يعقوب</Arabic>
+        <Ukrainian>Зара Якоб</Ukrainian>
+    </TEXT>
+</Civ4GameText>

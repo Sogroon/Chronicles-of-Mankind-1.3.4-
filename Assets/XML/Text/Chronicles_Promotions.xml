@@ -1,0 +1,183 @@
+ <?xml version='1.0' encoding='utf-8'?>
+<!-- Sid Meier's Civilization 4 Beyond the Sword -->
+<!-- Modified by the World of Civilization Team -->
+<!-- Game Text Path -->
+<!-- -->
+<Civ4GameText xmlns="http://www.firaxis.com" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.firaxis.com ../Schema/Civ4Gametext.xsd">
+	<TEXT>
+		<Tag>TXT_KEY_PROMOTION_HUNTER</Tag>
+		<English>Hunter I</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_PROMOTION_HUNTER2</Tag>
+		<English>Hunter II</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_PROMOTION_HUNTER3</Tag>
+		<English>Hunter III</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_PROMOTION_WARRIOR_CODE</Tag>
+		<English>Warrior Code</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_PROMOTION_CONSCRIPT</Tag>
+		<English>Conscript</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_PROMOTION_MERCENARY</Tag>
+		<English>Mercenary</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_PROMOTION_HERMIT</Tag>
+		<English>Hermit</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_PROMOTION_WARDEN</Tag>
+		<English>Warden</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_PROMOTION_VALOR</Tag>
+		<English>Valor</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_PROMOTION_PROFESSIONAL</Tag>
+		<English>Professional</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_PROMOTION_PATRIOT</Tag>
+		<English>Patriot</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_PROMOTION_INSURGENT</Tag>
+		<English>Insurgent</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_PROMOTION_SYNCHRONIZED_DEFENSES</Tag>
+		<English>Synchronized Defenses</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_PROMOTION_PIOUS</Tag>
+		<English>Pious</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_PROMOTION_FAMOUS</Tag>
+		<English>Famous</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_PROMOTION_DEVOUT</Tag>
+		<English>Devout</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_PROMOTION_ANKH</Tag>
+		<English>Ankh</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_PROMOTION_NATIVE_JUNGLE</Tag>
+		<English>Native to Jungle</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_PROMOTION_NATIVE_FOREST</Tag>
+		<English>Native to Forest</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_PROMOTION_NATIVE_BAMBOO</Tag>
+		<English>Native to Bamboo</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_PROMOTION_NATIVE_FLOOD_PLAINS</Tag>
+		<English>Native to Flood Plains</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_PROMOTION_NATIVE_SWAMP</Tag>
+		<English>Native to Swamp</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_PROMOTION_NATIVE_DESERT</Tag>
+		<English>Native to Desert</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_PROMOTION_NATIVE_GRASS</Tag>
+		<English>Native to Grass</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_PROMOTION_NATIVE_PLAINS</Tag>
+		<English>Native to Plains</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_PROMOTION_NATIVE_TUNDRA</Tag>
+		<English>Native to Tundra</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_PROMOTION_NATIVE_SNOW</Tag>
+		<English>Native to Snow</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_PROMOTION_NATIVE_MARSH</Tag>
+		<English>Native to Marsh</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_PROMOTION_NATIVE_SAVANNA</Tag>
+		<English>Native to Savannah</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_PROMOTION_NATIVE_SCRUB</Tag>
+		<English>Native to Scrub</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_PROMOTION_BEDUIN</Tag>
+		<English>Beduin</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_PROMOTION_ESKIMO</Tag>
+		<English>Eskimo</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_PROMOTION_BRAVE</Tag>
+		<English>Brave</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_PROMOTION_WRATH_OF_SET</Tag>
+			<English>Wrath of Set</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_PROMOTION_MJOLNR</Tag>
+			<English>Mjölnr</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_PROMOTION_OLYMPIC</Tag>
+			<English>Olympic Parentage</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_PROMOTION_SEDUCTION1</Tag>
+			<English>Seduction I</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_PROMOTION_SEDUCTION2</Tag>
+			<English>Seduction II</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_PROMOTION_SEDUCTION3</Tag>
+			<English>Seduction III</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_PROMOTION_SURVIVAL</Tag>
+			<English>Wanderer</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_PROMOTION_CANYON_WARRIOR</Tag>
+			<English>Canyon Warrior</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_PROMOTION_WEATHER_EFFECT_DAMAGE_REDUCTION</Tag>
+			<English>Reduces damage taken from %s2 by %d1 per turn</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_PROMOTION_WEATHER_EFFECT_ATTACK</Tag>
+		<English>[ICON_BULLET] %d1%% chance to create %s2 on the attacked tile</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_PROMOTION_WEATHER_EFFECT_ATTACK_RANGE</Tag>
+		<English>[ICON_BULLET] %d1%% chance to create %s2 within %d3 tiles of the attacked tile</English>
+	</TEXT>
+</Civ4GameText>

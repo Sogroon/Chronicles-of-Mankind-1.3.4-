@@ -1,0 +1,16 @@
+<?xml version="1.0"?>
+<!-- Sid Meier's Civilization 4 Beyond the Sword -->
+<!-- Modified by the Civ Gold Team -->
+<!-- -->
+<Civ4ArtDefines xmlns="x-schema:ChiangKaiShek_CIV4ArtDefinesSchema.xml">
+	<LeaderheadArtInfos>
+		<LeaderheadArtInfo>
+			<Type>ART_DEF_LEADER_CHIANG</Type>
+			<Button>art/ChiangKaiSheck/chiang.dds</Button>
+			<NIF>art/ChiangKaiSheck/chiang2.nif</NIF>
+			<KFM>art/ChiangKaiSheck/wang_kon.kfm</KFM>
+			<NoShaderNIF>art/ChiangKaiSheck/chiang2.nif</NoShaderNIF>
+			<BackgroundKFM>art/ChiangKaiSheck/wang_kon_BG.kfm</BackgroundKFM>
+		</LeaderheadArtInfo>
+	</LeaderheadArtInfos>
+</Civ4ArtDefines>

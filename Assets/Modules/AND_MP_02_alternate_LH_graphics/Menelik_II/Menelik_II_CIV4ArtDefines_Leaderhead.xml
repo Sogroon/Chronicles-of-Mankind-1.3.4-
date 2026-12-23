@@ -1,0 +1,16 @@
+<?xml version="1.0"?>
+<!-- Sid Meier's Civilization 4 Beyond the Sword -->
+<!-- Modified by the Civ Gold Team -->
+<!-- -->
+<Civ4ArtDefines xmlns="x-schema:Menelik_II_CIV4ArtDefinesSchema.xml">
+	<LeaderheadArtInfos>
+		<LeaderheadArtInfo>
+			<Type>ART_DEF_LEADER_MENELIK</Type>
+			<Button>art/Menelik_II/Menelik_Button.dds</Button>
+			<NIF>art/Menelik_II/Charlemagne.nif</NIF>
+			<KFM>art/Menelik_II/Charlemagne.kfm</KFM>
+			<NoShaderNIF>art/Menelik_II/Charlemagne_NONSHADER.nif</NoShaderNIF>
+			<BackgroundKFM>art/Menelik_II/Charlemagne_BG.kfm</BackgroundKFM>
+		</LeaderheadArtInfo>
+	</LeaderheadArtInfos>
+</Civ4ArtDefines>

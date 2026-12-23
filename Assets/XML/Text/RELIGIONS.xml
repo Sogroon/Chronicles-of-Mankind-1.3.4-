@@ -1,0 +1,1682 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Civ4GameText>
+    <TEXT>
+        <Tag>TXT_KEY_RELIGION_ALL_CITIES</Tag>
+        <English>All Cities (if State [ICON_RELIGION])</English>
+        <French>Toutes les villes (si [ICON_RELIGION] d'état)[SPACE]</French>
+        <German>Alle Städte (bei Staatsreligion [ICON_RELIGION])</German>
+        <Italian>Tutte le città (se c'è la religione ufficiale [ICON_RELIGION])</Italian>
+        <Spanish>Todas las ciudades (si hay [ICON_RELIGION])</Spanish>
+        <Finnish>Kaikki kaupungit (jos valtion [ICON_RELIGION])</Finnish>
+        <Hungarian>Minden város (ha az állami [ICON_RELIGION] követője)</Hungarian>
+        <Polish>Wszystkie miasta (jeëeli religiá państwowá jest [ICON_RELIGION])</Polish>
+        <Russian>Все города (если [ICON_RELIGION] государственная)</Russian>
+        <Japanese>全都市 （国教 [ICON_RELIGION]の場合）</Japanese>
+        <Korean>모든 도시 (국교[ICON_RELIGION] 일때)</Korean>
+        <ChineseSimp>所有城市(如为官方[ICON_RELIGION])</ChineseSimp>
+        <Danish>Alle byer (hvis stats [ICON_RELIGION])</Danish>
+        <Portuguese>Todas as Cidades (Se [ICON_RELIGION] Oficial):</Portuguese>
+        <Brazilian>Todas as Cidades (Se [ICON_RELIGION] Oficial)</Brazilian>
+        <Czech>Všechna města (pokud je státním [ICON_RELIGION])</Czech>
+        <Arabic>جميع المدن (if State [ICON_RELIGION])</Arabic>
+        <Catalan>Totes les ciutats (si hi ha [ICON_RELIGION] oficial)</Catalan>
+        <Turkish>Her Şehir (Eğer [ICON_RELIGION] Olursa)</Turkish>
+        <Dutch>Alle steden (if State [ICON_RELIGION])</Dutch>
+        <Ukrainian>Всі міста (якщо державна [ICON_RELIGION])</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_RELIGION_ASATRU</Tag>
+        <English>Asatru</English>
+        <French>Forn Sior</French>
+        <Danish>Asatro</Danish>
+        <Czech>Ásatrú</Czech>
+        <German>Germanisches Neuheidentum</German>
+        <Italian>Ásatrú</Italian>
+        <Korean>아스트루</Korean>
+        <Arabic>أسترو</Arabic>
+        <Russian>Асатру</Russian>
+        <ChineseSimp>北欧神系</ChineseSimp>
+        <Hungarian>Ásatrú</Hungarian>
+        <Ukrainian>Асатру</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_RELIGION_BIRTH_RATE_MOD</Tag>
+        <English>%D1%% [ICON_GREATPEOPLE] Birth Rate</English>
+        <French>Taux de natalité [ICON_GREATPEOPLE] %D1%%</French>
+        <German>%D1%% Geburtenrate [ICON_GREATPEOPLE]</German>
+        <Italian>%D1%% [ICON_GREATPEOPLE] tasso di natalità</Italian>
+        <Spanish>%D1%% a la tasa de natalidad de [ICON_GREATPEOPLE]</Spanish>
+        <Finnish>%D1%% [ICON_GREATPEOPLE] syntyvyys</Finnish>
+        <Hungarian>%D1%% [ICON_GREATPEOPLE] születési ráta</Hungarian>
+        <Polish>%D1%% do tempa narodzin [ICON_GREATPEOPLE]</Polish>
+        <Russian>%D1%% уровень рождаемости [ICON_GREATPEOPLE]</Russian>
+        <Czech>%D1%% výskytu [ICON_GREATPEOPLE]</Czech>
+        <Japanese>[ICON_GREATPEOPLE] 出生率%D1%%</Japanese>
+        <Korean>출생률 %D1%% [ICON_GREATPEOPLE]</Korean>
+        <ChineseSimp>%D1%%[ICON_GREATPEOPLE]出现几率</ChineseSimp>
+        <Portuguese>%D1%% à Taxa de Natalidade de [ICON_GREATPEOPLE]</Portuguese>
+        <Brazilian>Taxa de Natalidade de [ICON_GREATPEOPLE]: %D1%%</Brazilian>
+        <Arabic>%D1%% [ICON_GREATPEOPLE] معدل المواليد</Arabic>
+        <Catalan>%D1%% a la taxa de natalitat de [ICON_GREATPEOPLE]</Catalan>
+        <Danish>% D1 %% [ICON_GREATPEOPLE] fødselsrate</Danish>
+        <Turkish>% D1 %% [ICON_GREATPEOPLE] Doğum Oranı</Turkish>
+        <Dutch>%D1%% [ICON_GREATPEOPLE] Geboortecijfer</Dutch>
+        <Ukrainian>%D1%% [ICON_GREATPEOPLE] Рівень народжуваності</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_RELIGION_BUDDHISM</Tag>
+        <English>Buddhism</English>
+        <French>
+            <Text>Bouddhisme</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </French>
+        <German>
+            <Text>Buddhismus</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </German>
+        <Italian>
+            <Text>Buddismo:Buddista</Text>
+            <Gender>Male:Female</Gender>
+            <Plural>0</Plural>
+        </Italian>
+        <Spanish>
+            <Text>Budismo</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Spanish>
+        <Finnish>buddhalaisuus:buddhalaisuuden:buddhalaisuutta:buddhalaisuuteen</Finnish>
+        <Hungarian>Buddhista vallás</Hungarian>
+        <Polish>Buddyzm</Polish>
+        <Russian>Буддизм:Буддизм:Буддизма:Буддизмом:Буддизму</Russian>
+        <Japanese>仏教</Japanese>
+        <Korean>불교</Korean>
+        <ChineseSimp>佛教</ChineseSimp>
+        <Danish>Buddhisme</Danish>
+        <Portuguese>
+            <Text>Budismo</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Portuguese>
+        <Brazilian>Budismo</Brazilian>
+        <Czech>Buddhismus</Czech>
+        <Arabic>البوذية</Arabic>
+        <Catalan>Budisme</Catalan>
+        <Greek>Βουδισμός</Greek>
+        <Bulgarian>Будизъм</Bulgarian>
+        <Turkish>Budizm</Turkish>
+        <Dutch>Boeddhisme</Dutch>
+        <Ukrainian>Буддизм</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_RELIGION_BUDDHISM_ADJECTIVE</Tag>
+        <English>
+            <Text>Buddhist</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </English>
+        <French>
+            <Text>bouddhiste:bouddhiste:bouddhistes:bouddhistes</Text>
+            <Gender>Male:Female:Male:Female</Gender>
+            <Plural>0:0:1:1</Plural>
+        </French>
+        <German>
+            <Text>Buddhistisch:buddhistischen:buddhistische</Text>
+            <Gender>Neuter:Neuter:Neuter</Gender>
+            <Plural>0:0:0</Plural>
+        </German>
+        <Italian>
+            <Text>dei buddisti</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Italian>
+        <Spanish>
+            <Text>budista:budista:budistas:budistas</Text>
+            <Gender>Male:Female:Male:Female</Gender>
+            <Plural>0:0:1:1</Plural>
+        </Spanish>
+        <Finnish>
+            <Text>buddhalainen</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Finnish>
+        <Hungarian>
+            <Text>buddhista</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Hungarian>
+        <Polish>
+            <Text>Buddyjski</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Polish>
+        <Russian>
+            <Text>Буддистские:Буддисты:Буддистский:Буддистская:Буддистской:Буддистскими:Буддистских</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Russian>
+        <Japanese>
+            <Text>仏教</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Japanese>
+        <Korean>
+            <Text>불교인</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Korean>
+        <ChineseSimp>
+            <Text>佛教</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </ChineseSimp>
+        <Danish>
+            <Text>Buddhist</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Danish>
+        <Czech>
+            <Text>Buddhista</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Czech>
+        <Brazilian>
+            <Text>Budista</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Brazilian>
+        <Arabic>
+            <Text>بوذي</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Arabic>
+        <Bulgarian>
+            <Text>Будист</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Bulgarian>
+        <Catalan>
+            <Text>Budista</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Catalan>
+        <Portuguese>
+            <Text>Budista</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Portuguese>
+        <Greek>
+            <Text>Βουδιστής</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Greek>
+        <Turkish>
+            <Text>Budist</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Turkish>
+        <Dutch>
+            <Text>Boeddhist</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Dutch>
+        <Ukrainian>
+            <Text>Буддійський</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_RELIGION_BUILDING_PROD_MOD</Tag>
+        <English>%D1%%[ICON_PRODUCTION] for Buildings</English>
+        <French>%D1%%[ICON_PRODUCTION] pour les bâtiments</French>
+        <German>%D1%%[ICON_PRODUCTION] für Gebäude</German>
+        <Italian>%D1%%[ICON_PRODUCTION] per gli edifici</Italian>
+        <Spanish>%D1%% a la [ICON_PRODUCTION] de edificios</Spanish>
+        <Finnish>%D1%%[ICON_PRODUCTION] rakennuksista</Finnish>
+        <Hungarian>%D1%%[ICON_PRODUCTION] épületek esetében</Hungarian>
+        <Polish>%D1%%[ICON_PRODUCTION] dla budowli</Polish>
+        <Russian>%D1%%[ICON_PRODUCTION] для зданий</Russian>
+        <Japanese>建造物のために[ICON_PRODUCTION] %D1%%</Japanese>
+        <Korean>건축물에 %D1%%[ICON_PRODUCTION]</Korean>
+        <ChineseSimp>建筑工程%D1%%[ICON_PRODUCTION]</ChineseSimp>
+        <Danish>%D1%%[ICON_PRODUCTION] for bygninger</Danish>
+        <Portuguese>Por Edifício: %D1%%[ICON_PRODUCTION]</Portuguese>
+        <Brazilian>Por Edifício: %D1%%[ICON_PRODUCTION]</Brazilian>
+        <Czech>%D1%%[ICON_PRODUCTION] pro budovy</Czech>
+        <Arabic>%D1%%[ICON_PRODUCTION] للمباني</Arabic>
+        <Catalan>%D1%% a la [ICON_PRODUCTION] d'edificis</Catalan>
+        <Turkish>%D1%%Binalar İçin [ICON_PRODUCTION] </Turkish>
+        <Dutch>%D1%%[ICON_PRODUCTION] voor gebouwen</Dutch>
+        <Ukrainian>%D1%%[ICON_PRODUCTION] для будівель</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_RELIGION_CHRISTIANITY</Tag>
+        <English>Christianity</English>
+        <French>
+            <Text>Christianisme</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </French>
+        <German>
+            <Text>Christentum</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </German>
+        <Italian>
+            <Text>Cristianesimo:Cristiana</Text>
+            <Gender>Male:Female</Gender>
+            <Plural>0</Plural>
+        </Italian>
+        <Spanish>
+            <Text>Cristianismo</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Spanish>
+        <Finnish>kristinusko:kristinuskon:kristinuskoa:kristinuskoon</Finnish>
+        <Hungarian>Keresztény vallás</Hungarian>
+        <Polish>Chrzeäcijaństwo</Polish>
+        <Russian>Христианство:Христианство:Христианства:Христианством:Христианству</Russian>
+        <Japanese>キリスト教</Japanese>
+        <Korean>기독교</Korean>
+        <ChineseSimp>基督教</ChineseSimp>
+        <Danish>Kristendom</Danish>
+        <Portuguese>
+            <Text>Cristianismo</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Portuguese>
+        <Brazilian>Cristianismo</Brazilian>
+        <Czech>Křesťanství</Czech>
+        <Arabic>مسيحية</Arabic>
+        <Catalan>Cristianisme</Catalan>
+        <Bulgarian>Християнство</Bulgarian>
+        <Greek>Χριστιανισμός</Greek>
+        <Turkish>Hristiyanlı</Turkish>
+        <Dutch>Christendom</Dutch>
+        <Ukrainian>Християнство</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_RELIGION_CHRISTIANITY_ADJECTIVE</Tag>
+        <English>
+            <Text>Christian</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </English>
+        <French>
+            <Text>chrétien:chrétienne:chrétiens:chrétiennes</Text>
+            <Gender>Male:Female:Male:Female</Gender>
+            <Plural>0:0:1:1</Plural>
+        </French>
+        <German>
+            <Text>Christlich:christlichen:christliche</Text>
+            <Gender>Neuter:Neuter:Neuter</Gender>
+            <Plural>0:0:0</Plural>
+        </German>
+        <Italian>
+            <Text>dei cristiani</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Italian>
+        <Spanish>
+            <Text>cristiano:cristiana:cristianos:cristianas</Text>
+            <Gender>Male:Female:Male:Female</Gender>
+            <Plural>0:0:1:1</Plural>
+        </Spanish>
+        <Finnish>
+            <Text>kristitty</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Finnish>
+        <Hungarian>
+            <Text>keresztény</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Hungarian>
+        <Polish>
+            <Text>Chrzeäcijański</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Polish>
+        <Russian>
+            <Text>Христианские:Христиане:Христианский:Христианская:Христианской:Христианскими:Христианских</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Russian>
+        <Japanese>
+            <Text>キリスト教</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Japanese>
+        <Korean>
+            <Text>기독교인</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Korean>
+        <ChineseSimp>
+            <Text>基督教</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </ChineseSimp>
+        <Danish>
+            <Text>Kristen</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Danish>
+        <Czech>
+            <Text>Křesťan</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Czech>
+        <Brazilian>
+            <Text>Cristão</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Brazilian>
+        <Arabic>
+            <Text>مسيحي</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Arabic>
+        <Bulgarian>
+            <Text>Християнин</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Bulgarian>
+        <Catalan>
+            <Text>Cristià</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Catalan>
+        <Portuguese>
+            <Text>Cristão</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Portuguese>
+        <Greek>
+            <Text>Χριστιανός</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Greek>
+        <Turkish>
+            <Text>Hristiyan</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Turkish>
+        <Dutch>
+            <Text>Christelijk</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Dutch>
+        <Ukrainian>
+            <Text>Християнинський</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_RELIGION_CONFUCIANISM</Tag>
+        <English>Confucianism</English>
+        <French>
+            <Text>Confucianisme</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </French>
+        <German>
+            <Text>Konfuzianismus</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </German>
+        <Italian>
+            <Text>Confucianesimo:Confuciana</Text>
+            <Gender>Male:Female</Gender>
+            <Plural>0</Plural>
+        </Italian>
+        <Spanish>
+            <Text>Confucianismo</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Spanish>
+        <Finnish>kungfutselaisuus:kungfutselaisuuden:kungfutselaisuutta:kungfutselaisuuteen</Finnish>
+        <Hungarian>Konfuciánus vallás</Hungarian>
+        <Polish>Konfucjanizm</Polish>
+        <Russian>Конфуцианство:Конфуцианство:Конфуцианства:Конфуцианством:Конфуцианству</Russian>
+        <Japanese>儒教</Japanese>
+        <Korean>유교</Korean>
+        <ChineseSimp>儒学</ChineseSimp>
+        <Danish>Konfucianisme</Danish>
+        <Portuguese>
+            <Text>Confucionismo</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Portuguese>
+        <Brazilian>Confucionismo</Brazilian>
+        <Czech>Konfuciánství</Czech>
+        <Arabic>الكونفوشيوسية</Arabic>
+        <Catalan>Confucianisme</Catalan>
+        <Turkish>Konfüçyüsçülük</Turkish>
+        <Dutch>Confucianisme</Dutch>
+        <Ukrainian>Конфуціанство</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_RELIGION_CONFUCIANISM_ADJECTIVE</Tag>
+        <English>
+            <Text>Confucian</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </English>
+        <French>
+            <Text>confucéen:confucéenne:confucéens:confucéennes</Text>
+            <Gender>Male:Female:Male:Female</Gender>
+            <Plural>0:0:1:1</Plural>
+        </French>
+        <German>
+            <Text>Konfuzianisch:konfuzianischen:konfuzianische</Text>
+            <Gender>Neuter:Neuter:Neuter</Gender>
+            <Plural>0:0:0</Plural>
+        </German>
+        <Italian>
+            <Text>dei confuciani</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Italian>
+        <Spanish>
+            <Text>confuciano:confuciana:confucianos:confucianas</Text>
+            <Gender>Male:Female:Male:Female</Gender>
+            <Plural>0:0:1:1</Plural>
+        </Spanish>
+        <Finnish>
+            <Text>kungfutselainen</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Finnish>
+        <Hungarian>
+            <Text>konfucianista</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Hungarian>
+        <Polish>
+            <Text>Konfucjański</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Polish>
+        <Russian>
+            <Text>Конфуцианские:Конфуцианцы:Конфуцианский:Конфуцианская:Конфуцианской:Конфуцианскими:Конфуцианских</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Russian>
+        <Japanese>
+            <Text>儒教</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Japanese>
+        <Korean>
+            <Text>유교인</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Korean>
+        <ChineseSimp>
+            <Text>儒学</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </ChineseSimp>
+        <Czech>
+            <Text>Konfucián</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Czech>
+        <Brazilian>
+            <Text>Confucionista</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Brazilian>
+        <Arabic>
+            <Text>كونفوشيوسي</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Arabic>
+        <Portuguese>
+            <Text>Confucionista</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Portuguese>
+        <Danish>
+            <Text>Konfucian</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Danish>
+        <Turkish>
+            <Text>Konfüçyüs</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Turkish>
+        <Catalan>
+            <Text>Confucià</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Catalan>
+        <Dutch>
+            <Text>Confuciaans</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Dutch>
+        <Ukrainian>
+            <Text>Конфуціанинський</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_RELIGION_CONVERT</Tag>
+        <English>Convert</English>
+        <French>Convertir</French>
+        <German>Konvertieren</German>
+        <Italian>Conversione</Italian>
+        <Spanish>Convertir</Spanish>
+        <Finnish>Käännytä</Finnish>
+        <Hungarian>Áttérés</Hungarian>
+        <Polish>Zmień</Polish>
+        <Russian>Обратить</Russian>
+        <Japanese>改宗</Japanese>
+        <Korean>개종</Korean>
+        <ChineseSimp>转化</ChineseSimp>
+        <Danish>Konvertér</Danish>
+        <Portuguese>Converter</Portuguese>
+        <Brazilian>Converter</Brazilian>
+        <Czech>Konvertovat</Czech>
+        <Arabic>تحول</Arabic>
+        <Catalan>Convertir-s'hi</Catalan>
+        <Turkish>Değiştir</Turkish>
+        <Dutch>Verander</Dutch>
+        <Ukrainian>Навернення</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_RELIGION_EGYPT_MYTHOLOGY</Tag>
+        <English>Kemetism</English>
+        <French>Kémétisme</French>
+        <German>Kemetismus</German>
+        <Polish>Kemetyzm</Polish>
+        <Russian>Поклонение Ра</Russian>
+        <Japanese>ケメト教</Japanese>
+        <Korean>케메트교</Korean>
+        <Finnish>kemetismi:kemetismin:kemetismiä:kemetismiin</Finnish>
+        <Spanish>Kemetismo</Spanish>
+        <Czech>Kemetismus</Czech>
+        <Brazilian>Kemetismo</Brazilian>
+        <Italian>Kemetismo</Italian>
+        <Arabic>كيميتيسم</Arabic>
+        <Portuguese>Kemetismo</Portuguese>
+        <ChineseSimp>埃及神系</ChineseSimp>
+        <Turkish>Kemetizm</Turkish>
+        <Catalan>Kemetisme</Catalan>
+        <Hungarian>Kemetizmus</Hungarian>
+        <Dutch>Kemetisme</Dutch>
+        <Ukrainian>Кеметізм</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_RELIGION_FOUNDED_FIRST</Tag>
+        <English>[ICON_BULLET]Founded by First to Discover [COLOR_TECH_TEXT]%s1_TechName[COLOR_REVERT]</English>
+        <French>[ICON_BULLET]Religion fondée par le premier à découvrir : [COLOR_TECH_TEXT]%s1_TechName[COLOR_REVERT]</French>
+        <German>[ICON_BULLET]Durch den ersten Entdecker der Technologie [COLOR_TECH_TEXT]%s1_TechName[COLOR_REVERT] gegründet</German>
+        <Italian>[ICON_BULLET]Fondato dalla prima civilità che scopre [NUM1:il:la:i:le] [COLOR_TECH_TEXT]%s1_TechName[COLOR_REVERT]</Italian>
+        <Spanish>[ICON_BULLET]Fundado por el primero en descubrir [NUM1:el:la:los:las] [COLOR_TECH_TEXT]%s1_TechName[COLOR_REVERT]</Spanish>
+        <Finnish>[ICON_BULLET]Perustaa ensimmäinen, joka keksii [COLOR_TECH_TEXT]%s1:2_TechName[COLOR_REVERT]</Finnish>
+        <Hungarian>[ICON_BULLET]Az alapíthatja meg, aki először fedezi fel a következőt: [COLOR_TECH_TEXT]%s1_TechName[COLOR_REVERT]</Hungarian>
+        <Polish>[ICON_BULLET]Religia zostaje załoëona, przez pierwszego kto odkryje: [COLOR_TECH_TEXT]%s1_TechName[COLOR_REVERT]</Polish>
+        <Russian>[ICON_BULLET]Основывается первооткрывателем [COLOR_TECH_TEXT]%s1:3_TechName[COLOR_REVERT]</Russian>
+        <Japanese>最初に[COLOR_TECH_TEXT]%s1_TechName[COLOR_REVERT]を獲得したプレイヤーが創始</Japanese>
+        <Korean>[ICON_BULLET]최초로 [COLOR_TECH_TEXT]%s1_TechName[COLOR_REVERT] 기술을 발견한 문명이 창시</Korean>
+        <ChineseSimp>[ICON_BULLET]率先发现[COLOR_TECH_TEXT]%s1_TechName[COLOR_REVERT]者可以创立</ChineseSimp>
+        <Portuguese>[ICON_BULLET]Fundado Pelo Primeiro a Descobrir: [COLOR_TECH_TEXT]%s1_TechName[COLOR_REVERT]</Portuguese>
+        <Brazilian>[ICON_BULLET]Fundado Pelo Primeiro a Descobrir: [COLOR_TECH_TEXT]%s1_TechName[COLOR_REVERT]</Brazilian>
+        <Czech>[ICON_BULLET]Objeveno prvním, kdo vyzkoumá [COLOR_TECH_TEXT]%s1_TechName[COLOR_REVERT]</Czech>
+        <Catalan>[ICON_BULLET]Fundat pel primer que descobrí la tecnologia: [COLOR_TECH_TEXT]%s1_TechName[COLOR_REVERT]</Catalan>
+        <Danish>[ICON_BULLET] Startet af den første til at opdage [COLOR_TECH_TEXT]%s1_TechName[COLOR_REVERT]</Danish>
+        <Turkish>[ICON_BULLET] Discover [COLOR_TECH_TEXT] % s1_TechName için ilk tarafından kurulan [COLOR_REVERT]</Turkish>
+        <Dutch>[ICON_BULLET]Opgericht door de eerste die  [COLOR_TECH_TEXT]%s1_TechName[COLOR_REVERT] ontdekt</Dutch>
+        <Ukrainian>[ICON_BULLET]Засновано першовідкривачем [COLOR_TECH_TEXT]%s1_TechName[COLOR_REVERT]</Ukrainian>
+        <Arabic>[ICON_BULLET]أوجدت بأول من إكتشف [COLOR_TECH_TEXT]%s1_TechName[COLOR_REVERT]</Arabic>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_RELIGION_FOUNDER_RECEIVES</Tag>
+        <English>[ICON_BULLET]Founder Receives a %s1_UnitName</English>
+        <French>[ICON_BULLET]Le fondateur reçoit [NUM1:un:une:des:des] %s1_UnitName</French>
+        <German>[ICON_BULLET]Der Gründer erhält eine Einheit: %s1_UnitName</German>
+        <Italian>[ICON_BULLET]Il fondatore riceve [NUM1:un:una:dei:delle] %s1_UnitName</Italian>
+        <Spanish>[ICON_BULLET]El que lo funda recibe [NUM1:un:una:unos:unas] %s1_UnitName</Spanish>
+        <Finnish>[ICON_BULLET]Perustaja saa %s1:2_UnitName</Finnish>
+        <Hungarian>[ICON_BULLET]Megalapítója kap egy %s1_UnitName egységet</Hungarian>
+        <Polish>[ICON_BULLET]Załoëyciel otrzymuje %s1_UnitName</Polish>
+        <Russian>[ICON_BULLET]Основатель получает %s1:2_UnitName</Russian>
+        <Japanese>[ICON_BULLET]創設者が%s1_UnitNameを獲得</Japanese>
+        <Korean>[ICON_BULLET]창시자가 %s1_UnitName 유닛을 받게 된다.</Korean>
+        <ChineseSimp>[ICON_BULLET]创立者自动获得以下单位: %s1_UnitName</ChineseSimp>
+        <Portuguese>[ICON_BULLET]Fundador Recebe: %s1_UnitName</Portuguese>
+        <Brazilian>[ICON_BULLET]Fundador Recebe: %s1_UnitName</Brazilian>
+        <Czech>[ICON_BULLET]Objevitel obdrží %s1_UnitName</Czech>
+        <Catalan>[ICON_BULLET]Qui la funda rep un %s1_UnitName</Catalan>
+        <Danish>[ICON_BULLET]Grundlægger modtager en %s1_UnitName</Danish>
+        <Turkish>[ICON_BULLET]Kurucu aldı: %s1_UnitName</Turkish>
+        <Dutch>[ICON_BULLET]Oprichter ontvangt een %s1_UnitName</Dutch>
+        <Ukrainian>[ICON_BULLET]Засновник отримує %s1_UnitName</Ukrainian>
+        <Arabic>[ICON_BULLET]المُنشئ يَحصُل عَلي %s1_UnitName</Arabic>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_RELIGION_FOUNDER_RECEIVES_NUM</Tag>
+        <English>[ICON_BULLET]Founder Receives [COLOR_UNIT_TEXT]%s1_UnitName[COLOR_REVERT] (%d2_num)</English>
+        <French>[ICON_BULLET]L'armée du fondateur s'enrichit de l'unité : [COLOR_UNIT_TEXT]%s1_UnitName[COLOR_REVERT] (%d2_num)</French>
+        <German>[ICON_BULLET]Begründer erhält die Einheit [COLOR_UNIT_TEXT]%s1_UnitName[COLOR_REVERT] (%d2_num)</German>
+        <Italian>[ICON_BULLET]Il fondatore riceve l'unità [COLOR_UNIT_TEXT]%s1_UnitName[COLOR_REVERT] (%d2_num)</Italian>
+        <Spanish>[ICON_BULLET]El fundador recibe [COLOR_UNIT_TEXT]%s1_UnitName[COLOR_REVERT] (%d2_num)</Spanish>
+        <Hungarian>[ICON_BULLET]Az alapító (%d2_num) [COLOR_UNIT_TEXT]%s1_UnitName[COLOR_REVERT] egységet kap</Hungarian>
+        <Polish>[ICON_BULLET]Załoëyciel otrzymuje [COLOR_UNIT_TEXT]%s1_UnitName[COLOR_REVERT] (%d2_num)</Polish>
+        <Russian>[ICON_BULLET]Основатель получает [COLOR_UNIT_TEXT]%s1:2_UnitName[COLOR_REVERT] (%d2_num шт.)</Russian>
+        <Japanese>[ICON_BULLET]創始者は[COLOR_UNIT_TEXT]%s1_UnitName[COLOR_REVERT](%d2_num)を獲得</Japanese>
+        <Korean>[ICON_BULLET]창시자는 [COLOR_UNIT_TEXT]%s1_UnitName[COLOR_REVERT] (%d2_num)을 받습니다.</Korean>
+        <ChineseSimp>[ICON_BULLET]创立者可获得[COLOR_UNIT_TEXT]%s1_UnitName[COLOR_REVERT] (%d2_num)</ChineseSimp>
+        <Brazilian>[ICON_BULLET]Fundador Recebe:  [COLOR_UNIT_TEXT]%s1_UnitName[COLOR_REVERT] (%d2_num)</Brazilian>
+        <Czech>[ICON_BULLET]Objevitel obdrží %d2_num [COLOR_UNIT_TEXT]%s1_UnitName[COLOR_REVERT]</Czech>
+        <Portuguese>[ICON_BULLET]Fundador Recebe:  [COLOR_UNIT_TEXT]%s1_UnitName[COLOR_REVERT] (%d2_num)</Portuguese>
+        <Danish>[ICON_BULLET]Grundlægger modtager en [COLOR_UNIT_TEXT] %s1_UnitName [COLOR_REVERT] (%d2_num)</Danish>
+        <Turkish>[ICON_BULLET]Kurucu Aldı: [COLOR_UNIT_TEXT]%s1_UnitName[COLOR_REVERT] (%d2_num)</Turkish>
+        <Catalan>[ICON_BULLET]Fundador rep [COLOR_UNIT_TEXT]%s1_UnitName[COLOR_REVERT] (%d2_num)</Catalan>
+        <Dutch>[ICON_BULLET]Oprichter ontvangt [COLOR_UNIT_TEXT]%s1_UnitName[COLOR_REVERT] (%d2_num)</Dutch>
+        <Ukrainian>[ICON_BULLET]Засновник отримує [COLOR_UNIT_TEXT]%s1_UnitName[COLOR_REVERT] (%d2_num)</Ukrainian>
+        <Arabic>[ICON_BULLET]المُنشئ يَحصُل عَلي [COLOR_UNIT_TEXT]%s1_UnitName[COLOR_REVERT] (%d2_num)</Arabic>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_RELIGION_FREE_XP</Tag>
+        <English>%D1 XP</English>
+        <French>%D1 EXP</French>
+        <German>%D1 EP</German>
+        <Spanish>%D1 PX</Spanish>
+        <Hungarian>%D1 TP</Hungarian>
+        <Polish>%D1 PD</Polish>
+        <Russian>%D1 ХР</Russian>
+        <Japanese>経験%D1</Japanese>
+        <Korean>%D1 경험치</Korean>
+        <ChineseSimp>%D1经验(XP)</ChineseSimp>
+        <Portuguese>Experiência: %D1</Portuguese>
+        <Brazilian>Experiência: %D1</Brazilian>
+        <Catalan>%D1 EXP</Catalan>
+        <Bulgarian>%D1 опит</Bulgarian>
+        <Czech>%D1 zkušeností</Czech>
+        <Arabic>%D1 خبرهّ</Arabic>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_RELIGION_HELLENISM</Tag>
+        <English>Hellenism</English>
+        <French>
+            <Text>Hellénisme</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </French>
+        <German>
+            <Text>Hellenismus</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </German>
+        <Italian>
+            <Text>Ellenismo</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Italian>
+        <Spanish>
+            <Text>Helenismo</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Spanish>
+        <Polish>Hellenizm</Polish>
+        <French>
+            <Text>Hellénisme</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </French>
+        <Russian>Эллинизм</Russian>
+        <Japanese>ヘレニズム教</Japanese>
+        <Korean>헬레니즘</Korean>
+        <Finnish>hellenismi:hellenismin:hellenismiä:hellenismiin</Finnish>
+        <Czech>Helénismus</Czech>
+        <Brazilian>Helenismo</Brazilian>
+        <Arabic>الهلينية</Arabic>
+        <Portuguese>Helenismo</Portuguese>
+        <Danish>Hellenisme</Danish>
+        <ChineseSimp>希腊神系</ChineseSimp>
+        <Turkish>Hellenizm</Turkish>
+        <Hungarian>Hellenizmus</Hungarian>
+        <Dutch>Hellenisme</Dutch>
+        <Ukrainian>Еллінізм</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_RELIGION_HELLENISM_ADJECTIVE</Tag>
+        <English>Hellenistic</English>
+        <French>Helléniste</French>
+        <German>Hellenistisch</German>
+        <Polish>Helleński</Polish>
+        <Russian>Эллинизм</Russian>
+        <Japanese>ヘレニズム思想家</Japanese>
+        <Korean>헬레니즘</Korean>
+        <Finnish>hellenistinen</Finnish>
+        <Spanish>Helenístico</Spanish>
+        <Czech>Helénista</Czech>
+        <Brazilian>Helenístico</Brazilian>
+        <Italian>degli elleni</Italian>
+        <Arabic>هلنستي</Arabic>
+        <Portuguese>Helenístico</Portuguese>
+        <Danish>Hellenistisk</Danish>
+        <ChineseSimp>希腊神系</ChineseSimp>
+        <Turkish>Hellenistik</Turkish>
+        <Hungarian>Hellenisztikus</Hungarian>
+        <Dutch>Hellenistisch</Dutch>
+        <Ukrainian>Елліністичний</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_RELIGION_HINDUISM</Tag>
+        <English>Hinduism</English>
+        <French>
+            <Text>Hindouisme</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </French>
+        <German>
+            <Text>Hinduismus</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </German>
+        <Italian>
+            <Text>Induismo</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Italian>
+        <Spanish>
+            <Text>Hinduismo</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Spanish>
+        <Finnish>hindulaisuus:hindulaisuuden:hindulaisuutta:hindulaisuuteen</Finnish>
+        <Hungarian>Hindu vallás</Hungarian>
+        <Polish>Hinduizm</Polish>
+        <Russian>Индуизм:Индуизм:Индуизма:Индуизмом:Индуизму</Russian>
+        <Japanese>ヒンズー教</Japanese>
+        <Korean>힌두교</Korean>
+        <ChineseSimp>印度教</ChineseSimp>
+        <Portuguese>
+            <Text>Hinduísmo</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Portuguese>
+        <Brazilian>Hinduísmo</Brazilian>
+        <Czech>Hinduismus</Czech>
+        <Arabic>الهندوسية</Arabic>
+        <Catalan>Hinduisme</Catalan>
+        <Bulgarian>Индуизъм</Bulgarian>
+        <Danish>Hinduisme</Danish>
+        <Turkish>Hinduizm</Turkish>
+        <Dutch>Hindoeïsme</Dutch>
+        <Ukrainian>Індуїзм</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_RELIGION_HINDUISM_ADJECTIVE</Tag>
+        <English>
+            <Text>Hindu</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </English>
+        <French>
+            <Text>hindou:hindoue:hindous:hindoues</Text>
+            <Gender>Male:Female:Male:Female</Gender>
+            <Plural>0:0:1:1</Plural>
+        </French>
+        <German>
+            <Text>Hinduistisch:hinduistischen:hinduistische</Text>
+            <Gender>Neuter:Neuter:Neuter</Gender>
+            <Plural>0:0:0</Plural>
+        </German>
+        <Italian>
+            <Text>indù</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Italian>
+        <Spanish>
+            <Text>hindú:hindú:hindúes:hindúes</Text>
+            <Gender>Male:Female:Male:Female</Gender>
+            <Plural>0:0:1:1</Plural>
+        </Spanish>
+        <Finnish>
+            <Text>hindu</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Finnish>
+        <Hungarian>
+            <Text>hindu</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Hungarian>
+        <Polish>
+            <Text>Hinduski</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Polish>
+        <Russian>
+            <Text>Индуистские:Индуисты:Индуистский:Индуистская:Индуистской:Индуистскими:Индуистских</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Russian>
+        <Japanese>
+            <Text>ヒンズー教</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Japanese>
+        <Korean>
+            <Text>힌두교인</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Korean>
+        <ChineseSimp>
+            <Text>印度教</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </ChineseSimp>
+        <Czech>
+            <Text>Hinduista</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Czech>
+        <Brazilian>
+            <Text>Hindu</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Brazilian>
+        <Arabic>
+            <Text>هندوسي</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Arabic>
+        <Bulgarian>
+            <Text>Индуски</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Bulgarian>
+        <Portuguese>
+            <Text>Hindu</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Portuguese>
+        <Danish>
+            <Text>Hindu</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Danish>
+        <Turkish>
+            <Text>Hindü</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Turkish>
+        <Catalan>
+            <Text>Hindú</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Catalan>
+        <Dutch>
+            <Text>Hindoe</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Dutch>
+        <Ukrainian>
+            <Text>Індуський</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_RELIGION_HOLY_CITY</Tag>
+        <English>Holy City (if State [ICON_RELIGION])</English>
+        <French>Ville sainte (si [ICON_RELIGION] d'état)[SPACE]</French>
+        <German>Heilige Stadt (bei Staatsreligion [ICON_RELIGION])</German>
+        <Italian>Città Santa (se c'è la religione ufficiale [ICON_RELIGION])</Italian>
+        <Spanish>Ciudad santa (si hay [ICON_RELIGION] oficial)</Spanish>
+        <Finnish>Pyhä kaupunki (jos valtion [ICON_RELIGION])</Finnish>
+        <Hungarian>Szent Város (ha az állami [ICON_RELIGION] követője)</Hungarian>
+        <Polish>Äwięte miasto (jeëeli religiá państwowá jest [ICON_RELIGION] )</Polish>
+        <Russian>Святой Город (если [ICON_RELIGION] государственная)</Russian>
+        <Japanese>聖都 （国教 [ICON_RELIGION]の場合）</Japanese>
+        <Korean>성도 (국교[ICON_RELIGION] 일때)</Korean>
+        <ChineseSimp>圣城(如为官方[ICON_RELIGION])</ChineseSimp>
+        <Portuguese>Cidade Sagrada (Se [ICON_RELIGION] Oficial):</Portuguese>
+        <Brazilian>Cidade Sagrada (Se [ICON_RELIGION] Oficial)</Brazilian>
+        <Czech>Svaté město (pokud je státním [ICON_RELIGION])</Czech>
+        <Arabic>المدينة المقدسة (if State [ICON_RELIGION])</Arabic>
+        <Catalan>Ciutat santa (si hi ha [ICON_RELIGION] oficial)</Catalan>
+        <Danish>Hellig by (hvis stats [ICON_RELIGION])</Danish>
+        <Turkish>Kutsal Şehir (Eğer Dinin: [ICON_RELIGION])</Turkish>
+        <Dutch>Heilige stad (if State [ICON_RELIGION])</Dutch>
+        <Ukrainian>Святе місто (якщо державна [ICON_RELIGION])</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_RELIGION_ISLAM</Tag>
+        <English>Islam</English>
+        <Italian>
+            <Text>Islamismo:Islamica</Text>
+            <Gender>Male:Female</Gender>
+            <Plural>0</Plural>
+        </Italian>
+        <Spanish>
+            <Text>Islamismo</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Spanish>
+        <Finnish>islam:islamin:islamia:islamiin</Finnish>
+        <Hungarian>Muszlim vallás</Hungarian>
+        <Russian>Ислам:Ислам:Ислама:Исламом:Исламу</Russian>
+        <Japanese>イスラム教</Japanese>
+        <Korean>이슬람교</Korean>
+        <ChineseSimp>伊斯兰教</ChineseSimp>
+        <Portuguese>
+            <Text>Islamismo</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Portuguese>
+        <Brazilian>Islamismo</Brazilian>
+        <Czech>Islám</Czech>
+        <Arabic>الإسلام</Arabic>
+        <Greek>Ισλάμ</Greek>
+        <Bulgarian>Ислям</Bulgarian>
+        <Turkish>İslam</Turkish>
+        <Ukrainian>Іслам</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_RELIGION_ISLAM_ADJECTIVE</Tag>
+        <English>
+            <Text>Islamic</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </English>
+        <French>
+            <Text>musulman:musulmane:musulmans:musulmanes</Text>
+            <Gender>Male:Female:Male:Female</Gender>
+            <Plural>0:0:1:1</Plural>
+        </French>
+        <German>
+            <Text>Islamisch:islamischen:islamische</Text>
+            <Gender>Neuter:Neuter:Neuter</Gender>
+            <Plural>0:0:0</Plural>
+        </German>
+        <Italian>
+            <Text>degli islamici</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Italian>
+        <Spanish>
+            <Text>islámico:islámica:islámicos:islámicas</Text>
+            <Gender>Male:Female:Male:Female</Gender>
+            <Plural>0:0:1:1</Plural>
+        </Spanish>
+        <Finnish>
+            <Text>islamilainen</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Finnish>
+        <Hungarian>
+            <Text>muszlim</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Hungarian>
+        <Polish>
+            <Text>Islamski</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Polish>
+        <Russian>
+            <Text>Исламские:Исламисты:Исламский:Исламская:Исламской:Исламскими:Исламских</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Russian>
+        <Japanese>
+            <Text>イスラム教</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Japanese>
+        <Korean>
+            <Text>무슬림</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Korean>
+        <ChineseSimp>
+            <Text>伊斯兰教</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </ChineseSimp>
+        <Czech>
+            <Text>Muslim</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Czech>
+        <Brazilian>
+            <Text>Islâmica</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Brazilian>
+        <Arabic>
+            <Text>إسلامي</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Arabic>
+        <Portuguese>
+            <Text>Islâmica</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Portuguese>
+        <Danish>
+            <Text>Islamisk</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Danish>
+        <Turkish>
+            <Text>Müslüman</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Turkish>
+        <Catalan>
+            <Text>Islamic</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Catalan>
+        <Dutch>
+            <Text>Islamitisch</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Dutch>
+        <Ukrainian>
+            <Text>Ісламський</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_RELIGION_JUDAISM</Tag>
+        <English>Judaism</English>
+        <French>
+            <Text>Judaïsme</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </French>
+        <German>
+            <Text>Judentum</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </German>
+        <Italian>
+            <Text>Giudaismo:Giudaica</Text>
+            <Gender>Male:Female</Gender>
+            <Plural>0</Plural>
+        </Italian>
+        <Spanish>
+            <Text>Judaísmo</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Spanish>
+        <Finnish>juutalaisuus:juutalaisuuden:juutalaisuutta:juutalaisuuteen</Finnish>
+        <Hungarian>Zsidó vallás</Hungarian>
+        <Polish>Judaizm</Polish>
+        <Russian>Иудаизм:Иудаизм:Иудаизма:Иудаизмом:Иудаизму</Russian>
+        <Japanese>ユダヤ教</Japanese>
+        <Korean>유대교</Korean>
+        <ChineseSimp>犹太教</ChineseSimp>
+        <Portuguese>
+            <Text>Judaísmo</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Portuguese>
+        <Brazilian>Judaísmo</Brazilian>
+        <Czech>Judaismus</Czech>
+        <Arabic>اليهودية</Arabic>
+        <Catalan>Judaisme</Catalan>
+        <Bulgarian>Юдаизъм</Bulgarian>
+        <Danish>Jødedom</Danish>
+        <Turkish>Yahudilik</Turkish>
+        <Dutch>Judaïsme</Dutch>
+        <Ukrainian>Іудаїзм</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_RELIGION_JUDAISM_ADJECTIVE</Tag>
+        <English>
+            <Text>Jewish</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </English>
+        <French>
+            <Text>juif:juive:juifs:juives</Text>
+            <Gender>Male:Female:Male:Female</Gender>
+            <Plural>0:0:1:1</Plural>
+        </French>
+        <German>
+            <Text>Jüdisch:jüdischen:jüdische</Text>
+            <Gender>Neuter:Neuter:Neuter</Gender>
+            <Plural>0:0:0</Plural>
+        </German>
+        <Italian>
+            <Text>dei giudei</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Italian>
+        <Spanish>
+            <Text>judío:judía:judíos:judías</Text>
+            <Gender>Male:Female:Male:Female</Gender>
+            <Plural>0:0:1:1</Plural>
+        </Spanish>
+        <Finnish>
+            <Text>juutalainen</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Finnish>
+        <Hungarian>
+            <Text>zsidó</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Hungarian>
+        <Polish>
+            <Text>ëydowski</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Polish>
+        <Russian>
+            <Text>Иудаистские:Иудаисты:Иудаистский:Иудаистская:Иудаистской:Иудаистскими:Иудаистских</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Russian>
+        <Japanese>
+            <Text>ユダヤ教</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Japanese>
+        <Korean>
+            <Text>유대교인</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Korean>
+        <ChineseSimp>
+            <Text>犹太教</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </ChineseSimp>
+        <Czech>
+            <Text>Žid</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Czech>
+        <Brazilian>
+            <Text>Judeu</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Brazilian>
+        <Arabic>
+            <Text>يهودي</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Arabic>
+        <Portuguese>
+            <Text>Judeu</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Portuguese>
+        <Danish>
+            <Text>Jødisk</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Danish>
+        <Turkish>
+            <Text>Yahudi</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Turkish>
+        <Catalan>
+            <Text>Jueu</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Catalan>
+        <Dutch>
+            <Text>Joods</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Dutch>
+        <Ukrainian>
+            <Text>Єврейський</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_RELIGION_MESOAMERICANISM</Tag>
+        <English>Naghualism</English>
+        <French>Nagualisme</French>
+        <German>Nagualismus</German>
+        <Polish>Nagualizm</Polish>
+        <Japanese>ナワリズム</Japanese>
+        <Korean>나구왈교</Korean>
+        <Finnish>nagualismi:nagualismin:nagualismiä:nagualismiin</Finnish>
+        <Brazilian>Nagualismo</Brazilian>
+        <Czech>Naghualismus</Czech>
+        <Italian>Nagualismo</Italian>
+        <Arabic>ناغواليسم</Arabic>
+        <Portuguese>Nagualismo</Portuguese>
+        <ChineseSimp>两河神系</ChineseSimp>
+        <Danish>Nagualism</Danish>
+        <Russian>Нагуализм</Russian>
+        <Turkish>Naghualizm</Turkish>
+        <Catalan>Naghualisme</Catalan>
+        <Hungarian>Nagualizmus</Hungarian>
+        <Dutch>Nagualisme</Dutch>
+        <Ukrainian>Нагвалізм</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_RELIGION_SCREEN_DATE_FOUNDED</Tag>
+        <English>Date Founded:</English>
+        <French>Date de fondation :</French>
+        <German>Gründungsdatum:</German>
+        <Italian>Data di fondazione:</Italian>
+        <Spanish>Fecha de fundación:</Spanish>
+        <Finnish>Perustettu:</Finnish>
+        <Hungarian>Alapítás éve:</Hungarian>
+        <Polish>Rok załoëenia:</Polish>
+        <Russian>Дата основания:</Russian>
+        <Japanese>創設年:</Japanese>
+        <Korean>창시 년도:</Korean>
+        <ChineseSimp>创立时间:</ChineseSimp>
+        <Portuguese>Data de Fundação:</Portuguese>
+        <Brazilian>Data de Fundação:</Brazilian>
+        <Czech>Datum objevení:</Czech>
+        <Arabic>تاريخ التأسيس:</Arabic>
+        <Catalan>Data de fundació:</Catalan>
+        <Danish>Dato grundlagt:</Danish>
+        <Turkish>Kurulduğu Tarih</Turkish>
+        <Dutch>Datum opgericht:</Dutch>
+        <Ukrainian>Дата заснування:</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_RELIGION_SCREEN_HOLY_CITY</Tag>
+        <English>Holy City:</English>
+        <French>Ville sainte :</French>
+        <German>Heilige Stadt:</German>
+        <Italian>Città Santa:</Italian>
+        <Spanish>Ciudad santa</Spanish>
+        <Finnish>Pyhä kaupunki:</Finnish>
+        <Hungarian>Szent Város:</Hungarian>
+        <Polish>Äwięte miasto:</Polish>
+        <Russian>Святой Город:</Russian>
+        <Japanese>聖都:</Japanese>
+        <Korean>성도:</Korean>
+        <ChineseSimp>圣城:</ChineseSimp>
+        <Portuguese>Cidade Sagrada:</Portuguese>
+        <Brazilian>Cidade Sagrada:</Brazilian>
+        <Czech>Svaté město:</Czech>
+        <Arabic>المدينة المقدسة:</Arabic>
+        <Catalan>Ciutat santa:</Catalan>
+        <Danish>Hellig by:</Danish>
+        <Turkish>Kutsal Şehir:</Turkish>
+        <Dutch>Heilige stad:</Dutch>
+        <Ukrainian>Святе місто:</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_RELIGION_SCREEN_INFLUENCE</Tag>
+        <English>Influence:</English>
+        <French>Influence :</French>
+        <German>Einfluss:</German>
+        <Italian>Influenza:</Italian>
+        <Spanish>Influencia:</Spanish>
+        <Finnish>Levinneisyys:</Finnish>
+        <Hungarian>Hatás:</Hungarian>
+        <Polish>Wpływ:</Polish>
+        <Russian>Влияние:</Russian>
+        <Japanese>影響:</Japanese>
+        <Korean>영향력 :</Korean>
+        <ChineseSimp>影响力:</ChineseSimp>
+        <Portuguese>Influência:</Portuguese>
+        <Brazilian>Influência:</Brazilian>
+        <Czech>Vliv</Czech>
+        <Arabic>التأثير:</Arabic>
+        <Catalan>Influència</Catalan>
+        <Danish>Indflydelse:</Danish>
+        <Turkish>Etki:</Turkish>
+        <Dutch>Invloed:</Dutch>
+        <Ukrainian>Вплив:</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_RELIGION_SCREEN_NO_STATE</Tag>
+        <English>No State</English>
+        <French>Aucune religion</French>
+        <German>Keine Religion</German>
+        <Italian>Ness. relig. uff.</Italian>
+        <Spanish>No oficial</Spanish>
+        <Finnish>Ei valtionuskontoa</Finnish>
+        <Hungarian>Nincs állami</Hungarian>
+        <Polish>Brak Religii Państwowej</Polish>
+        <Russian>Отсутствует</Russian>
+        <Japanese>国教なし</Japanese>
+        <Korean>국교 없음</Korean>
+        <ChineseSimp>无国教</ChineseSimp>
+        <Portuguese>Não Oficial</Portuguese>
+        <Brazilian>Não Oficial</Brazilian>
+        <Czech>Žádné státní</Czech>
+        <Arabic>ما من دولة</Arabic>
+        <Catalan>Cap religió oficial</Catalan>
+        <Danish>Ingen stats</Danish>
+        <Turkish>Din Yok</Turkish>
+        <Dutch>Geen staat</Dutch>
+        <Ukrainian>Немає держави</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_RELIGION_SCREEN_NOT_FOUNDED</Tag>
+        <English>Not Founded</English>
+        <French>Non fondée</French>
+        <German>Nicht gegründet</German>
+        <Italian>Non fondata</Italian>
+        <Spanish>Sin fundar</Spanish>
+        <Finnish>Ei perustettu</Finnish>
+        <Hungarian>Nincs megalapítva</Hungarian>
+        <Polish>Nie załoëone</Polish>
+        <Russian>Не основана</Russian>
+        <Japanese>創設されていない</Japanese>
+        <Korean>창시 안됨</Korean>
+        <ChineseSimp>未创立</ChineseSimp>
+        <Portuguese>Não Fundada</Portuguese>
+        <Brazilian>Não Fundada</Brazilian>
+        <Czech>Neobjeveno</Czech>
+        <Catalan>No fundada</Catalan>
+        <Danish>Ikke grundlagt</Danish>
+        <Turkish>Kurulmadı</Turkish>
+        <Dutch>Niet opgericht</Dutch>
+        <Ukrainian>Не засновано</Ukrainian>
+        <Arabic>لا تستند</Arabic>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_RELIGION_SCREEN_TITLE</Tag>
+        <English>Religion Advisor</English>
+        <French>Conseiller religieux</French>
+        <German>Religionsberater</German>
+        <Italian>Consigliere religioso</Italian>
+        <Spanish>Consejero religioso</Spanish>
+        <Finnish>Uskonnollinen neuvonantaja</Finnish>
+        <Hungarian>Vallásügyi tanácsadó</Hungarian>
+        <Polish>Doradca ds. Religii</Polish>
+        <Russian>Советник по Религии</Russian>
+        <Japanese>宗教担当相</Japanese>
+        <Korean>종교 자문관</Korean>
+        <ChineseSimp>宗教顾问</ChineseSimp>
+        <Portuguese>Conselheiro Religioso</Portuguese>
+        <Brazilian>Conselheiro Religioso</Brazilian>
+        <Czech>Náboženský poradce</Czech>
+        <Arabic>المرشد الديني</Arabic>
+        <Catalan>Conseller de religió</Catalan>
+        <Danish>Religionsrådgiver</Danish>
+        <Turkish>Din Danışmanı</Turkish>
+        <Dutch>Religieuze adviseur</Dutch>
+        <Ukrainian>Релігійний радник</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_RELIGION_SHINTO</Tag>
+        <English>Shinto</English>
+        <French>Shintoïsme </French>
+        <Finnish>shintolainen</Finnish>
+        <Czech>Šintoismus</Czech>
+        <Brazilian>Xintoísmo</Brazilian>
+        <Italian>Shintoismo</Italian>
+        <Korean>신토</Korean>
+        <Arabic>شنتو</Arabic>
+        <Portuguese>Xintoísmo</Portuguese>
+        <Russian>Синто</Russian>
+        <ChineseSimp>神道教</ChineseSimp>
+        <Turkish>Şinto</Turkish>
+        <Hungarian>Sintó</Hungarian>
+        <Ukrainian>Сінто</Ukrainian>
+        <Japanese>神道</Japanese>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_RELIGION_TAOISM</Tag>
+        <English>Taoism</English>
+        <French>
+            <Text>Taoïsme</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </French>
+        <German>
+            <Text>Taoismus</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </German>
+        <Italian>
+            <Text>Taoismo:Taoista</Text>
+            <Gender>Male:Female</Gender>
+            <Plural>0</Plural>
+        </Italian>
+        <Spanish>
+            <Text>Taoísmo</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Spanish>
+        <Finnish>taolaisuus:taolaisuuden:taolaisuutta:taolaisuuteen</Finnish>
+        <Hungarian>Taoista vallás</Hungarian>
+        <Polish>Taoizm</Polish>
+        <Russian>Даосизм:Даосизм:Даосизма:Даосизмом:Даосизму</Russian>
+        <Japanese>道教</Japanese>
+        <Korean>도교</Korean>
+        <ChineseSimp>道教</ChineseSimp>
+        <Portuguese>
+            <Text>Taoísmo</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Portuguese>
+        <Brazilian>Taoísmo</Brazilian>
+        <Czech>Taoismus</Czech>
+        <Arabic>الطاوية</Arabic>
+        <Catalan>Taoisme</Catalan>
+        <Danish>Taoisme</Danish>
+        <Turkish>Taoizm</Turkish>
+        <Dutch>Taoisme</Dutch>
+        <Ukrainian>Даосизм</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_RELIGION_TAOISM_ADJECTIVE</Tag>
+        <English>
+            <Text>Taoist</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </English>
+        <French>
+            <Text>taoïste:taoïste:taoïstes:taoïstes</Text>
+            <Gender>Male:Female:Male:Female</Gender>
+            <Plural>0:0:1:1</Plural>
+        </French>
+        <German>
+            <Text>Taoistisch:taoistischen:taoistische</Text>
+            <Gender>Neuter:Neuter:Neuter</Gender>
+            <Plural>0:0:0</Plural>
+        </German>
+        <Italian>
+            <Text>dei taoisti</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Italian>
+        <Spanish>
+            <Text>taoísta:taoísta:taoístas:taoístas</Text>
+            <Gender>Male:Female:Male:Female</Gender>
+            <Plural>0:0:1:1</Plural>
+        </Spanish>
+        <Finnish>
+            <Text>taolainen</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Finnish>
+        <Hungarian>
+            <Text>taoista</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Hungarian>
+        <Polish>
+            <Text>Taoistyczny</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Polish>
+        <Russian>
+            <Text>Даосские:Даосы:Даосский:Даосская:Даосской:Даосскими:Даосских</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Russian>
+        <Japanese>
+            <Text>道教</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Japanese>
+        <Korean>
+            <Text>도교인</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Korean>
+        <ChineseSimp>
+            <Text>道教</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </ChineseSimp>
+        <Czech>
+            <Text>Taoista</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Czech>
+        <Brazilian>
+            <Text>Taoísta</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Brazilian>
+        <Arabic>
+            <Text>طاوي</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Arabic>
+        <Portuguese>
+            <Text>Taoísta</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Portuguese>
+        <Danish>
+            <Text>Taoist</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Danish>
+        <Turkish>
+            <Text>Taoist</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Turkish>
+        <Catalan>
+            <Text>Taoist</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Catalan>
+        <Dutch>
+            <Text>Taoist</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Dutch>
+        <Ukrainian>
+            <Text>Даоський</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_RELIGION_UNIT_PROD_MOD</Tag>
+        <English>%D1%%[ICON_PRODUCTION] for Units</English>
+        <French>%D1%%[ICON_PRODUCTION] pour les unités</French>
+        <German>%D1%%[ICON_PRODUCTION] für Einheiten</German>
+        <Italian>%D1%%[ICON_PRODUCTION] per le unità</Italian>
+        <Spanish>%D1%% a la [ICON_PRODUCTION] de unidades</Spanish>
+        <Finnish>%D1%%[ICON_PRODUCTION] yksiköistä</Finnish>
+        <Hungarian>%D1%%[ICON_PRODUCTION] egységek esetében</Hungarian>
+        <Polish>%D1%%[ICON_PRODUCTION] dla jednostek</Polish>
+        <Russian>%D1%%[ICON_PRODUCTION] для отрядов</Russian>
+        <Japanese>ユニットのために[ICON_PRODUCTION]%D1%%</Japanese>
+        <Korean>유닛에 %D1%%[ICON_PRODUCTION]</Korean>
+        <ChineseSimp>组建单位%D1%%[ICON_PRODUCTION]</ChineseSimp>
+        <Portuguese>Por Unidades: %D1%%[ICON_PRODUCTION]</Portuguese>
+        <Brazilian>Por Unidades: %D1%%[ICON_PRODUCTION]</Brazilian>
+        <Czech>%D1%%[ICON_PRODUCTION] pro jednotky</Czech>
+        <Catalan>%D1%% a la [ICON_PRODUCTION] d'unitats</Catalan>
+        <Danish>%D1%%[ICON_PRODUCTION] for enheder</Danish>
+        <Turkish>%D1%%[ICON_PRODUCTION] Üniteler İçin</Turkish>
+        <Dutch>%D1%%[ICON_PRODUCTION] voor eenheden</Dutch>
+        <Ukrainian>%D1%%[ICON_PRODUCTION] для підрозділів</Ukrainian>
+        <Arabic>%D1%%[ICON_PRODUCTION] لأجل الوحدَات</Arabic>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_RELIGION_UNKNOWN</Tag>
+        <English>a Religion</English>
+        <French>une religion</French>
+        <German>eine Religion</German>
+        <Italian>una religione</Italian>
+        <Spanish>una religión</Spanish>
+        <Hungarian>egy vallás</Hungarian>
+        <Polish>Religia</Polish>
+        <Russian>Религия</Russian>
+        <Japanese>宗教</Japanese>
+        <Korean>종교</Korean>
+        <ChineseSimp>未知信仰</ChineseSimp>
+        <Finnish>uskonto</Finnish>
+        <Czech>náboženství</Czech>
+        <Brazilian>uma Religião</Brazilian>
+        <Arabic>دين</Arabic>
+        <Portuguese>uma Religião</Portuguese>
+        <Danish>en religion</Danish>
+        <Turkish>bir Din</Turkish>
+        <Catalan>una Religió</Catalan>
+        <Dutch>een religie</Dutch>
+        <Ukrainian>релігія</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_RELIGION_ZOROASTRIANISM</Tag>
+        <English>Zoroastrianism</English>
+        <French>Zoroastrisme</French>
+        <German>Zoroastrismus</German>
+        <Polish>Zaratusztrianizm</Polish>
+        <Russian>Зороастризм</Russian>
+        <Japanese>ゾロアスター教</Japanese>
+        <Korean>조로아스터교</Korean>
+        <Finnish>zoroastrianismi:zoroastrianismin:zoroastrianismiä:zoroastrianismiin</Finnish>
+        <Spanish>Zoroastrismo</Spanish>
+        <Czech>Zoroastriánství</Czech>
+        <Brazilian>Zoroastrismo</Brazilian>
+        <Italian>Zoroastrismo</Italian>
+        <Arabic>الزرادشتية</Arabic>
+        <Portuguese>Zoroastrismo</Portuguese>
+        <Danish>Zarathustrianisme</Danish>
+        <ChineseSimp>祆教</ChineseSimp>
+        <Turkish>Zerdüştlük</Turkish>
+        <Catalan>Zoroastrianisme</Catalan>
+        <Hungarian>Zoroasztrizmus</Hungarian>
+        <Dutch>Zoroastrianisme</Dutch>
+        <Ukrainian>Зороастризм</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_RELIGION_ZOROASTRIANISM_ADJECTIVE</Tag>
+        <English>Zoroastrian</English>
+        <French>Zoroastrien</French>
+        <German>Zoroastrismusn</German>
+        <Polish>Zaratusztriański</Polish>
+        <Russian>Зороастризм</Russian>
+        <Japanese>ゾロアスター教徒</Japanese>
+        <Korean>조로아스터의</Korean>
+        <Finnish>zoroastrianistinen</Finnish>
+        <Spanish>Zoroastro</Spanish>
+        <Czech>Zoroastrián</Czech>
+        <Brazilian>Zoroastra</Brazilian>
+        <Italian>degli zoroastriani</Italian>
+        <Arabic>زرادشتي</Arabic>
+        <Portuguese>Zoroastra</Portuguese>
+        <Danish>Zarathustrianist</Danish>
+        <ChineseSimp>祆教</ChineseSimp>
+        <Turkish>Zerdüşt</Turkish>
+        <Catalan>Zoroastrià</Catalan>
+        <Hungarian>Zoroasztrikus</Hungarian>
+        <Dutch>Zoroastrianistisch</Dutch>
+        <Ukrainian>Зороастрійський</Ukrainian>
+    </TEXT>
+</Civ4GameText>

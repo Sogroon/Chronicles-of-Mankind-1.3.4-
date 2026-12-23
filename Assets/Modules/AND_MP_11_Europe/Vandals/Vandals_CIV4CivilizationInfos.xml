@@ -1,0 +1,108 @@
+<?xml version="1.0"?>
+<!-- edited with XMLSPY v2004 rel. 2 U (http://www.xmlspy.com) by Firaxis Games (Firaxis Games) -->
+<!-- Sid Meier's Civilization 4 -->
+<!-- Copyright Firaxis Games 2005 -->
+<!-- -->
+<!-- Civilization Infos -->
+<Civ4CivilizationInfos xmlns="x-schema:CIV4CivilizationsSchema.xml">
+	<CivilizationInfos>
+		<CivilizationInfo>
+			<Type>CIVILIZATION_VANDAL</Type>
+			<Description>TXT_KEY_CIV_VANDAL_DESC</Description>
+			<ShortDescription>TXT_KEY_CIV_VANDAL_SHORT_DESC</ShortDescription>
+			<Adjective>TXT_KEY_CIV_VANDAL_ADJECTIVE</Adjective>
+			<Civilopedia>TXT_KEY_CIV_VANDAL_PEDIA</Civilopedia>
+			<DefaultPlayerColor>PLAYERCOLOR_HORO</DefaultPlayerColor>
+			<ArtDefineTag>ART_DEF_CIVILIZATION_VANDAL</ArtDefineTag>
+			<ArtStyleType>ARTSTYLE_EUROPEAN</ArtStyleType>
+			<UnitArtStyleType>UNIT_ARTSTYLE_EUROPEAN</UnitArtStyleType>
+			<bPlayable>1</bPlayable>
+			<bAIPlayable>1</bAIPlayable>
+			<Cities>
+				<City>Hippo Regius</City>
+				<City>Carthage</City>
+				<City>Saldae</City>
+				<City>Theveste</City>
+				<City>Thapsus</City>
+				<City>Hunerikopolis</City>
+				<City>Tacape</City>
+				<City>Caesariensis</City>
+				<City>Utica</City>
+				<City>Oea</City>
+				<City>Sabratha</City>
+				<City>Panormus</City>
+				<City>Zama Regia</City>
+				<City>Syracuse</City>
+				<City>Sitifis</City>
+				<City>Capsa</City>
+				<City>Vescera</City>
+				<City>Gemellensis</City>
+				<City>Mesarfelta</City>
+				<City>Caralis</City>
+				<City>Leptis Magna</City>
+				<City>Ad Majores</City>
+				<City>Tubunae</City>
+				<City>Zama Minor</City>
+				<City>Lambaesis</City>
+				<City>Ad Decimum</City>
+				<City>Tricamarum</City>
+			</Cities>
+			<Buildings>
+				<Building>
+					<BuildingClassType>BUILDINGCLASS_SHIPYARD</BuildingClassType>
+					<BuildingType>BUILDING_VANDAL_NAVAL_BASE</BuildingType>
+				</Building>
+			</Buildings>
+			<Units>
+				<Unit>
+					<UnitClassType>UNITCLASS_SWORDSMAN</UnitClassType>
+					<UnitType>UNIT_VANDAL_RAIDER</UnitType>
+				</Unit>
+			</Units>
+			<FreeUnitClasses>
+				<FreeUnitClass>
+					<UnitClassType>UNITCLASS_SETTLER</UnitClassType>
+					<iFreeUnits>1</iFreeUnits>
+				</FreeUnitClass>
+			</FreeUnitClasses>
+			<FreeBuildingClasses>
+				<FreeBuildingClass>
+					<BuildingClassType>BUILDINGCLASS_PALACE</BuildingClassType>
+					<bFreeBuildingClass>1</bFreeBuildingClass>
+				</FreeBuildingClass>
+			</FreeBuildingClasses>
+			<FreeTechs>
+				<FreeTech>
+					<TechType>TECH_HUNTING</TechType>
+					<bFreeTech>1</bFreeTech>
+				</FreeTech>
+				<FreeTech>
+					<TechType>TECH_FISHING</TechType>
+					<bFreeTech>1</bFreeTech>
+				</FreeTech>
+			</FreeTechs>
+			<DisableTechs/>
+			<!--InitialCivics>
+				<CivicType>CIVIC_DESPOTISM</CivicType>
+				<CivicType>CIVIC_BARBARISM</CivicType>
+				<CivicType>CIVIC_TRIBALISM</CivicType>
+				<CivicType>CIVIC_DECENTRALIZATION</CivicType>
+				<CivicType>CIVIC_PAGANISM</CivicType>
+			</InitialCivics-->
+			<Leaders>
+				<Leader>
+					<LeaderName>LEADER_GENSERIC</LeaderName>
+					<bLeaderAvailability>1</bLeaderAvailability>
+				</Leader>
+				<Leader>
+					<LeaderName>LEADER_THRASAMUND</LeaderName>
+					<bLeaderAvailability>1</bLeaderAvailability>
+				</Leader>
+			</Leaders>
+			<DerivativeCiv>CIVILIZATION_CARTHAGE</DerivativeCiv>
+			<CivilizationSelectionSound>AS3D_GERMANY_SELECT</CivilizationSelectionSound>
+			<CivilizationActionSound>AS3D_GERMANY_ORDER</CivilizationActionSound>
+		</CivilizationInfo>
+
+	</CivilizationInfos>
+</Civ4CivilizationInfos>

@@ -1,0 +1,813 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Civ4GameText>
+    <TEXT>
+        <Tag>TXT_KEY_STRATEGY_10_FAQS</Tag>
+        <English>(B) - 10 Questions Before War</English>
+        <French>(B) - 10 Questions avant la Guerre</French>
+        <German>(B) - 10 Fragen vor dem Krieg</German>
+        <Polish>(B) - 10 pytań przed rozpoczęciem wojny</Polish>
+        <Japanese>(B) - 戦争について10の疑問</Japanese>
+        <Spanish>(B) - 10 preguntas antes de guerra</Spanish>
+        <Brazilian>(B) - 10 Questões Antes da Guerra</Brazilian>
+        <Hungarian>(B) - 10 kérdés a háború előtt</Hungarian>
+        <Greek>(B) - 10 Ερωτήσεις Πρίν Τον Πόλεμο</Greek>
+        <Russian>(B) - 10 Вопросов перед войной</Russian>
+        <ChineseSimp>(B) 开战前的10个问题</ChineseSimp>
+        <Italian>(B) - 10 domande da porsi prima di una guerra</Italian>
+        <Portuguese>(B) - 10 questões antes da Guerra </Portuguese>
+        <Arabic>(B) -  10أسئلة قبل الحرب </Arabic>
+        <Dutch>(B) - 10 Vragen voor oorlog</Dutch>
+        <Ukrainian>(B) - 10 питань перед війною</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_STRATEGY_BEGINNER_CIVICS</Tag>
+        <English>(B) - A Guide to Civics </English>
+        <French>(B) - Un Guide des Doctrines </French>
+        <German>(B) - Leitfaden zur Gemeinschaft</German>
+        <Polish>(B) - Przewodnik po Doktrynach </Polish>
+        <Japanese>(B) - 社会制度ガイド</Japanese>
+        <Spanish>(B) - Una guía para las doctrinas</Spanish>
+        <Brazilian>(B) - Um Guia para Opções Cívicas</Brazilian>
+        <Hungarian>(B) - Útmutató a civilizációs viszonyokhoz</Hungarian>
+        <Greek>(B) - Ενας οδηγός για τους πολιτισμούς</Greek>
+        <Russian>(B) - Руководство по гражданскому населению</Russian>
+        <ChineseSimp>(B) 内政法令指引</ChineseSimp>
+        <Portuguese>(B) - Um guia para a Sociedade Civil (Civics)</Portuguese>
+        <Arabic>(B) - الدليل إلي الدولة المدنية </Arabic>
+        <Italian>(B) - Una guida alle politiche</Italian>
+        <Dutch>(B) - Een handleiding voor Civics</Dutch>
+        <Ukrainian>(B) - Орієнтація на інститути влади</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_STRATEGY_CITY_GROWTH</Tag>
+        <English>(M) - City Growth Explained</English>
+        <French>(M) - La croissance des villes</French>
+        <Polish>(M) - Wyjaśnienie Wzrostu Miasta</Polish>
+        <Japanese>(M) - 都市の成長の説明</Japanese>
+        <Spanish>(M) - Crecimiento de la ciudad explicada</Spanish>
+        <German>(M) - Erklärung zum Städtewachstum </German>
+        <Brazilian>(M) - Crescimento das Cidades Explicado</Brazilian>
+        <Hungarian>(M) - Városok növekedésének útmutatója</Hungarian>
+        <Greek>(M) -  Επεξήγηση Ανάπτυξης Πόλης</Greek>
+        <Russian>(M) - Объяснения по развитию городов</Russian>
+        <ChineseSimp>(M) 解释城市发展</ChineseSimp>
+        <Italian>(M) - Come funziona la crescita delle città</Italian>
+        <Portuguese>(M) - Crescimento da cidade explicado</Portuguese>
+        <Arabic>(M) - توضيح إزدهار المدينة</Arabic>
+        <Dutch>(M) - Stedelijke groei uitgelegd</Dutch>
+        <Ukrainian>(M) - Виправдання росту міста</Ukrainian>
+        <Korean>(M) - 도시 성장 설명</Korean>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_STRATEGY_CITY_SPECALIZATION</Tag>
+        <English>(E) - Specialization of Cities</English>
+        <French>(E) - Spécialisation des villes</French>
+        <German>(E) - Spezialisierung von Städten</German>
+        <Polish>(E) - Specjalizacje Miast</Polish>
+        <Japanese>(E) - 都市の特化</Japanese>
+        <Spanish>(E) - Especialización de las ciudades</Spanish>
+        <Czech>(E) - Specializace měst</Czech>
+        <Italian>(E) - Specializzazione delle città</Italian>
+        <Brazilian>(E) - Especialização das Cidades</Brazilian>
+        <Hungarian>(E) - Városok specializációja</Hungarian>
+        <Greek>(E) -  Ειδικότητα των πόλεων</Greek>
+        <Russian>(E) - Специализация городов</Russian>
+        <ChineseSimp>(E) 城市的专业化</ChineseSimp>
+        <Portuguese>(E) - Especialização das cidades</Portuguese>
+        <Arabic>(E) - تخصيص المدن</Arabic>
+        <Dutch>(E) - Specialisatie van steden</Dutch>
+        <Ukrainian>(E) - Спеціалізація міст</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_STRATEGY_CITY_UPKEEP</Tag>
+        <English>(M) - City Upkeep Explained</English>
+        <French>(M) - Le coût de maintenance des villes</French>
+        <Polish>(M) - Wyjaśnienie Kosztów Utrzymania Miast</Polish>
+        <Japanese>(M) - 都市の維持費の説明</Japanese>
+        <Spanish>(M) - Mantenimiento de la ciudad explicada</Spanish>
+        <German>(M) - Erklärung zur Instandhaltung von Städten</German>
+        <Brazilian>(M) - Manutenção de Cidades Explicada</Brazilian>
+        <Hungarian>(M) - Városok fenntartásának útmutatója</Hungarian>
+        <Russian>(M) - Объяснения по эксплуатации городов</Russian>
+        <ChineseSimp>(M) - 解释城市维护费</ChineseSimp>
+        <Italian>(M) - Come funziona la manutenzione delle città</Italian>
+        <Portuguese>(M) - Custos de manutenção da cidade explicados</Portuguese>
+        <Arabic>(M) - توضيح كيفية صيانة المدن</Arabic>
+        <Dutch>(M) - Stadsonderhoud uitgelegd</Dutch>
+        <Ukrainian>(M) - Виправдання утримання міст</Ukrainian>
+        <Korean>(M) - 도시 유지 설명</Korean>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_STRATEGY_CIVIC_UPKEEP</Tag>
+        <English>(M) - Civic Upkeep Explained</English>
+        <French>(M) - Le coût des doctrines</French>
+        <Polish>(M) - Wyjaśnienie Kosztów Utrzymania Doktryn</Polish>
+        <Japanese>(M) - 社会制度の維持費</Japanese>
+        <Spanish>(M) - Mantenimiento de las doctrinas explicada</Spanish>
+        <German>(M) - Erklärung zum Staatsunterhalt</German>
+        <Brazilian>(M) - Manutenção de Opções Cívicas Explicada</Brazilian>
+        <Hungarian>(M) - Társadalmi viszonyok fenntartásának útmutatója</Hungarian>
+        <Russian>(M) - Объяснения по эксплуатации гражданского населения</Russian>
+        <ChineseSimp>(M) 解释内政法令维护费</ChineseSimp>
+        <Portuguese>(M) - Custos de manutenção da Sociedade Civil (Civics) explicados</Portuguese>
+        <Arabic>(M) - إيضاح كيفيه صيانة الحضارة</Arabic>
+        <Italian>(M) - Come adattare le Politiche alle situazioni</Italian>
+        <Ukrainian>(M) - Виправдання утримання інститутів влади</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_STRATEGY_CONQUEST_DIPLO</Tag>
+        <English>(W) - Conquest Diplomacy</English>
+        <French>(W) - Conquête diplomatique</French>
+        <German>(W) - Diplomatie der Eroberung</German>
+        <Polish>(W) - Dyplomacja Podboje</Polish>
+        <Japanese>(W) - 征服外交</Japanese>
+        <Spanish>(W) - Diplomacia de conquista</Spanish>
+        <Brazilian>(W) - Diplomacia de Conquista</Brazilian>
+        <Hungarian>(W) - Hódító diplomácia</Hungarian>
+        <Russian>(W) - Дипломатия завоеваний</Russian>
+        <ChineseSimp>(W) 征服外交</ChineseSimp>
+        <Portuguese>(W) - Conquista Diplomática</Portuguese>
+        <Arabic>(W) - إكتساب الدبلوماسية</Arabic>
+        <Ukrainian>(W) - Завойовницька дипломатія</Ukrainian>
+        <Korean>(W) - 정복 외교</Korean>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_STRATEGY_CORP_MAINT</Tag>
+        <English>(M) - Corporation Maintenance</English>
+        <French>(M) - Le coût d'entretien des corporations</French>
+        <Polish>(M) - Utrzymanie Korporacji</Polish>
+        <Japanese>(M) - 企業の維持費</Japanese>
+        <Spanish>(M) - Mantenimiento de los corporacións</Spanish>
+        <German>(M) - Aufrechterhaltung von Firmen</German>
+        <Italian>(M) - Mantenimento delle corporazioni</Italian>
+        <Brazilian>(M) - Manutenção de Corporações</Brazilian>
+        <Hungarian>(M) - Vállalatok fenntartása</Hungarian>
+        <Russian>(M) - Корпоративное обслуживание</Russian>
+        <ChineseSimp>(M) 公司维护</ChineseSimp>
+        <Portuguese>(M) - Manutenção das Corporações </Portuguese>
+        <Arabic>(M) - معالجة الفساد</Arabic>
+        <Dutch>(M) - Corporatieonderhoud</Dutch>
+        <Ukrainian>(M) - Утримання корпорацій</Ukrainian>
+        <Korean>(M) - 주식회사 유지비</Korean>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_STRATEGY_CULTURAL_MECHS</Tag>
+        <English>(M) - Cultural Mechanics</English>
+        <French>(M) - Mécanismes culturels</French>
+        <Polish>(M) - Mechanizmy Kulturowe</Polish>
+        <Japanese>(M) - 文化値の仕組み</Japanese>
+        <Spanish>(M) - Mecánica culturales</Spanish>
+        <German>(M) - Kulturelle Mechaniken </German>
+        <Italian>(M) - Dinamiche culturali</Italian>
+        <Brazilian>(M) - Mecânica Cultural</Brazilian>
+        <Hungarian>(M) - Kulturális mechanizmusok</Hungarian>
+        <Russian>(M) - Механика культуры</Russian>
+        <ChineseSimp>(M) 文化机制</ChineseSimp>
+        <Portuguese>(M) - Mecânicas Culturais</Portuguese>
+        <Arabic>(M) - الثقافة الميكانيكية</Arabic>
+        <Dutch>(M) - Culturele mechanismen</Dutch>
+        <Ukrainian>(M) - Культурна політика</Ukrainian>
+        <Korean>(M) - 문화 메카니즘</Korean>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_STRATEGY_CULTURAL_VICTORY</Tag>
+        <English>(V) - Cultural Victory</English>
+        <French>(V) - Victoire culturelle</French>
+        <German>(V) - Kultureller Sieg</German>
+        <Polish>(V) - Zwycięstwo Kulturowe</Polish>
+        <Japanese>(V) - 文化勝利</Japanese>
+        <Spanish>(V) - Victoria cultural</Spanish>
+        <Italian>(V) - Vittoria culturale</Italian>
+        <Brazilian>(V) - Vitória Cultural</Brazilian>
+        <Hungarian>(V) - Kulturális győzelem</Hungarian>
+        <Russian>(V) - Культурная победа</Russian>
+        <ChineseSimp>(V) 文化胜利</ChineseSimp>
+        <Portuguese>(V) - Vitória Cultural</Portuguese>
+        <Arabic>(V) - إنتصار الثقافة</Arabic>
+        <Dutch>(V) - Culturele overwinning</Dutch>
+        <Ukrainian>(V) - Культурна перемога</Ukrainian>
+        <Korean>(V) - 문화 승리</Korean>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_STRATEGY_DEFICIT_RESEARCH</Tag>
+        <English>(E) - Deficit Research</English>
+        <French>(E) - Déficit de recherche</French>
+        <German>(E) - Nachforschungen zu Defiziten</German>
+        <Polish>(E) - Deficyt Badań</Polish>
+        <Japanese>(E) - 赤字研究</Japanese>
+        <Spanish>(E) - Déficit de investigación</Spanish>
+        <Brazilian>(E) - Pesquisa de Deficitária</Brazilian>
+        <Hungarian>(E) - Deficit kutatás</Hungarian>
+        <Russian>(E) - Недостаточное исследование</Russian>
+        <ChineseSimp>(E) 赤字科研</ChineseSimp>
+        <Portuguese>(E) - Défice na Investigação</Portuguese>
+        <Arabic>(E) - معالجة العجز</Arabic>
+        <Ukrainian>(E) - Недостатні дослідження</Ukrainian>
+        <Korean>(E) - 적자 연구</Korean>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_STRATEGY_DEMOGRAPHICS_MECHS</Tag>
+        <English>(M) - Demographics Mechanics</English>
+        <French>(M) - Mécanismes démographiques</French>
+        <Polish>(M) - Mechaniki Demograficzne</Polish>
+        <Japanese>(M) - 統計グラフの仕組み</Japanese>
+        <Spanish>(M) - Mecánica de demografía</Spanish>
+        <German>(M) - Demographische Mechaniken</German>
+        <Italian>(M) - Dinamiche demografiche</Italian>
+        <Brazilian>(M) - Mecânica Demográfica</Brazilian>
+        <Hungarian>(M) - Demográfia matematikája</Hungarian>
+        <Russian>(M) - Механика демографии</Russian>
+        <ChineseSimp>(M) 人口操作</ChineseSimp>
+        <Portuguese>(M) - Mecânicas Demográficas</Portuguese>
+        <Arabic>(M) - الميكانيكا السكانية</Arabic>
+        <Ukrainian>(M) - Демографічна політика</Ukrainian>
+        <Korean>(M) - 인구통계 메카니즘</Korean>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_STRATEGY_EARLY_GROWTH</Tag>
+        <English>(E) - Optimum Early Growth</English>
+        <French>(E) - Croissance des débuts Optimale</French>
+        <German>(E) - Optimaler früher Wachstum</German>
+        <Polish>(E) - Optymalny wczesny rozrost</Polish>
+        <Japanese>(E) - 早期の拡張戦略</Japanese>
+        <Spanish>(E) - Crecimiento temprano optimum</Spanish>
+        <Brazilian>(E) - Início de Crescimento Ideal</Brazilian>
+        <Hungarian>(E) - Optimális korai növekedés</Hungarian>
+        <Russian>(E) - Оптимальный режим раннего роста</Russian>
+        <ChineseSimp>(E) 优化早期增长</ChineseSimp>
+        <Czech>(E) - Optimální počáteční rozvoj</Czech>
+        <Portuguese>(E) - Crescimento Inicial Ideal</Portuguese>
+        <Arabic>(E) - النمو المبكر الأمثل</Arabic>
+        <Ukrainian>(E) - Оптимально раннє зростання</Ukrainian>
+        <Italian>(E) - Crescita precoce ottimale</Italian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_STRATEGY_EMPEROR_DIFFICULTY</Tag>
+        <English>(D) - Emperor Difficulty</English>
+        <French>(D) - Difficulté Empereur</French>
+        <German>(D) - Schwierigkeiten eines Imperators</German>
+        <Polish>(D) - Poziom Trudnoäci: Cesarz</Polish>
+        <Japanese>(D) - 皇帝の難易度</Japanese>
+        <Spanish>(D) - Emperador dificultad</Spanish>
+        <Italian>(D) Difficoltà Imperatore</Italian>
+        <Brazilian>(D) - Dificuldade Imperador</Brazilian>
+        <Hungarian>(D) - Császár nehézségi szint</Hungarian>
+        <Russian>(D) - Сложность Император</Russian>
+        <ChineseSimp>(D) 皇帝难度</ChineseSimp>
+        <Greek>(D) - Δυσκολία Αυτοκράτορα</Greek>
+        <Portuguese>(D) - Dificuldade: Imperador </Portuguese>
+        <Arabic>(D) - صعوبة الإمبراطور</Arabic>
+        <Ukrainian>(D) - Імператорська складність</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_STRATEGY_GODOTNUT</Tag>
+        <English>(D) - Godotnut's Peaceful Deity Guide</English>
+        <French>(D) - Guide Pacifique en Divin de Godotnut</French>
+        <German>(D) - Godotnut's Anleitung Gottheiten zu besänftigten </German>
+        <Polish>(D) - Pokojowy przewodnik Godonuta dla Bóstwa</Polish>
+        <Japanese>(D) - 平和的な天帝ガイド</Japanese>
+        <Spanish>(D) - Guía de deidad pacífica de Godotnut</Spanish>
+        <Hungarian>(D) - Godotnut békés Istenség útmutatója</Hungarian>
+        <Russian>(D) - Руководство "Мирного божества Godotnut'а"</Russian>
+        <ChineseSimp>(D) Godotnut的和平神级指引</ChineseSimp>
+        <Portuguese>(D) - Guia da Divindade Pacífica do Godotnut</Portuguese>
+        <Brazilian>(D) - Guia de Deidade Pacífica do Godotnut</Brazilian>
+        <Ukrainian>(D) - Мирне божественне керівництво Годотнута</Ukrainian>
+        <Arabic>(D) - دليل المعبود السلامي Godotnut</Arabic>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_STRATEGY_GP_FARMS</Tag>
+        <English>(M) - Great Person Farms</English>
+        <French>(M) - Les fermes à personnage illustre</French>
+        <Polish>(M) - Farmy Wielkich Ludzi</Polish>
+        <Japanese>(M) - 偉人養殖場</Japanese>
+        <Spanish>(M) - Granja de gran personas</Spanish>
+        <German>(M) - Bauernhöfe Großer Persönlichkeiten</German>
+        <Hungarian>(M) - Nagy emberek farmja</Hungarian>
+        <Russian>(M) - Великий человек Хутора</Russian>
+        <ChineseSimp>(M) 伟人基地</ChineseSimp>
+        <Portuguese>(M) - Criação de Pessoas Grandiosas</Portuguese>
+        <Arabic>(M) - شخص مزارع عظيم</Arabic>
+        <Brazilian>(M) - Fazendas de Grandes Pessoas</Brazilian>
+        <Ukrainian>(M) - Створення Великих людей</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_STRATEGY_GP_POINTS</Tag>
+        <English>(M) - Great Person Points Explained</English>
+        <French>(M) - Les points de personnages illustres</French>
+        <Polish>(M) - Wyjaśnienie Punktów Wielkich Ludzi</Polish>
+        <Japanese>(M) - 偉人度の説明</Japanese>
+        <Spanish>(M) - Gran persona puntos explicó</Spanish>
+        <German>(M) - Erklärung zu Punkte Großer Persönlichkeiten</German>
+        <Hungarian>(M) - Nagy ember pontok magyarázata</Hungarian>
+        <Russian>(M) - Разъяснения очков Великой Личности</Russian>
+        <ChineseSimp>(M) 解释伟人点</ChineseSimp>
+        <Portuguese>(M) - Pontos das Pessoas Grandiosas Explicados</Portuguese>
+        <Brazilian>(M) - Pontos de Grandes Pessoas Explicados</Brazilian>
+        <Italian>(M) - Come funzionano i punti dei grandi personaggi</Italian>
+        <Ukrainian>(M) - Виправдання створення великих людей</Ukrainian>
+        <Arabic>(M) - توضيح نقاط الشخص العظيم</Arabic>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_STRATEGY_GROWTH_WAR</Tag>
+        <English>(B) - Balancing Growth and Warfare</English>
+        <French>(B) - Equilibrer Croissance et Guerre</French>
+        <German>(B) - Balance von Wachstum und Kriegsführung</German>
+        <Polish>(B) - Równowaga rozrostu i działań wojennych</Polish>
+        <Japanese>(B) - 拡張と軍備のバランス</Japanese>
+        <Spanish>(B) - Equilibrio entre crecimiento y guerra</Spanish>
+        <Hungarian>(B) - Növekedés és hadügy egyensúlya</Hungarian>
+        <Russian>(B) - Балансировка между развитием и войной</Russian>
+        <ChineseSimp>(B) 平衡发展与战争</ChineseSimp>
+        <Brazilian>(B) - Equilibrando Crescimento e Guerra</Brazilian>
+        <Portuguese>(B) - Equilíbrio entre Crescimento e Guerra</Portuguese>
+        <Italian>(B) - Bilanciare crescita e guerra</Italian>
+        <Dutch>(B) - Groei en oorlogsvoering in balans houden</Dutch>
+        <Ukrainian>(B) - Балансування між ростом та війною</Ukrainian>
+        <Arabic>(B) - موازنة النمو والحرب</Arabic>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_STRATEGY_HEALING</Tag>
+        <English>(W) - Unit Healing</English>
+        <French>(W) - Soin des unités</French>
+        <German>(W) - Heilung von Einheiten</German>
+        <Polish>(W) - Leczenie Jednostek</Polish>
+        <Japanese>(W) - ユニットの回復</Japanese>
+        <Spanish>(W) - Curación de unidades</Spanish>
+        <Italian>(W) - Cura delle unità</Italian>
+        <Hungarian>(W) - Egységek gyógyulása</Hungarian>
+        <Russian>(W) - Лечащая единица</Russian>
+        <Brazilian>(W) - Cura de Unidades</Brazilian>
+        <ChineseSimp>(W) 单位治疗</ChineseSimp>
+        <Greek>(W) -θεράπευση Μονάδων</Greek>
+        <Portuguese>(W) - Curar Unidades</Portuguese>
+        <Dutch>(W) - Eenheden genezen</Dutch>
+        <Ukrainian>(W) - Лікування підрозділу</Ukrainian>
+        <Arabic>(w) - معالجة الوحدات</Arabic>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_STRATEGY_HYBRID</Tag>
+        <English>(E) - Hybrid Economy</English>
+        <French>(E) - Economie Hybride</French>
+        <German>(E) - Hybride Wirtschaft</German>
+        <Polish>(E) - Hybrydowa Gospodarka</Polish>
+        <Japanese>(E) - ハイブリッド経済</Japanese>
+        <Spanish>(E) - Economía híbrida</Spanish>
+        <Hungarian>(E) - Hibrid gazdaság</Hungarian>
+        <Bulgarian>(E) - хибридна икономика</Bulgarian>
+        <Russian>(E) - Гибридная экономика</Russian>
+        <Brazilian>(E) - Economia Híbrida</Brazilian>
+        <ChineseSimp>(E) 混合经济</ChineseSimp>
+        <Greek>(E) - Υβριδική Οικονομία</Greek>
+        <Italian>(E) - Economia ibrida</Italian>
+        <Portuguese>(E) -  Economia Híbrida</Portuguese>
+        <Dutch>(E) - Hybride economie</Dutch>
+        <Ukrainian>(E) - Гібридна економіка</Ukrainian>
+        <Arabic>(E) - الإقتصاد الهجين</Arabic>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_STRATEGY_INTRO</Tag>
+        <English>(*) - Introduction</English>
+        <German>(*) - Einleitung</German>
+        <Polish>(*) - Wprowadzenie</Polish>
+        <Japanese>(*) - 導入</Japanese>
+        <Spanish>(*) - Introducción</Spanish>
+        <Italian>(*) - Introduzione</Italian>
+        <Hungarian>(*) - Bevezetés</Hungarian>
+        <Russian>(*) - Вступление</Russian>
+        <Brazilian>(*) - Introdução</Brazilian>
+        <ChineseSimp>(*) 简介</ChineseSimp>
+        <Greek>(*) - Εισαγωγή</Greek>
+        <Portuguese>(*) - Introdução</Portuguese>
+        <Dutch>(*) - Introductie</Dutch>
+        <Ukrainian>(*) - Ознайомлення</Ukrainian>
+        <Arabic>(*) - المقدمة</Arabic>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_STRATEGY_MODERN_WAR</Tag>
+        <English>(W) - Modern-Era Warfare </English>
+        <French>(W) - Guerre de l'ère moderne </French>
+        <German>(W) - Kriegsführung in modernen Zeiten</German>
+        <Polish>(W) - Nowoczesna Wojna</Polish>
+        <Japanese>(W) - 現代における戦争</Japanese>
+        <Spanish>(W) - Guerra de la era moderna </Spanish>
+        <Hungarian>(W) - Modernkori hadviselés</Hungarian>
+        <Russian>(W) - Современная Эра войны</Russian>
+        <ChineseSimp>(W) 现代战争</ChineseSimp>
+        <Brazilian>(W) - Guerra da Era Moderna</Brazilian>
+        <Portuguese>(W) - Guerra na Era-Moderna </Portuguese>
+        <Italian>(W) - La guerra moderna</Italian>
+        <Dutch>(W) - Moderne oorlogsvoering</Dutch>
+        <Ukrainian>(W) - Сучасна війна</Ukrainian>
+        <Arabic>(W) - حرب العصر الحديث</Arabic>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_STRATEGY_MONARCH_DIFFICULTY</Tag>
+        <English>(D) - Monarch Difficulty</English>
+        <French>(D) - Difficulté Monarque</French>
+        <German>(D) - Schwierigkeiten eines Monarchen</German>
+        <Polish>(D) - Poziom Trudnoäci: Monarcha</Polish>
+        <Japanese>(D) - 国王の難易度</Japanese>
+        <Spanish>(D) - Monarca dificultad</Spanish>
+        <Italian>(D) - Difficoltà Monarca</Italian>
+        <Hungarian>(D) - Uralkodó nehézségi szint</Hungarian>
+        <Russian>(D) - Сложность Монарх</Russian>
+        <Brazilian>(D) - Dificuldade do Monarca</Brazilian>
+        <ChineseSimp>(D) 君主难度</ChineseSimp>
+        <Greek>(D) - Δυσκολία Μονάρχη</Greek>
+        <Portuguese>(D) - Dificuldade: Monarca </Portuguese>
+        <Ukrainian>(D) - Монарша складність</Ukrainian>
+        <Arabic>(D) - صعوبة الملك</Arabic>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_STRATEGY_MONGOL</Tag>
+        <English>(C) - Mongol Strategy</English>
+        <French>(C) - Stratégie des Mongols</French>
+        <German>(C) - Mongolische Strategie</German>
+        <Polish>(C) - Strategia dla Mongolii</Polish>
+        <Japanese>(C) - モンゴルの戦略</Japanese>
+        <Spanish>(C) - Estrategia mongol</Spanish>
+        <Hungarian>(C) - Mongol stratégia</Hungarian>
+        <Russian>(C) - Монгольская стратегия</Russian>
+        <Brazilian>(C) - Estratégia Mongol</Brazilian>
+        <ChineseSimp>(C) 蒙古战略</ChineseSimp>
+        <Greek>(C) - Μογκολική Στρατηγική</Greek>
+        <Portuguese>(C) - Estratégia Mongol</Portuguese>
+        <Italian>(C) - Strategia mongola</Italian>
+        <Dutch>(C) - Mongoolse strategie</Dutch>
+        <Ukrainian>(C) - Монгольська стратегія</Ukrainian>
+        <Arabic>(C) - إستراتجية المغول</Arabic>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_STRATEGY_NAVAL</Tag>
+        <English>(W) - Modern Naval Strategy</English>
+        <French>(W) - Strategie navale moderne</French>
+        <German>(W) - Moderne Seekriegsführung</German>
+        <Polish>(W) - Strategie Morskie w Nowożytności</Polish>
+        <Japanese>(W) - 現代における海戦&#xd;
+</Japanese>
+        <Spanish>(W) - Estrategia naval moderna</Spanish>
+        <Hungarian>(W) - Modern tengeri stratégia</Hungarian>
+        <Russian>(W) - Современная военно-морская стратегия</Russian>
+        <Brazilian>(W) - Estratégia Naval Moderna</Brazilian>
+        <ChineseSimp>(W) 现代海军战略</ChineseSimp>
+        <Portuguese>(W) - Estratégia Naval Moderna</Portuguese>
+        <Italian>(W) - La strategia navale moderna</Italian>
+        <Ukrainian>(W) - Сучасна військово-морська стратегія</Ukrainian>
+        <Arabic>(W) - إستراتجية البحرية الحديثة</Arabic>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_STRATEGY_OCC</Tag>
+        <English>(V) - OCC Guide</English>
+        <French>(V) - Guide "Ville unique"</French>
+        <German>(V) - Anleitung zu OCC</German>
+        <Polish>(V) - Poradnik OCC</Polish>
+        <Japanese>(V) - OCCガイド&#xd;
+</Japanese>
+        <Spanish>(V) - Guía de OCC</Spanish>
+        <Hungarian>(V) - OCC útmutató</Hungarian>
+        <Russian>(V) - Руководство ОКК</Russian>
+        <ChineseSimp>(V) 单城挑战指引</ChineseSimp>
+        <Brazilian>(V) - Guia D.U.C.</Brazilian>
+        <Ukrainian>(V) - Керівництво над одним містом</Ukrainian>
+        <Arabic>(V) - دليل OCC</Arabic>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_STRATEGY_PRINCE_DIFFICULTY</Tag>
+        <English>(D) - Prince Difficulty</English>
+        <French>(D) - Difficulté Prince</French>
+        <German>(D) - Schwierigkeiten eines Prinzen</German>
+        <Polish>(D) - Poziom trudnoäci: Ksiáëę</Polish>
+        <Japanese>(D) - 皇子の難易度</Japanese>
+        <Spanish>(D) - Príncipe dificultad</Spanish>
+        <Italian>(D) - Difficoltà Principe</Italian>
+        <Hungarian>(D) - Herceg nehézségi szint</Hungarian>
+        <Russian>(D) - Сложность Принц</Russian>
+        <ChineseSimp>(D) 亲王难度</ChineseSimp>
+        <Brazilian>(D) - Dificuldade Príncipe</Brazilian>
+        <Greek>(D) - Δυσκολία Πρίγκιπα</Greek>
+        <Portuguese>(D) - Dificuldade: Príncipe </Portuguese>
+        <Ukrainian>(D) - Складність принцу</Ukrainian>
+        <Arabic>(D) - صعوبة الأمير</Arabic>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_STRATEGY_RESEARCH_MECHS</Tag>
+        <English>(M) - Research Mechanics</English>
+        <French>(M) - Mécanismes de recherche</French>
+        <Polish>(M) - Mechaniki Odkrywania</Polish>
+        <Japanese>(M) - 研究の仕組み</Japanese>
+        <Spanish>(M) - Mecánica de investigación</Spanish>
+        <German>(M) - Forschungsmechaniken</German>
+        <Greek>(M) - Τρόποι Αναζήτησης</Greek>
+        <Hungarian>(M) - Kutatási mechanika</Hungarian>
+        <Russian>(M) - Механика исследования</Russian>
+        <ChineseSimp>(M) 科研操作</ChineseSimp>
+        <Brazilian>(M) - Pesquisar Mecânica</Brazilian>
+        <Portuguese>(M) - Mecânicas da Investigação</Portuguese>
+        <Italian>(M) - Funzionamento della ricerca</Italian>
+        <Dutch>(M) - Onderzoeksmechanismen</Dutch>
+        <Ukrainian>(M) - Дослідницька політика</Ukrainian>
+        <Arabic>(M) - أليات البحث</Arabic>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_STRATEGY_ROME</Tag>
+        <English>(C) - Roman Strategy</English>
+        <French>(C) - Stragégie des Romains</French>
+        <German>(C) - Römische Strategie</German>
+        <Polish>(C) - Strategia dla Rzymu</Polish>
+        <Japanese>(C) - ローマの戦略</Japanese>
+        <Spanish>(C) - Estrategia romana</Spanish>
+        <Greek>(C) - Ρωμαϊκκη Στρατιγική</Greek>
+        <Hungarian>(C) - Római stratégia</Hungarian>
+        <Russian>(C) - Романская стратегия</Russian>
+        <Brazilian>(C) - Estratégia Romana</Brazilian>
+        <ChineseSimp>(C) 罗马战略</ChineseSimp>
+        <Italian>(C) - Strategia romana</Italian>
+        <Portuguese>(C) - Estratégia Romana</Portuguese>
+        <Dutch>(C) - Romeinse strategie</Dutch>
+        <Ukrainian>(C) - Римська стратегія</Ukrainian>
+        <Arabic>(C) - إستراتجية الرومان</Arabic>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_STRATEGY_SE</Tag>
+        <English>(E) - Guide to the Specialist Economy</English>
+        <French>(E) - Guide sur l'Economie et le Spécialistes</French>
+        <German>(E) - Leitfaden zu spezialisierter Wirtschaft</German>
+        <Polish>(E) - Przewodnik po Gospodarce opartej na specjalistach</Polish>
+        <Japanese>(E) - 専門化経済ガイド</Japanese>
+        <Spanish>(E) - Guía para la economía del especialistas</Spanish>
+        <Hungarian>(E) - Útmutató a specialista gazdasághoz</Hungarian>
+        <Russian>(E) - Руководство к специалисту по экономике</Russian>
+        <ChineseSimp>(E) 专家经济指引</ChineseSimp>
+        <Brazilian>(E) - Guia para a Economia Especialista</Brazilian>
+        <Portuguese>(E) - Guia para a Economia de Especialistas </Portuguese>
+        <Korean>(E) 경제 전문가 가이드</Korean>
+        <Ukrainian>(E) - Керівництво системою спеціалістів</Ukrainian>
+        <Arabic>(E) - دليل إلي الإقتصادي المتخصص</Arabic>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_STRATEGY_SYNERGY</Tag>
+        <English>(B) - Synergy</English>
+        <German>(B) - Zusammenwirken</German>
+        <Polish>(B) - Synergie</Polish>
+        <French>(B) - Synergie</French>
+        <Japanese>(B) - 相乗効果</Japanese>
+        <Spanish>(B) - Sinergia</Spanish>
+        <Hungarian>(B) - Együttműködés</Hungarian>
+        <Russian>(В) - Кооперация</Russian>
+        <Brazilian>(B) - Sinergia</Brazilian>
+        <ChineseSimp>(B) 协同</ChineseSimp>
+        <Portuguese>(B) - Sinergia</Portuguese>
+        <Italian>(B) - Sinergia</Italian>
+        <Dutch>(B) - Synergie</Dutch>
+        <Ukrainian>(B) - Взаємодія</Ukrainian>
+        <Arabic>(B) - التعاضد</Arabic>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_STRATEGY_TANK</Tag>
+        <English>(W) - Tank Warfare</English>
+        <French>(W) - Guerre de chars d'assaut</French>
+        <German>(M) - Panzerkriegsführung</German>
+        <Polish>(W) - Wojna Czołgów</Polish>
+        <Japanese>(W) - 戦車による戦争</Japanese>
+        <Spanish>(W) - Guerra de tanques</Spanish>
+        <Hungarian>(W) - Tankos hadviselés</Hungarian>
+        <Russian>(W) - Военный танк</Russian>
+        <ChineseSimp>(W) 坦克战</ChineseSimp>
+        <Greek>(W) - Πόλεμος Τανκ</Greek>
+        <Portuguese>(W) - Guerra de Tanques </Portuguese>
+        <Brazilian>(W) - Guerra com Tanques</Brazilian>
+        <Italian>(W) - Guerra con i carri armati</Italian>
+        <Dutch>(W) - Oorlogsvoering met tanks</Dutch>
+        <Ukrainian>(W) - Танкова війна</Ukrainian>
+        <Arabic>(W) - حرب المدرعات</Arabic>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_STRATEGY_TRADE_ROUTES</Tag>
+        <English>(M) - Trade Routes Explained</English>
+        <French>(M) - Les routes commerciales</French>
+        <Polish>(M) - Wyjaśnienie Szlaków Handlowych</Polish>
+        <Japanese>(M) - 交易路の説明</Japanese>
+        <Spanish>(M) - Explicada de las rutas comerciales</Spanish>
+        <German>(M) - Erklärung zu Handelsrouten </German>
+        <Hungarian>(M) - Kereskedelmi útvonalak magyarázata</Hungarian>
+        <Russian>(M) - Разъяснения торговых путей</Russian>
+        <Brazilian>(M) - Rotas de Comércio Explicadas</Brazilian>
+        <ChineseSimp>(M) 解释贸易路线</ChineseSimp>
+        <Portuguese>(M) - Rotas do Comércio explicadas</Portuguese>
+        <Italian>(M) - Funzionamento delle rotte commerciali</Italian>
+        <Dutch>(M) - Handelsroutes uitgelegd</Dutch>
+        <Ukrainian>(M) - Виправдання торговельних шляхів</Ukrainian>
+        <Arabic>(M) - توضيح طرق التجارة</Arabic>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_STRATEGY_TRADING</Tag>
+        <English>(M) - Aggressive Trading</English>
+        <French>(M) - Commerce agressif</French>
+        <Polish>(M) - Agresywny Handel</Polish>
+        <Japanese>(M) - 積極的な交易</Japanese>
+        <Spanish>(M) - Comercio agresivo</Spanish>
+        <German>(M) - Aggressives Handeln</German>
+        <Hungarian>(M) - Aggresszív kereskedelem</Hungarian>
+        <Russian>(M) - Агрессивная торговля</Russian>
+        <ChineseSimp>(M) 攻势贸易</ChineseSimp>
+        <Portuguese>(M) - Negociação agressiva</Portuguese>
+        <Brazilian>(M) - Negociação Agressiva</Brazilian>
+        <Italian>(M) - Concorrenza aggressiva</Italian>
+        <Dutch>(M) - Agressief handelen</Dutch>
+        <Ukrainian>(M) - Агресивна торгівля</Ukrainian>
+        <Arabic>(M) - التجارة العنيفة</Arabic>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_STRATEGY_TRAITS</Tag>
+        <English>(B) - Analysis of the Civilization Traits</English>
+        <French>(B) - Analyse des Traits de Civilization</French>
+        <German>(B) - Analyse von Gefahren für ihre Zivilisation</German>
+        <Polish>(B) - Analiza cech cywilizacji</Polish>
+        <Japanese>(B) - 志向を分析</Japanese>
+        <Spanish>(B) - Análisis de los rasgos de la civilización</Spanish>
+        <Italian>(B) - Analisi delle caratteristiche delle civiltà</Italian>
+        <Hungarian>(B) - Civilizációs jellemvonások analízise</Hungarian>
+        <Russian>(B) - Анализ черт цивиллизации</Russian>
+        <ChineseSimp>(B) 文明特性分析</ChineseSimp>
+        <Portuguese>(B) - Análise dos Traços da Civilização</Portuguese>
+        <Brazilian>(B) - Análise dos Traços da Civilização</Brazilian>
+        <Ukrainian>(B) - Аналіз особливостей цивілізації</Ukrainian>
+        <Arabic>(B) - تحليل صفات الحضارة</Arabic>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_STRATEGY_TRIANGLE</Tag>
+        <English>(E) - Triangle Diplomacy</English>
+        <French>(E) - Diplomatie en triangle</French>
+        <German>(E) - Dreiecksdiplomatie</German>
+        <Polish>(E) - Dyplomacja Trójstronna</Polish>
+        <Japanese>(E) - 三角外交</Japanese>
+        <Spanish>(E) - Diplomacia triángulo</Spanish>
+        <Hungarian>(E) - Háromszög diplomácia</Hungarian>
+        <Russian>(E) - Треугольник дипломатии</Russian>
+        <Brazilian>(E) - Diplomacia Triangular</Brazilian>
+        <ChineseSimp>(E) 三角外交</ChineseSimp>
+        <Portuguese>(E) - Diplomacia em Triângulo</Portuguese>
+        <Ukrainian>(E) - Тристороння дипломатія</Ukrainian>
+        <Italian>(E) - Diplomazia triangolare</Italian>
+        <Arabic>(E) - دبلوماسية المثلث</Arabic>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_STRATEGY_UB</Tag>
+        <English>(E) - Unique Buildings</English>
+        <French>(E) - BÂtiments Uniques</French>
+        <German>(E) - Einmalige Gebäude</German>
+        <Polish>(E) - Unikalne Budynki</Polish>
+        <Japanese>(E) - 固有建造物</Japanese>
+        <Spanish>(E) - Edificios singulares</Spanish>
+        <Greek>(E) - Ειδικά κτήρια</Greek>
+        <Hungarian>(E) - Egyedi épületek</Hungarian>
+        <Russian>(E) - Уникальные здания</Russian>
+        <Brazilian>(E) - Edifícios Únicos</Brazilian>
+        <ChineseSimp>(E) 特色建筑</ChineseSimp>
+        <Portuguese>(E) - Edifícios únicos </Portuguese>
+        <Italian>(E) - Edifici unici</Italian>
+        <Dutch>(E) - Unieke gebouwen</Dutch>
+        <Ukrainian>(E) - Унікальні будівлі</Ukrainian>
+        <Arabic>(E) - المباني الخاصة</Arabic>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_STRATEGY_UNIT_MAINT</Tag>
+        <English>(M) - Unit Maintance Explained</English>
+        <French>(M) - Le coût d'entretien des unités</French>
+        <Polish>(M) - Wyjaśnienie Kosztów Utrzymania Jednostek</Polish>
+        <Japanese>(M) - ユニット維持費の説明</Japanese>
+        <Spanish>(M) - Mantenimiento de unidades explicada</Spanish>
+        <German>(M) - Erklärung zur Instandhaltung von Einheiten</German>
+        <Hungarian>(M) - Egység fenntartás magyarázata</Hungarian>
+        <Russian>(M) - Разъяснение разработки единиц</Russian>
+        <ChineseSimp>(M) 单位维护解读</ChineseSimp>
+        <Portuguese>(M) - Manutenção das Unidades explicada</Portuguese>
+        <Brazilian>(M) - Manutenção de Unidades Explicada</Brazilian>
+        <Italian>(M) - Come funziona il mantenimento delle unità</Italian>
+        <Dutch>(M) - Het onderhouden van eenheden uitgelegd</Dutch>
+        <Ukrainian>(M) - Виправдання утримання підрозділів</Ukrainian>
+        <Arabic>(M) - توضيح إبقاء القوات</Arabic>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_STRATEGY_UU</Tag>
+        <English>(W) - Unique Unit Guide</English>
+        <French>(W) - Guide des unités uniques</French>
+        <German>(W) - Leitfaden zu Einmaligen Einheiten</German>
+        <Polish>(W) - Poradnik Unikalnych Jednostek</Polish>
+        <Japanese>(W) - 固有ユニット</Japanese>
+        <Spanish>(W) - Guía de la única unidad</Spanish>
+        <Hungarian>(W) - Egyedi egységek kézikönyve</Hungarian>
+        <Russian>(W) - Руководство по уникальным единицам</Russian>
+        <ChineseSimp>(W) 特色单位指引</ChineseSimp>
+        <Portuguese>(W) - Guia das Unidades únicas </Portuguese>
+        <Brazilian>(W) - Guia da Unidade Única</Brazilian>
+        <Italian>(W) - Guida alle unità esclusive</Italian>
+        <Dutch>(W) - Handleiding voor unieke eenheden</Dutch>
+        <Ukrainian>(W) - Керівництво унікальними підрозділами</Ukrainian>
+        <Arabic>(W) - دليل الوحدات الخاصة</Arabic>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_STRATEGY_VASSALAGE_MECHS</Tag>
+        <English>(M) - Vassalge Mechanics</English>
+        <French>(M) - Mécanismes de la vassalité</French>
+        <Polish>(M) - Mechaniki Wasalizmu</Polish>
+        <Japanese>(M) - 属国の仕組み</Japanese>
+        <Spanish>(M) - Vassalge mecánica</Spanish>
+        <German>(M) - Vasallenmechaniken</German>
+        <Italian>(M) - Funzionamento del vassallaggio</Italian>
+        <Hungarian>(M) - Hűbéresség működése</Hungarian>
+        <Russian>(M) - Механика вассальства</Russian>
+        <ChineseSimp>(M) 附庸国操作</ChineseSimp>
+        <Portuguese>(M) - Mecânicas da Vassalagem</Portuguese>
+        <Brazilian>(M) - Mecânica da Vassalagem</Brazilian>
+        <Ukrainian>(M) - Васальна політика</Ukrainian>
+        <Arabic>(M) - ميكانيكية التبعية</Arabic>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_STRATEGY_WAR_WEARINESS</Tag>
+        <English>(M) - War Weariness</English>
+        <French>(M) - Lassitude de guerre</French>
+        <Polish>(M) - Znuëenie Wojná</Polish>
+        <Japanese>(M) - 厭戦感情</Japanese>
+        <Spanish>(M) - Cansancio de la guerra</Spanish>
+        <German>(M) - Kriegsmüdigkeit</German>
+        <Hungarian>(M) - Háborús kimerültség</Hungarian>
+        <Russian>(M) - Военная усталость</Russian>
+        <ChineseSimp>(M) 厌战情绪</ChineseSimp>
+        <Portuguese>(M) - Cansaço da Guerra</Portuguese>
+        <Brazilian>(M) - Fadiga de Guerra</Brazilian>
+        <Italian>(M) - Stanchezza di guerra</Italian>
+        <Dutch>(M) - Oorlogsvermoeidheid</Dutch>
+        <Ukrainian>(M) - Втома від війни</Ukrainian>
+        <Arabic>(M) - إرهاق الحرب</Arabic>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_STRATEGY_WAYS_HEALTHY</Tag>
+        <English>(E) - Ways into Health</English>
+        <French>(E) - Les chemins vers la santé</French>
+        <German>(E) - Wege zu Gesundheit</German>
+        <Polish>(E) - Drogi do Zdrowia</Polish>
+        <Japanese>(E) - 衛生への道</Japanese>
+        <Spanish>(E) - Maneras en salud</Spanish>
+        <Hungarian>(E) - Az egészség útjai</Hungarian>
+        <Russian>(E) - Пути к здоровью</Russian>
+        <ChineseSimp>(E) 健康之路</ChineseSimp>
+        <Portuguese>(E) - Maneiras para a Saúde</Portuguese>
+        <Brazilian>(E) - Caminhos para Salubridade</Brazilian>
+        <Italian>(E) - Come rimanere in salute</Italian>
+        <Ukrainian>(E) - Шляхи підтримки здоров'я</Ukrainian>
+        <Arabic>(E) - طرق إلي الصحة</Arabic>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_STRATEGY_WAYS_PRODUCTION</Tag>
+        <English>(E) - Ways into Production</English>
+        <French>(E) - Les chemins vers la production</French>
+        <German>(E) - Wege zur Produktion</German>
+        <Polish>(E) - Drogi Produkcji</Polish>
+        <Japanese>(E) - 生産力への道</Japanese>
+        <Spanish>(E) - Maneras en producción</Spanish>
+        <Hungarian>(E) - A termelés útjai</Hungarian>
+        <Russian>(E) - Пути к производству</Russian>
+        <ChineseSimp>(E) 产能之路</ChineseSimp>
+        <Portuguese>(E) - Maneiras para a Produção</Portuguese>
+        <Arabic>(E) - طرق إلي الأنتاج</Arabic>
+        <Brazilian>(E) - Caminhos para Produção</Brazilian>
+        <Ukrainian>(E) - Шляхи підтримки виробництва</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_STRATEGY_WK</Tag>
+        <English>(B) - WK's Strategy Guide</English>
+        <French>(B) - Guide Stratégique de WK</French>
+        <German>(B) - WK's Strategieleitfaden</German>
+        <Polish>(B) - Przewodnik Strategii WK's.</Polish>
+        <Japanese>(B) - WKによる戦略ガイド</Japanese>
+        <Spanish>(B) - Guía de estrategia de WK</Spanish>
+        <Hungarian>(B) - WK stratégiai útmutatója</Hungarian>
+        <Russian>(B) - Руководство стратегии WK</Russian>
+        <ChineseSimp>(B) WK的战略指引</ChineseSimp>
+        <Portuguese>(B) - Guia de Estratégia do WK</Portuguese>
+        <Arabic>(B) - دليل إستراتجية WK</Arabic>
+        <Brazilian>(B) - Guia Estratégico do WK</Brazilian>
+        <Dutch>(B) - WKs strategiehandleiding</Dutch>
+        <Ukrainian>(B) - Керівництво WK-стратегією</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_STRATEGY_WORLD_WAR</Tag>
+        <English>(W) - Let's have a World War</English>
+        <French>(W) - En route vers une guerre mondiale</French>
+        <German>(W) - Lass uns einen Weltkrieg starten</German>
+        <Polish>(W) - Zróbmy sobie Wojnę Światową</Polish>
+        <Japanese>(W) - 世界大戦の勧め</Japanese>
+        <Spanish>(W) - Vamos a tener una guerra mundial</Spanish>
+        <Hungarian>(W) - Csináljunk világháborút</Hungarian>
+        <Russian>(W) - Да будет Мировая Война</Russian>
+        <Brazilian>(W) - Vamos ter uma Guerra Mundial</Brazilian>
+        <ChineseSimp>(W) 让我们开始世界大战吧</ChineseSimp>
+        <Portuguese>(W) - Vamos começar uma Guerra Mundial</Portuguese>
+        <Arabic>(W) - دعنا نبدأ حرب عالمية</Arabic>
+        <Korean>(W) - 세계대전을 시작합시다</Korean>
+        <Italian>(W) - Scatenare una Guerra Mondiale</Italian>
+        <Ukrainian>(W) - Давайте почнемо світову війну</Ukrainian>
+    </TEXT>
+</Civ4GameText>

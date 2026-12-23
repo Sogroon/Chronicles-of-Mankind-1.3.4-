@@ -1,0 +1,26 @@
+<?xml version="1.0"?>
+<!-- edited with XMLSPY v2004 rel. 2 U (http://www.xmlspy.com) by Firaxis Games (Firaxis Games) -->
+<!-- Sid Meier's Civilization 4 -->
+<!-- Copyright Firaxis Games 2005 -->
+<!-- -->
+<!-- Leaderhead art path information -->
+<Civ4ArtDefines xmlns="x-schema:CIV4ArtDefinesSchema.xml">
+	<LeaderheadArtInfos>
+		<LeaderheadArtInfo>
+			<Type>ART_DEF_LEADER_STUR</Type>
+			<Button>Art/interface/LeaderHeads/btn_lh_slovak_stur.dds</Button>
+			<NIF>Art/LeaderHeads/Stur/Stur.Nif</NIF>
+			<KFM>Art/LeaderHeads/Stur/frederick_the_great.kfm</KFM>
+			<NoShaderNIF>Art/LeaderHeads/Stur/Stur.Nif</NoShaderNIF>
+			<BackgroundKFM>Art/LeaderHeads/Stur/frederick_the_great_bg.kfm</BackgroundKFM>
+		</LeaderheadArtInfo>
+		<LeaderheadArtInfo>
+			<Type>ART_DEF_LEADER_STEFANIK</Type>
+			<Button>Art/interface/LeaderHeads/btn_lh_slovak_stefanik.dds</Button>
+			<NIF>Art/LeaderHeads/Stefanik/Ataturk.nif</NIF>
+			<KFM>Art/LeaderHeads/Stefanik/Ataturk.kfm</KFM>
+			<NoShaderNIF>Art/LeaderHeads/Stefanik/Ataturk.nif</NoShaderNIF>
+			<BackgroundKFM>Art/LeaderHeads/Stefanik/Ataturk_BG.kfm</BackgroundKFM>
+		</LeaderheadArtInfo>
+	</LeaderheadArtInfos>
+</Civ4ArtDefines>

@@ -1,0 +1,1165 @@
+ <?xml version='1.0' encoding='utf-8'?>
+<!-- Sid Meier's Civilization 4 Beyond the Sword -->
+<!-- Modified by the World of Civilization Team -->
+<!-- Game Text Path -->
+<!-- -->
+<Civ4GameText xmlns="http://www.firaxis.com" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.firaxis.com ../Schema/Civ4Gametext.xsd">
+	<TEXT>
+		<Tag>TXT_KEY_TECH_ETHICS_PEDIA</Tag>
+		<English>Ethics (also moral philosophy) is the branch of philosophy that involves systematizing, defending, and recommending concepts of right and wrong conduct. The term ethics derives from the Ancient Greek word ethikos, which is derived from the word ethos (habit, â€ścustomâ€ť). The branch of philosophy axiology comprises the sub-branches of Ethics and aesthetics, each concerned with concepts of value.
+As a branch of philosophy, ethics investigates the questions â€śWhat is the best way for people to live?â€ť and â€śWhat actions are right or wrong in particular circumstances?â€ť In practice, ethics seeks to resolve questions of human morality, by defining concepts such as good and evil, right and wrong, virtue and vice, justice and crime. As a field of intellectual enquiry, moral philosophy also is related to the fields of moral psychology, descriptive ethics, and value theory.</English>
+		<French>Ethics (also moral philosophy) is the branch of philosophy that involves systematizing, defending, and recommending concepts of right and wrong conduct. The term ethics derives from the Ancient Greek word ethikos, which is derived from the word ethos (habit, â€ścustomâ€ť). The branch of philosophy axiology comprises the sub-branches of Ethics and aesthetics, each concerned with concepts of value.
+As a branch of philosophy, ethics investigates the questions â€śWhat is the best way for people to live?â€ť and â€śWhat actions are right or wrong in particular circumstances?â€ť In practice, ethics seeks to resolve questions of human morality, by defining concepts such as good and evil, right and wrong, virtue and vice, justice and crime. As a field of intellectual enquiry, moral philosophy also is related to the fields of moral psychology, descriptive ethics, and value theory.</French>
+		<German>Ethics (also moral philosophy) is the branch of philosophy that involves systematizing, defending, and recommending concepts of right and wrong conduct. The term ethics derives from the Ancient Greek word ethikos, which is derived from the word ethos (habit, â€ścustomâ€ť). The branch of philosophy axiology comprises the sub-branches of Ethics and aesthetics, each concerned with concepts of value.
+As a branch of philosophy, ethics investigates the questions â€śWhat is the best way for people to live?â€ť and â€śWhat actions are right or wrong in particular circumstances?â€ť In practice, ethics seeks to resolve questions of human morality, by defining concepts such as good and evil, right and wrong, virtue and vice, justice and crime. As a field of intellectual enquiry, moral philosophy also is related to the fields of moral psychology, descriptive ethics, and value theory.</German>
+		<Italian>Ethics (also moral philosophy) is the branch of philosophy that involves systematizing, defending, and recommending concepts of right and wrong conduct. The term ethics derives from the Ancient Greek word ethikos, which is derived from the word ethos (habit, â€ścustomâ€ť). The branch of philosophy axiology comprises the sub-branches of Ethics and aesthetics, each concerned with concepts of value.
+As a branch of philosophy, ethics investigates the questions â€śWhat is the best way for people to live?â€ť and â€śWhat actions are right or wrong in particular circumstances?â€ť In practice, ethics seeks to resolve questions of human morality, by defining concepts such as good and evil, right and wrong, virtue and vice, justice and crime. As a field of intellectual enquiry, moral philosophy also is related to the fields of moral psychology, descriptive ethics, and value theory.</Italian>
+		<Spanish>Ethics (also moral philosophy) is the branch of philosophy that involves systematizing, defending, and recommending concepts of right and wrong conduct. The term ethics derives from the Ancient Greek word ethikos, which is derived from the word ethos (habit, â€ścustomâ€ť). The branch of philosophy axiology comprises the sub-branches of Ethics and aesthetics, each concerned with concepts of value.
+As a branch of philosophy, ethics investigates the questions â€śWhat is the best way for people to live?â€ť and â€śWhat actions are right or wrong in particular circumstances?â€ť In practice, ethics seeks to resolve questions of human morality, by defining concepts such as good and evil, right and wrong, virtue and vice, justice and crime. As a field of intellectual enquiry, moral philosophy also is related to the fields of moral psychology, descriptive ethics, and value theory.</Spanish>
+	</TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_TECH_ETHICS_STRATEGY</Tag>
+        <English>The first civilization to research [COLOR_TECH_TEXT]Ethics[COLOR_REVERT] founds [COLOR_HIGHLIGHT_TEXT]Zoroastrianism[COLOR_REVERT]. This technology also allows the construction of the [COLOR_BUILDING_TEXT]Hanging Gardens[COLOR_REVERT] Wonder.</English>
+        <French>Le premier Ă  trouver cette tech. fonde le [COLOR_HIGHLIGHT_TEXT]zoroastrianisme[COLOR_REVERT]. Cela permet de construire la merveille des [COLOR_BUILDING_TEXT]jardins suspendus[COLOR_REVERT].</French>
+        <Polish>Le premier Ă  trouver cette tech. fonde le [COLOR_HIGHLIGHT_TEXT]zoroastrianisme[COLOR_REVERT]. Cela permet de construire la merveille des [COLOR_BUILDING_TEXT]jardins suspendus[COLOR_REVERT].</Polish>
+        <Japanese>The first to research this tech founds [COLOR_HIGHLIGHT_TEXT]Zoroastrianism[COLOR_REVERT]. It also allows you to build the [COLOR_BUILDING_TEXT]The Hanging Gardens[COLOR_REVERT] wonder.</Japanese>
+        <Korean>The first to research this tech founds [COLOR_HIGHLIGHT_TEXT]Zoroastrianism[COLOR_REVERT]. It also allows you to build the [COLOR_BUILDING_TEXT]The Hanging Gardens[COLOR_REVERT] wonder.</Korean>
+        <Italian>La prima civiltĂ  che ricerca il [COLOR_TECH_TEXT]Ethics[COLOR_REVERT] fonda lo [COLOR_HIGHLIGHT_TEXT]Zoroastrismo[COLOR_REVERT]. Questa tecnologia permette la costruzione della meraviglia [COLOR_BUILDING_TEXT]I Giardini Pensili[COLOR_REVERT].</Italian>
+    </TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_TECH_IMPOSSIBLE_PEDIA</Tag>
+		<English>Cannot be researched.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_TECH_GRAIN_GATHERING</Tag>
+		<English>
+			<Text>Gathering</Text>
+		</English>
+		<French>
+			<Text>Récolte</Text>
+		</French>
+		<German>
+			<Text>Nahrungssuche</Text>
+		</German>
+		<Italian>
+			<Text>Raccoglitura</Text>
+		</Italian>
+		<Spanish>
+			<Text>Recolecci&#243;n</Text>
+			<Gender>Female</Gender>
+			<Plural>0</Plural>
+		</Spanish>
+		<Polish>Zbieractwo</Polish>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_TECH_GRAIN_GATHERING_PEDIA</Tag>
+		<English>
+			<Text>[TAB]Prehistoric human alimentation was basically from [BOLD]Grain Gathering[\BOLD] and Hunting. For communal good, gatherers were sent to get enough seeds for the tribe. This was the earliest and less dangerous way to obtain food. However, not any member of the tribe could be a gatherer. Poisonous plants could be gathered and all the Tribe would be killed.</Text>
+		</English>
+		<Spanish>
+			<Text>[TAB]La alimentaci&#243;n humana prehist&#243;rica se basaba fundamentalmente de la [BOLD]Recolecci&#243;n de Granos[\BOLD] y la caza. Para el bien comú, recolectores fueron enviados a conseguir semillas suficientes para la tribu. Esta fue la más temprana y menos peligrosa forma de obtener comida. Sin embargo, no cualquier miembro de la tribu podí ser un recolector. Plantas venenosas podían ser recogidas y toda la tribu moriría.</Text>
+		</Spanish>
+		<Polish>[TAB]Po&#191;ywienie prehistorycznych ludzi pochodzi&#179;o g&#179;&#243;wnie ze [BOLD]Zbierania ziarna[\BOLD] i Polowania. &#175;eby zgromadzi&#230; wsp&#243;lne dobra wysy&#179;ano zbieraczy, kt&#243;rzy zbierali nasiona i ziarna dla ca&#179;ego plemienia. To by&#179; najwcze&#156;niejszy i najbardziej bezpieczny spos&#243;b gromadzenia &#191;ywno&#156;ci. Jednak&#191;e, nie ka&#191;dy m&#243;g&#179; zosta&#230; zbieraczem. Trzeba by&#179;o posiada&#230; wiedz&#234; by odr&#243;&#191;ni&#230; jadalne ro&#156;liny od truj&#185;cych, by przez pomy&#179;k&#234; nie wytru&#230; ca&#179;ego plemienia.</Polish>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_TECH_GRAIN_GATHERING_QUOTE</Tag>
+		<English>
+			<Text> "Don't spend your time looking around for something you want that can't be found." - Baloo, The Jungle Book</Text>
+		</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_TECH_GRAIN_GATHERING_STRATEGY</Tag>
+		<English>
+			<Text>Everyone gets a free [COLOR_YELLOW]Gatherer[COLOR_REVERT] when they research this Tech. The first researcher gets two.</Text>
+		</English>
+		<French>
+			<Text>Tout le monde reçoit un cueilleur lors de la découvert de cette Technologie. Le premier en reçoit deux.</Text>
+		</French>
+		<German>
+			<Text>Everyone gets a free gatherer when they get this tech. The first gets two.</Text>
+		</German>
+		<Italian>
+			<Text>Everyone gets a free gatherer when they get this tech. The first gets two.</Text>
+		</Italian>
+		<Spanish>
+			<Text>Todos los jugadores obtienen un [COLOR_YELLOW]Recolector[COLOR_REVERT] gratis al descubrir esta tecnología. El primero en descubrirla obtiene dos.</Text>
+		</Spanish>
+		<Polish>Ods&#179;ania na mapie dodatkowe surowce i umo&#191;liwia wybudowanie ulepsze&#241; do nich.</Polish>
+	</TEXT>  
+	<TEXT>
+		<Tag>TXT_KEY_TECH_PERSISTENCE_HUNTING</Tag>
+		<English>
+			<Text>Chasing</Text>
+		</English>
+		<French>
+			<Text>Chasse Persistante</Text>
+		</French>
+		<Italian>
+			<Text>Caccia di resistenza</Text>
+		</Italian>
+		<Spanish>
+			<Text>Caza de resistencia</Text>
+			<Gender>Female</Gender>
+			<Plural>0</Plural>
+		</Spanish>
+		<Polish>Polowanie Uporczywe</Polish>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_TECH_PERSISTENCE_HUNTING_PEDIA</Tag>
+		<English>
+			<Text>[BOLD]Chasing (Persistence Hunting)[\BOLD]is a hunting technique in which hunters use a combination of running and tracking to pursue prey to the point of exhaustion. Among primates, endurance running is only seen in humans, and persistence hunting is thought to have been one of the earliest forms of human hunting, having evolved 2 million years ago.</Text>
+		</English>
+		<Polish>[TAB][BOLD]Polowanie Uporczywe[\BOLD] rodzaj polowania w&#156;r&#243;d lud&#243;w pierwotnych, polegaj&#185;cy na wielogodzinnym naprzemiennym gonieniu i tropieniu zwierz&#234;cia (r&#243;wnie&#191; r&#243;&#191;nych gatunk&#243;w antylopy, gazeli itp), a&#191; do jego zupe&#179;nego wyczerpania. Polowanie odbywa si&#234; w cz&#234;sto w temperaturze 400C. Cz&#179;owiek dzi&#234;ki swojej wytrzyma&#179;o&#156;ci kompensuje brak szybko&#156;ci. Prawdopodobnie mia&#179; on r&#243;wnie&#191; pewien wp&#179;yw na ewolucj&#234; cz&#179;owieka. Przypuszcza si&#234;, &#191;e jest to jeden z najstarszych sposob&#243;w polowania stosowany przez ludzi, poprzedzaj&#185;cy wynalezienie miotanej broni my&#156;liwskiej. Obecnie tego typu metoda jest stosowana przez niekt&#243;re ludy zbieracko-&#179;owieckie, jak Buszmeni na pustyni Kalahari oraz Indianie Tarahumara w Meksyku.</Polish>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_TECH_PERSISTENCE_HUNTING_QUOTE</Tag>
+		<English>
+			<Text>"The secret to a successful hunt is this: Make sure your prey gives up before you do." - Yudishtira</Text>
+		</English>
+		<French>
+			<Text>"Voici le secret pour chasser avec succčs : Soyez toujours sur que votre proie abandonnera avant vous." - Yudishtira</Text>
+		</French>
+		<Polish>"Sekret skutecznego polowania to: upewnij si&#234; &#191;e zwierzyna podda si&#234; szybciej ni&#191; ty." - Yudishtira</Polish>
+	</TEXT>  
+	<TEXT>
+		<Tag>TXT_KEY_TECH_CONTROLLED_FIRE</Tag>
+		<English>
+			<Text>Fire</Text>
+		</English>
+		<French>
+			<Text>Feu</Text>
+		</French>
+		<Italian>
+			<Text>Fuoco</Text>
+		</Italian>
+		<Spanish>
+			<Text>CFuego</Text>
+			<Gender>Male</Gender>
+			<Plural>0</Plural>
+		</Spanish>
+		<Polish>Ognia</Polish>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_TECH_PERSISTENCE_HUNTING_STRATEGY</Tag>
+		<English>
+			<Text>The Promotion [COLOR_CYAN]Hunter I[COLOR_REVERT] is an excellent choice to get an advantage over wild animals.</Text>
+		</English>
+		<French>
+			<Text>Une technique de chasse dans laquelle les chasseurs utilisent une ŕ la fois la course et l'endurance pour poursuivre leur proie jusqu'ŕ l'épuisement.</Text>
+		</French>
+		<Spanish>
+			<Text>El ascenso [COLOR_CYAN]Cazador I[COLOR_REVERT] es una buena oportunidad para obtener ventaja sobre los animales salvajes.</Text>
+		</Spanish>
+		<Polish>Odblokowuje [COLOR_BUILDING_TEXT]Sza&#179;as &#163;owcy[COLOR_REVERT] i [COLOR_BUILDING_TEXT]Chat&#234; My&#156;liwych[COLOR_REVERT]. Udost&#234;pnia promocje: &#163;owca I i Uderz i Uciekaj.</Polish>
+	</TEXT>  
+	<TEXT>
+		<Tag>TXT_KEY_TECH_CONTROLLED_FIRE_PEDIA</Tag>
+		<English>
+			<Text>[TAB][BOLD]Controlled Fire[\BOLD], The control of fire by early humans was a turning point in the cultural aspect of human evolution that allowed humans to cook food and obtain warmth and protection. Making fire also allowed the expansion of human activity into the colder hours of the night, and provided protection from predators and insects.Incontrovertible evidence of widespread control of fire dates to approximately 125,000 years ago and later. Evidence for the controlled use of fire by Homo erectus beginning some 400,000 years ago has wide scholarly support, while claims regarding earlier evidence are mostly dismissed as inconclusive or sketchy.Claims for the earliest definitive evidence of control of fire by a member of Homo range from 0.2 to 1.7 million years ago (Mya).</Text>
+		</English>
+		<Polish>Ogie&#241; to jeden z fundamentalnych wynalazk&#243;w okresu prehistorycznego ludzko&#156;ci. Pocz&#185;tkowa umiej&#234;tno&#156;&#230; podtrzymywania ognia pochodz&#185;cego z zap&#179;on&#243;w naturalnych zosta&#179;a przez naszych przodk&#243;w nast&#234;pnie udoskonalona o umiej&#234;tno&#156;&#230; rozniecania ognia: kontrolowanego wywo&#179;ywania zap&#179;onu. Wywo&#179;ywano to przez tarcie (np z wykorzystaniem tzw. &#179;uku ogniowego), lub krzesanie iskier powstaj&#185;cych przy uderzaniu o siebie dw&#243;ch krzemieni, ew. pirytu i krzemienia (p&#243;&#159;niej - stali i krzemienia). Umiej&#234;tno&#156;&#230; rozniecania ognia by&#179;a doskonalona przez wszystkie epoki i tak&#191;e wsp&#243;&#179;cze&#156;nie obok sposob&#243;w znanych od stuleci (zapa&#179;ki) lub dziesi&#234;cioleci (zapalniczki benzynowe czy gazowe) pojawiaj&#185; si&#234; kolejne rozwi&#185;zania (np piezoelektryczny iskrownik do zapalania p&#179;omienia kuchenki gazowej).</Polish>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_TECH_CONTROLLED_FIRE_QUOTE</Tag>
+		<English>
+			<Text>"If you ever catch on fire, try to avoid seeing yourself in the mirror, because I bet that's what really throws you into a panic." - Jack Handey</Text>
+		</English>
+		<French>
+			<Text>"Si tu captures du feu, évite de te regarder dans le miroir, car c'est ce qui te fera paniquer." - Jack Handey</Text>
+		</French>
+		<German>
+			<Text>"Solltest du jemals Feuer fangen, vermeide es dich in den Spiegel zu schauen, denn ich wette das ist dann das, was dich wirklich in Panik verfallen lässt." - Jack Handey</Text>
+		</German>
+		<Polish>"Je&#156;liby&#156; si&#234; kiedy&#156; podpali&#179;, staraj si&#234; nie ogl&#185;da&#230; w lustrze - z pewno&#156;ci&#185; wpad&#179;by&#156; w panik&#234;." - Jack Handey</Polish>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_TECH_CONTROLLED_FIRE_STRATEGY</Tag>
+		<English>
+			<Text>Controlled Fire</Text>
+		</English>
+		<French>
+			<Text>Maîtrise du Feu</Text>
+		</French>
+		<Spanish>
+			<Text>El Control del fuego .</Text>
+		</Spanish>
+		<Polish>Controlled Fire</Polish>
+	</TEXT>  
+	<TEXT>
+		<Tag>TXT_KEY_TECH_COOKED_FOOD</Tag>
+		<English>
+			<Text>Cooking</Text>
+		</English>
+		<French>
+			<Text>Cuisson</Text>
+		</French>
+		<German>
+			<Text>Kochen</Text>
+		</German>
+		<Italian>
+			<Text>Cottura del cibo</Text>
+		</Italian>
+		<Spanish>
+			<Text>Cocci&#243;n</Text>
+			<Gender>Female</Gender>
+			<Plural>0</Plural>
+		</Spanish>
+		<Polish>Gotowanie</Polish>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_TECH_COOKED_FOOD_HELP</Tag>
+		<English>
+			<Text>[ICON_BULLET][COLOR_YIELD_FOOD]+1[ICON_FOOD] from Hunting[COLOR_REVERT]</Text>
+		</English>
+		<French>
+			<Text>[ICON_BULLET][COLOR_YIELD_FOOD]+1[ICON_FOOD] de la chasse[COLOR_REVERT]</Text>
+		</French>
+		<German>
+			<Text>[ICON_BULLET][COLOR_YIELD_FOOD]+1[ICON_FOOD] from hunting[COLOR_REVERT]</Text>
+		</German>
+		<Italian>
+			<Text>[ICON_BULLET][COLOR_YIELD_FOOD]+1[ICON_FOOD] dalla caccia[COLOR_REVERT]</Text>
+		</Italian>
+		<Spanish>
+			<Text>[ICON_BULLET][COLOR_YIELD_FOOD]+1[ICON_FOOD] por animal cazado[COLOR_REVERT]</Text>
+		</Spanish>
+		<Polish>[ICON_BULLET][COLOR_YIELD_FOOD]+1[ICON_FOOD] z polowania[COLOR_REVERT]</Polish>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_TECH_COOKED_FOOD_PEDIA</Tag>
+		<English>
+			<Text>[TAB]Flint scrapers and knives were used in the preparation of [BOLD]Food for Cooking[\BOLD]. Cooking was still carried out over an open fire although these people did now have pots in which food could be cooked. Most of the cooking and eating was done inside the houses. There was still no proper chimney and the smoke was left to escape via a small opening in the roof. The big change from the Mesolithic people was that these people, as farmers, had grain crops. This meant that they had to find ways of grinding the grain and the saddle quern was widely used. Two types of rock are associated with querns; saddle querns were usually made of local granite while rotary querns were made from white sandstone. The saddle quern consisted of a large, slightly sloping base stone on which grain was placed and then ground with a single stone.</Text>
+		</English>
+		<Polish>[TAB]Krzemienne skrobaki i no&#191;e by&#179;y u&#191;ywane w celu przygotowania [BOLD]Po&#191;ywienia do Gotowania[\BOLD]. Gotowanie odbywa&#179;o si&#234; wci&#185;&#191; nad otwartym ogniem aczkolwiek ludzie dysponowali ju&#191; garnkami, w kt&#243;rych mo&#191;na by&#179;o gotowa&#230;. Gotowanie i jedzenie odbywa&#179;o si&#234; g&#179;&#243;wnie w domach. Nie istnia&#179;y jeszcze w&#179;a&#156;ciwie kominy i dym swobodnie uchodzi&#179; przez ma&#179;y otw&#243;r w dachu.</Polish>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_TECH_COOKED_FOOD_QUOTE</Tag>
+		<English>
+			<Text>"So long as you have food in your mouth, you have solved all questions for the time being." - Franz Kafka</Text>
+		</English>
+		<French>
+			<Text>"Tant que vous avez de la nourriture dans votre bouche, vous avez résolu toutes les questions pour le moment." - Franz Kafka</Text>
+		</French>
+		<Polish>"Odkrycie nowego dania wi&#234;kszym jest szcz&#234;&#156;ciem dla ludzko&#156;ci ni&#191; odkrycie nowej gwiazdy." - Anthelme Brillat-Savarin</Polish>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_TECH_COOKED_FOOD_STRATEGY</Tag>
+		<English>
+			<Text>Improves [ICON_HEALTHY] and adds +1 [ICON_FOOD] from Hunting.</Text>
+		</English>
+		<French>
+			<Text>Améliore la Santé, et augmente la nourriture provenant de la chasse.</Text>
+		</French>
+		<Italian>
+			<Text>Migliora la salute e aggiunge 1 cibo ad ogni battuta di caccia.</Text>
+		</Italian>
+		<Spanish>
+			<Text>Mejora la [ICON_HEALTHY] y proporciona +1 [ICON_FOOD] por animal cazado.</Text>
+		</Spanish>
+		<Polish>Zwi&#234;ksza zdrowie w ka&#191;dym mie&#156;cie oraz ods&#179;ania na mapie Przyprawy. Zwi&#234;ksza ilo&#156;&#230; &#191;ywno&#156;ci otrzymywanej z polowania o 1.</Polish>
+	</TEXT>  
+	<TEXT>
+		<Tag>TXT_KEY_TECH_GAMES</Tag>
+		<English>
+			<Text>Games</Text>
+		</English>
+		<French>
+			<Text>Jeux</Text>
+		</French>
+		<German>
+			<Text>Spiele</Text>
+		</German>
+		<Italian>
+			<Text>Giochi</Text>
+		</Italian>
+		<Spanish>
+			<Text>Juegos</Text>
+			<Gender>Male</Gender>
+			<Plural>1</Plural>
+		</Spanish>
+		<Polish>Gry</Polish>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_TECH_GAMES_PEDIA</Tag>
+		<English>
+			<Text>[TAB] A game is structured playing, usually undertaken for enjoyment and sometimes used as an educational tool. Games are distinct from work, which is usually carried out for remuneration, and from art, which is more often an expression of aesthetic or ideological elements. However, the distinction is not clear-cut, and many games are also considered to be work (such as professional players of spectator sports/games) or art (such as jigsaw puzzles or games involving an artistic layout such as Mahjong, solitaire, or some video games). [PARAGRAPH:2] Key components of games are goals, rules, challenge, and interaction. Games generally involve mental or physical stimulation, and often both. Many games help develop practical skills, serve as a form of exercise, or otherwise perform an educational, simulational, or psychological role.</Text>
+		</English>
+		<Polish>Gra - czynno&#156;&#230; o ustalonych zasadach, w kt&#243;rej udzia&#179; bierze jedna lub wi&#234;cej os&#243;b. Od innych rozrywek gr&#234; oddziela istnienie &#156;cis&#179;ego zbioru zasad gry, od innych skodyfikowanych czynno&#156;ci jej rozrywkowy charakter. Termin gra jest te&#191; u&#191;ywany w wielu (niepowi&#185;zanych z sob&#185;) dziedzinach nauki, a jego znaczenie zale&#191;y od rozwa&#191;anej dyscypliny.</Polish>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_TECH_GAMES_QUOTE</Tag>
+		<English>
+			<Text>"Yesterday's home runs don't win today's games." - Babe Ruth</Text>
+		</English>
+		<French>
+			<Text>"Les Exploits d'hier ne font pas gagner la partie d'aujourd'hui." - Babe Ruth</Text>
+		</French>
+		<Polish>"Wczorajszy bieg do bazy nie wygra dzisiejszej gry." - Babe Ruth</Polish>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_TECH_GAMES_STRATEGY</Tag>
+		<English>
+			<Text>Games</Text>
+		</English>
+		<Spanish>
+			<Text>Los Juegos .</Text>
+		</Spanish>
+		<Polish>Gry</Polish>
+	</TEXT>  
+	<TEXT>
+		<Tag>TXT_KEY_TECH_COUNTING</Tag>
+		<English>
+			<Text>Counting</Text>
+		</English>
+		<French>
+			<Text>Comptage</Text>
+		</French>
+		<Italian>
+			<Text>Conteggio</Text>
+		</Italian>
+		<Spanish>
+			<Text>Conteo</Text>
+			<Gender>Male</Gender>
+			<Plural>0</Plural>
+		</Spanish>
+		<Polish>Liczenie</Polish>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_TECH_COUNTING_PEDIA</Tag>
+		<English>
+			<Text>[TAB][BOLD]Counting[\BOLD], can occur in a variety of forms. Counting can be verbal; that is, speaking every number out loud (or mentally) to keep track of progress. This is often used to count objects that are present already, instead of counting a variety of things over time.Various devices can also be used to facilitate counting, such as hand tally counters and abacuses.</Text>
+		</English>
+		<Polish>Liczba - poj&#234;cie abstrakcyjne, jedno z najcz&#234;&#156;ciej u&#191;ywanych w matematyce. Pierwotnie liczby s&#179;u&#191;y&#179;y do por&#243;wnywania wielko&#156;ci zbior&#243;w przedmiot&#243;w (liczby naturalne), p&#243;&#159;niej tak&#191;e wielko&#156;ci ci&#185;g&#179;ych (miary i wagi), obecnie w matematyce s&#185; rozwa&#191;ane jako twory abstrakcyjne, w oderwaniu od ewentualnych fizycznych zastosowa&#241;.</Polish>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_TECH_COUNTING_QUOTE</Tag>
+		<English>
+			<Text>"Number rules the universe." - Pythagoras</Text>
+		</English>
+		<French>
+			<Text>"Les Nombres régissent l'Univers." - Pythagore</Text>
+		</French>
+		<German>
+			<Text>"Die Zahl ist das Wesen aller Dinge." - Pythagoras</Text>
+		</German>
+		<Italian>
+			<Text>"I numeri regolano l'universo" - Pitagora</Text>
+		</Italian>
+		<Polish>"Liczby rz&#185;dz&#185; &#156;wiatem." - Pitagoras</Polish>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_TECH_COUNTING_STRATEGY</Tag>
+		<English>
+			<Text>Counting: Learning to count is an important educational/developmental milestone in most cultures of the world. Learning to count is a child's very first step into mathematics, and constitutes the most fundamental idea of that discipline. However, some cultures in Amazonia and the Australian Outback whose languages have few words have no number words beyond "one" or "many," preferring to gesticulate, and although they can subitize, they are handicapped in dealing with larger quantities.</Text>
+		</English>
+		<Spanish>
+			<Text>Aprender los fundamentos del Conteo es un importante logro educacional y de progreso en la mayor parte de las culturas. Aprender a contar es el primer paso de un nińo en el campo de las matemáticas, y constituye la idea fundamental de dicha disciplina. Sin embargo, ciertas culturas de la Amazonia y el Outback australiano, cuyos idiomas contenían pocas palabras, no tenían formas de definir los números más allá de "uno" o "muchos", al preferir gesticular, y aunque podían contar pequeńas cantidades mediante gestos, no tenían capacidad para manejar grandes cantidades de objetos.</Text>
+		</Spanish>
+		<Polish>Counting: Learning to count is an important educational/developmental milestone in most cultures of the world. Learning to count is a child's very first step into mathematics, and constitutes the most fundamental idea of that discipline. However, some cultures in Amazonia and the Australian Outback whose languages have few words have no number words beyond "one" or "many," preferring to gesticulate, and although they can subitize, they are handicapped in dealing with larger quantities.</Polish>
+	</TEXT>  
+	<TEXT>
+		<Tag>TXT_KEY_TECH_PREHISTORIC_DANCE</Tag>
+		<English>
+			<Text>Dance</Text>
+		</English>
+		<French>
+			<Text>Danse</Text>
+		</French>
+		<Italian>
+			<Text>Danze</Text>
+		</Italian>
+		<Spanish>
+			<Text>Danza</Text>
+			<Gender>Female</Gender>
+			<Plural>0</Plural>
+		</Spanish>
+		<Polish>Taniec</Polish>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_TECH_PREHISTORIC_DANCE_PEDIA</Tag>
+		<English>
+			<Text>[BOLD]Prehistoric Dance[\BOLD], Archeology delivers traces of dance from prehistoric times such as the 9,000 year old Rock Shelters of Bhimbetka paintings in India and Egyptian tomb paintings depicting dancing figures from circa 3300 BC.</Text>
+		</English>
+		<Polish>[TAB][BOLD]Prehistoryczny Taniec[\BOLD], Archeologia dostarcza &#156;lad&#243;w ta&#241;ca z czas&#243;w prehistorycznych takich jak malowid&#179;a skalne w 9,000 letnich Schroniskach Skalnych Bhimbetka w Indiach czy egipskie malowid&#179;a grobowe z ok. 3000 lat p.n.e. ukazuj&#185;ce ta&#241;cz&#185;ce postaci. Najwcze&#156;niejsze wykorzystanie ta&#241;ca by&#179;o prawdopodobnie przy okazji przedstawie&#241; oraz opowiadania mit&#243;w i legend.</Polish>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_TECH_PREHISTORIC_DANCE_QUOTE</Tag>
+		<English>
+			<Text>"Life isn't about how to survive the storm, but how to dance in the rain." - Unknown</Text>
+		</English>
+		<French>
+			<Text>"La vie, ce n'est pas d'attendre que les orages passent, c'est d'apprendre ŕ danser sous la pluie." - Inconnu</Text>
+		</French>
+		<Polish>"Podczas ka&#191;dego ta&#241;ca, kt&#243;remu oddajemy si&#234; z rado&#156;ci&#185;, umys&#179; traci swoj&#185; zdolno&#156;&#230; kontroli, a cia&#179;em zaczyna kierowa&#230; serce." - Paulo Coelho</Polish>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_TECH_PREHISTORIC_DANCE_STRATEGY</Tag>
+		<English>
+			<Text>One of the earliest structured uses of dances may have been in the performance and in the telling of myths.</Text>
+		</English>
+		<French>
+			<Text>Une des premičres utilisations structurés de danses peuvent avoir été dans l'exécution et dans le récit des mythes.</Text>
+		</French>
+		<Spanish>
+			<Text>Una de las primeras aplicaciones estructuradas de las danzas podría haber sido en la ejecuci&#243;n y narraci&#243;n de rituales.</Text>
+		</Spanish>
+		<Polish>Odblokowuje [COLOR_BUILDING_TEXT]Statu&#234; Byka[COLOR_REVERT] i [COLOR_BUILDING_TEXT]Chatk&#234; Taneczn&#185;[COLOR_REVERT]. Udost&#234;pnia promocj&#234;: Marsz.</Polish>
+	</TEXT>  
+	<TEXT>
+		<Tag>TXT_KEY_TECH_PARIETAL_ART</Tag>
+		<English>
+			<Text>Petroglyphs</Text>
+		</English>
+		<French>
+			<Text>Pétroglyphes</Text>
+		</French>
+		<German>
+			<Text>Felszeichnungen</Text>
+		</German>
+		<Italian>
+			<Text>Petroglifi</Text>
+		</Italian>
+		<Spanish>
+			<Text>Petroglifos</Text>
+			<Gender>Male</Gender>
+			<Plural>1</Plural>
+		</Spanish>
+		<Polish>Petroglify</Polish>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_TECH_PARIETAL_ART_PEDIA</Tag>
+		<English>
+			<Text>[TAB][BOLD]Parietal Art[\BOLD] is artwork done on cave walls or large blocks of stone.</Text>
+		</English>
+		<Polish>[TAB][BOLD]Petroglify[\BOLD] wyryte w skale rysunki, na og&#243;&#179; prehistoryczne dzie&#179;a ludzi z ery neolitycznej. S&#185; one wa&#191;n&#185; form&#185; przedliterackich symboli, u&#191;ywanych od oko&#179;o 10. tysi&#185;clecia p.n.e. do czas&#243;w wsp&#243;&#179;czesnych, maj&#185;cych r&#243;&#191;norodne formy zale&#191;nie od czasu i miejsca powstania.</Polish>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_TECH_PARIETAL_ART_QUOTE</Tag>
+		<English>
+			<Text>"The venerable woods; rivers that move[NEWLINE]In majesty, and the complaining brooks [NEWLINE]That make the meadows green; and, pour'd round all,[NEWLINE] Old Ocean's grey and melancholy waste,[NEWLINE] Are but the solemn decorations all[NEWLINE] Of the great tomb of man." - William Cullen Bryant, Thanatopsis</Text>
+		</English>
+		<French>
+			<Text>"Les bois vénérables; Des Rivičres qui se déplacent [NEWLINE] En majesté, et les plaignants ruisseaux [NEWLINE] qui rendent les prairies vertes; et ces pauvres alentours, [NEWLINE] Ce Vieux Gris océan et cet ennui mélancolique, [NEWLINE] sont toutes les décorations solennelles [NEWLINE] du majestueux tombeau de l'Homme." - William Cullen Bryant, Thanatopsis</Text>
+		</French>
+		<Polish>"Malowid&#179;a nie powinny by&#230; zbyt malownicze." - Ralph Waldo Emerson</Polish>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_TECH_PARIETAL_ART_STRATEGY</Tag>
+		<English>
+			<Text>Great early culture boost is available in form of Cave Paintings.</Text>
+		</English>
+		<French>
+			<Text>Bonus culturel disponible, sous la forme de Peintures rupestres.</Text>
+		</French>
+		<Spanish>
+			<Text>Las Pinturas rupestres aportarán un notable impulso a la cultura al principio de la partida.</Text>
+		</Spanish>
+		<Polish>Odblokowuje budynki zwi&#234;kszaj&#185;ce kultur&#234;.</Polish>
+	</TEXT>  
+	<TEXT>
+		<Tag>TXT_KEY_TECH_CARVING</Tag>
+		<English>
+			<Text>Carving</Text>
+		</English>
+		<French>
+			<Text>Sculpture primitive</Text>
+		</French>
+		<Italian>
+			<Text>Incisione</Text>
+		</Italian>
+		<Spanish>
+			<Text>Tallado</Text>
+			<Gender>Male</Gender>
+			<Plural>0</Plural>
+		</Spanish>
+		<Polish>Rze&#159;ba</Polish>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_TECH_CARVING_PEDIA</Tag>
+		<English>
+			<Text>[BOLD]Carving[\BOLD], prehistoric works of art also had crazily proportioned breasts, buttocks and genitals, as well as curiously downplayed heads, arms and legs. They were created between 22,000 and 27,000 years ago.</Text>
+		</English>
+		<Polish>[TAB][BOLD]Rze&#159;ba[\BOLD], prehistoryczne dzie&#179;a sztuki rze&#159;biarskiej cechowa&#179;y wyj&#185;tkowo nieproporcjonalne rozmiary klatek piersiowych, posladk&#243;w i genitalii, jak r&#243;wnie&#191; dziwacznie obni&#191;one g&#179;owy, ramiona i nogi. Ich powstanie datuje si&#234; na 22,000 do 27,000 lat temu.</Polish>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_TECH_CARVING_QUOTE</Tag>
+		<English>
+			<Text>"The past is prophetic in that it asserts loudly that wars are poor chisels for carving out peaceful tomorrows." - Martin Luther King</Text>
+		</English>
+		<French>
+			<Text>"Le passé est prophétique en ce qu'il affirme haut et fort que les guerres sont des ciseaux pour tailler les pauvres lendemains pacifiques." - Martin Luther King</Text>
+		</French>
+		<Polish>"Przesz&#179;o&#156;&#230; jest prorocza w tym, &#191;e g&#179;o&#156;no stwierdza, &#191;e wojna jest kiepskim d&#179;utem do wyrycia naszej pokojowej przysz&#179;o&#156;ci." - Martin Luther King</Polish>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_TECH_CARVING_STRATEGY</Tag>
+		<English>
+			<Text>A person who creates sculpture is called a sculptor or carver.</Text>
+		</English>
+		<French>
+			<Text>Une personne qui crée la sculpture est appelé un sculpteur.</Text>
+		</French>
+		<Spanish>
+			<Text>A una persona que realiza esculturas se la llama escultor o tallador.</Text>
+		</Spanish>
+		<Polish>Przy&#156;piesza prac&#234; robotnik&#243;w. Odblokowuje [COLOR_BUILDING_TEXT]Wytw&#243;rc&#234; Piecz&#234;ci[COLOR_REVERT].</Polish>
+	</TEXT>  
+	<TEXT>
+		<Tag>TXT_KEY_TECH_SEDENTARY_LIFESTYLE</Tag>
+		<English>
+			<Text>Sedentary Lifestyle</Text>
+		</English>
+		<French>
+			<Text>Vie sédentaire</Text>
+		</French>
+		<German>
+			<Text>Sesshaftigkeit</Text>
+		</German>
+		<Italian>
+			<Text>Vita sedentaria</Text>
+		</Italian>
+		<Spanish>
+			<Text>Vida sedentaria</Text>
+			<Gender>Female</Gender>
+			<Plural>0</Plural>
+		</Spanish>
+		<Polish>Osiad&#179;y Tryb &#175;ycia</Polish>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_TECH_SEDENTARY_LIFESTYLE_HELP</Tag>
+		<English>
+			<Text>[ICON_BULLET]Can [COLOR_HIGHLIGHT_TEXT]Capture Cities[COLOR_REVERT]</Text>
+		</English>
+		<French>
+			<Text>[ICON_BULLET]Peut [COLOR_HIGHLIGHT_TEXT]Capturer les Villes[COLOR_REVERT]</Text>
+		</French>
+		<German>
+			<Text>[ICON_BULLET]Kann [COLOR_HIGHLIGHT_TEXT]Städte einnehmen[COLOR_REVERT]</Text>
+		</German>
+		<Italian>
+			<Text>[ICON_BULLET]Puň [COLOR_HIGHLIGHT_TEXT]Catturare cittŕ[COLOR_REVERT]</Text>
+		</Italian>
+		<Spanish>
+			<Text>[ICON_BULLET]Se puede [COLOR_HIGHLIGHT_TEXT]capturar ciudades[COLOR_REVERT]</Text>
+		</Spanish>
+		<Polish>[ICON_BULLET]Mo&#191;e [COLOR_HIGHLIGHT_TEXT]Przej&#185;&#230; Miasto[COLOR_REVERT]</Polish>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_TECH_SEDENTARY_LIFESTYLE_PEDIA</Tag>
+		<English>
+			<Text>[TAB][BOLD]Sedentary Lifestyle[\BOLD] is a medical neologism used to denote a type of lifestyle most commonly found in modern (particularly Western) cultures.
+		[NEWLINE][PARAGRAPH:1]Sedentary Lifestyle marks the change point from where humans completely changed their lifestyle.</Text>
+		</English>
+		<Polish>[TAB]Przej&#156;cie z koczowniczego na [BOLD]Osiad&#179;y tryb &#191;ycia[\BOLD] nie odby&#179;o si&#234; natychmiastowo. Mo&#191;na r&#243;wnie&#191; przyj&#185;&#230;, &#191;e rezygnacja z mobilno&#156;ci nie by&#179;a to&#191;sama z przej&#156;ciem do produkcji rolnej. Pierwsze osady zak&#179;adane by&#179;y w miejscach obfitych w po&#191;ywienie, cechuj&#185;cych si&#234; przyjaznymi warunkami pogodowymi i klimatycznymi oraz dost&#234;pem do wody pitnej. Rozpocz&#234;cie uprawy ro&#156;lin oznacza&#179;o przywi&#185;zanie wsp&#243;lnoty do okre&#156;lonego miejsca. Nak&#179;ady pracy niezb&#234;dne do opieki nad polem by&#179;o swego rodzaju inwestycj&#185;, kt&#243;rej rezultaty mia&#179;y decyduj&#185;ce znaczenia dla przetrwania danej spo&#179;eczno&#156;ci. St&#185;d te&#191; by&#179;y one zdeterminowane do osi&#185;gni&#234;cia zamierzonego celu (zbior&#243;w), jak i obrony osady i zajmowanej ziemi.[NEWLINE][PARAGRAPH:1]Wraz z rozpocz&#234;ciem osiad&#179;ego trybu &#191;ycia pojawi&#179;a si&#234; mo&#191;liwo&#156;&#230; nawi&#185;zania trwa&#179;ych relacji handlowych z s&#185;siadami, kt&#243;re z czasem mog&#179;y przekszta&#179;ci&#230; si&#234; w bardziej blisk&#185; wsp&#243;&#179;prac&#234; – np. w zakresie obrony przed atakami wsp&#243;lnot koczowniczych, b&#185;d&#159; te&#191; co bardziej agresywnych s&#185;siad&#243;w.</Polish>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_TECH_SEDENTARY_LIFESTYLE_QUOTE</Tag>
+		<English>
+			<Text>"Woman: Would you rather have beer or complete and utter contentment?[NEWLINE]Homer: What kind of beer?"-The Simpsons</Text>
+		</English>
+		<French>
+			<Text>"Femme: Préfčres-tu une bičre ou la plénitude complčte et totale [NEWLINE] Homer: Quel genre de bičre?"[NEWLINE] - The Simpsons</Text>
+		</French>
+		<German>
+			<Text>"Woman: Would you rather have beer or complete and utter contentment?[NEWLINE]Homer: What kind of beer?"[NEWLINE] - The Simpsons</Text>
+		</German>
+		<Italian>
+			<Text>"Woman: Would you rather have beer or complete and utter contentment?[NEWLINE]Homer: What kind of beer?"[NEWLINE] - The Simpsons</Text>
+		</Italian>
+		<Spanish>
+			<Text>"Woman: Would you rather have beer or complete and utter contentment?[NEWLINE]Homer: What kind of beer?"[NEWLINE] - The Simpsons</Text>
+		</Spanish>
+		<Polish>"Ka&#191;dy ma swoje miejsce i robi to, co mo&#191;e. I nie nasz&#185; rzecz&#185; jest pyta&#230;, jak on do tego doszed&#179;, dlaczego tam zostaje..." - Patrick Suskind</Polish>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_TECH_SEDENTARY_LIFESTYLE_STRATEGY</Tag>
+		<English>
+			<Text>The choke point and gateway towards Ancient Era and improved growth! Also can build Settler and Workers.</Text>
+		</English>
+		<French>
+			<Text>Le point de jonction entre l'Ere de l'Antiquité. Permet d'obtenir des Colons et Ouvriers.</Text>
+		</French>
+		<Italian>
+			<Text>Il passaggio all'era Antica! Puoi anche costruire coloni e lavoratori.</Text>
+		</Italian>
+		<Spanish>
+			<Text>Es la puerta a la Antigüedad y a un mayor crecimiento. También permite entrenar Colonos y Trabajadores.</Text>
+		</Spanish>
+		<Polish>Punkt zwrotny w rozwoju! Pozwala wyszkoli&#230; Osadnik&#243;w i Robotnik&#243;w. Umo&#191;liwia nowe ulepszenia terenu.</Polish>
+	</TEXT>  
+	<TEXT>
+		<Tag>TXT_KEY_TECH_BOAT_BUILDING</Tag>
+		<English>
+			<Text>Boat Building</Text>
+		</English>
+		<French>
+			<Text>Fabrication de Bâteaux</Text>
+		</French>
+		<Italian>
+			<Text>Costruzione di barche</Text>
+		</Italian>
+		<Spanish>
+			<Text>Construcci&#243;n de botes</Text>
+			<Gender>Female</Gender>
+			<Plural>0</Plural>
+		</Spanish>
+		<Polish>Budowa &#163;odzi</Polish>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_TECH_BOAT_BUILDING_PEDIA</Tag>
+		<English>
+			<Text>[BOLD]Boat Building[\BOLD], Anything that floats can be lashed together to serve as a primitive boat. Depending on the location, raw materials could have been bamboo, logs, bark, reeds or even animal skins tied with natural binding materials such as vines or palm fibers. Nothing remains of these early boats - which have long since rotted away.</Text>
+		</English>
+		<Polish>[TAB]Piroga to niewielka, p&#179;askodenna &#179;&#243;d&#159;, nap&#234;dzana wios&#179;em o jednym pi&#243;rze (pagajem). Jej budowa umo&#191;liwia p&#179;ywanie po bardzo p&#179;ytkiej wodzie i &#179;atwe wyci&#185;ganie &#179;odzi na brzeg. Nie jest przeznaczona do p&#179;ywania na otwartych wodach.</Polish>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_TECH_BOAT_BUILDING_QUOTE</Tag>
+     <English>"Everyone must row with the oars he has." - English Proverb</English>
+     <French>"Tout le monde doit ramer avec les avirons dont il dispose." - Proverbe anglais</French>
+     <German>"Jeder muss mit den Rudern rudern, die er hat." - englisches Sprichwort</German>
+     <Italian>"Tutti devono remare con i remi che ha." - Proverbio inglese</Italian>
+     <Spanish>"Todo el mundo debe remar con los remos que tenga." - Proverbio ingl&#233;s</Spanish>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_TECH_BOAT_BUILDING_STRATEGY</Tag>
+		<English>
+			<Text>Making of items to float on water.</Text>
+		</English>
+		<French>
+			<Text>Fabrication d'embarcation flotant sur l'eau.</Text>
+		</French>
+		<Spanish>
+			<Text>Creaci&#243;n de embarcaciones capaces de flotar sobre el agua.</Text>
+		</Spanish>
+		<Polish>Pozwala uzytkowac pola wody. Odblokowuje [COLOR_BUILDING_TEXT]Port Rzeczny[COLOR_REVERT], [COLOR_BUILDING_TEXT]Chatke Budowniczego Tratw[COLOR_REVERT], [COLOR_BUILDING_TEXT]Ambasad&#234; Indonezyjsk&#185;[COLOR_REVERT] i [COLOR_BUILDING_TEXT]Ambasad&#234; Karaibsk&#185;[COLOR_REVERT].</Polish>
+	</TEXT>  
+	<TEXT>
+		<Tag>TXT_KEY_TECH_TRAPPING</Tag>
+		<English>
+			<Text>Trapping</Text>
+		</English>
+		<French>
+			<Text>Fabrication de Pičges</Text>
+		</French>
+		<Italian>
+			<Text>Costruzione di trappole</Text>
+		</Italian>
+		<Spanish>
+			<Text>Trampas</Text>
+			<Gender>Female</Gender>
+			<Plural>1</Plural>
+		</Spanish>
+		<Polish>Pu&#179;apki</Polish>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_TECH_TRAPPING_PEDIA</Tag>
+		<English>
+			<Text>[BOLD]Trapping[\BOLD], The trapping of furbearers has been an enduring element of human culture ever since our prehistoric hunter-gatherer ancestors devised the first deadfalls, pit traps, snares and capture nets. People were dependent upon furbearers to provide the basic necessities for survival - meat for sustenance, and fur for clothing, bedding and shelter - throughout most of human history.</Text>
+		</English>
+		<Polish>[TAB][BOLD]Pu&#179;apki[\BOLD], Polowania na zwierz&#234;ta futerkowe by&#179;y sta&#179;ym elementem ludzkiej kultury od momentu kiedy nasi prehistoryczni, &#179;owiecko-zbieraccy przodkowie wymy&#156;lili zapadnie, do&#179;y, sid&#179;a i sieci &#179;owne. Ludzie byli zale&#191;ni od zwierz&#185;t futerkowych, kt&#243;re dostarcza&#179;y podstawowych atryku&#179;&#243;w niezb&#234;dnych do prze&#191;ycia - mi&#234;so na wy&#191;ywienie, futra na odzienie, pos&#179;anie czy ochron&#234; - przez wi&#234;ksz&#185; cz&#234;&#156;&#230; ludzkiej historii.</Polish>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_TECH_TRAPPING_QUOTE</Tag>
+		<English>
+			<Text>"Even brute beasts and wandering birds do not fall into the same traps or nets twice." - Saint Jerome
+</Text>
+		</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_TECH_TRAPPING_STRATEGY</Tag>
+		<English>
+			<Text>To provide the basic necessities for survival.</Text>
+		</English>
+		<French>
+			<Text>Pour subvenir aux besoins élémentaires de survie.</Text>
+		</French>
+		<Spanish>
+			<Text>Para proporcionar las necesidades básicas para la supervivencia.</Text>
+		</Spanish>
+		<Polish>Ods&#179;ania na mapie Futro. Udost&#234;pnia: Futra i Surowe Sk&#243;ry. Odblokowuje wiele budynk&#243;w zwi&#185;zanych z surowcami.</Polish>
+	</TEXT> 
+
+    <TEXT>
+        <Tag>TXT_TECH_JUDAISM</Tag>
+        <English>[ICON_RELIGION]Judaism</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_TECH_CHRISTIANITY</Tag>
+        <English>[ICON_RELIGION]Christianity</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_TECH_ISLAM</Tag>
+        <English>[ICON_RELIGION]Islam</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_TECH_HINDUISM</Tag>
+        <English>[ICON_RELIGION]Hinduism</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_TECH_BUDDHISM</Tag>
+        <English>[ICON_RELIGION]Buddhism</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_TECH_CONFUCIANISM</Tag>
+        <English>[ICON_RELIGION]Confucianism</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_TECH_TAOISM</Tag>
+        <English>[ICON_RELIGION]Taoism</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_TECH_ZOROASTRIANISM</Tag>
+        <English>[ICON_RELIGION]Zoroastrianism</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_TECH_HELLENISM</Tag>
+        <English>[ICON_RELIGION]Hellenism</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_TECH_EGYPT_MYTHOLOGY</Tag>
+        <English>[ICON_RELIGION]Kemetism</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_TECH_MESOAMERICANISM</Tag>
+        <English>[ICON_RELIGION]Naghualsism</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_TECH_ASATRU</Tag>
+        <English>[ICON_RELIGION]Asatru</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_TECH_SHINTO</Tag>
+        <English>[ICON_RELIGION]Shinto</English>
+    </TEXT>
+
+	<TEXT>
+		<Tag>TXT_KEY_TECH_JUDAISM_QUOTE</Tag>
+		<English>
+			<Text>"I will take you as my own people, and I will be your God." - Exodus 6:7</Text>
+		</English>
+		<French>
+			<Text>"Je vous choisirai comme mon peuple, et je serai votre Dieu." - Exode 6:7</Text>
+		</French>
+		<Spanish>
+			<Text>"Os tomaré por mi propia gente, y seré vuestro Dios." - Éxodo 6:7</Text>
+		</Spanish>
+		<Polish>"I will take you as my own people, and I will be your God." - Exodus 6:7</Polish>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_TECH_CHRISTIANITY_QUOTE</Tag>
+		<English>
+			<Text>"In the name of the Father, and of the Son, and of the Holy Spirit." - Opening of the Catholic Mass</Text>
+		</English>
+		<French>
+			<Text>"Au nom du Pčre, et du Fils, et du Saint-Esprit." - Ouverture de la messe catholique</Text>
+		</French>
+		<Spanish>
+			<Text>"En el nombre del Padre, del Hijo, y del Espíritu Santo." - Apertura de la misa cat&#243;lica</Text>
+		</Spanish>
+		<Polish>"W imi&#234; Ojca, i Syna, i Ducha &#140;wi&#234;tego." - Pocz&#185;tek modlitwy katolickiej</Polish>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_TECH_ISLAM_QUOTE</Tag>
+		<English>
+			<Text>"Allah, the One and Only; Allah, the Eternal, Absolute; He begetteth not, nor is He begotten; And there is none like unto Him." - Qur'an 112:1-4</Text>
+		</English>
+		<French>
+			<Text>"Allah, le Seul et Unique; Allah, l'éternel, absolu; Il n'a pas connu la naissance, Il n'a pas été engendré; Et il n'y a rien qui Lui ressemble;." - Coran 112:1-4</Text>
+		</French>
+		<Spanish>
+			<Text>"Alá, el único e inigualable; Alá el eterno y absoluto; no ha engendrado ni ha sido engendrado; y no existe nadie semejante a Él." - Cor'án 112:1-4</Text>
+		</Spanish>
+		<Polish>"B&#243;g jest jeden i jedyny, a jego wszechmoc i panowanie niepodzielne." - Koran</Polish>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_TECH_REINCARNATION_QUOTE</Tag>
+		<English>
+			<Text>"I have been born more times than anybody except Krishna." - Mark Twain</Text>
+		</English>
+		<French>
+			<Text>"Je suis né plus de fois que tout le monde sauf Krishna." - Mark Twain</Text>
+		</French>
+		<German>
+			<Text>"I have been born more times than anybody except Krishna." - Mark Twain</Text>
+		</German>
+		<Italian>
+			<Text>"I have been born more times than anybody except Krishna." - Mark Twain</Text>
+		</Italian>
+		<Spanish>
+			<Text>"He nacido más veces que nadie excepto Krishna." - Mark Twain</Text>
+		</Spanish>
+		<Polish>"Rodzi&#179;em si&#234; wi&#234;cej razy ni&#191; ktokolwiek inny, opr&#243;cz Krishny." - Mark Twain</Polish>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_TECH_BUDDHISM_QUOTE</Tag>
+		<English>
+			<Text>"I seek refuge in the Buddha.[NEWLINE]I seek refuge in the Dharma. I seek refuge in the Sangha" - Burmese Pali version of the Refuge Formula</Text>
+		</English>
+		<French>
+			<Text>"I seek refuge in the Buddha.[NEWLINE]I seek refuge in the Dharma. I seek refuge in the Sangha" - Burmese Pali version of the Refuge Formula</Text>
+		</French>
+		<Spanish>
+			<Text>"Busco refugio en Buda.[NEWLINE]Busco refugio en el Dharma. Busco refugio en la Sangha" - Versi&#243;n en pali birmano de la f&#243;rmula de asilo</Text>
+		</Spanish>
+		<Polish>"Buddham saranam gaccha-mi Dhammam saranam gaccha-mi Sangham saranam gaccha-mi." - Birma&#241;ska wersja formu&#179;y Pali</Polish>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_TECH_CONFUCIANISM_QUOTE</Tag>
+		<English>
+			<Text>"Go before the people with your example, and be laborious in their affairs." - Confucius</Text>
+		</English>
+		<French>
+			<Text>"Montre au peuple l'exemple, et soyez laborieux dans leurs affaires." - Confucius</Text>
+		</French>
+		<Spanish>
+			<Text>"Predica con el ejemplo ante tu gente, y sé laborioso en cuanto a sus asuntos." - Confucio</Text>
+		</Spanish>
+		<Polish>"Id&#159; przed lu&#159;mi ze swoim przyk&#179;adem, i pracowity dla ich spraw." - Konfucjusz</Polish>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_TECH_TAOISM_QUOTE</Tag>
+		<English>
+			<Text>"Mastering others is strength. Mastering yourself is the true power." - Lao Tzu, Tao Te Ching</Text>
+		</English>
+		<French>
+			<Text>"En Contrôlant les autres, on est fort. En se contrôlant soi-męme, on a le vrai pouvoir." - Lao Tzu, Tao Te Ching</Text>
+		</French>
+		<Spanish>
+			<Text>"Dominar a otros es fuerza. Dominarte a ti mismo es el auténtico poder." - Lao Tzu, Tao Te Ching</Text>
+		</Spanish>
+		<Polish>"Ten, kto zna (innych) ludzi, posiada (tylko) wiedz&#234;. Ten, kto zna siebie samego, jest (cz&#179;owiekiem) o&#156;wieconym." - Lao Tzu, Tao Te Ching</Polish>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_TECH_ZOROASTRIANISM_QUOTE</Tag>
+		<English>
+			<Text>"Now the two primal Spirits, who reveal themselves in[NEWLINE]vision as Twins, are the Better and the Bad, in[NEWLINE]thought and word and action. Between these two the[NEWLINE]wise ones chose aright; the foolish not so."[NEWLINE] - Zoroaster (c.628 - c.551)</Text>
+		</English>
+		<French>
+			<Text>"Et les Deux Esprits élémentaires, qui se sont révélés jumeaux, sont le Bien et le Mal, en pensée, en parole et en actes. Le sage choisi correctement entre les deux, le fou non."[NEWLINE] - Zoroastre (c.628 - c.551)</Text>
+		</French>
+		<Spanish>
+			<Text>"Ahora, los dos principales espíritus que se revelan[NEWLINE]en una visi&#243;n como gemelos, son el Bien y el Mal, en[NEWLINE]pensamiento, palabra y acci&#243;n. Entre esos dos[NEWLINE]los sabios sabrán elegir; no así los necios."[NEWLINE] - Zaratustra (628 a.C. - 551 a.C.)</Text>
+		</Spanish>
+		<Polish>"I dwa pierwotne Duchy, kt&#243;re objawi&#179;y si&#234; w wizji jako bli&#159;ni&#234;ta, s&#185; jako&#191; Dobry i Z&#179;y, w my&#156;lach, s&#179;owach i czynach. Pomi&#234;dzy nimi m&#185;dry potrafi wybra&#230; w&#179;a&#156;ciwy, g&#179;upi nie bardzo." - Zoroaster, ok. 628 - ok.551 r. p.n.e.</Polish>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_TECH_HELLENISM_QUOTE</Tag>
+		<English>
+			<Text>"All men's souls are immortal, but the souls of the righteous are immortal and divine." - Socrates</Text>
+		</English>
+		<French>
+			<Text>"All men's souls are immortal, but the souls of the righteous are immortal and divine." - Socrates</Text>
+		</French>
+		<Spanish>
+			<Text>"Las almas de todos los hombres son inmortales, pero las almas de los virtuosos son inmortales y divinas." - S&#243;crates</Text>
+		</Spanish>
+		<Polish>"Duszy wszystkich ludzi s&#185; nie&#156;miertelne, ale dusze ludzi prawych s&#185; nie&#156;miertelne i ubustwione." - Sokrates</Polish>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_TECH_KEMETISM_QUOTE</Tag>
+		<English>
+			<Text>May the sun in heaven be favourable to thee; may he cause the two lords to be favourable to thee.[NEWLINE]May the night be favourable to thee; may the two ladies be favourable to thee.[NEWLINE]Utterance 44 of The Pyramid Texts</Text>
+		</English>
+		<French>
+			<Text>Que le soleil dans le ciel te soit favorable, qu'il implore les deux Seigneurs de t'ętre favorables.[NEWLINE]Que la lune te soit favorable, qu'elle implore les deux Dames de t'ętre favorables.[NEWLINE]Enonciation 44 des Textes des Pyramides</Text>
+		</French>
+		<Spanish>
+			<Text>Puede que el sol que hay en el cielo esté a tu favor; puede que él haga que los dos seńores estén a tu favor.[NEWLINE]Puede que la noche esté a tu favor; puede que las dos seńoras estén a tu favor.[NEWLINE]Utterance 44 of The Pyramid Texts</Text>
+		</Spanish>
+		<Polish>W wierzeniach egipskich ludzka dusza istnieje r&#243;wnie&#191; po &#156;mierci cia&#179;a. W celu zachowania to&#191;samo&#156;ci w istnieniu po &#156;mierci, cia&#179;o by&#179;o balsamowane i mumifikowane. Cia&#179;a by&#179;y tymczasowo umieszczane w trzcinowych trumnach w bardzo gor&#185;cym piasku, co szybko wysusza&#179;o zw&#179;oki i zapobiega&#179;o rozk&#179;adowi. P&#243;&#159;niej nast&#234;powa&#179; pogrzeb. W p&#243;&#159;niejszych czasach zacz&#234;&#179;y powstawa&#230; drewniane groby, rytua&#179;y i regu&#179;y poch&#243;wku by&#179;y rozbudowywane, komplikowa&#179; si&#234; spos&#243;b mumifikacji. Balsamowanie zosta&#179;o wynalezione w okresie Czwartej Dynastii. Usuwano wszystkie mi&#234;kkie tkanki, a powsta&#179;e miejsca wype&#179;niano natronem.</Polish>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_TECH_NAGHUALISM_QUOTE</Tag>
+		<English>
+			<Text>"Then Tepeu and Gucumatz came together; then they conferred about life and light, what they would do so that there would be light and dawn? Thus let it be done! Let the emptiness be filled! Let the water recede and make a void, let the earth appear and become solid; let it be done. Thus they spoke." - from the Popol Vuh</Text>
+		</English>
+		<French>
+			<Text>"Puis Tepeu et Gucumatz se sont réunis;Ils ont discuté ŕ propos de la vie et de la lumičre, de ce qu'ils feraient pour qu'il y ait la lumičre et l'aube. Qu'il en soit ainsi! Que le vide soit rempli! Que l'eau recule et laisse apparaître la terre, que la terre devienne solide. Ainsi ils parlaient." - du  Popol Vuh</Text>
+		</French>
+		<Spanish>
+			<Text>"Luego Tepeu y Gucumatz vinieron juntos; después conversaron sobre la vida y la luz, sobre si podían hacer para que hubiera luz y alba... ˇQue así sea! ˇRellénese el vacío! Aléjese el agua y hágase un vacío, aparézcase la tierra y hágase s&#243;lida, así sea. Y así hablaban." - del Popol Vuh</Text>
+		</Spanish>
+		<Polish>"I wtedy Tepeu i Gucumatz nadeszli razem. Rozmawiali o &#191;yciu i &#156;wiat&#179;o&#156;ci, co powinni zrobi&#230; by nasta&#179;o &#156;wiat&#179;o i ciemno&#156;&#230;. To uczynili." - Popol Vuh</Polish>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_TECH_ASATRU_QUOTE</Tag>
+		<English>
+			<Text>"No man lives till eve whom the Norns doom at dawning." - Anglo Saxon Poem</Text>
+		</English>
+		<French>
+			<Text>"Aucun Homme de vivra tant que le cauchemar des Nornes est présent." - Počme Anglo Saxon </Text>
+		</French>
+		<Spanish>
+			<Text>"Ningún hombre sobrevive a la condena de los n&#243;rdicos al amanecer." - Poema anglosaj&#243;n</Text>
+		</Spanish>
+		<Polish>"A furore Normannorum libera nos, Domine (przed gniewem Norman&#243;w ocal nas, Panie)" - Anglosaxo&#241;ska modlitwa</Polish>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_TECH_SHINTOISM_QUOTE</Tag>
+		<English>
+			<Text>"Banzai!!!" - Traditional japanese battle cry</Text>
+		</English>
+		<French>
+			<Text>"Banzai!!!" - Cri de bataille Traditionel japonais</Text>
+		</French>
+		<Italian>
+			<Text>"Banzai!!!" - Grido di battaglia tradizionale giapponese</Text>
+		</Italian>
+		<Spanish>
+			<Text>"ˇBanzai!!!" - Grito de guerra tradicional japonés</Text>
+		</Spanish>
+		<Polish>"Banzai!!!" - Tradycyjny japo&#241;ski okrzyk wojenny</Polish>
+	</TEXT>
+
+	<TEXT>
+		<Tag>TXT_KEY_TECH_PRESERVATION</Tag>
+		<English>
+			<Text>Preservation</Text>
+		</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_TECH_PRESERVATION_PEDIA</Tag>
+		<English>
+			<Text>Food preservation is the name for a number of processes that help to preserve food. This means treating the food so it will go bad (spoil from bacteria) later than if it had not been treated that way. For thousands of years, humans have used methods of preserving food, so that they can store food to eat later. The simplest methods of preserving food, such as drying strips of fish or meat in the hot sun have been used for thousands of years, and they are still used in the 2000s by indigenous peoples.
+
+Food is spoiled because microorganisms change it. There are five basic techniques which make food last longer:
+
+Killing the microorganisms, or preventing them from multiplying
+The contact of the microoganisms with the food is removed, and new contact is made more difficult, or impossible.
+Microogranisms need certain basics to survive. Removing these will kill the microorganism
+One of the ingredients of the food is highly concentrated, so microoganims cannot use it.
+Certain additives prevent the growth of microoganisms, or make it slower.
+Usually several of the techniques are combined.</Text>
+		</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_TECH_PRESERVATION_STRATEGY</Tag>
+		<English>
+			<Text>Preservation enables Storage Pit, an early version of Granary; reveals Salt and enables seafood.</Text>
+		</English>
+	</TEXT>
+   <TEXT>
+     <Tag>TXT_KEY_TECH_PRESERVATION_QUOTE</Tag>
+     <English>"Buy no salt until you have licked it!" - Proverb</English>
+     <French>"Acheter sans sel, avant de l&#233;cher le!" - Proverbe</French>
+     <German>"Kauf kein Salz, bevor du daran geleckt hast!" - Sprichwort</German>
+     <Italian>"Compra senza sale, prima leccato it!" - Proverbio</Italian>
+     <Spanish>"&#161;No compres sal hasta que la hayas lamido!" - Proverbio</Spanish>
+   </TEXT>
+
+	<TEXT>
+		<Tag>TXT_KEY_TECH_AGRICULTURE_HELP</Tag>
+		<English>[ICON_BULLET]Enables [LINK=BONUS_CORN]Corn[\LINK], [LINK=BONUS_POTATO]Potato[\LINK], [LINK=BONUS_RICE]Rice[\LINK] and [LINK=BONUS_WHEAT]Wheat[\LINK].</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_TECH_PRESERVATION_HELP</Tag>
+		<English>[ICON_BULLET]Enables [LINK=BONUS_CLAM]Clam[\LINK], [LINK=BONUS_CRAB]Crab[\LINK], [LINK=BONUS_FISH]Fish[\LINK] and [LINK=BONUS_SHRIMP]Shrimp[\LINK].</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_TECH_WEAPONS</Tag>
+		<English>
+			<Text>Weapons</Text>
+		</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_TECH_PLOUGH</Tag>
+		<English>
+			<Text>Plough</Text>
+		</English>
+		<French>
+			<Text>Charrue</Text>
+			<Gender>Female</Gender>
+			<Plural>0</Plural>
+		</French>
+		<Italian>
+			<Text>Aratro</Text>
+		</Italian>
+		<Spanish>
+			<Text>Arado</Text>
+			<Gender>Male</Gender>
+			<Plural>0</Plural>
+		</Spanish>
+		<Polish>P&#179;ugi</Polish>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_TECH_PLOUGH_PEDIA</Tag>
+		<English>
+			<Text>The plough or plow is a tool used in farming for initial cultivation of soil in preparation for sowing seed or planting. It has been a basic instrument for most of recorded history, and represents one of the major advances in agriculture.</Text>
+		</English>
+		<French>
+			<Text>The plough or plow is a tool used in farming for initial cultivation of soil in preparation for sowing seed or planting. It has been a basic instrument for most of recorded history, and represents one of the major advances in agriculture.</Text>
+		</French>
+		<Polish>[TAB]Podstawowym zadaniem p&#179;uga by&#179;a orka, zabieg uprawowy odwracaj&#185;cy wykonywany p&#179;ugami lemieszowymi lub talerzowymi, maj&#185;cy na celu odwr&#243;cenie i pokruszenie uprawianej warstwy roli. Pierwotny p&#179;ug, zwany rad&#179;em, zosta&#179; wynaleziony ok. 4000 lat p.n.e.</Polish>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_TECH_PLOUGH_QUOTE</Tag>
+     <English>"The old ox plows a straight furrow." - English Proverb</English>
+     <French>"Le vieux boeuf laboure un sillon droit." - Proverbe anglais</French>
+     <German>"Der alte Ochse pfl&#252;gt eine gerade Furche." - Englisches Sprichwort</German>
+     <Italian>"Il vecchio bue ara un solco dritto". - Proverbio inglese</Italian>
+     <Spanish>"El viejo buey ara un surco recto." - Proverbio ingl&#233;s</Spanish>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_TECH_PLOUGH_STRATEGY</Tag>
+		<English>
+			<Text>[COLOR_UNIT_TEXT]Plough[COLOR_REVERT]The primary purpose of ploughing is to turn over the upper layer of the soil, bringing fresh nutrients to the surface, while burying weeds and the remains of previous crops, allowing them to break down. It also aerates the soil, and allows it to hold moisture better. In modern use, a ploughed field is typically left to dry out, and is then harrowed before planting.</Text>
+		</English>
+		<French>
+			<Text>La [COLOR_UNIT_TEXT]Charrue[COLOR_REVERT]. L'objectif principal de la charrue est de retourner la couche supΘrieure du sol, ce qui porte les ΘlΘments nutritifs frais α la surface, tout en enterrant les mauvaises herbes et les restes des cultures prΘcΘdentes. Il aΦre aussi le sol, et lui permet de tenir mieux l'humiditΘ. Dans l'usage moderne, un champ labourΘ est gΘnΘralement laissΘe α sΘcher, puis on herse avant de semer.</Text>
+		</French>
+		<Spanish>
+			<Text>El prop&#243;sito principal del [COLOR_UNIT_TEXT]Arado[COLOR_REVERT] es el de revolver la capa superior del terreno, sacando los alimentos frescos hacia la superficie, al mismo tiempo que se entierran los hierbajos y los restos de cultivos anteriores, forzßndolos a su descomposici&#243;n. TambiΘn airea el terreno, haciendo que absorba mejor la humedad. En tiempos modernos, un campo arado tφpicamente se deja secar, para despuΘs dejarlo rastrado antes de la siembra.</Text>
+		</Spanish>
+		<Polish>Zwi&#234;ksza ilo&#156;&#230; &#191;ywno&#156;ci z Farm o +1. Pozwala wyszkoli&#230; [COLOR_UNIT_TEXT]Bawo&#179;a Robotnika[COLOR_REVERT], [COLOR_UNIT_TEXT]Mu&#179;a Robotniczego[COLOR_REVERT], [COLOR_UNIT_TEXT]S&#179;onia Robotniczego[COLOR_REVERT] i [COLOR_UNIT_TEXT]Mu&#179;a[COLOR_REVERT]. Odblokowuje wiele budynk&#243;w Farm zwi&#185;zanych z surowcami.</Polish>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_TECH_DIVINE_RIGHT_QUOTE_NEW</Tag>
+		<English>"An emperor is subject to no one but God and Justice." - Frederick I, Barbarossa</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_TECH_POLITICS_QUOTE</Tag>
+		<English>"If you can discover a better way of life than office-holding for your future rulers, a well-governed city becomes a possibility. For only in such a state will those rule who are truly rich, not in gold, but in the wealth that makes happiness - A good and wise life." - Plato, "The Republic"</English>
+		<German>"Wenn Du denen, welche regieren sollen, eine Lebensweise ausfindest, welche besser ist als das Regieren, dann kannst Du es dahin bringen, da&#223; der Staat wohl verwaltet werde; denn in einem solchen allein werden die wahrhaft Reichen regieren, die es nicht an Gold sind, sondern woran der Gl&#252;ckselige reich sein soll, an t&#252;chtigem und vernunftm&#228;&#223;igem Leben. Platon, "Die Republik"</German>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_TECH_SHIP_BUILDING_QUOTE</Tag>
+     <English>"If you want to build a ship, don't drum up the men to gather wood, divide the work and give orders. Instead, teach them to yearn for the vast and endless sea." - Antoine de Saint-Exupery</English>
+     <French>Si vous voulez construire un bateau, ne pas rabattre les gens de se procurer du bois pour leur assigner des t&#226;ches et le travail, mais plut&#244;t leur apprendre &#224; longtemps pour l'immensit&#233; infinie de la mer. - Antoine de Saint-Exup&#233;ry</French>
+     <German>Wenn Du ein Schiff bauen willst, dann trommle nicht M&#228;nner zusammen um Holz zu beschaffen, Aufgaben zu vergeben und die Arbeit einzuteilen, sondern lehre die M&#228;nner die Sehnsucht nach dem weiten, endlosen Meer. - Antoine de Saint-Exupery</German>
+     <Italian>Se vuoi costruire una nave, non radunare insieme le persone di procurarsi il legno per assegnare loro compiti e il lavoro, ma piuttosto insegnare loro a lungo per l'immensit&#224; infinito del mare. - Antoine de Saint-Exupery</Italian>
+     <Spanish>Si quieres construir un barco, no reunas a los hombres para recoger le&#241;a, dividir el trabajo y dar &#243;rdenes. En su lugar, ens&#233;&#241;ales a a&#241;orar la inmensidad del mar. - Antoine de Saint-Exupery</Spanish>
+	</TEXT>
+
+	<TEXT>
+		<Tag>TXT_KEY_TECH_MAD</Tag>
+		<English>Mutually Assured Destruction	</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_TECH_MAD_PEDIA</Tag>
+		<English>___</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_TECH_MAD_QUOTE</Tag>
+     <English>"Draw the bow but don't shoot - it is a bigger threat to be intimidated than to be hit." - Chinese Proverb</English>
+     <French>"Span l'arc, mais ne tirez pas sur off! Pourtant, &#224; craindre, est plus efficace." - Proverbe chinois</French>
+     <German>"Spanne den Bogen, aber schie&#223;e nicht los! Noch gef&#252;rchtet zu sein, ist wirksamer." - Chinesisches Sprichwort</German>
+     <Italian>"Span l'arco, ma non sparare fuori! Eppure da temere, &#232; pi&#249; efficace." - Proverbio cinese</Italian>
+     <Spanish>"Apunta con el arco pero no dispares - es una amenaza mas grande ser intimidado que ser golpeado." - Proverbio chino</Spanish>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_TECH_HORSEBACK_RIDING_QUOTE_NEW</Tag>
+     <English>"A horse without rider is still a horse; A rider without horse is just a person." - Stanislaw Jerzy Lec</English>
+     <French>"Un cheval sans cavalier est toujours un cheval. Un cavalier sans cheval juste un homme." - Stanislaw Jerzy Lec</French>
+     <German>"Ein Pferd ohne Reiter ist immer ein Pferd. Ein Reiter ohne Pferd nur ein Mensch." - Stanislaw Jerzy Lec</German>
+     <Italian>"Un cavallo senza cavaliere &#232; sempre un cavallo. Un cavaliere senza cavallo solo un uomo." - Stanislaw Jerzy Lec</Italian>
+     <Spanish>"Un caballo sin jinete sigue siendo un caballo; Un jinete sin un caballo es s&#243;lo una persona." - Stanislaw Jerzy Lec</Spanish>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_TECH_RELATIVITY_QUOTE</Tag>
+     <English>"The most beautiful thing we can experience is the mysterious. It is the source of all true art and all science. He to whom this emotion is a stranger, who can no longer pause to wonder and stand rapt in awe, is as good as dead: his eyes are closed." - Albert Einstein</English>
+     <French>"La plus belle chose que nous puissions &#233;prouver est la myst&#233;rieuse. C'est l'&#233;motion fondamentale qui est au berceau de l'art v&#233;ritable et de la science. Qui ne conna&#238;t pas et ne pas &#234;tre surpris, ne peut plus merveille, est comme mort et leurs yeux sont sans vie." - Albert Einstein</French>
+     <German>"Das Sch&#246;nste, was wir erleben k&#246;nnen, ist das Geheimnisvolle. Es ist das Grundgef&#252;hl, das an der Wiege von wahrer Kunst und Wissenschaft steht. Wer es nicht kennt und sich nicht wundern, nicht mehr staunen kann, der ist sozusagen tot und sein Auge erloschen." - Albert Einstein</German>
+     <Italian>"La cosa pi&#249; bella che possiamo sperimentare &#232; il mistero. E 'l'emozione fondamentale che sta alla base della vera arte e della scienza. Chi non conosce e non essere sorpreso, non pu&#242; pi&#249; meraviglia, &#232; come morto e gli occhi sono senza vita." - Albert Einstein</Italian>
+     <Spanish>"La cosa mas bonita que podemos experimentar es el misterio. Es la fuente del verdadero arte y de toda la ciencia. Aquel para quien esta emoci&#243;n es un extra&#241;o, que ya no puede detenerse a pensar y estar absorto en el temor, es como si estuviera muerto: sus ojos est&#225;n cerrados." - Albert Einstein</Spanish>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_TECH_MODERN_WARFARE_QUOTE</Tag>
+     <English>"Next to a lost battle, nothing is so sad as a battle that has been won." - Arthur Wellesley</English>
+     <French>"Le plus grand malheur est un combat perdu d'avance, le deuxi&#232;me plus grand de wons." - Sir Arthur Wellesley</French>
+     <German>"Das gr&#246;&#223;te Ungl&#252;ck ist eine verlorene Schlacht, das zweitgr&#246;&#223;te eine gewonnene." - Sir Arthur Wellesley</German>
+     <Italian>"La pi&#249; grande disgrazia &#232; una battaglia persa, la seconda pi&#249; grande vinto." - Sir Arthur Wellesley</Italian>
+     <Spanish>"Junto a una batalla perdida, nada es tan triste como una batalla que se ha ganado." - Arthur Wellesley</Spanish>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_TECH_SPACE_FLIGHT_QUOTE</Tag>
+     <English> "That's one small step for man, one giant leap for mankind." - Neil Armstrong</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_TECH_WEATHER_CONTROL_QUOTE</Tag>
+     <English> "What good is the power to make wind blow and toss lightning around, if you can't use it to spring an old friend out of jail?" - Jack O’Neill to Daniel Jackson (Stargate SG-1)</English>
+	</TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_TECH_STONE_TOOLS_QUOTE</Tag>
+		<English>“Stone tools are fossilized human behavior.” - Louis Leakey</English>
+    </TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_TECH_WEAVING_QUOTE</Tag>
+		<English>“I do regard spinning and weaving as a necessary part of any national system of education.” - Mahatma Gandhi</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_TECH_COMMUNITY_QUOTE</Tag>
+		     <English>"The first human who hurled an insult instead of a stone was the founder of civilization. - Sigmund Freud</English>
+		     <French>"Celui qui prend la place d'une lance utilis&#233; un mot sale pour la premi&#232;re fois, a &#233;t&#233; le fondateur de la civilisation." - Sigmund Freud</French>
+		     <German>"Derjenige, der zum erstenmal an Stelle eines Speeres ein Schimpfwort benutzte, war der Begr&#252;nder der Zivilisation." - Sigmund Freud</German>
+		     <Italian>"Colui che prende il posto di una lancia usato una parolaccia per la prima volta, &#232; stato il fondatore della civilt&#224;." - Sigmund Freud</Italian>
+		     <Spanish>"El primer humano que insult&#243; a su enemigo en vez de tirarle una piedra fue el fundador de la civilizaci&#243;n." - Sigmund Freud</Spanish>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_TECH_FANATISM</Tag>
+		<English>Holy Warriors</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_TECH_FANATISM_PEDIA</Tag>
+		<English>Throughout history, armed priests or soldier priests have been recorded. Distinguished from military chaplains who served the military or civilians as spiritual guidance (non-combatants), these priests took up arms and fought in conflicts (combatants). The term warrior priests is usually used for armed priests of the antiquity and Middle Ages, and of historical tribes.
+
+[TAB][BOLD]History[\BOLD]
+
+In Greek mythology, the Curetes were identified as armed priests. In Ancient Rome, the Salii who were armed priests carried sacred shields through the city during the March festivals. Livy (59 BC–17 AD) mentions armati sacerdotes (armed priests).
+Medieval European canon law said that a priest could not be a soldier, and vice versa. Priests were allowed on the battlefield as chaplains, and could only defend themselves with clubs.
+The Aztecs had a vanguard of warrior priests who carried deity banners and made sacrifices on the battlefield. A Cherokee priest who killed during battle received the title of Nu no hi ta hi.
+The warrior-priest was a common figure in the First Serbian Uprising (1804–13). Several archpriests and priests were commanders in the uprising. Serbian Orthodox monasteries sent monks to join the ranks of the Serbian Army. 
+
+[TAB][BOLD]Notable groups[\BOLD]
+
+    Chivalric military orders, Christian religious societies of knights of the Catholic Church in feudal Europe such as the Knights Templar, the Knights Hospitaller, the Teutonic Knights and many others.
+    Sohei, Buddhist monks in feudal Japan.
+    Shaolin Monk, Chen, Zen Buddhist monks in feudal China
+    Righteous armies , Korean guerilla fighters, including monks, who resisted the Japanese invasions of Korea (1592–98).
+    Sant Sipahi is a Sikh ideology, inspired by the lives of Sikh gurus, of a saint soldier who would adhere one's life in strict discipline both in mind and body.
+    Naga Sadhus, a militaristic sect of arms-bearing Hindu sannyasi.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_TECH_FANATISM_STRATEGY</Tag>
+		<English>[COLOR_TECH_TEXT]Holy Warriors[COLOR_REVERT] allows you to train sepcial religious units.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_TECH_FANATISM_QUOTE</Tag>
+		<English>"Religion is regarded by the common people as true, by the wise as false, and by rulers as useful." - Lucius Annaeus Seneca</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_TECH_RULE</Tag>
+		<English>Rule</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_TECH_RULE_PEDIA</Tag>
+		<English>The moment and place that the phenomenon of human government developed is lost in time; however, history does record the formations of early governments. About 5,000 years ago, the first small city-states appeared. By the third to second millenniums BC, some of these had developed into larger governed areas: Sumer, ancient Egypt, the Indus Valley civilization, and the Yellow River civilization.
+
+One reason that explains the emergence of governments includes agriculture. Since the Neolithic Revolution, agriculture has been an efficient method to create food surplus. This enabled people to specialize in non-agricultural activities. Some of them included being able to rule over others as an external authority. Others included social experimentation with diverse governance models. Both these activities formed the basis of governments. These governments gradually became more complex as agriculture supported larger and denser populations, creating new interactions and social pressures that the government needed to control. David Christian explains
+
+    As farming populations gathered in larger and denser communities, interactions between different groups increased and the social pressure rose until, in a striking parallel with star formation, new structures suddenly appeared, together with a new level of complexity. Like stars, cities and states reorganize and energize the smaller objects within their gravitational field.
+
+Another explanation includes the need to properly manage infrastructure projects such as water infrastructure. Historically, this required centralized administration and complex social organisation, as seen in regions like Mesopotamia. However, there is archaeological evidence that shows similar successes with more egalitarian and decentralized complex societies. </English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_TECH_RULE_QUOTE</Tag>
+		<English>"Power tends to corrupt, and absolute power corrupts absolutely" - Lord Acton</English>
+	</TEXT>
+
+	<TEXT>
+		<Tag>TXT_KEY_TECH_RELIGIOUS_WAR</Tag>
+		<English>Religious war</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_TECH_RELIGIOUS_WAR_PEDIA</Tag>
+		<English>A religious war or a war of religion, sometimes also known as a holy war (Latin: sanctum bellum), is a war and conflict which is primarily caused or justified by differences in religion and beliefs. In the modern period, there are frequent debates over the extent to which religious, economic, ethnic or other aspects of a conflict are predominant in a given war. The degree to which a war may be considered religious depends on many underlying questions, such as the definition of religion, the definition of 'war', and the applicability of religion to war as opposed to other possible factors.</English>
+	</TEXT>
+
+
+<!--
+	<TEXT>
+		<Tag>____</Tag>
+		<English>____</English>
+	</TEXT>
+
+-->
+</Civ4GameText>

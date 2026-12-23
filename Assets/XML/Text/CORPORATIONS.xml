@@ -1,0 +1,1574 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Civ4GameText>
+    <TEXT>
+        <Tag>TXT_KEY_CORPORATION_1</Tag>
+        <English>Cereal Mills</English>
+        <French>
+            <Text>Les Grands Moulins Céréaliers</Text>
+            <Gender>Male</Gender>
+            <Plural>1</Plural>
+        </French>
+        <German>
+            <Text>Cereal Mills Inc.</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </German>
+        <Italian>
+            <Text>Mulini Cereali</Text>
+            <Gender>Female</Gender>
+            <Plural>0</Plural>
+        </Italian>
+        <Spanish>
+            <Text>Molinos de Cereal</Text>
+            <Gender>Female</Gender>
+            <Plural>0</Plural>
+        </Spanish>
+        <Polish>Młyny zbożowe</Polish>
+        <Russian>Мукомольни</Russian>
+        <Japanese>シリアル・ミル</Japanese>
+        <Korean>시리얼 제분소</Korean>
+        <ChineseSimp>谷物研磨公司</ChineseSimp>
+        <Danish>Korn Møllen</Danish>
+        <Brazilian>Moinhos de Cereais</Brazilian>
+        <Czech>Cereálie a.s.</Czech>
+        <Portuguese>Moinhos de Cereais</Portuguese>
+        <Arabic>مطاحن الحبوب</Arabic>
+        <Ukrainian>Зернові млини</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_CORPORATION_3</Tag>
+        <English>Standard Ethanol</English>
+        <French>
+            <Text>Éthanol Inc.</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </French>
+        <Italian>
+            <Text>Etanolo Standard</Text>
+            <Gender>Female</Gender>
+            <Plural>0</Plural>
+        </Italian>
+        <Polish>Biopaliwa S.A.</Polish>
+        <Russian>Стандард-этанол</Russian>
+        <Japanese>スタンダード・エタノール</Japanese>
+        <Korean>스탠다드 에탄올</Korean>
+        <ChineseSimp>标准乙醇公司</ChineseSimp>
+        <Brazilian>Etanol Padrão</Brazilian>
+        <Czech>Normovaný alkohol</Czech>
+        <Portuguese>Etanol Padrão</Portuguese>
+        <Arabic>الإيثانول العادي</Arabic>
+        <Ukrainian>Етанол Стандарт</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_CORPORATION_4</Tag>
+        <English>Creative Constructions</English>
+        <French>
+            <Text>Constructions Créatives</Text>
+            <Gender>Female</Gender>
+            <Plural>1</Plural>
+        </French>
+        <Italian>
+            <Text>Costruzioni Creative</Text>
+            <Gender>Female</Gender>
+            <Plural>0</Plural>
+        </Italian>
+        <Polish>Kreatywne Konstrukcje</Polish>
+        <Russian>Строительное творчество</Russian>
+        <Japanese>クリエイティブ建設</Japanese>
+        <Korean>크리에티브 건설</Korean>
+        <ChineseSimp>创新建筑公司</ChineseSimp>
+        <Danish>Kreative konstruktioner</Danish>
+        <Brazilian>Construções Criativas</Brazilian>
+        <Czech>Tvůrčí stavby</Czech>
+        <Portuguese>Construções Criativas</Portuguese>
+        <Arabic>الإنشاءات الإبداعية</Arabic>
+        <Greek>Δημιουργηκές Κατασκευές</Greek>
+        <Ukrainian>Високохудожні будівельні роботи</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_CORPORATION_5</Tag>
+        <English>Mining Inc</English>
+        <French>
+            <Text>Compagnie d'Exploitation Minière</Text>
+            <Gender>Female</Gender>
+            <Plural>0</Plural>
+        </French>
+        <German>
+            <Text>Mining Inc.</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </German>
+        <Italian>
+            <Text>Estrazioni Minerarie Inc.</Text>
+            <Gender>Female</Gender>
+            <Plural>0</Plural>
+        </Italian>
+        <Spanish>
+            <Text>Mining Inc.</Text>
+            <Gender>Female</Gender>
+            <Plural>0</Plural>
+        </Spanish>
+        <Polish>Kompania Węglowa</Polish>
+        <Russian>Горнодобывающая компания</Russian>
+        <Japanese>マイニング社</Japanese>
+        <Korean>채광 주식회사</Korean>
+        <ChineseSimp>联合矿业公司</ChineseSimp>
+        <Danish>Minedrift Inc</Danish>
+        <Brazilian>Mineração Inc</Brazilian>
+        <Czech>Těžaři a.s.</Czech>
+        <Portuguese>Mineração Inc</Portuguese>
+        <Arabic>شركة التعدين</Arabic>
+        <Greek>Εξόρυξη Α.Ε</Greek>
+        <Ukrainian>Гірнича справа Інкорпрейтед</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_CORPORATION_6</Tag>
+        <English>Aluminum Co</English>
+        <French>
+            <Text>Aluminium S.A.</Text>
+            <Gender>Female</Gender>
+            <Plural>0</Plural>
+        </French>
+        <German>
+            <Text>Aluminum Co.</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </German>
+        <Italian>
+            <Text>Alluminio Co.</Text>
+            <Gender>Female</Gender>
+            <Plural>0</Plural>
+        </Italian>
+        <Spanish>
+            <Text>Aluminum Co.</Text>
+            <Gender>Female</Gender>
+            <Plural>0</Plural>
+        </Spanish>
+        <Polish>Aluminium S.A.</Polish>
+        <Russian>Алюминиевая компания</Russian>
+        <Japanese>アルミニウム社</Japanese>
+        <Korean>알루미늄사</Korean>
+        <ChineseSimp>综合制铝公司</ChineseSimp>
+        <Danish>Aluminium A/S</Danish>
+        <Brazilian>Alumínio Co</Brazilian>
+        <Czech>Hliníkárny a.s.</Czech>
+        <Portuguese>Alumínio Co</Portuguese>
+        <Arabic>شركة الألومنيوم</Arabic>
+        <Ukrainian>Алюмінієва компанія</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_CORPORATION_7</Tag>
+        <English>Civilized Jewelers Inc</English>
+        <French>
+            <Text>Bijoutiers Associés</Text>
+            <Gender>Male</Gender>
+            <Plural>1</Plural>
+        </French>
+        <German>
+            <Text>Civilized Jewelers Inc.</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </German>
+        <Italian>
+            <Text>Gioiellieri Civilizzati</Text>
+            <Gender>Female</Gender>
+            <Plural>0</Plural>
+        </Italian>
+        <Spanish>
+            <Text>Civilized Jewelers Inc.</Text>
+            <Gender>Female</Gender>
+            <Plural>0</Plural>
+        </Spanish>
+        <Polish>Cywilizowani Jubilerzy</Polish>
+        <Russian>Цивилизованные Ювелиры</Russian>
+        <Japanese>シヴィライズド・ジュエリー社</Japanese>
+        <Korean>시빌라이즈드 귀금속 주식회사</Korean>
+        <ChineseSimp>文明珠宝公司</ChineseSimp>
+        <Danish>Civiliserede Juvelerér Inc</Danish>
+        <Brazilian>Joalheiros Civilizados Inc</Brazilian>
+        <Czech>Kultivovaní klenotníci a.s.</Czech>
+        <Portuguese>Joalheiros Civilizados Inc</Portuguese>
+        <Arabic>شركة المجوهرات المتحضرة</Arabic>
+        <Ukrainian>Цивілізовані ювеліри</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_CORPORATION_ADVENTURE</Tag>
+        <English>Adventure Tours</English>
+        <French>Parc Aventure</French>
+        <Polish>Podróë Ëycia</Polish>
+        <German>Abenteuertouren</German>
+        <Korean>어드벤처투어</Korean>
+        <Spanish>Tours de aventura</Spanish>
+        <Danish>Eventyr Tours</Danish>
+        <Brazilian>Passeios de Aventura</Brazilian>
+        <Czech>Cesty za dobrodružstvím</Czech>
+        <Hungarian>Kalandor Utak</Hungarian>
+        <Bulgarian>Приключенски турове</Bulgarian>
+        <Portuguese>Passeios de Aventura</Portuguese>
+        <Russian>Приключенческие туры</Russian>
+        <Arabic>جولات المغامرات</Arabic>
+        <Ukrainian>Пригодницькі тури</Ukrainian>
+        <Italian>Viaggi Ai Confini Del Mondo</Italian>
+        <ChineseSimp>探险旅游</ChineseSimp>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_CORPORATION_ADVENTURE_FRANCHISE</Tag>
+        <English>Adventure Tours Franchise</English>
+        <French>Filiale de Parc Aventure</French>
+        <German>Adventure-Tours-Filiale</German>
+        <Polish>Koncesja Podróë Ëycia</Polish>
+        <Korean>어드벤처투어 가맹점</Korean>
+        <Spanish>Franquicia de Tours de aventura</Spanish>
+        <Danish>Eventyr Tours Franchise</Danish>
+        <Brazilian>Franquia da Passeios de Aventura</Brazilian>
+        <Czech>Pobočka Cest za dobrodružstvím</Czech>
+        <Hungarian>Kalandor Utak franchise</Hungarian>
+        <Portuguese>Franquia da Passeios de Aventura</Portuguese>
+        <Russian>Франшиза Приключенческие туры</Russian>
+        <Ukrainian>Представництво Пригодницьких турів</Ukrainian>
+        <Arabic>سلسلة جولات المغامرات</Arabic>
+        <Italian>Franchise Viaggi Ai Confini Del Mondo</Italian>
+        <ChineseSimp>探险旅游特许</ChineseSimp>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_CORPORATION_ADVENTURE_HQ</Tag>
+        <English>Adventure Tours Headquarters</English>
+        <French>Siège social de Parc Aventure</French>
+        <German>Adventure-Tours-Zentrale</German>
+        <Polish>Siedziba Podróë Ëycia</Polish>
+        <Korean>어드벤처투어 본사</Korean>
+        <Spanish>Sede de Tours de aventura</Spanish>
+        <Danish>Eventyr Tours Hovedkvarter</Danish>
+        <Brazilian>Sede da Passeios de Aventura</Brazilian>
+        <Czech>Ředitelství Cest za dobrodružstvím</Czech>
+        <Hungarian>Kalandor Utak központ</Hungarian>
+        <Portuguese>Sede da Passeios de Aventura</Portuguese>
+        <Russian>Штаб-квартира Приключенческих туров</Russian>
+        <Ukrainian>Штаб-квартира Пригодницьких турів</Ukrainian>
+        <Arabic>مركز جولات المغامرات</Arabic>
+        <Italian>Quartier generale Viaggi Ai Confini Del Mondo</Italian>
+        <ChineseSimp>探险旅游总部</ChineseSimp>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_CORPORATION_ALL_CITIES</Tag>
+        <English>[ICON_BULLET]All Cities: %s1_yield_symbols per resource consumed</English>
+        <French>[ICON_BULLET]Toutes les villes : %s1_yield_symbols par ressource consommée</French>
+        <German>[ICON_BULLET]Alle Städte: %s1_yield_symbols pro verbrauchter Ressource</German>
+        <Italian>[ICON_BULLET]Tutte le città: %s1_yield_symbols per risorse consumate</Italian>
+        <Spanish>[ICON_BULLET]Todas las ciudades: %s1_yield_symbols por recurso consumido</Spanish>
+        <Hungarian>[ICON_BULLET]Minden városban: %s1_yield_symbols felhasznált nyersanyagonként</Hungarian>
+        <Polish>[ICON_BULLET]Wszystkie miasta: %s1_yield_symbols na zuëyty zasób</Polish>
+        <Russian>[ICON_BULLET]Все города: %s1_yield_symbols за потребяемый ресурс </Russian>
+        <Japanese>[ICON_BULLET]すべての都市：消費した資源1つにつき%s1_yield_symbols</Japanese>
+        <Korean>[ICON_BULLET]모든 도시: 소비되는 자원 당 %s1_yield_symbols</Korean>
+        <ChineseSimp>[ICON_BULLET]所有城市: 每种对应资源 %s1_yield_symbols</ChineseSimp>
+        <Brazilian>[ICON_BULLET]Todas as Cidades: %s1_yield_symbols por recurso consumido</Brazilian>
+        <Czech>[ICON_BULLET]Všechna města: %s1_yield_symbols za každou spotřebovanou surovinu</Czech>
+        <Danish>[ICON_BULLET]Alle byer: %s1_yield_symbols per ressource forbrugt</Danish>
+        <Portuguese>[ICON_BULLET]Todas as Cidades: %s1_yield_symbols por recurso consumido</Portuguese>
+        <Ukrainian>[ICON_BULLET]Всі міста: споживається %s1_yield_symbols за ресурс</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_CORPORATION_APOTHEGUILD</Tag>
+        <English>Apothecaries Guild</English>
+        <French>Guilde des Apothicaires</French>
+        <German>Apothekergilde</German>
+        <Polish>Gildia Aptekarzy</Polish>
+        <Korean>약제사 길드</Korean>
+        <Spanish>Gremio de los boticarios</Spanish>
+        <Danish>Apotekerens Loge</Danish>
+        <Brazilian>Guilda de Boticários</Brazilian>
+        <Czech>Cech lékárníků</Czech>
+        <Hungarian>Patikusok céhe</Hungarian>
+        <Portuguese>Guilda de Boticários</Portuguese>
+        <Russian>Гильдия аптекарей</Russian>
+        <ChineseSimp>药剂师行会</ChineseSimp>
+        <Italian>Gilda degli Speziali</Italian>
+        <Ukrainian>Гільдія аптекарів</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_CORPORATION_ARTISTGUILD</Tag>
+        <English>Artists Guild</English>
+        <French>Guilde des Artistes</French>
+        <German>Künstlergilde</German>
+        <Polish>Gildia Artystów</Polish>
+        <Korean>예술가 길드</Korean>
+        <Spanish>Gremio de artistas</Spanish>
+        <Danish>Kunstnerens Loge</Danish>
+        <Brazilian>Guilda de Artistas</Brazilian>
+        <Czech>Cech umělců</Czech>
+        <Hungarian>Művészek céhe</Hungarian>
+        <Portuguese>Guilda de Artistas</Portuguese>
+        <Russian>Гильдия артистов</Russian>
+        <ChineseSimp>艺术家行会</ChineseSimp>
+        <Italian>Gilda degli Artisti</Italian>
+        <Ukrainian>Гільдія художників</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_CORPORATION_BAKERGUILD</Tag>
+        <English>Bakers Guild</English>
+        <French>Guilde des Boulangers</French>
+        <German>Bäckergilde</German>
+        <Polish>Gildia Piekarzy</Polish>
+        <Korean>제빵사 길드</Korean>
+        <Spanish>Gremio de panaderos</Spanish>
+        <Danish>Bagerens Loge</Danish>
+        <Brazilian>Guilda de Padeiros</Brazilian>
+        <Czech>Cech pekařů</Czech>
+        <Hungarian>Pékek céhe</Hungarian>
+        <Bulgarian>Гилдия на пекарите</Bulgarian>
+        <Portuguese>Guilda de Padeiros</Portuguese>
+        <Russian>Гильдия пекарей</Russian>
+        <ChineseSimp>面包师行会</ChineseSimp>
+        <Italian>Gilda dei Panettieri</Italian>
+        <Ukrainian>Гільдія пекарів</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_CORPORATION_BLACKSMGUILD</Tag>
+        <English>Blacksmiths Guild</English>
+        <French>Guilde des Forgerons</French>
+        <German>Hufschmiedgilde</German>
+        <Polish>Gildia Kowali</Polish>
+        <Korean>대장장이 길드</Korean>
+        <Spanish>Gremio de herreros</Spanish>
+        <Danish>Smedens Logo</Danish>
+        <Brazilian>Guilda de Ferreiros</Brazilian>
+        <Czech>Cech kovářů</Czech>
+        <Hungarian>Kovácsok céhe</Hungarian>
+        <Bulgarian>Гилдията на ковачите</Bulgarian>
+        <Portuguese>Guilda de Ferreiros</Portuguese>
+        <Russian>Гильдия кузнецов</Russian>
+        <ChineseSimp>铁匠行会</ChineseSimp>
+        <Italian>Gilda dei Fabbri</Italian>
+        <Ukrainian>Гільдія ковалів</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_CORPORATION_BONUS_CONSUMES</Tag>
+        <English>[COLOR_HIGHLIGHT_TEXT][LINK=literal]%s1_BonusName[\LINK][COLOR_REVERT] (%F2_BonusIcon)</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_CORPORATION_BONUS_GENERATES</Tag>
+        <English>[ICON_BULLET]Generates:</English>
+        <French>[ICON_BULLET]Génère :</French>
+        <German>[ICON_BULLET]Erzeugt:</German>
+        <Italian>[ICON_BULLET]Genera:</Italian>
+        <Spanish>[ICON_BULLET]Genera:</Spanish>
+        <Polish>[ICON_BULLET]Generuje:</Polish>
+        <Korean>[ICON_BULLET]발생시킴:</Korean>
+        <Danish>[ICON_BULLET]Genererer:</Danish>
+        <Brazilian>[ICON_BULLET]Gera:</Brazilian>
+        <Czech>[ICON_BULLET]Vytváří:</Czech>
+        <Hungarian>[ICON_BULLET]Előállít:</Hungarian>
+        <Portuguese>[ICON_BULLET]Gera:</Portuguese>
+        <Russian>[ICON_BULLET]Генерировать:</Russian>
+        <ChineseSimp>[ICON_BULLET]产出:</ChineseSimp>
+        <Ukrainian>[ICON_BULLET]Створює:</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_CORPORATION_BONUS_PRODUCED</Tag>
+        <English>[ICON_BULLET]Generates: %F1_bonus</English>
+        <French>[ICON_BULLET]Génère : %F1_bonus</French>
+        <German>[ICON_BULLET]Erzeugt: %F1_bonus</German>
+        <Italian>[ICON_BULLET]Genera: %F1_bonus</Italian>
+        <Spanish>[ICON_BULLET]Genera: %F1_bonus</Spanish>
+        <Hungarian>[ICON_BULLET]Elõállít: %F1_bonus</Hungarian>
+        <Polish>[ICON_BULLET]Zapewnia: %F1_bonus</Polish>
+        <Russian>[ICON_BULLET]Генерирует: %F1_bonus</Russian>
+        <Japanese>[ICON_BULLET]生産：%F1_bonus</Japanese>
+        <Korean>[ICON_BULLET]생산: %F1_bonus</Korean>
+        <ChineseSimp>[ICON_BULLET]产出: %F1_bonus</ChineseSimp>
+        <Danish>[ICON_BULLET]Genererer: %F1_bonus</Danish>
+        <Brazilian>[ICON_BULLET]Gera: %F1_bonus</Brazilian>
+        <Czech>[ICON_BULLET]Vytváří: %F1_bonus</Czech>
+        <Bulgarian>[ICON_BULLET]Генерира: %F1_bonus</Bulgarian>
+        <Portuguese>[ICON_BULLET]Gera: %F1_bonus</Portuguese>
+        <Ukrainian>[ICON_BULLET]Створює: %F1_bonus</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_CORPORATION_BONUS_REQUIRED</Tag>
+        <English>[ICON_BULLET]Consumes:[SPACE]</English>
+        <French>[ICON_BULLET]Consomme :[SPACE]</French>
+        <German>[ICON_BULLET]Benötigt:[SPACE]</German>
+        <Italian>[ICON_BULLET]Consuma:[SPACE]</Italian>
+        <Spanish>[ICON_BULLET]Consume:[SPACE]</Spanish>
+        <Hungarian>[ICON_BULLET]Felhasznál:[SPACE]</Hungarian>
+        <Polish>[ICON_BULLET]Zuëywa:[SPACE]</Polish>
+        <Russian>[ICON_BULLET]Расходует:[SPACE]</Russian>
+        <Japanese>[ICON_BULLET]消費資源：[SPACE]</Japanese>
+        <Korean>[ICON_BULLET]소비:[SPACE]</Korean>
+        <ChineseSimp>[ICON_BULLET]消耗:[SPACE]</ChineseSimp>
+        <Danish>[ICON_BULLET]Forbruger:[SPACE]</Danish>
+        <Brazilian>[ICON_BULLET]Consome:[SPACE]</Brazilian>
+        <Czech>[ICON_BULLET]Spotřebovává:[SPACE]</Czech>
+        <Bulgarian>[ICON_BULLET]Консумира:[SPACE]</Bulgarian>
+        <Portuguese>[ICON_BULLET]Consome:[SPACE]</Portuguese>
+        <Ukrainian>[ICON_BULLET]Споживає:[SPACE]</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_CORPORATION_BULLSEYE</Tag>
+        <English>Bullseye</English>
+        <French>Gran'Frais</French>
+        <German>Volltreffer</German>
+        <Korean>불스아이</Korean>
+        <Brazilian>No Alvo</Brazilian>
+        <Hungarian>Telitalálat</Hungarian>
+        <Portuguese>No Alvo</Portuguese>
+        <Russian>Яблочко</Russian>
+        <ChineseSimp>靶心</ChineseSimp>
+        <Italian>Fai subito centro!</Italian>
+        <Ukrainian>Очі буйвола</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_CORPORATION_BULLSEYE_HQ</Tag>
+        <English>Bullseye Headquarters</English>
+        <French>Siège social de Gran'Frais</French>
+        <German>Bullseye Zentrale</German>
+        <Polish>Siedziba Bullseye</Polish>
+        <Korean>불스아이 본사</Korean>
+        <Spanish>Sede de Bullseye</Spanish>
+        <Danish>Bullseye Hovedkvarter</Danish>
+        <Brazilian>Sede da No Alvo</Brazilian>
+        <Czech>Ředitelství Bullseye</Czech>
+        <Hungarian>Telitalálat központ</Hungarian>
+        <Portuguese>Sede da No Alvo</Portuguese>
+        <Russian>Штаб-квартира Яблочко</Russian>
+        <ChineseSimp>靶心公司总部</ChineseSimp>
+        <Italian>Quartier generale Fai subito centro!</Italian>
+        <Ukrainian>Штаб-квартира Очей буйвола</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_CORPORATION_BULLSEYE_STORE</Tag>
+        <English>Bullseye Store</English>
+        <French>Magasin Gran'Frais</French>
+        <German>Bullseye-Laden</German>
+        <Polish>Sklep Bullseye</Polish>
+        <Korean>불스아이 가맹점</Korean>
+        <Spanish>Tienda de Bullseye</Spanish>
+        <Danish>Bullseye butik</Danish>
+        <Brazilian>Loja da No Alvo</Brazilian>
+        <Czech>Prodejna Bullsyey</Czech>
+        <Hungarian>Telitalálat bolt</Hungarian>
+        <Portuguese>Loja da No Alvo</Portuguese>
+        <Russian>Магазин Яблочко</Russian>
+        <ChineseSimp>箭靶零售</ChineseSimp>
+        <Italian>Grande magazzino Fai subito centro!</Italian>
+        <Ukrainian>Магазин Очей буйвола</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_CORPORATION_BURGERWORLD</Tag>
+        <English>Burgerworld</English>
+        <French>MondoBurger</French>
+        <Polish>Äwiat Hamburgerów</Polish>
+        <Korean>버거월드</Korean>
+        <Brazilian>Mundo do Burguer</Brazilian>
+        <Czech>Svět burgerů</Czech>
+        <Hungarian>Burger Világ</Hungarian>
+        <Portuguese>Mundo do Burguer</Portuguese>
+        <Russian>Мир Бургеров</Russian>
+        <ChineseSimp>汉堡世界</ChineseSimp>
+        <Italian>MondoBurger</Italian>
+        <Ukrainian>Світ бургерів</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_CORPORATION_BURGERWORLD_HQ</Tag>
+        <English>Burgerworld Headquarters</English>
+        <French>Siège social de MondoBurger</French>
+        <German>Burgerworld-Zentrale</German>
+        <Polish>Siedziba Äwiata Hamburgerów</Polish>
+        <Korean>버거월드 본사</Korean>
+        <Spanish>Sede de Burgerworld</Spanish>
+        <Danish>Burgerworld Hovedkvarter</Danish>
+        <Brazilian>Sede da Mundo do Burguer</Brazilian>
+        <Czech>Ředitelství Světa burgerů</Czech>
+        <Hungarian>Burger Világ központ</Hungarian>
+        <Portuguese>Sede da Mundo do Burguer</Portuguese>
+        <Russian>Штаб-квартира Мира Бургеров</Russian>
+        <ChineseSimp>汉堡世界总部</ChineseSimp>
+        <Italian>Quartier generale MondoBurger</Italian>
+        <Ukrainian>Штаб-квартира Світу бургерів</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_CORPORATION_BURGERWORLD_RESTAURANT</Tag>
+        <English>Burgerworld Restaurant</English>
+        <French>Restaurant MondoBurger</French>
+        <German>Burgerworld-Restaurant</German>
+        <Polish>Restauracja Äwiata Hamburgerów</Polish>
+        <Korean>버거월드 레스토랑</Korean>
+        <Spanish>Restaurante de Burgerworld</Spanish>
+        <Brazilian>Restaurante da Mundo do Burguer</Brazilian>
+        <Czech>Jídelna Světa burgerů</Czech>
+        <Hungarian>Burger Világ étterem</Hungarian>
+        <Portuguese>Restaurante da Mundo do Burguer</Portuguese>
+        <Russian>Ресторан Мира Бургеров</Russian>
+        <ChineseSimp>汉堡世界连锁餐馆</ChineseSimp>
+        <Italian>Ristorante MondoBurger</Italian>
+        <Ukrainian>Ресторан Світу бургерів</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_CORPORATION_BUTCHERGUILD</Tag>
+        <English>Butchers Guild</English>
+        <French>Guilde des Bouchers</French>
+        <German>Metzgergilde</German>
+        <Polish>Gildia Rzeéników</Polish>
+        <Korean>정육점 길드</Korean>
+        <Spanish>Gremio de carniceros</Spanish>
+        <Danish>Slagterens Loge</Danish>
+        <Brazilian>Guilda de Açougueiros</Brazilian>
+        <Czech>Cech řezníků</Czech>
+        <Hungarian>Hentesek céhe</Hungarian>
+        <Portuguese>Guilda de Açougueiros</Portuguese>
+        <Russian>Гильдия мясников</Russian>
+        <ChineseSimp>屠夫行会</ChineseSimp>
+        <Italian>Gilda dei Macellai</Italian>
+        <Ukrainian>Гільдія м'ясників</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_CORPORATION_CARPENTERGUILD</Tag>
+        <English>Carpenters Guild</English>
+        <French>Guilde des Charpentiers</French>
+        <German>Zimmerergilde</German>
+        <Polish>Gildia Stolarzy</Polish>
+        <Korean>목수 길드</Korean>
+        <Spanish>Gremio de carpinteros</Spanish>
+        <Danish>Tømreren Loge</Danish>
+        <Brazilian>Guilda de Carpinteiros</Brazilian>
+        <Czech>Cech tesařů</Czech>
+        <Hungarian>Asztalosok céhe</Hungarian>
+        <Portuguese>Guilda de Carpinteiros</Portuguese>
+        <Russian>Гильдия Плотников</Russian>
+        <ChineseSimp>木匠行会</ChineseSimp>
+        <Italian>Gilda dei Carpentieri</Italian>
+        <Ukrainian>Гільдія теслярів</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_CORPORATION_CLERKSGUILD</Tag>
+        <English>Clerks Guild</English>
+        <French>Guilde des Clercs</French>
+        <German>Schreibergilde</German>
+        <Polish>Gildia Klerów</Polish>
+        <Korean>직원 길드</Korean>
+        <Spanish>Gremio de empleados</Spanish>
+        <Danish>Handel og kontor Logen</Danish>
+        <Brazilian>Guilda de Escrivães</Brazilian>
+        <Czech>Cech úředníků</Czech>
+        <Hungarian>Írnokok céhe</Hungarian>
+        <Portuguese>Guilda de Escrivães</Portuguese>
+        <Russian>Гильдия Клерков</Russian>
+        <ChineseSimp>文书行会</ChineseSimp>
+        <Italian>Gilda dei Chierici</Italian>
+        <Ukrainian>Гільдія клерків</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_CORPORATION_COMPETES</Tag>
+        <English>[NEWLINE][ICON_BULLET]Competes with[SPACE]</English>
+        <French>[NEWLINE][ICON_BULLET]Est en concurrence avec[SPACE]</French>
+        <German>[NEWLINE][ICON_BULLET]Konkurriert mit[SPACE]</German>
+        <Italian>[NEWLINE][ICON_BULLET]è in competizione con[SPACE]</Italian>
+        <Spanish>[NEWLINE][ICON_BULLET]Compite con[SPACE]</Spanish>
+        <Hungarian>[NEWLINE][ICON_BULLET]Vetélkedik[SPACE]</Hungarian>
+        <Polish>[NEWLINE][ICON_BULLET]Rywalizuje z korporacjá[SPACE]</Polish>
+        <Russian>[NEWLINE][ICON_BULLET]Соперничает с: [SPACE]</Russian>
+        <Japanese>[NEWLINE][ICON_BULLET]競合相手は[SPACE]</Japanese>
+        <Korean>[NEWLINE][ICON_BULLET]경쟁 상대[SPACE]</Korean>
+        <ChineseSimp>[NEWLINE][ICON_BULLET]竞争:[SPACE]</ChineseSimp>
+        <Danish>[NEWLINE][ICON_BULLET]Konkurrer med[SPACE]</Danish>
+        <Brazilian>[NEWLINE][ICON_BULLET]Compete com:[SPACE]</Brazilian>
+        <Czech>[NEWLINE][ICON_BULLET]Konkuruje[SPACE]</Czech>
+        <Portuguese>[NEWLINE][ICON_BULLET]Compete com:[SPACE]</Portuguese>
+        <Ukrainian>[NEWLINE][ICON_BULLET]Конкуруючи з[SPACE]</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_CORPORATION_DRAPERSGUILD</Tag>
+        <English>Drapers Guild</English>
+        <French>Guilde des Colporteurs</French>
+        <German>Tuchhändlergilde</German>
+        <Polish>Gildia Krawców</Polish>
+        <Korean>포목상 길드</Korean>
+        <Spanish>Gremio de pañeros</Spanish>
+        <Danish>Manufakturens Loge</Danish>
+        <Brazilian>Guilda de Alfaiates</Brazilian>
+        <Czech>Cech textilní</Czech>
+        <Hungarian>Textilesek céhe</Hungarian>
+        <Portuguese>Guilda de Alfaiates</Portuguese>
+        <Russian>Гильдия Драпировщиков</Russian>
+        <ChineseSimp>服装行会</ChineseSimp>
+        <Italian>Gilda dei Mercanti di tessuti</Italian>
+        <Ukrainian>Гільдія мануфактурщиків</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_CORPORATION_EMPCLOTH</Tag>
+        <English>Emperors Clothing</English>
+        <French>Habits Impériaux</French>
+        <Polish>Imperialne Ubrania</Polish>
+        <German>Imperiale Kleidung</German>
+        <Korean>황제의 의류</Korean>
+        <Spanish>Emperadores ropa</Spanish>
+        <Danish>Kejserens tøj</Danish>
+        <Brazilian>Imperadores do Vestuário</Brazilian>
+        <Czech>Císařovy oděvy</Czech>
+        <Hungarian>Császári Ruházat</Hungarian>
+        <Portuguese>Imperadores do Vestuário</Portuguese>
+        <Russian>Одежда императоров</Russian>
+        <ChineseSimp>帝王服饰</ChineseSimp>
+        <Italian>Vestiti dell'Imperatore</Italian>
+        <Ukrainian>Одяг імператорів</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_CORPORATION_EMPCLOTH_HQ</Tag>
+        <English>Emperors Clothing Headquarters</English>
+        <French>Siège social des Habits Impériaux</French>
+        <German>Emperors-Clothing-Zentrale</German>
+        <Polish>Siedziba Imperialnych Ubrań</Polish>
+        <Korean>황제의 의류 본사</Korean>
+        <Spanish>Sede de Emperadores ropa </Spanish>
+        <Danish>Kejserens tøj Hovedkvarter</Danish>
+        <Brazilian>Sede da Imperadores do Vestuário</Brazilian>
+        <Czech>Ředitelství Císařových oděvů</Czech>
+        <Hungarian>Császári Ruházat központ</Hungarian>
+        <Portuguese>Sede da Imperadores do Vestuário</Portuguese>
+        <Russian>Штаб-квартира Одежды Императора</Russian>
+        <ChineseSimp>帝王服饰总部</ChineseSimp>
+        <Italian>Quartier generale Vestiti dell'Imperatore</Italian>
+        <Ukrainian>Штаб-квартира Одягу імператорів</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_CORPORATION_EMPCLOTH_STORE</Tag>
+        <English>Emperors Clothing Store</English>
+        <French>Magasin des Habits Impériaux</French>
+        <German>Emperors-Clothing-Laden</German>
+        <Polish>Sklep Imperialnych Ubrań</Polish>
+        <Korean>황제의 의류 상점</Korean>
+        <Spanish>Tienda de Ropa de los emperadores</Spanish>
+        <Danish>Kejserens tøjbutik</Danish>
+        <Brazilian>Loja da Imperadores do Vestuário</Brazilian>
+        <Czech>Prodejna Císařových oděvů</Czech>
+        <Hungarian>Császári Ruházat üzlet</Hungarian>
+        <Portuguese>Loja da Imperadores do Vestuário</Portuguese>
+        <Russian>Магазин Одежды императороа</Russian>
+        <ChineseSimp>帝王服饰旗舰店</ChineseSimp>
+        <Italian>Boutique Vestiti dell'Imperatore</Italian>
+        <Ukrainian>Магазин Одягу імператорів</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_CORPORATION_EQUESTGUILD</Tag>
+        <English>Equestrians Guild</English>
+        <French>Guilde des Écuyers</French>
+        <German>Reitergilde</German>
+        <Polish>Gildia Jeédéców</Polish>
+        <Korean>기수 길드</Korean>
+        <Spanish>Gremio de jinetes</Spanish>
+        <Danish>Hesteberiddernes Loge</Danish>
+        <Brazilian>Guilda de Equestres</Brazilian>
+        <Czech>Cech jízdní</Czech>
+        <Hungarian>Lovasok céhe</Hungarian>
+        <Portuguese>Guilda de Equestres</Portuguese>
+        <Russian>Гильдия Наезников</Russian>
+        <ChineseSimp>马术行会</ChineseSimp>
+        <Italian>Gilda dei Cavallerizzi</Italian>
+        <Ukrainian>Гільдія вершників</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_CORPORATION_EWTRADE</Tag>
+        <English>East West Traders</English>
+        <Polish>Wschód-Zachód S.A.</Polish>
+        <German>Ost-West-Händler</German>
+        <Korean>동-서 무역상</Korean>
+        <Danish>De Vestindiske handlende</Danish>
+        <Brazilian>Comerciantes Leste Oeste</Brazilian>
+        <Czech>Západovýchodní kupci</Czech>
+        <Hungarian>Kelet-Nyugat Kereskedői</Hungarian>
+        <Portuguese>Comerciantes Leste Oeste</Portuguese>
+        <Russian>Восточно-Западная торговля</Russian>
+        <ChineseSimp>东西贸易</ChineseSimp>
+        <Ukrainian>Торговці Схід-Захід</Ukrainian>
+        <Italian>Compagnia delle Indie</Italian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_CORPORATION_EWTRADE_HQ</Tag>
+        <English>East West Traders Headquarters</English>
+        <French>Siège de 'East West Traders'</French>
+        <German>East-West-Traders-Zentrale</German>
+        <Polish>Siedziba Wschód-Zachód S.A.</Polish>
+        <Korean>동-서 무역상 본사</Korean>
+        <Spanish>Sede de East West Traders</Spanish>
+        <Danish>De Vestindiske handlende hovedkvarter</Danish>
+        <Brazilian>Sede da Comerciantes Leste Oeste</Brazilian>
+        <Czech>Ředitelství Západovýchodních kupců</Czech>
+        <Hungarian>Kelet-Nyugat Kereskedői központ</Hungarian>
+        <Portuguese>Sede da Comerciantes Leste Oeste</Portuguese>
+        <Russian>Штаб-квартира Восточно-Западной торговли</Russian>
+        <ChineseSimp>东西贸易总部</ChineseSimp>
+        <Ukrainian>Штаб-квартира Торговців Схід-Захід</Ukrainian>
+        <Italian>Quartier generale Compagnia delle Indie</Italian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_CORPORATION_EWTRADE_STORE</Tag>
+        <English>East West Traders Store</English>
+        <French>Magasin 'East West Traders'</French>
+        <German>East-West-Traders-Laden</German>
+        <Polish>Sklep Wschód-Zachód S.A.</Polish>
+        <Korean>동-서 무역상 상점</Korean>
+        <Spanish>Tienda de East West Traders</Spanish>
+        <Danish>De Vestindiske handlendens butik</Danish>
+        <Brazilian>Loja da Comerciantes Leste Oeste</Brazilian>
+        <Czech>Prodejna Západovýchodních kupců</Czech>
+        <Hungarian>Kelet-Nyugat Kereskedői üzlet</Hungarian>
+        <Portuguese>Loja da Comerciantes Leste Oeste</Portuguese>
+        <Russian>Магазин Восточно-Западной торговли</Russian>
+        <ChineseSimp>东西商贸超市</ChineseSimp>
+        <Ukrainian>Магазин Торговців Схід-Захід</Ukrainian>
+        <Italian>Magazzino Compagnia delle Indie</Italian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_CORPORATION_FASHION</Tag>
+        <English>Fashion House</English>
+        <French>Maison de la Mode</French>
+        <Polish>Dom Mody</Polish>
+        <German>Fashion-House</German>
+        <Korean>패션 하우스</Korean>
+        <Spanish>Casa de moda</Spanish>
+        <Danish>Mode huset</Danish>
+        <Brazilian>Casa da Moda</Brazilian>
+        <Czech>Svět módy</Czech>
+        <Hungarian>Divatház</Hungarian>
+        <Portuguese>Casa da Moda</Portuguese>
+        <Arabic>دار الأزياء</Arabic>
+        <Russian>Дом моды</Russian>
+        <ChineseSimp>时尚屋</ChineseSimp>
+        <Ukrainian>Будинок моди</Ukrainian>
+        <Italian>Ultime Tendenze</Italian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_CORPORATION_FASHION_HQ</Tag>
+        <English>Fashion House Headquarters</English>
+        <French>Siège de 'Maison de la Mode'</French>
+        <German>Fashion-House-Zentrale</German>
+        <Polish>Siedziba Domu Mody</Polish>
+        <Korean>패션 하우스 본사</Korean>
+        <Spanish>Sede de Casa de moda</Spanish>
+        <Danish>Mode husets hovedkvarter</Danish>
+        <Brazilian>Sede da Casa da Moda</Brazilian>
+        <Czech>Ředitelství Světa módy</Czech>
+        <Hungarian>Divatház központ</Hungarian>
+        <Portuguese>Sede da Casa da Moda</Portuguese>
+        <Arabic>مركز دار الأزياء</Arabic>
+        <Russian>Штаб-квартира дома моды</Russian>
+        <ChineseSimp>时尚屋总部</ChineseSimp>
+        <Ukrainian>Штаб-квартира Будинку моди</Ukrainian>
+        <Italian>Quartier generale Ultime Tendenze</Italian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_CORPORATION_FASHION_STORE</Tag>
+        <English>Fashion House Boutique</English>
+        <French>Magasin 'Maison de la Mode'</French>
+        <German>Fashion-House Boutique</German>
+        <Polish>Butik Domu Mody</Polish>
+        <Korean>패션 하우스 부티끄</Korean>
+        <Spanish>Tienda de moda</Spanish>
+        <Danish>Mode husets butik</Danish>
+        <Brazilian>Boutique Casa da Moda</Brazilian>
+        <Czech>Prodejna Světa módy</Czech>
+        <Hungarian>Butik Divatház</Hungarian>
+        <Portuguese>Loja da Casa da Moda</Portuguese>
+        <Arabic>معرض دار الأزياء</Arabic>
+        <Russian>Бутик Дома моды</Russian>
+        <ChineseSimp>时尚屋小店</ChineseSimp>
+        <Ukrainian>Бутік Будинку моди</Ukrainian>
+        <Italian>Boutique Ultime Tendenze</Italian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_CORPORATION_FISHMONGUILD</Tag>
+        <English>Fishmongers Guild</English>
+        <French>Guilde des poissoniers</French>
+        <German>Fischhändlergilde</German>
+        <Polish>Gildia Rybaków</Polish>
+        <Korean>생선장수 길드</Korean>
+        <Spanish>Gremio de Pescaderías</Spanish>
+        <Danish>Fiskehandlerens loge</Danish>
+        <Brazilian>Guilda de Peixeiros</Brazilian>
+        <Czech>Cech rybářů</Czech>
+        <Hungarian>Halárusok céhe</Hungarian>
+        <Portuguese>Guilda de Peixeiros</Portuguese>
+        <Russian>Гильдия рыболовов</Russian>
+        <ChineseSimp>鱼商行会</ChineseSimp>
+        <Italian>Gilda dei Pescivendoli</Italian>
+        <Ukrainian>Гільдія риботорговців</Ukrainian>
+        <Arabic>نقابة سمك السلمون</Arabic>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_CORPORATION_FOUNDED_FIRST</Tag>
+        <English>[ICON_BULLET]Incorporated by First to Discover [COLOR_TECH_TEXT][LINK=literal]%s1_TechName[\LINK][COLOR_REVERT]</English>
+        <French>[ICON_BULLET]Fondée par le premier à découvrir la technologie [COLOR_TECH_TEXT][LINK=literal]%s1_TechName[\LINK][COLOR_REVERT]</French>
+        <German>[ICON_BULLET]Gegründet durch ersten Entdecker der Technologie [COLOR_TECH_TEXT][LINK=literal]%s1_TechName[\LINK][COLOR_REVERT]</German>
+        <Italian>[ICON_BULLET]Fondata dal primo a scoprire [COLOR_TECH_TEXT][LINK=literal]%s1_TechName[\LINK][COLOR_REVERT]</Italian>
+        <Spanish>[ICON_BULLET]Se incorporará al primero en descubrir [NUM1:el:la:los:las] [COLOR_TECH_TEXT][LINK=literal]%s1_TechName[\LINK][COLOR_REVERT]</Spanish>
+        <Hungarian>[ICON_BULLET]Megalapította az elsõ, aki felfedezte a [COLOR_TECH_TEXT][LINK=literal]%s1_TechName[\LINK][COLOR_REVERT] titkát.</Hungarian>
+        <Polish>[ICON_BULLET]Korporacja zarejestruje swojá działalnoäâ w państwie, które jako pierwsze odkryje technologię [COLOR_TECH_TEXT][LINK=literal]%s1_TechName[\LINK][COLOR_REVERT]</Polish>
+        <Russian>[ICON_BULLET]Основывается первым открывшим [COLOR_TECH_TEXT][LINK=literal]%s1:2_TechName[\LINK][COLOR_REVERT]</Russian>
+        <Japanese>[ICON_BULLET][COLOR_TECH_TEXT][LINK=literal]%s1_TechName[\LINK][COLOR_REVERT]を最初に発見したプレイヤーが設立</Japanese>
+        <Korean>[ICON_BULLET][COLOR_TECH_TEXT][LINK=literal]%s1_TechName[\LINK][COLOR_REVERT]을 최초로 발견한 플레이어가 설립했습니다.</Korean>
+        <ChineseSimp>[ICON_BULLET]由率先获得[COLOR_TECH_TEXT][LINK=literal]%s1_TechName[\LINK][COLOR_REVERT]者创立</ChineseSimp>
+        <Brazilian>[ICON_BULLET]Incorporado pelo Primeiro que Descobrir: [COLOR_TECH_TEXT][LINK=literal]%s1_TechName[\LINK][COLOR_REVERT]</Brazilian>
+        <Czech>[ICON_BULLET]Založí první, kdo objeví [COLOR_TECH_TEXT][LINK=literal]%s1_TechName[\LINK][COLOR_REVERT]</Czech>
+        <Danish>[ICON_BULLET] Startet af den første til at opdage [COLOR_TECH_TEXT][LINK=literal]%s1_TechName[\LINK][COLOR_REVERT]</Danish>
+        <Portuguese>[ICON_BULLET]Incorporado pelo Primeiro que Descobrir: [COLOR_TECH_TEXT][LINK=literal]%s1_TechName[\LINK][COLOR_REVERT]</Portuguese>
+        <Ukrainian>[ICON_BULLET]Засновано першим дослідником [COLOR_TECH_TEXT][LINK=literal]%s1_TechName[\LINK][COLOR_REVERT]</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_CORPORATION_GLASSGUILD</Tag>
+        <English>Glassblowers Guild</English>
+        <French>Guilde des souffleurs de verre</French>
+        <German>Glasbläsergilde</German>
+        <Polish>Gildia Szklarzy</Polish>
+        <Korean>유리직공 길드</Korean>
+        <Spanish>Gremio de los soplador de vidrio</Spanish>
+        <Danish>Glaspusterens loge</Danish>
+        <Brazilian>Guilda de Vidraceiros</Brazilian>
+        <Czech>Cech sklářský</Czech>
+        <Hungarian>Üvegfúvók céhe</Hungarian>
+        <Portuguese>Associação de Vidraceiros</Portuguese>
+        <Russian>Гильдия стеклодувов</Russian>
+        <ChineseSimp>玻璃吹制行会</ChineseSimp>
+        <Italian>Gilda dei Vetrai</Italian>
+        <Ukrainian>Гільдія склодувів</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_CORPORATION_GOLDSMGUILD</Tag>
+        <English>Goldsmiths Guild</English>
+        <French>Guilde des orfèvres</French>
+        <German>Goldschmiedegilde</German>
+        <Polish>Gildia Złotników</Polish>
+        <Korean>금세공사 길드</Korean>
+        <Spanish>Gremio de orfebres</Spanish>
+        <Danish>Guldsmedens loge</Danish>
+        <Brazilian>Guilda de Ourives</Brazilian>
+        <Czech>Cech zlatníků</Czech>
+        <Hungarian>Aranyművesek céhe</Hungarian>
+        <Portuguese>Associação de Ourives</Portuguese>
+        <Russian>Гильдия ювелиров</Russian>
+        <ChineseSimp>金匠行会</ChineseSimp>
+        <Italian>Gilda degli Orefici</Italian>
+        <Ukrainian>Гільдія ювелірів</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_CORPORATION_GROCERGUILD</Tag>
+        <English>Grocers Guild</English>
+        <French>Guilde des épiciers</French>
+        <German>Krämergilde</German>
+        <Polish>Gildia Sprzedawców</Polish>
+        <Korean>잡화상 길드</Korean>
+        <Spanish>Gremio de almaceneros</Spanish>
+        <Danish>Fødevarehandlerens loge</Danish>
+        <Brazilian>Guilda de Merceeiros</Brazilian>
+        <Czech>Cech hokynářů</Czech>
+        <Hungarian>Zöldségesek céhe</Hungarian>
+        <Portuguese>Associação de Merceeiros</Portuguese>
+        <Russian>Гильдия бакалейщиков</Russian>
+        <ChineseSimp>杂货商行会</ChineseSimp>
+        <Italian>Gilda dei Droghieri</Italian>
+        <Ukrainian>Гільдія бакалійників</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_CORPORATION_HAPPINESS</Tag>
+        <English>[ICON_BULLET]Cities Receive +%d1 [ICON_HAPPY]</English>
+        <French>[ICON_BULLET]Les villes reçoivent +%d1 [ICON_HAPPY]</French>
+        <German>[ICON_BULLET]Städte erhalten +%d1 [ICON_HAPPY]</German>
+        <Polish>[ICON_BULLET]Miasta otrzymujá +%d1 [ICON_HAPPY]</Polish>
+        <Korean>[ICON_BULLET]도시들에 +%d1 [ICON_HAPPY]</Korean>
+        <Spanish>[ICON_BULLET]Las ciudades reciben +%d1 [ICON_HAPPY]</Spanish>
+        <Brazilian>[ICON_BULLET]Cidades Recebem: +%d1 [ICON_HAPPY]</Brazilian>
+        <Czech>[ICON_BULLET]Města obdrží +%d1 [ICON_HAPPY]</Czech>
+        <Danish>[ICON_BULLET]Byer modtager +%d1 [ICON_HAPPY]</Danish>
+        <Hungarian>[ICON_BULLET]Minden városban +%d1 [ICON_HAPPY]</Hungarian>
+        <Portuguese>[ICON_BULLET]Cidades Recebem: +%d1 [ICON_HAPPY]</Portuguese>
+        <Russian>[ICON_BULLET]Города получают +%d1 [ICON_HAPPY]</Russian>
+        <ChineseSimp>[ICON_BULLET]城市获得 +%d1 [ICON_HAPPY]</ChineseSimp>
+        <Italian>[ICON_BULLET]Le città ricevono +%d1 [ICON_HAPPY]</Italian>
+        <Ukrainian>[ICON_BULLET]Міста отримують +%d1 [ICON_HAPPY]</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_CORPORATION_HEADQUARTERS</Tag>
+        <English>Headquarters</English>
+        <French>Siège</French>
+        <German>Unternehmenssitz</German>
+        <Italian>Quartier generale</Italian>
+        <Spanish>Sede</Spanish>
+        <Finnish>Pääkonttori</Finnish>
+        <Hungarian>Központok</Hungarian>
+        <Polish>Siedziba</Polish>
+        <Russian>Штаб-квартира</Russian>
+        <Japanese>本社</Japanese>
+        <Korean>본사</Korean>
+        <ChineseSimp>总部</ChineseSimp>
+        <Danish>Hovedkvarter</Danish>
+        <Brazilian>Sede</Brazilian>
+        <Czech>Ředitelství</Czech>
+        <Portuguese>Sede</Portuguese>
+        <Ukrainian>Штаб-квартира</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_CORPORATION_HEALTHINESS</Tag>
+        <English>[ICON_BULLET]Cities Receive +%d1 [ICON_HEALTHY]</English>
+        <French>[ICON_BULLET]Les villes reçoivent +%d1 [ICON_HEALTHY]</French>
+        <German>[ICON_BULLET]Städte erhalten +%d1 [ICON_HEALTHY]</German>
+        <Polish>[ICON_BULLET]Miasta otrzymujá +%d1 [ICON_HEALTHY]</Polish>
+        <Korean>[ICON_BULLET]도시들에 +%d1 [ICON_HEALTHY]</Korean>
+        <Spanish>[ICON_BULLET]Las ciudades reciben +%d1 [ICON_HEALTHY]</Spanish>
+        <Brazilian>[ICON_BULLET]Cidades Recebem: +%d1 [ICON_HEALTHY]</Brazilian>
+        <Czech>[ICON_BULLET]Města obdrží +%d1 [ICON_HEALTHY]</Czech>
+        <Danish>[ICON_BULLET]Byer modtager +%d1 [ICON_HEALTHY]</Danish>
+        <Hungarian>[ICON_BULLET]Minden városban +%d1 [ICON_HEALTHY]</Hungarian>
+        <Portuguese>[ICON_BULLET]Cidades Recebem: +%d1 [ICON_HEALTHY]</Portuguese>
+        <Russian>[ICON_BULLET]Города получают +%d1 [ICON_HEALTHY]</Russian>
+        <ChineseSimp>[ICON_BULLET]城市获得 +%d1 [ICON_HEALTHY]</ChineseSimp>
+        <Italian>[ICON_BULLET]Le città ricevono +%d1 [ICON_HEALTHY]</Italian>
+        <Ukrainian>[ICON_BULLET]Міста отримують +%d1 [ICON_HEALTHY]</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_CORPORATION_MALLWART</Tag>
+        <English>MallWart</English>
+        <Polish>Wal-Mart</Polish>
+        <Korean>몰워트</Korean>
+        <Danish>Ik-EA</Danish>
+        <Czech>Mallwart</Czech>
+        <Russian>МалВарт</Russian>
+        <ChineseSimp>华特购物</ChineseSimp>
+        <Ukrainian>МоллВарт</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_CORPORATION_MALLWART_HQ</Tag>
+        <English>MallWart Headquarters</English>
+        <French>Siège de MallWart</French>
+        <German>MallWart-Zentrale</German>
+        <Polish>Siedziba Wal-Martu</Polish>
+        <Korean>몰워트 본사</Korean>
+        <Spanish>Sede de MallWart</Spanish>
+        <Danish>Ik-EA hovedkvarter</Danish>
+        <Brazilian>Sede do MallWart</Brazilian>
+        <Czech>Ředitelství Mallwartu</Czech>
+        <Hungarian>MallWart központ</Hungarian>
+        <Portuguese>Sede do MallWart</Portuguese>
+        <Russian>Штаб-квартира МалВарт</Russian>
+        <ChineseSimp>华特购物总部</ChineseSimp>
+        <Italian>Quartier generale MallWart</Italian>
+        <Ukrainian>Штаб-квартира МоллВарт</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_CORPORATION_MALLWART_STORE</Tag>
+        <English>MallWart Store</English>
+        <French>Magasin MallWart</French>
+        <German>MallWart-Laden</German>
+        <Polish>Sklep Wal-Martu</Polish>
+        <Korean>몰워트 상점</Korean>
+        <Spanish>Tienda de MallWart</Spanish>
+        <Danish>Ik-EA butik</Danish>
+        <Brazilian>Loja do MallWart</Brazilian>
+        <Czech>Prodejna Mallwartu</Czech>
+        <Hungarian>MallWart üzlet</Hungarian>
+        <Greek>Κατάστημα MallWart</Greek>
+        <Portuguese>Loja do MallWart</Portuguese>
+        <Russian>Магазин МалВарт</Russian>
+        <ChineseSimp>华特购物超市</ChineseSimp>
+        <Italian>MallWart</Italian>
+        <Ukrainian>Магазин МоллВарт</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_CORPORATION_MAPSTER</Tag>
+        <English>Mapster</English>
+        <Korean>맵스터</Korean>
+        <Russian>Картограф</Russian>
+        <Ukrainian>Мепстер</Ukrainian>
+        <ChineseSimp>游戏地图创作器</ChineseSimp>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_CORPORATION_MAPSTER_HQ</Tag>
+        <English>Mapster Headquarters</English>
+        <French>Siège de Mapster</French>
+        <German>Mapster-Zentrale</German>
+        <Polish>Siedziba Mapsteru</Polish>
+        <Korean>맵스터 본사</Korean>
+        <Spanish>Sede de Mapster</Spanish>
+        <Danish>Mapster hovedkvarter</Danish>
+        <Brazilian>Sede da Mapster</Brazilian>
+        <Czech>Ředitelství Mapster</Czech>
+        <Hungarian>Mapster központ</Hungarian>
+        <Portuguese>Sede da Mapster</Portuguese>
+        <Russian>Штаб-квартира Картографа</Russian>
+        <Italian>Quartier generale Mapster</Italian>
+        <Ukrainian>Штаб-квартира Мепстер</Ukrainian>
+        <ChineseSimp>游戏地图创作总部</ChineseSimp>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_CORPORATION_MASONGUILD</Tag>
+        <English>Masons Guild</English>
+        <French>Guilde des maçons</French>
+        <German>Maurergilde</German>
+        <Polish>Gildia Masonów</Polish>
+        <Korean>석공 길드</Korean>
+        <Spanish>Gremio de los masones</Spanish>
+        <Danish>Murer Logen</Danish>
+        <Brazilian>Guilda de Maçons</Brazilian>
+        <Czech>Cech kameníků</Czech>
+        <Hungarian>Kőművesek céhe</Hungarian>
+        <Portuguese>Associação de Maçons</Portuguese>
+        <Russian>Гильдия каменщиков</Russian>
+        <ChineseSimp>石匠行会</ChineseSimp>
+        <Italian>Gilda dei Muratori</Italian>
+        <Ukrainian>Гільдія каменярів</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_CORPORATION_MCDOWELLS</Tag>
+        <English>Big McDowells</English>
+        <Polish>McDonald</Polish>
+        <German>Big-McDowells</German>
+        <Korean>빅 맥도웰스</Korean>
+        <Spanish>McDowells grandes</Spanish>
+        <Danish>Store McDowells</Danish>
+        <Czech>Velký McDowell</Czech>
+        <Russian>Большой МакДауэс</Russian>
+        <ChineseSimp>超级麦当劳</ChineseSimp>
+        <Ukrainian>Великий Мак-Довелс</Ukrainian>
+        <Arabic>بيج ماكدويل</Arabic>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_CORPORATION_MCDOWELLS_HQ</Tag>
+        <English>Big McDowells Headquarters</English>
+        <French>Siège de Big McDowells</French>
+        <German>Big-McDowells-Zentrale</German>
+        <Polish>Siedziba McDonald</Polish>
+        <Korean>빅 맥도웰스 본사</Korean>
+        <Spanish>Sede de McDowells grandes</Spanish>
+        <Danish>Store McDowells hovedkvarter</Danish>
+        <Brazilian>Sede da Big McDowells</Brazilian>
+        <Czech>Ředitelství Velkého McDowella</Czech>
+        <Hungarian>Big McDowells központ</Hungarian>
+        <Portuguese>Sede da Big McDowells</Portuguese>
+        <Russian>Штаб-квартира Большого МакДауэлса</Russian>
+        <ChineseSimp>超级麦当劳总部</ChineseSimp>
+        <Italian>Quartier generale Big McDowells</Italian>
+        <Ukrainian>Штаб-квартира Великого Мак-Довелса</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_CORPORATION_MCDOWELLS_RESTAURANT</Tag>
+        <English>Big McDowells Restaurant</English>
+        <French>Restaurant Big McDowells </French>
+        <German>Big-McDowells-Restaurant</German>
+        <Polish>Restauracja McDonald</Polish>
+        <Korean>빅 맥도웰스 레스토랑</Korean>
+        <Spanish>Restaurante de McDowells grandes</Spanish>
+        <Danish>Store McDowells Restaurant</Danish>
+        <Brazilian>Restaurante da Big McDowells</Brazilian>
+        <Czech>Jídelna Velkého McDowella</Czech>
+        <Hungarian>Big McDowells étterem</Hungarian>
+        <Portuguese>Restaurante da Big McDowells</Portuguese>
+        <Russian>Ресторан Большого МакДауэлса</Russian>
+        <ChineseSimp>超级麦当劳连锁餐厅</ChineseSimp>
+        <Italian>Fastfood Big McDowells</Italian>
+        <Ukrainian>Ресторан Великого Мак-Довелса</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_CORPORATION_MERCERGUILD</Tag>
+        <English>Mercers Guild</English>
+        <French>Guilde des marchands</French>
+        <German>Stoffhändlergilde</German>
+        <Polish>Gildia Marcerów</Polish>
+        <Korean>비단상 길드</Korean>
+        <Spanish>Gremio de los mercers</Spanish>
+        <Danish>Silkehandlerens Loge</Danish>
+        <Brazilian>Guilda de Mercadores</Brazilian>
+        <Czech>Cech střihařů</Czech>
+        <Hungarian>Selyemkereskedők céhe</Hungarian>
+        <Portuguese>Guilda de Mercadores</Portuguese>
+        <Russian>Гильдия Торговцев шелком</Russian>
+        <ChineseSimp>布商行会</ChineseSimp>
+        <Italian>Gilda dei Merciai</Italian>
+        <Ukrainian>Гільдія торговців шовком</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_CORPORATION_MILEHIGH</Tag>
+        <English>MileHigh Travels</English>
+        <Korean>마일하이 여행사</Korean>
+        <Spanish>Viajes MileHigh</Spanish>
+        <Danish>Højt-at-flyve rejser International</Danish>
+        <Brazilian>Viagens Milha-Alta</Brazilian>
+        <Czech>Cestovka Milehigh</Czech>
+        <Portuguese>Viagens Internacionais Milha Alta</Portuguese>
+        <Russian>Представитель "МилХайшт"</Russian>
+        <ChineseSimp>里高旅行</ChineseSimp>
+        <French>MileHigh Travels International</French>
+        <Hungarian>MileHigh Utak</Hungarian>
+        <Ukrainian>Подорожі Високої милі</Ukrainian>
+        <Italian>Viaggi AltaQuota</Italian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_CORPORATION_MILEHIGH_FRANCHISE</Tag>
+        <English>MileHigh Travels Franchise</English>
+        <French>Franchise 'MileHigh Voyages International'</French>
+        <German>MileHigh Travels Niederlassung</German>
+        <Polish>Koncesja MileHigh Travels</Polish>
+        <Korean>마일하이 여행사 분점</Korean>
+        <Spanish>Franquicia de viajes MileHigh</Spanish>
+        <Danish>Højt-at-flyve rejser Internationale Franchise</Danish>
+        <Brazilian>Franquia Viagens Milha Alta</Brazilian>
+        <Czech>Pobočka Milehigh</Czech>
+        <Hungarian>MileHigh Utak Franchise</Hungarian>
+        <Portuguese>Franquia da Viagens Internacionais Milha Alta</Portuguese>
+        <Russian>Международные путешествия "МилХайшт"</Russian>
+        <ChineseSimp>里高旅行特许</ChineseSimp>
+        <Ukrainian>Представництво Подорожей Високої милі</Ukrainian>
+        <Italian>Franchise Viaggi AltaQuota</Italian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_CORPORATION_MILEHIGH_HQ</Tag>
+        <English>MileHigh Travels Headquarters</English>
+        <French>Siège de 'MileHigh Voyages International'</French>
+        <German>MileHigh Travels Firmensitz</German>
+        <Polish>Kwatera Główna MileHigh Travels</Polish>
+        <Korean>마일하이 여행사 본사</Korean>
+        <Spanish>Sede central de Viajes MileHigh</Spanish>
+        <Danish>Højt-at-flyve rejser nternationale hovedkvarter</Danish>
+        <Brazilian>Sede da Viagens Milha Alta</Brazilian>
+        <Czech>Ředitelství cestovky Milehigh</Czech>
+        <Hungarian>MileHigh Utak Központ</Hungarian>
+        <Portuguese>Sede da Viagens Internacionais Milha Alta</Portuguese>
+        <Russian>Штаб-квартира "МилХайшт"</Russian>
+        <ChineseSimp>里高旅行总部</ChineseSimp>
+        <Ukrainian>Штаб-квартира Подорожей Високої милі</Ukrainian>
+        <Italian>Quartier generale Viaggi AltaQuota</Italian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_CORPORATION_MOBBY</Tag>
+        <English>Mobby Meats</English>
+        <French>Viandes Mobby</French>
+        <Korean>모비 미츠</Korean>
+        <Spanish>Carnes Mobby</Spanish>
+        <Danish>Mobby's kød International</Danish>
+        <Brazilian>Carnes Mobby</Brazilian>
+        <Czech>Mobbyho masny</Czech>
+        <Portuguese>Carnes Mobby Internacional</Portuguese>
+        <Russian>Мобби-Мясо</Russian>
+        <ChineseSimp>莫比肉公司</ChineseSimp>
+        <Ukrainian>Моббі-М'ясо</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_CORPORATION_MOBBY_HQ</Tag>
+        <English>Mobby Meats Headquarters</English>
+        <French>Siège de 'Viandes Mobby'</French>
+        <German>Mobby Meats Firmensitz</German>
+        <Polish>Kwatera Główna Mobby Meats</Polish>
+        <Korean>모비 미츠 본사</Korean>
+        <Spanish>Sede central de Carnes Mobby</Spanish>
+        <Brazilian>Sede da Carnes Mobby</Brazilian>
+        <Czech>Ředitelství Mezinárodních masen</Czech>
+        <Danish>Mobby's køds Internationale hovedkvarter</Danish>
+        <Hungarian>Mobby Meats Központ</Hungarian>
+        <Portuguese>Sede da Carnes Mobby Internacional</Portuguese>
+        <Russian>Штаб-квартира Мобби-Мясо</Russian>
+        <ChineseSimp>莫比肉公司总部</ChineseSimp>
+        <Ukrainian>Штаб-квартира Моббі-М'яса</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_CORPORATION_MOBBY_STORE</Tag>
+        <English>Mobby Meats Store</English>
+        <French>Magasin de 'Viandes Mobby'</French>
+        <German>Mobby-Meats-Laden</German>
+        <Polish>Sklep Mięsa Mobbego</Polish>
+        <Korean>모비 미츠 상점</Korean>
+        <Spanish>Tienda de Mobby carnes internacional</Spanish>
+        <Danish>Mobby's kød butik</Danish>
+        <Brazilian>Loja da Carnes Mobby Internacional</Brazilian>
+        <Czech>Prodejna Mezinárodních masen</Czech>
+        <Hungarian>Mobby Meats üzlet</Hungarian>
+        <Portuguese>Loja da Carnes Mobby Internacional</Portuguese>
+        <Russian>Магазин Мобби-Мясо</Russian>
+        <ChineseSimp>莫比肉店</ChineseSimp>
+        <Ukrainian>Магазин Моббі-М'яса</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_CORPORATION_MOONBEAN</Tag>
+        <English>MoonBean Coffee</English>
+        <French>Cafés MoonBean</French>
+        <Polish>Kawa MoonBean</Polish>
+        <German>MoonBean-Coffee</German>
+        <Korean>MoonBean 커피</Korean>
+        <Spanish>MoonBean café</Spanish>
+        <Danish>Bar-Resso kaffe</Danish>
+        <Brazilian>Café Feijão de Lua</Brazilian>
+        <Czech>Kávové boby</Czech>
+        <Hungarian>MoonBean Kávé</Hungarian>
+        <Portuguese>Café Feijão de Lua</Portuguese>
+        <Russian>Кофе Лунная Монетка</Russian>
+        <ChineseSimp>月豆咖啡</ChineseSimp>
+        <Ukrainian>Кава Місячний промінь</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_CORPORATION_MOONBEAN_HQ</Tag>
+        <English>MoonBean Coffee Headquarters</English>
+        <French>Siège des Cafés MoonBean</French>
+        <German>MoonBean-Coffee-Zentrale</German>
+        <Polish>Siedziba MoonBean</Polish>
+        <Korean>MoonBean 커피 본사</Korean>
+        <Spanish>Sede de MoonBean café</Spanish>
+        <Danish>Bar-Rasso kaffe hovedkvarter</Danish>
+        <Brazilian>Sede do Café Feijão de Lua</Brazilian>
+        <Czech>Ředitelství Kávových bobů</Czech>
+        <Hungarian>MoonBean Kávé központ</Hungarian>
+        <Portuguese>Sede do Café Feijão de Lua</Portuguese>
+        <Russian>Штаб-квартира Кофе Лунная Монетка</Russian>
+        <ChineseSimp>月豆咖啡总部</ChineseSimp>
+        <Ukrainian>Штаб-квартира Кави Місячний промінь</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_CORPORATION_MOONBEAN_SHOP</Tag>
+        <English>MoonBean Coffeeshop</English>
+        <French>Café-Restau MoonBean</French>
+        <Polish>Kawiarnia MoonBean</Polish>
+        <German>MoonBean-Coffeeshop</German>
+        <Korean>MoonBean 커피숍</Korean>
+        <Spanish>Cafetería de MoonBean</Spanish>
+        <Brazilian>Cafeteria Feijão de Lua</Brazilian>
+        <Czech>Denní bar Kávových bobů</Czech>
+        <Danish>Bar-Rasso kaffebar</Danish>
+        <Hungarian>MoonBean Kávébolt</Hungarian>
+        <Portuguese>Cafeteria Feijão de Lua</Portuguese>
+        <Russian>Кофейня Лунная Монетка</Russian>
+        <ChineseSimp>月豆咖啡厅</ChineseSimp>
+        <Ukrainian>Кав'ярня Місячний промінь</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_CORPORATION_PER_RESOURCE</Tag>
+        <English>per resource consumed</English>
+        <French>par ressource consommée</French>
+        <German>pro verbrauchter Ressource</German>
+        <Italian>per risorse consumate</Italian>
+        <Spanish>por recurso consumido</Spanish>
+        <Finnish>jokaista luonnonvaraa kohden</Finnish>
+        <Hungarian>felhasznált nyersanyagonként</Hungarian>
+        <Polish>na zuëyty surowiec</Polish>
+        <Russian>за каждый израсходованный ресурс</Russian>
+        <Japanese>/消費資源</Japanese>
+        <Korean>/소비 자원</Korean>
+        <ChineseSimp>每单位资源消耗</ChineseSimp>
+        <Brazilian>Por Recurso Consumido</Brazilian>
+        <Czech>za každou spotřebovanou surovinu</Czech>
+        <Danish>pr. ressource forbrugt</Danish>
+        <Portuguese>Por Recurso Consumido</Portuguese>
+        <Ukrainian>за ресурс споживається</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_CORPORATION_RED</Tag>
+        <English>Red Curtains</English>
+        <French>Rideaux rouges</French>
+        <Polish>MTV</Polish>
+        <German>Red-Curtains</German>
+        <Korean>레드 커튼즈</Korean>
+        <Spanish>Cortinas rojas</Spanish>
+        <Danish>Røde gardiner</Danish>
+        <Brazilian>Cortinas Vermelhas</Brazilian>
+        <Czech>Červené záclony</Czech>
+        <Hungarian>Vörös Függönyök</Hungarian>
+        <Portuguese>Cortinas Vermelhas</Portuguese>
+        <Russian>Красные шторы</Russian>
+        <ChineseSimp>红窗帘</ChineseSimp>
+        <Ukrainian>Червоні штори</Ukrainian>
+        <Italian>Sipario Rosso</Italian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_CORPORATION_RED_HQ</Tag>
+        <English>Red Curtains Headquarters</English>
+        <French>Siège de 'Rideaux rouges'</French>
+        <German>Red-Curtains-Zentrale</German>
+        <Polish>Siedziba MTV</Polish>
+        <Korean>레드 커튼즈 본사</Korean>
+        <Spanish>Sede de Cortinas rojas</Spanish>
+        <Danish>Røde gardiner hovedkvarter</Danish>
+        <Brazilian>Sede da Cortinas Vermelhas</Brazilian>
+        <Czech>Ředitelství Červených záclon</Czech>
+        <Hungarian>Vörös Függönyök központ</Hungarian>
+        <Portuguese>Sede da Cortinas Vermelhas</Portuguese>
+        <Russian>Штаб-квартира Красных штор</Russian>
+        <ChineseSimp>红窗帘总部</ChineseSimp>
+        <Ukrainian>Штаб-квартира Червоних штор</Ukrainian>
+        <Italian>Quartier generale Sipario Rosso</Italian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_CORPORATION_RED_THEATER</Tag>
+        <English>Red Curtains Theater</English>
+        <French>Théâtre de 'Rideaux rouges'</French>
+        <German>Red-Curtains-Theater</German>
+        <Polish>Teatr MTV</Polish>
+        <Korean>레드 커튼즈 극장</Korean>
+        <Spanish>Teatro de Cortinas rojas</Spanish>
+        <Danish>Røde gardiner Biograf</Danish>
+        <Brazilian>Teatro da Cortinas Vermelhas</Brazilian>
+        <Czech>Divadlo Červených záclon</Czech>
+        <Hungarian>Vörös Függönyök színház</Hungarian>
+        <Portuguese>Teatro da Cortinas Vermelhas</Portuguese>
+        <Russian>Театр Красные шторы </Russian>
+        <ChineseSimp>红窗帘中心</ChineseSimp>
+        <Ukrainian>Театр Червоних штор</Ukrainian>
+        <Italian>Teatro Sipario Rosso</Italian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_CORPORATION_SAFARI</Tag>
+        <English>Safari Hunters</English>
+        <French>Chasseurs de safari</French>
+        <Polish>łowcy Safari</Polish>
+        <German>Safari-Hunters</German>
+        <Korean>사파리 헌터즈</Korean>
+        <Spanish>Cazadores de Safari</Spanish>
+        <Danish>Safari jægerne</Danish>
+        <Brazilian>Safari de Caçadores</Brazilian>
+        <Czech>Lovecký spolek</Czech>
+        <Hungarian>Szafari Vadászok</Hungarian>
+        <Portuguese>Safari de Caçadores</Portuguese>
+        <Arabic>صيادو السفاري</Arabic>
+        <Russian>Охотники сафари</Russian>
+        <ChineseSimp>游猎者军刀</ChineseSimp>
+        <Ukrainian>Мисливці-сафарі</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_CORPORATION_SAFARI_GUIDE</Tag>
+        <English>Safari Hunters Guide</English>
+        <French>Guide des Chasseurs de safari</French>
+        <German>Safari-Hunters-Führer</German>
+        <Polish>Przewodnik łowców Safari</Polish>
+        <Korean>사파리 헌터즈 안내소</Korean>
+        <Spanish>Guía de Cazadores de Safari</Spanish>
+        <Danish>Safari jægerne Guide</Danish>
+        <Brazilian>Guia da Safari de Caçadores</Brazilian>
+        <Czech>Průvodce Loveckého spolku</Czech>
+        <Hungarian>Szafari Vadászok útmutatója</Hungarian>
+        <Portuguese>Guia da Safari de Caçadores</Portuguese>
+        <Arabic>دليل صيادي السفاري</Arabic>
+        <Russian>Руководство Охотников сафари</Russian>
+        <Ukrainian>Інструктор Мисливців-сафарі</Ukrainian>
+        <ChineseSimp>游猎者指南</ChineseSimp>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_CORPORATION_SAFARI_HQ</Tag>
+        <English>Safari Hunters Headquarters</English>
+        <French>Siège des Chasseurs de safari</French>
+        <German>Safari-Hunters-Zentrale</German>
+        <Polish>Siedziba łowców Safari</Polish>
+        <Korean>사파리 헌터즈 본사</Korean>
+        <Spanish>Sede de Cazadores de Safari</Spanish>
+        <Danish>Safari jægerne hovedkvarter</Danish>
+        <Brazilian>Sede da Safari de Caçadores</Brazilian>
+        <Czech>Ředitelství Loveckého spolku</Czech>
+        <Hungarian>Szafari Vadászok központ</Hungarian>
+        <Portuguese>Sede da Safari de Caçadores</Portuguese>
+        <Arabic>مركز صيادي السفاري</Arabic>
+        <Russian>Штаб-квартира Охотников сафари</Russian>
+        <Ukrainian>Штаб-квартира Мисливців-сафарі</Ukrainian>
+        <ChineseSimp>游猎者总部</ChineseSimp>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_CORPORATION_SCREEN_HEADQUARTERS</Tag>
+        <English>Headquarters:</English>
+        <French>Quartier général :</French>
+        <German>Unternehmenssitze:</German>
+        <Italian>Quartier generale:</Italian>
+        <Spanish>Sede:</Spanish>
+        <Finnish>Pääkonttori:</Finnish>
+        <Hungarian>Központok:</Hungarian>
+        <Polish>Siedziba:</Polish>
+        <Russian>Штаб-квартиры:</Russian>
+        <Japanese>本社：</Japanese>
+        <Korean>본사:</Korean>
+        <ChineseSimp>总部:</ChineseSimp>
+        <Danish>Hovedkvarter:</Danish>
+        <Brazilian>Sede:</Brazilian>
+        <Czech>Ředitelství:</Czech>
+        <Portuguese>Sede:</Portuguese>
+        <Arabic>المركز:</Arabic>
+        <Ukrainian>Штаб-квартира:</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_CORPORATION_SCREEN_TITLE</Tag>
+        <English>Corporation Advisor</English>
+        <French>Conseiller commercial</French>
+        <German>Unternehmensberater</German>
+        <Italian>Consigliere corporativo</Italian>
+        <Spanish>Consejero de corporación</Spanish>
+        <Hungarian>Vállalati tanácsadó</Hungarian>
+        <Polish>Doradca ds. korporacji</Polish>
+        <Russian>Советник по корпорациям</Russian>
+        <Czech>Přehled společností</Czech>
+        <Japanese>企業担当相</Japanese>
+        <Korean>주식회사 고문</Korean>
+        <ChineseSimp>商业公司顾问</ChineseSimp>
+        <Danish>Virksomhed rådgiver</Danish>
+        <Brazilian>Conselheiro de Corporações</Brazilian>
+        <Greek>Σύμβουλος για εταιρείες</Greek>
+        <Bulgarian>Съветник по корпорациите</Bulgarian>
+        <Dutch>Coporatieadviseur</Dutch>
+        <Portuguese>Conselheiro de Corporações</Portuguese>
+        <Ukrainian>Радник по корпораціям</Ukrainian>
+        <Turkish>Şirket Danışmanı</Turkish>
+        <Arabic>مستشار المؤسسة</Arabic>
+        <Catalan>Conseller de la Corporació.</Catalan>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_CORPORATION_ULTSOLDIER</Tag>
+        <English>Ultimate Soldiers</English>
+        <French>Soldats ultimes</French>
+        <Polish>Super Ëołnierze</Polish>
+        <German>Ultimate-Soldiers</German>
+        <Korean>얼티메이트 솔저스</Korean>
+        <Spanish>Soldados Ultimate</Spanish>
+        <Danish>Ultimative soldater</Danish>
+        <Brazilian>Soldados Definitivos</Brazilian>
+        <Czech>Nejlepší vojáci</Czech>
+        <Hungarian>Végső Katonák</Hungarian>
+        <Portuguese>Soldados Definitivos</Portuguese>
+        <Russian>Военные ветераны</Russian>
+        <ChineseSimp>终极战士</ChineseSimp>
+        <Italian>Soldati Supremi</Italian>
+        <Ukrainian>Досконалі солдати</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_CORPORATION_ULTSOLDIER_HQ</Tag>
+        <English>Ultimate Soldiers Headquarters</English>
+        <French>Siège de 'Soldats Ultimes'</French>
+        <German>Ultimate-Soldiers-Zentrale</German>
+        <Polish>Siedziba Super Ëołnierzy</Polish>
+        <Korean>얼티메이트 솔저스 본사</Korean>
+        <Spanish>Sede de Soldados Ultimate</Spanish>
+        <Danish>Ultimative soldater hovedkvarter</Danish>
+        <Brazilian>Sede da Soldados Definitivos</Brazilian>
+        <Czech>Ředitelství Nejlepších vojáků</Czech>
+        <Hungarian>Végső Katonák központ</Hungarian>
+        <Portuguese>Sede da Soldados Definitivos</Portuguese>
+        <Russian>Штаб-квартира наемников-ветеранов</Russian>
+        <ChineseSimp>终极战士总部</ChineseSimp>
+        <Italian>Quartier generale Soldati Supremi</Italian>
+        <Ukrainian>Штаб-квартира Досконалих солдатів</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_CORPORATION_ULTSOLDIER_TRAINER</Tag>
+        <English>Ultimate Soldiers Trainer</English>
+        <French>Entraîneur de 'Soldats Ultimes'</French>
+        <German>Ultimate-Soldiers-Ausbilder</German>
+        <Polish>Trener Super Ëołnierzy</Polish>
+        <Korean>얼티메이트 솔저스 훈련장</Korean>
+        <Spanish>Entrenador de Soldados Ultimate</Spanish>
+        <Brazilian>Instrutor da Soldados Definitivos</Brazilian>
+        <Czech>Cvičiště Nejlepších vojáků</Czech>
+        <Danish>Ultimative soldater træner</Danish>
+        <Hungarian>Végső Katonák kiképző</Hungarian>
+        <Portuguese>Instrutor da Soldados Definitivos</Portuguese>
+        <Russian>Ветеранская тренировочная площадка</Russian>
+        <ChineseSimp>终极战士训练者</ChineseSimp>
+        <Ukrainian>Тренувальний центр Досконалих солдатів</Ukrainian>
+        <Italian>Addestratore Soldati Supremi</Italian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_CORPORATION_UNHAPPINESS</Tag>
+        <English>[ICON_BULLET]Cities Receive +%d1 [ICON_UNHAPPY]</English>
+        <French>[ICON_BULLET]Les villes reçoivent +%d1 [ICON_UNHAPPY]</French>
+        <German>[ICON_BULLET]Städte erhalten +%d1 [ICON_UNHAPPY]</German>
+        <Polish>[ICON_BULLET]Miasta otrzymujá +%d1 [ICON_UNHAPPY]</Polish>
+        <Korean>[ICON_BULLET]도시들에 +%d1 [ICON_UNHAPPY]</Korean>
+        <Spanish>[ICON_BULLET]Las ciudades reciben +%d1 [ICON_UNHAPPY]</Spanish>
+        <Brazilian>[ICON_BULLET]Cidades Recebem: +%d1 [ICON_UNHAPPY]</Brazilian>
+        <Czech>[ICON_BULLET]Města obdrží +%d1 [ICON_UNHAPPY]</Czech>
+        <Danish>[ICON_BULLET]Byer modtager +%d1 [ICON_UNHAPPY]</Danish>
+        <Hungarian>[ICON_BULLET]Minden városban +%d1 [ICON_UNHAPPY]</Hungarian>
+        <Portuguese>[ICON_BULLET]Cidades Recebem: +%d1 [ICON_UNHAPPY]</Portuguese>
+        <Russian>[ICON_BULLET]Города получают +%d1 [ICON_UNHAPPY]</Russian>
+        <ChineseSimp>[ICON_BULLET]城市获得 +%d1 [ICON_UNHAPPY]</ChineseSimp>
+        <Italian>[ICON_BULLET]Le città ricevono +%d1 [ICON_UNHAPPY]</Italian>
+        <Ukrainian>[ICON_BULLET]Міста отримують +%d1 [ICON_UNHAPPY]</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_CORPORATION_UNHEALTHINESS</Tag>
+        <English>[ICON_BULLET]Cities Receive +%d1 [ICON_UNHEALTHY]</English>
+        <French>[ICON_BULLET]Les villes reçoivent +%d1 [ICON_UNHEALTHY]</French>
+        <German>[ICON_BULLET]Städte erhalten +%d1 [ICON_UNHEALTHY]</German>
+        <Polish>[ICON_BULLET]Miasta otrzymujá +%d1 [ICON_UNHEALTHY]</Polish>
+        <Korean>[ICON_BULLET]도시들에 +%d1 [ICON_UNHEALTHY]</Korean>
+        <Spanish>[ICON_BULLET]Las ciudades reciben +%d1 [ICON_UNHEALTHY]</Spanish>
+        <Brazilian>[ICON_BULLET]Cidades Recebem: +%d1 [ICON_UNHEALTHY]</Brazilian>
+        <Czech>[ICON_BULLET]Města obdrží +%d1 [ICON_UNHEALTHY]</Czech>
+        <Danish>[ICON_BULLET]Byer modtager +%d1 [ICON_UNHEALTHY]</Danish>
+        <Hungarian>[ICON_BULLET]Minden városban +%d1 [ICON_UNHEALTHY]</Hungarian>
+        <Portuguese>[ICON_BULLET]Cidades Recebem: +%d1 [ICON_UNHEALTHY]</Portuguese>
+        <Russian>[ICON_BULLET]Города получают +%d1 [ICON_UNHAPPY]</Russian>
+        <ChineseSimp>[ICON_BULLET]城市获得 +%d1 [ICON_UNHEALTHY]</ChineseSimp>
+        <Italian>[ICON_BULLET]Le città ricevono +%d1 [ICON_UNHEALTHY]</Italian>
+        <Ukrainian>[ICON_BULLET]Міста отримують +%d1 [ICON_UNHEALTHY]</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_CORPORATION_WONKA</Tag>
+        <English>Wonka Confectioneries</English>
+        <French>Confiseries Wonka</French>
+        <Polish>Cukiernie Wonka</Polish>
+        <German>Wonka-Süßigkeiten</German>
+        <Korean>웡카 제과</Korean>
+        <Spanish>Dulces Wonka</Spanish>
+        <Danish>Har-I-bo? Slikfabrik</Danish>
+        <Brazilian>Confeitos Wonka</Brazilian>
+        <Czech>Wonkovy cukrovinky</Czech>
+        <Hungarian>Wonka Cukrászdák</Hungarian>
+        <Portuguese>Confeitos Wonka</Portuguese>
+        <Russian>Кондитерская Вонка</Russian>
+        <ChineseSimp>旺卡糖果</ChineseSimp>
+        <Italian>Dolci Wonka</Italian>
+        <Ukrainian>Кондитерська Вонка</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_CORPORATION_WONKA_HQ</Tag>
+        <English>Wonka Confectioneries Headquarters</English>
+        <French>Siège des confiseries Wonka</French>
+        <German>Wonka-Süßigkeiten-Zentrale</German>
+        <Polish>Siedziba Cukierni Wonka</Polish>
+        <Korean>웡카 제과 본사</Korean>
+        <Spanish>Sede de Dulces Wonka</Spanish>
+        <Danish>Har-I-bo? Slikfabrik hovedkvarter</Danish>
+        <Brazilian>Sede da Confeitos Wonka</Brazilian>
+        <Czech>Ředitelství Wonkových cukrovinek</Czech>
+        <Hungarian>Wonka Cukrászdák központ</Hungarian>
+        <Portuguese>Sede da Confeitos Wonka</Portuguese>
+        <Russian>Штаб-квартира Кондитерской Вонка</Russian>
+        <ChineseSimp>旺卡糖果总部</ChineseSimp>
+        <Italian>Quartier Generale Dolci Wonka</Italian>
+        <Ukrainian>Штаб-квартира Кондитерської Вонка</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_CORPORATION_WONKA_SHOP</Tag>
+        <English>Wonka Confectioneries Shop</English>
+        <French>Magasin de confiseries Wonka</French>
+        <German>Wonka-Süßigkeiten-Laden</German>
+        <Polish>Sklep Cukierni Wonka</Polish>
+        <Korean>웡카 과자가게</Korean>
+        <Spanish>Tienda de Dulces Wonka</Spanish>
+        <Danish>Har-I-bo? Slikbutik</Danish>
+        <Brazilian>Loja da Confeitos Wonka</Brazilian>
+        <Czech>Prodejna Wonkových cukrovinek</Czech>
+        <Hungarian>Wonka Cukrászdák üzlet</Hungarian>
+        <Portuguese>Loja da Confeitos Wonka</Portuguese>
+        <Russian>Кондитерский магазин Вонка</Russian>
+        <ChineseSimp>旺卡糖果店</ChineseSimp>
+        <Italian>Pasticceria Dolci Wonka</Italian>
+        <Ukrainian>Магазин Кондитерської Вонка</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_CORPORATIONS_REVENUE</Tag>
+        <English>[ICON_BULLET]%d1%% Income from Corporations</English>
+        <French>[ICON_BULLET]%d1%% de revenus des Corporations</French>
+        <German>[ICON_BULLET]%d1%% Einkommen von Korporationen</German>
+        <Polish>[ICON_BULLET]%d1%% Przychód z Korporacji</Polish>
+        <Korean>[ICON_BULLET]주식회사로부터 %d1%% 수입</Korean>
+        <Spanish>[ICON_BULLET]%d1%% de ingresos de corporaciones</Spanish>
+        <Danish>[ICON_BULLET]%d1%% Indkomst fra virksomheder</Danish>
+        <Brazilian>[ICON_BULLET]Receita de Corporações: %d1%%</Brazilian>
+        <Czech>[ICON_BULLET]%d1%% příjem od společností</Czech>
+        <Hungarian>[ICON_BULLET]%d1%% Bevétel vállalatoktól</Hungarian>
+        <Portuguese>[ICON_BULLET]Receita de Corporações: %d1%%</Portuguese>
+        <Russian>[ICON_BULLET]%d1%% дохода от корпораций</Russian>
+        <ChineseSimp>[ICON_BULLET]%d1%% 收入来自公司</ChineseSimp>
+        <Italian>[ICON_BULLET]%d1%% entrate da Corporazioni</Italian>
+        <Ukrainian>[ICON_BULLET]%d1%% Дохід від корпорацій</Ukrainian>
+    </TEXT>
+</Civ4GameText>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<exclusions>
+	<!-- Update process files -->
+	<entity>.svn*</entity>
+	<entity>updating</entity>
+	<!-- Config files -->
+	<entity>checker/exclusions.custom.xml</entity>
+	<entity>checker/exclusions.mods.xml</entity>
+	<entity>checker/changelog_last.xml</entity>
+	<entity>checker/checker_config.ini</entity>
+	<entity>Assets/terrain_textures_alternative.fpk</entity>
+	<entity>Assets/terrain_textures_and.fpk</entity>
+	<entity>Assets/terrain_textures_bluemarble.fpk</entity>
+	<entity>Assets/terrain_textures_original.fpk</entity>
+	<entity>Assets/terrain_textures_vincentz.fpk</entity>
+	<entity>UserSettings/*.ini</entity>
+<exclusions>

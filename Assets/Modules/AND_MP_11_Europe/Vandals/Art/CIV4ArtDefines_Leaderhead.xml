@@ -1,0 +1,26 @@
+<?xml version="1.0"?>
+<!-- edited with XMLSPY v2004 rel. 2 U (http://www.xmlspy.com) by Firaxis Games (Firaxis Games) -->
+<!-- Sid Meier's Civilization 4 -->
+<!-- Copyright Firaxis Games 2005 -->
+<!-- -->
+<!-- Leaderhead art path information -->
+<Civ4ArtDefines xmlns="x-schema:CIV4ArtDefinesSchema.xml">
+	<LeaderheadArtInfos>
+		<LeaderheadArtInfo>
+			<Type>ART_DEF_LEADER_GENSERIC</Type>
+			<Button>Art/interface/buttons/LeaderHeads/genseric.dds</Button>
+			<NIF>art/LeaderHeads/genseric/alexander.nif</NIF>
+			<KFM>art/LeaderHeads/genseric/alexander.kfm</KFM>
+			<NoShaderNIF>art/LeaderHeads/genseric/alexander_noshader.nif</NoShaderNIF>
+			<BackgroundKFM>art/LeaderHeads/genseric/alexander_BG.kfm</BackgroundKFM>
+		</LeaderheadArtInfo>
+		<LeaderheadArtInfo>
+			<Type>ART_DEF_LEADER_THRASAMUND</Type>
+			<Button>art/LeaderHeads/Thrasamund/buttonlh_viriatus.dds</Button>
+			<NIF>art/LeaderHeads/Thrasamund/brennus.nif</NIF>
+			<KFM>art/LeaderHeads/Thrasamund/brennus.kfm</KFM>
+			<NoShaderNIF>art/LeaderHeads/Thrasamund/brennus_noshader.nif</NoShaderNIF>
+			<BackgroundKFM>art/LeaderHeads/Thrasamund/brennus_BG.kfm</BackgroundKFM>
+		</LeaderheadArtInfo>
+	</LeaderheadArtInfos>
+</Civ4ArtDefines>

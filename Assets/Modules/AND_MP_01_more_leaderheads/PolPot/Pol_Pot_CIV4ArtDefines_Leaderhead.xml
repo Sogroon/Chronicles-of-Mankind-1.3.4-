@@ -1,0 +1,16 @@
+<?xml version="1.0"?>
+<!-- Sid Meier's Civilization 4 Beyond the Sword -->
+<!-- Modified by the Civ Gold Team -->
+<!-- -->
+<Civ4ArtDefines xmlns="x-schema:Pol_Pot_CIV4ArtDefinesSchema.xml">
+	<LeaderheadArtInfos>
+		<LeaderheadArtInfo>
+			<Type>ART_DEF_LEADER_POL_POT</Type>
+			<Button>art/PolPot/PolPot_Button.dds</Button>
+			<NIF>art/PolPot/PolPot.nif</NIF>
+			<KFM>art/PolPot/PolPot.kfm</KFM>
+			<NoShaderNIF>art/PolPot/PolPot_NonShader.nif</NoShaderNIF>
+			<BackgroundKFM>art/PolPot/PolPot_bg.kfm</BackgroundKFM>
+		</LeaderheadArtInfo>
+	</LeaderheadArtInfos>
+</Civ4ArtDefines>

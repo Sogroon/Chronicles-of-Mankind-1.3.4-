@@ -1,0 +1,676 @@
+ <?xml version='1.0' encoding='utf-8'?>
+<!-- Sid Meier's Civilization 4 Beyond the Sword -->
+<!-- Modified by the World of Civilization Team -->
+<!-- Game Text Path -->
+<!-- -->
+<Civ4GameText xmlns="http://www.firaxis.com" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.firaxis.com ../Schema/Civ4Gametext.xsd">
+	<TEXT>
+		<Tag>TXT_KEY_SPECIALIST_PEASANT</Tag>
+		<English>Farmer</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_SPECIALIST_DOCTOR</Tag>
+		<English>Doctor</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_SPECIALIST_PHILOSOPHER</Tag>
+		<English>Philosopher</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_SPECIALIST_GREAT_HUNTER</Tag>
+		<English>Great Hunter</English>
+	</TEXT>
+
+	<TEXT>
+		<Tag>TXT_KEY_SPECIALIST_GREAT_HUNTER_STRATEGY</Tag>
+		<English>The Great Hunter Specialist increases the food produced in the city.</English>
+		<Italian>Lo specialista grande cacciatore incrementa il cibo prodotto nella cittα.</Italian>
+		<Spanish>El Gran cazador aumenta los alimentos producidos en la ciudad.</Spanish>
+		<Polish>Specjalista: Wielki &#163;owca zwi&#234;ksza produkcj&#234; &#191;ywno&#156;ci w mie&#156;cie.</Polish>
+	</TEXT>
+
+	<!--TEXT>
+		<Tag>TXT_KEY_OUTCOME_HUNTING_MISS</Tag>
+		<English></English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_OUTCOME_HUNTING_MISS_MESSAGE</Tag>
+		<English></English>
+	</TEXT-->
+	<!--TEXT>
+		<Tag>TXT_KEY_SPECIALIST_GREAT_HUNTER</Tag>
+		<English>Great Hunter</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_SPECIALIST_GREAT_HUNTER</Tag>
+		<English>Great Hunter</English>
+	</TEXT-->
+
+
+
+	<TEXT>
+        <Tag>TXT_KEY_GOODY_TREASURE</Tag>
+        <English>The villagers have provided you with some goods!</English>
+	</TEXT>
+
+	<TEXT>
+		<Tag>TXT_KEY_TRAIT_PHILOSOPHICAL_HELP</Tag>
+			<English> [ICON_BULLET]Can build [LINK=BUILDING_LYCEUM]Lyceum[\LINK]</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_TRAIT_AGGRESSIVE_HELP</Tag>
+			<English> [ICON_BULLET]Can build [LINK=BUILDING_HOARD]Hoard[\LINK]</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_TRAIT_SPIRITUAL_HELP</Tag>
+			<English> [ICON_BULLET]Can build [LINK=BUILDING_PRELACY]Prelacy[\LINK]</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_TRAIT_EXPANSIVE_HELP</Tag>
+			<English> [ICON_BULLET]Can build [LINK=BUILDING_SETTLEMENT]Settlement[\LINK]</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_TRAIT_INDUSTRIOUS_HELP</Tag>
+			<English> [ICON_BULLET]Can build [LINK=BUILDING_ARCHITECT]Architect[\LINK]</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_TRAIT_CREATIVE_HELP</Tag>
+			<English> [ICON_BULLET]Can build [LINK=BUILDING_MUSE]Muse[\LINK]</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_TRAIT_FINANCIAL_HELP</Tag>
+			<English> [ICON_BULLET]Can build [LINK=BUILDING_EMPORIUM]Emporium[\LINK]</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_TRAIT_ORGANIZED_HELP</Tag>
+			<English> [ICON_BULLET]Can build [LINK=BUILDING_GOVERNOR]Governor[\LINK]</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_TRAIT_CHARISMATIC_HELP</Tag>
+			<English> [ICON_BULLET]Can build [LINK=BUILDING_FESTIVAL]Festival[\LINK]</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_TRAIT_PROTECTIVE_HELP</Tag>
+			<English> [ICON_BULLET]Can build [LINK=BUILDING_OUTPOST]Outpost[\LINK][NEWLINE][ICON_BULLET]New cities start with free [LINK=BUILDING_PALISADE]Palisade[\LINK], [LINK=BUILDING_STAR_FORT]Star Fort[\LINK] or [LINK=BUILDING_BUNKER]Bunker[\LINK]</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_TRAIT_IMPERIALIST_HELP</Tag>
+			<English> [ICON_BULLET]Can build [LINK=BUILDING_TRIUMPHAL_ARCH]Victory Monument[\LINK]</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_TRAIT_NOMAD_HELP</Tag>
+			<English> [ICON_BULLET]Can build [LINK=BUILDING_TENT]Tent[\LINK]
+</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_TRAIT_AGRICULTURAL_HELP</Tag>
+			<English> [ICON_BULLET]Can build [LINK=BUILDING_BARN]Barn[\LINK]</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_TRAIT_DISCOVERER_HELP</Tag>
+			<English> [ICON_BULLET]Can build [LINK=BUILDING_EXPEDITION]Expedition[\LINK]</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_TRAIT_DECEIVER_HELP</Tag>
+			<English> [ICON_BULLET]Can train [LINK=UNIT_COURTESAN]Courtesan[\LINK]</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_TRAIT_SCIENTIFIC_HELP</Tag>
+			<English> [ICON_BULLET]Can build [LINK=BUILDING_EUREKA]Eurekas[\LINK]</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_TRAIT_HUMANITARIAN_HELP</Tag>
+			<English> [ICON_BULLET]Can build [LINK=BUILDING_FOUNDLING_HOSPITAL]Foundling Hospital[\LINK]</English>
+	</TEXT>
+
+	<TEXT>
+		<Tag>TXT_KEY_TRAIT_DISCOVERER</Tag>
+		<English>Discoverer</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_TRAIT_DISCOVERER_SHORT</Tag>
+		<English>Dis</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_ROUTE_FERRY</Tag>
+		<English>Ferry</English>
+	</TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_OUTCOME_HUNTING_MISS</Tag>
+        <English>Hunting Miss</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_OUTCOME_HUNTING_MISS_MESSAGE</Tag>
+        <English>Our %s1 has tried to capture a %s2 but missed it</English>
+    </TEXT>
+
+    <TEXT>
+        <Tag>TXT_KEY_OUTCOME_BONUS_HOLYPLACE_CREATED</Tag>
+        <English>Create a Holy Site</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_OUTCOME_BONUS_HOLYPLACE_CREATED_MESSAGE</Tag>
+        <English>Our %s1 has consecrated a small land in our territory</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_OUTCOME_BONUS_TOURISM_CREATED</Tag>
+        <English>Create a Tourist Site</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_OUTCOME_BONUS_TOURISM_CREATED_MESSAGE</Tag>
+        <English>Our %s1 has created a tourist attraction in our territory</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_OUTCOME_GREAT_HUNTER</Tag>
+        <English>Great Hunter</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_OUTCOME_GREAT_HUNTER_MESSAGE</Tag>
+        <English>Our %s1 has killed a %s2 and inspired the birth of a Great Hunter</English>
+    </TEXT>
+
+    <TEXT>
+        <Tag>TXT_KEY_EVENT_TRIGGER_GATHERING</Tag>
+        <English>Gathering</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_EVENTTRIGGER_GATHERING</Tag>
+        <English>Our people have returned from gathering.</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_EVENT_GATHERING</Tag>
+        <English>Let's see what they have found...</English>
+    </TEXT>
+    <!--TEXT>
+        <Tag>TXT_KEY_EVENT_GATHERING_GOLD</Tag>
+        <English>Try to find something valuable.</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_EVENT_GATHERING_CULTURE</Tag>
+        <English>Tell the exciting stories that happened with them.</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_EVENT_GATHERING_FOOD</Tag>
+        <English>Food. We need more food.</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_EVENT_GATHERING_TECH</Tag>
+        <English>Find solutions to our present problems.</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_EVENT_GATHERING_PRODUCTION</Tag>
+        <English>Collect building material.</English>
+    </TEXT-->
+	<TEXT>
+		<Tag>TXT_KEY_RAW_YIELD_VIEW_TRADE</Tag>
+		<English>[COLOR_HIGHLIGHT_TEXT]View Trade Routes[COLOR_REVERT][NEWLINE]Displays the Trade Routes for this city.</English>
+		<French>[COLOR_HIGHLIGHT_TEXT]Voir les Routes Commerciales[COLOR_REVERT][NEWLINE]Affiche les Routes Commerciales de cette Ville.</French>
+		<German>[COLOR_HIGHLIGHT_TEXT]Handelsverbindungen[COLOR_REVERT][NEWLINE]Anzeige der Handelsverbindungen dieser Stadt</German>
+		<Italian>[COLOR_HIGHLIGHT_TEXT]Rotte Commericali[COLOR_REVERT][NEWLINE]Visualizza le Rotte Commericali pr questa Cittα.</Italian>
+		<Spanish>[COLOR_HIGHLIGHT_TEXT]Rutas comerciales[COLOR_REVERT][NEWLINE]Visualizar las rutas comerciales de esta ciudad.</Spanish>
+		<Finnish>[COLOR_HIGHLIGHT_TEXT]View Trade Routes[COLOR_REVERT][NEWLINE]Displays the Trade Routes for this city.</Finnish>
+		<Hungarian></Hungarian>
+		<Polish></Polish>
+		<Russian></Russian>
+		<Chinese></Chinese>
+		<Japanese></Japanese>
+	</TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_CULTURELEVEL_ETERNAL</Tag>
+        <English>Eternal</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_BUILD_SUBURB</Tag>
+        <English>Build a [LINK=IMPROVEMENT_SUBURB]Suburb[\LINK]</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_MISSION_PLANT</Tag>
+        <English>Plant a resource</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_MISSION_TOOLS</Tag>
+        <English>Create better tool</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_MISSION_EAT</Tag>
+        <English>Consume the food</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_MISSION_SACRIFICE</Tag>
+        <English>Sacrifice the food for the spirits</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_MISSION_DECORATE</Tag>
+        <English>Create ornaments</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_MISSION_BARTER</Tag>
+        <English>Barter these for other goods</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_OUTCOME_PILE_MESSAGE</Tag>
+        <English>Our %s1 has been used up in our city</English>
+    </TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_CORPORATION_BREAD_PIT</Tag>
+			<English>Bread Pit</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_CORPORATION_FISHDOM</Tag>
+			<English>Fishdom</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_CORPORATION_OYSTER_WORLD</Tag>
+			<English>Oyster World</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_CORPORATION_MEATING_PLACE</Tag>
+			<English>Meeting Place</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_CORPORATION_HARDWEAR</Tag>
+			<English>HardWear</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_CORPORATION_WIS_DOME</Tag>
+			<English>Wis-Dome</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_CORPORATION_MR_TEA</Tag>
+			<English>Mr. Tea</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_CORPORATION_PPP</Tag>
+			<English>Prancing Pony Pubs</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_CORPORATION_GAIA_BP</Tag>
+			<English>Gaia Bio Products</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_CORPORATION_SKYBORNE</Tag>
+			<English>Skyborne</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_CORPORATION_SVENSGAARD</Tag>
+			<English>Svensgaard</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_CORPORATION_PANZER</Tag>
+			<English>General Panzer</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_CORPORATION_LUTTINEN</Tag>
+			<English>Luttinen Cybernetics</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_CORPORATION_MORGAN</Tag>
+			<English>Morgan Energetics</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_CORPORATION_FERROUS</Tag>
+			<English>Ferrous Corp</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_CORPORATION_OCTAN</Tag>
+			<English>Octan</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_CORPORATION_GIRLSFRIEND</Tag>
+			<English>GirlsFriend</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_CORPORATION_RELIQUARIA</Tag>
+			<English>Reliquaria</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_CORPORATION_CIVITALIS</Tag>
+		<English>Civitalis</English>
+	</TEXT>
+
+	<TEXT>
+		<Tag>TXT_KEY_HELP_CITY_CRIME_VIRTUE</Tag>
+		<English>[ICON_BULLET] Virtue: %d1</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_EVENT_VIRTUE</Tag>
+		<English>+%d1 Virtue, reducing Corruption.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_EVENT_VIRTUE_CITY</Tag>
+		<English>+%d1 Virtue in %s2, reducing Corruption.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_EVENT_VIRTUE_ALL_CITIES</Tag>
+		<English>+%d1 Virtue in all cities, reducing Corruption.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_CRIME_ANGER</Tag>
+		<English>+%d1[ICON_UNHAPPY]: "Crime is rampant in our streets!"</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_EVENT_CORRUPTION_ALL_CITIES</Tag>
+		<English>+%d1 Corruption in all cities.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_HELP_CITY_CRIME_CIVICS</Tag>
+		<English>Civics: %d1</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_HELP_CITY_CRIME_CORRUPTION</Tag>
+		<English>[ICON_BULLET] Corruption: %d1</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_EVENT_CORRUPTION</Tag>
+		<English>+%d1 Corruption.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_EVENT_CORRUPTION_CITY</Tag>
+		<English>+%d1 Corruption in %s2.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_BUILDING_FREE_PROMOTION_END_ALL_CITIES</Tag>
+		<English>[SPACE]Built in All Cities</English>
+	</TEXT>
+	<TEXT>
+	    <Tag>TXT_KEY_PROMOTION_TERRAIN_DAMAGE_REDUCTION</Tag>
+	    <English>[ICON_BULLET] Reduces Terrain and Movement Limit Damage by %d1%%</English>
+	</TEXT>
+
+	<TEXT>
+		<Tag>TXT_KEY_UNIT_WEATHER_EFFECT_IMPACT</Tag>
+		<English>[ICON_BULLET] Impact creates %s2 on the target tile (%d1%% chance)</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_UNIT_WEATHER_EFFECT_IMPACT_RANGE</Tag>
+		<English>[ICON_BULLET] Impact creates %s2 within %d3 tiles of the target (%d1%% chance per tile)</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_UNIT_WEATHER_EFFECT_ATTACK</Tag>
+		<English>[ICON_BULLET] Attacks have a %d1%% chance to create %s2 on the attacked tile</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_UNIT_WEATHER_EFFECT_ATTACK_RANGE</Tag>
+		<English>[ICON_BULLET] Attacks have a %d1%% chance to create %s2 within %d3 tiles of the attacked tile</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_UNIT_NOT_AFFECTED_BY_NUKE_BAN</Tag>
+		<English>[ICON_BULLET] Not affected by the nuclear ban</English>
+	</TEXT>
+	<!-- Pollution: Civilopedia / hover-over text -->
+	<TEXT>
+		<Tag>TXT_KEY_HELP_CIVIC_POLLUTION_MODIFIER</Tag>
+		<English>[ICON_BULLET] Pollution created: %s1</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_HELP_CIVIC_PURIFICATION_MODIFIER</Tag>
+		<English>[ICON_BULLET] Pollution cleaned up: %s1</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_HELP_BUILDING_POLLUTION</Tag>
+		<English>[ICON_BULLET] Pollution: %s1</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_HELP_IMPROVEMENT_POLLUTION</Tag>
+		<English>[ICON_BULLET] Pollution: %s1</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_HELP_FEATURE_POLLUTION</Tag>
+		<English>[ICON_BULLET] Pollution: %s1</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_HELP_TERRAIN_POLLUTION</Tag>
+		<English>[ICON_BULLET] Pollution: %s1</English>
+	</TEXT>
+
+	<!-- Pollution: City Screen widget tooltip -->
+	<TEXT>
+		<Tag>TXT_KEY_HELP_CITY_POLLUTION_TERRAIN</Tag>
+		<English>Terrain: %d1</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_HELP_CITY_POLLUTION_FEATURES</Tag>
+		<English>Features: %d1</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_HELP_CITY_POLLUTION_IMPROVEMENTS</Tag>
+		<English>Improvements: %d1</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_HELP_CITY_POLLUTION_BUILDINGS</Tag>
+		<English>Buildings: %d1</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_HELP_CITY_POLLUTION_SUBTOTAL</Tag>
+		<English>Total pollution: %d1</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_HELP_CITY_POLLUTION_MODIFIER</Tag>
+		<English>Pollution modifier: %d1%%</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_HELP_CITY_POLLUTION_SUM</Tag>
+		<English>Net pollution created: %d1</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_HELP_CITY_PURIFICATION_TERRAIN</Tag>
+		<English>Terrain: %d1</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_HELP_CITY_PURIFICATION_FEATURES</Tag>
+		<English>Features: %d1</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_HELP_CITY_PURIFICATION_IMPROVEMENTS</Tag>
+		<English>Improvements: %d1</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_HELP_CITY_PURIFICATION_BUILDINGS</Tag>
+		<English>Buildings: %d1</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_HELP_CITY_PURIFICATION_SUBTOTAL</Tag>
+		<English>Total reduction: %d1</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_HELP_CITY_PURIFICATION_MODIFIER</Tag>
+		<English>Purification modifier: %d1%%</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_HELP_CITY_PURIFICATION_SUM</Tag>
+		<English>Net pollution cleaned: %d1</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_HELP_CITY_POLLUTION_FINAL</Tag>
+		<English>Total pollution: %d1</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_HAPPY_POLLUTION</Tag>
+		<English>[ICON_BULLET] Pollution: %d1[ICON_HAPPY]</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_MISC_HEALTH_FROM_POLLUTION</Tag>
+		<English>%d1[ICON_HEALTH] from Pollution</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_EVENT_POLLUTION</Tag>
+		<English>+%d1 Pollution.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_EVENT_POLLUTION_CITY</Tag>
+		<English>+%d1 Pollution in %s2.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_EVENT_POLLUTION_ALL_CITIES</Tag>
+		<English>+%d1 Pollution in all cities.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_EVENT_PURIFICATION</Tag>
+		<English>-%d1 Pollution.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_EVENT_PURIFICATION_CITY</Tag>
+		<English>-%d1 Pollution in %s2.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_EVENT_PURIFICATION_ALL_CITIES</Tag>
+		<English>-%d1 Pollution in all cities.</English>
+	</TEXT>
+
+	<!-- Chronicles of Mankind: Weather Effects -->
+	<TEXT>
+		<Tag>TXT_KEY_PEDIA_CATEGORY_WEATHEREFFECT</Tag>
+		<English>Weather Effects</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_WB_WEATHEREFFECTS</Tag>
+		<English>Weather Effects</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_MISC_WEATHEREFFECT_TURN_DAMAGE</Tag>
+		<English>[ICON_BULLET]%d1 %% Damage per turn to units.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_MISC_WEATHEREFFECT_DURATION</Tag>
+		<English>[ICON_BULLET]Lasts %d1 turns.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_MISC_WEATHEREFFECT_DURATION_RANGE</Tag>
+		<English>[ICON_BULLET]Lasts %d1 to %d2 turns.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_MISC_WEATHEREFFECT_NEAR_CITY</Tag>
+		<English>A %s1 has formed near %s2!</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_MISC_WEATHEREFFECT_APPEARED</Tag>
+		<English>A %s1 has appeared!</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_WEATHEREFFECT_STORM</Tag>
+		<English>Storm</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_WEATHEREFFECT_STORM_PEDIA</Tag>
+		<English>Storms are transient weather events that can form over land or sea, temporarily reducing yields and hampering movement until they pass.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_WEATHEREFFECT_STORM_APPEARS</Tag>
+		<English>A %s1 rolls in overhead!</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_WEATHEREFFECT_HURRICANE</Tag>
+		<English>Hurricane</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_WEATHEREFFECT_HURRICANE_PEDIA</Tag>
+		<English>Hurricanes are powerful tropical storms that form over warm coastal and ocean waters. They batter nearby tiles with heavy winds and rain, damaging units, reducing yields, and weakening defenses for several turns before dissipating.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_WEATHEREFFECT_SANDSTORM</Tag>
+		<English>Sandstorm</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_WEATHEREFFECT_SANDSTORM_PEDIA</Tag>
+		<English>Sandstorms sweep across the desert, reducing yields, damaging units, and weakening defenses until they blow over.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_WEATHEREFFECT_SNOWSTORM</Tag>
+		<English>Snowstorm</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_WEATHEREFFECT_SNOWSTORM_PEDIA</Tag>
+		<English>Snowstorms blanket the tundra and snowfields, reducing yields, damaging units, and weakening defenses until they pass.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_WEATHEREFFECT_WILDFIRE</Tag>
+		<English>Wildfire</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_WEATHEREFFECT_WILDFIRE_PEDIA</Tag>
+		<English>Wildfires race through forests, jungles, and savannahs, burning the land, damaging units, and razing nearby cities before consuming the vegetation and leaving scorched earth behind.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_WEATHEREFFECT_DROUGHT</Tag>
+		<English>Drought</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_WEATHEREFFECT_DROUGHT_PEDIA</Tag>
+		<English>Droughts parch the land across several tiles at once, reducing food yields until the dry spell finally breaks.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_WEATHEREFFECT_FLOODING</Tag>
+		<English>Flooding</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_WEATHEREFFECT_FLOODING_PEDIA</Tag>
+		<English>Flooding submerges low-lying land across several tiles at once, reducing food, production, and commerce until the waters recede.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_WEATHEREFFECT_FOG</Tag>
+		<English>Fog</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_WEATHEREFFECT_FOG_PEDIA</Tag>
+		<English>Fog banks roll in over several tiles at once, cloaking the land and improving defenses until they lift.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_WEATHEREFFECT_SMOG</Tag>
+		<English>Smog</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_WEATHEREFFECT_SMOG_PEDIA</Tag>
+		<English>Smog settles over heavily polluted cities, harming the health of their citizens until it clears.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_WEATHEREFFECT_SMOG_APPEARS</Tag>
+		<English>A haze of %s1 settles over the city!</English>
+	</TEXT>
+	<!-- Placeholder text for Burnt Forest/Jungle/Savanna clones - Zsolt to rewrite -->
+	<TEXT>
+		<Tag>TXT_KEY_FEATURE_BURNT_FOREST</Tag>
+		<English>Burnt Forest</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_FEATURE_BURNT_FOREST_PEDIA</Tag>
+		<English>PLACEHOLDER - Burnt Forest, scorched by wildfire.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_FEATURE_BURNT_JUNGLE</Tag>
+		<English>Burnt Jungle</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_FEATURE_BURNT_JUNGLE_PEDIA</Tag>
+		<English>PLACEHOLDER - Burnt Jungle, scorched by wildfire.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_FEATURE_BURNT_SAVANNA</Tag>
+		<English>Burnt Savannah</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_FEATURE_BURNT_SAVANNA_PEDIA</Tag>
+		<English>PLACEHOLDER - Burnt Savannah, scorched by wildfire.</English>
+	</TEXT>
+
+
+<!--
+	<TEXT>
+		<Tag>______</Tag>
+		<English>______</English>
+	</TEXT>
+
+-->
+	<TEXT>
+		<Tag>TXT_KEY_TRADE_NO_WAR_STRING</Tag>
+		<English>Not declaring war (%d1_Num turns)</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_MISC_NO_WAR</Tag>
+		<English>Not declaring war (%d1_Num turns)</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_MEMORY_NO_WAR_THREAT</Tag>
+		<English>"You forced us to give in to your threats!"</English>
+	</TEXT>
+
+</Civ4GameText>

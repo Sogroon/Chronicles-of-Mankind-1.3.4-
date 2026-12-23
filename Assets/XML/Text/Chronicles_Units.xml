@@ -1,0 +1,1560 @@
+ <?xml version='1.0' encoding='utf-8'?>
+<!-- Sid Meier's Civilization 4 Beyond the Sword -->
+<!-- Modified by the World of Civilization Team -->
+<!-- Game Text Path -->
+<!-- -->
+<Civ4GameText xmlns="http://www.firaxis.com" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.firaxis.com ../Schema/Civ4Gametext.xsd">
+	<TEXT>
+		<Tag>TXT_KEY_UNIT_SLAVE</Tag>
+	     <English>Slave</English>
+		<French>Esclave</French>
+		<German>Sklaven</German>
+		<Italian>Schiavo</Italian>
+		<Spanish>Esclavo:Esclavos</Spanish>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_UNIT_SLAVE_PEDIA</Tag>
+		<English>Slaves were depended workers, which used in the whole ancient world. Slaves were treat like things and were mostly prisoners of war or childrens of slaves. Slaves were used mostly in civil engineering and in the mines, which was one of the most dangeroust work in the ancient world.</English>
+		<French>Slaves were depended workers, which used in the whole ancient world. Slaves were treat like things and were mostly prisoners of war or childrens of slaves. Slaves were used mostly in civil engineering and in the mines, which was one of the most dangeroust work in the ancient world.</French>
+		<German>Sklaven waren unfreie Arbeiter, die &#252;berall in der Antike eingesetzt und gehandlet wurden. Sie wurden als Dinge behandelt und meist waren es Kriegsgefangen oder Kinder von Sklaven. Vorallem im Bauwesen wurde oft auf die Arbeitskraft der Sklaven gesetzt. Genauso in den Minen, einer der schmutzigsten und gef&#228;hrlichsten Berufe wurden ausschlie&#223;lich Sklaven eingesetzt.</German>
+		<Italian>Slaves were depended workers, which used in the whole ancient world. Slaves were treat like things and were mostly prisoners of war or childrens of slaves. Slaves were used mostly in civil engineering and in the mines, which was one of the most dangeroust work in the ancient world.</Italian>
+		<Spanish>Los esclavos fueron trabajadores dependientes, que fueron usados en todo el mundo antiguo. Los esclavos fueron tratados como cosas y eran en la mayor&#237;a prisioneros de guerra o hijos de esclavos. Los esclavos fueron usados mayormente en ingenier&#237;a civil y en las minas, que eran uno de los trabajos m&#225;s peligros en el mundo antiguo.</Spanish>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_UNIT_TERRORIST</Tag>
+		<English>Terrorist</English>
+		<French>Terrorist</French>
+		<German>Terrorist</German>
+		<Italian>Terrorist</Italian>
+		<Spanish>Terrorist</Spanish>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_UNIT_TERRORIST_STRATEGY</Tag>
+		<English>A person, group, or organization that uses violent action, or the threat of violent action, to further political goals.</English>
+		<French>A person, group, or organization that uses violent action, or the threat of violent action, to further political goals.</French>
+		<German>A person, group, or organization that uses violent action, or the threat of violent action, to further political goals.</German>
+		<Italian>A person, group, or organization that uses violent action, or the threat of violent action, to further political goals.</Italian>
+		<Spanish>A person, group, or organization that uses violent action, or the threat of violent action, to further political goals.</Spanish>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_UNIT_TERRORIST_PEDIA</Tag>
+		<English>The use of the label "terrorist" is often controversial or subjective, since one person's terrorist may be another's "freedom fighter", and vice versa depending on somebody's personal ideology of beliefs. A cynical definition may be that a terrorist is someone who murders or terrorizes more of those for whom the terrorist is fighting, than his supposed enemies.</English>
+		<French>The use of the label "terrorist" is often controversial or subjective, since one person's terrorist may be another's "freedom fighter", and vice versa depending on somebody's personal ideology of beliefs. A cynical definition may be that a terrorist is someone who murders or terrorizes more of those for whom the terrorist is fighting, than his supposed enemies.</French>
+		<German>The use of the label "terrorist" is often controversial or subjective, since one person's terrorist may be another's "freedom fighter", and vice versa depending on somebody's personal ideology of beliefs. A cynical definition may be that a terrorist is someone who murders or terrorizes more of those for whom the terrorist is fighting, than his supposed enemies.</German>
+		<Italian>The use of the label "terrorist" is often controversial or subjective, since one person's terrorist may be another's "freedom fighter", and vice versa depending on somebody's personal ideology of beliefs. A cynical definition may be that a terrorist is someone who murders or terrorizes more of those for whom the terrorist is fighting, than his supposed enemies.</Italian>
+		<Spanish>The use of the label "terrorist" is often controversial or subjective, since one person's terrorist may be another's "freedom fighter", and vice versa depending on somebody's personal ideology of beliefs. A cynical definition may be that a terrorist is someone who murders or terrorizes more of those for whom the terrorist is fighting, than his supposed enemies.</Spanish>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_UNIT_TERRORIST_BOMBER</Tag>
+		<English>Suicide bomber</English>
+		<French>Suicide bomber</French>
+		<German>Suicide bomber</German>
+		<Italian>Suicide bomber</Italian>
+		<Spanish>Suicide bomber</Spanish>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_UNIT_TERRORIST_BOMBER_STRATEGY</Tag>
+		<English>A suicide attack is a violent attack in which the attacker intends to kill other people and destroy property and expects to (or is certain to) die in the process</English>
+		<French>A suicide attack is a violent attack in which the attacker intends to kill other people and destroy property and expects to (or is certain to) die in the process</French>
+		<German>A suicide attack is a violent attack in which the attacker intends to kill other people and destroy property and expects to (or is certain to) die in the process</German>
+		<Italian>A suicide attack is a violent attack in which the attacker intends to kill other people and destroy property and expects to (or is certain to) die in the process</Italian>
+		<Spanish>A suicide attack is a violent attack in which the attacker intends to kill other people and destroy property and expects to (or is certain to) die in the process</Spanish>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_UNIT_TERRORIST_BOMBER_PEDIA</Tag>
+		<English>Suicide attacks have occurred throughout history, often as part of a military campaign such as the Japanese Kamikaze pilots of World War II, and more recently as part of terrorist campaigns often targeting civilians, such as September 11 airliner hijackings of 2001.
+While there were few if any successful suicide attacks anywhere in the world from the end of World War II until 1980, between 1981 and June 2015, a total of 4,620 suicide attacks occurred in over 40 countries, killing over 45,000 people. During this time the global rate of such attacks grew from an average of three a year in the 1980s, to about one a month in the 1990s, to almost one a week from 2001 to 2003, to approximately one a day from 2003 to 2015. Suicide attacks tend to be more deadly and destructive than other terror attacks because they give their perpetrators the ability to conceal weapons, make last-minute adjustments, and because they dispense with the need for remote or delayed detonation, escape plans or rescue teams. They constituted only 4% of all terrorist attacks around the world over one period (between 1981 and 2006), but caused 32% of all terrorism-related deaths (14,599). Ninety per cent of those attacks occurred in Iraq, Israel, the Palestinian territories, Afghanistan, Pakistan or Sri Lanka. (Over all, as of mid-2015 about 3/4 of all attacks occurred in just three countriesâ€”Iraq, Afghanistan and Pakistan.)
+Its primary use is as a weapon of psychological warfare intended to affect a larger public audience.
+The motivation of suicide attackers varies. Kamikaze acted under military orders. Analyst Robert Pape states that 90% of attacks in Iraq prior to the Civil War (starting in 2003) were aimed at forcing out occupying forces. Anthropologist Scott Atran states that since 2004 the overwhelming majority of bombers have been motivated by the ideology of Islamist martyrdom.
+</English>
+		<French>Suicide attacks have occurred throughout history, often as part of a military campaign such as the Japanese Kamikaze pilots of World War II, and more recently as part of terrorist campaigns often targeting civilians, such as September 11 airliner hijackings of 2001.
+While there were few if any successful suicide attacks anywhere in the world from the end of World War II until 1980, between 1981 and June 2015, a total of 4,620 suicide attacks occurred in over 40 countries, killing over 45,000 people. During this time the global rate of such attacks grew from an average of three a year in the 1980s, to about one a month in the 1990s, to almost one a week from 2001 to 2003, to approximately one a day from 2003 to 2015. Suicide attacks tend to be more deadly and destructive than other terror attacks because they give their perpetrators the ability to conceal weapons, make last-minute adjustments, and because they dispense with the need for remote or delayed detonation, escape plans or rescue teams. They constituted only 4% of all terrorist attacks around the world over one period (between 1981 and 2006), but caused 32% of all terrorism-related deaths (14,599). Ninety per cent of those attacks occurred in Iraq, Israel, the Palestinian territories, Afghanistan, Pakistan or Sri Lanka. (Over all, as of mid-2015 about 3/4 of all attacks occurred in just three countriesâ€”Iraq, Afghanistan and Pakistan.)
+Its primary use is as a weapon of psychological warfare intended to affect a larger public audience.
+The motivation of suicide attackers varies. Kamikaze acted under military orders. Analyst Robert Pape states that 90% of attacks in Iraq prior to the Civil War (starting in 2003) were aimed at forcing out occupying forces. Anthropologist Scott Atran states that since 2004 the overwhelming majority of bombers have been motivated by the ideology of Islamist martyrdom.
+</French>
+		<German>Suicide attacks have occurred throughout history, often as part of a military campaign such as the Japanese Kamikaze pilots of World War II, and more recently as part of terrorist campaigns often targeting civilians, such as September 11 airliner hijackings of 2001.
+While there were few if any successful suicide attacks anywhere in the world from the end of World War II until 1980, between 1981 and June 2015, a total of 4,620 suicide attacks occurred in over 40 countries, killing over 45,000 people. During this time the global rate of such attacks grew from an average of three a year in the 1980s, to about one a month in the 1990s, to almost one a week from 2001 to 2003, to approximately one a day from 2003 to 2015. Suicide attacks tend to be more deadly and destructive than other terror attacks because they give their perpetrators the ability to conceal weapons, make last-minute adjustments, and because they dispense with the need for remote or delayed detonation, escape plans or rescue teams. They constituted only 4% of all terrorist attacks around the world over one period (between 1981 and 2006), but caused 32% of all terrorism-related deaths (14,599). Ninety per cent of those attacks occurred in Iraq, Israel, the Palestinian territories, Afghanistan, Pakistan or Sri Lanka. (Over all, as of mid-2015 about 3/4 of all attacks occurred in just three countriesâ€”Iraq, Afghanistan and Pakistan.)
+Its primary use is as a weapon of psychological warfare intended to affect a larger public audience.
+The motivation of suicide attackers varies. Kamikaze acted under military orders. Analyst Robert Pape states that 90% of attacks in Iraq prior to the Civil War (starting in 2003) were aimed at forcing out occupying forces. Anthropologist Scott Atran states that since 2004 the overwhelming majority of bombers have been motivated by the ideology of Islamist martyrdom.
+</German>
+		<Italian>Suicide attacks have occurred throughout history, often as part of a military campaign such as the Japanese Kamikaze pilots of World War II, and more recently as part of terrorist campaigns often targeting civilians, such as September 11 airliner hijackings of 2001.
+While there were few if any successful suicide attacks anywhere in the world from the end of World War II until 1980, between 1981 and June 2015, a total of 4,620 suicide attacks occurred in over 40 countries, killing over 45,000 people. During this time the global rate of such attacks grew from an average of three a year in the 1980s, to about one a month in the 1990s, to almost one a week from 2001 to 2003, to approximately one a day from 2003 to 2015. Suicide attacks tend to be more deadly and destructive than other terror attacks because they give their perpetrators the ability to conceal weapons, make last-minute adjustments, and because they dispense with the need for remote or delayed detonation, escape plans or rescue teams. They constituted only 4% of all terrorist attacks around the world over one period (between 1981 and 2006), but caused 32% of all terrorism-related deaths (14,599). Ninety per cent of those attacks occurred in Iraq, Israel, the Palestinian territories, Afghanistan, Pakistan or Sri Lanka. (Over all, as of mid-2015 about 3/4 of all attacks occurred in just three countriesâ€”Iraq, Afghanistan and Pakistan.)
+Its primary use is as a weapon of psychological warfare intended to affect a larger public audience.
+The motivation of suicide attackers varies. Kamikaze acted under military orders. Analyst Robert Pape states that 90% of attacks in Iraq prior to the Civil War (starting in 2003) were aimed at forcing out occupying forces. Anthropologist Scott Atran states that since 2004 the overwhelming majority of bombers have been motivated by the ideology of Islamist martyrdom.
+</Italian>
+		<Spanish>Suicide attacks have occurred throughout history, often as part of a military campaign such as the Japanese Kamikaze pilots of World War II, and more recently as part of terrorist campaigns often targeting civilians, such as September 11 airliner hijackings of 2001.
+While there were few if any successful suicide attacks anywhere in the world from the end of World War II until 1980, between 1981 and June 2015, a total of 4,620 suicide attacks occurred in over 40 countries, killing over 45,000 people. During this time the global rate of such attacks grew from an average of three a year in the 1980s, to about one a month in the 1990s, to almost one a week from 2001 to 2003, to approximately one a day from 2003 to 2015. Suicide attacks tend to be more deadly and destructive than other terror attacks because they give their perpetrators the ability to conceal weapons, make last-minute adjustments, and because they dispense with the need for remote or delayed detonation, escape plans or rescue teams. They constituted only 4% of all terrorist attacks around the world over one period (between 1981 and 2006), but caused 32% of all terrorism-related deaths (14,599). Ninety per cent of those attacks occurred in Iraq, Israel, the Palestinian territories, Afghanistan, Pakistan or Sri Lanka. (Over all, as of mid-2015 about 3/4 of all attacks occurred in just three countriesâ€”Iraq, Afghanistan and Pakistan.)
+Its primary use is as a weapon of psychological warfare intended to affect a larger public audience.
+The motivation of suicide attackers varies. Kamikaze acted under military orders. Analyst Robert Pape states that 90% of attacks in Iraq prior to the Civil War (starting in 2003) were aimed at forcing out occupying forces. Anthropologist Scott Atran states that since 2004 the overwhelming majority of bombers have been motivated by the ideology of Islamist martyrdom.
+</Spanish>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_UNIT_RAFT</Tag>
+		<English>
+			<Text>Raft</Text>
+		</English>
+		<French>
+			<Text>Radeau</Text>
+			<Gender>Male</Gender>
+			<Plural>0</Plural>
+		</French>
+		<Italian>
+			<Text>Zattera</Text>
+		</Italian>
+		<Spanish>
+			<Text>Balsa</Text>
+			<Gender>Female</Gender>
+			<Plural>0</Plural>
+		</Spanish>
+		<Polish>Tratwa</Polish>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_UNIT_RAFT_PEDIA</Tag>
+		<English>
+			<Text>[TAB]A raft is any flat structure for support or transportation over water. It is the most basic of boat design, characterized by the absence of a hull. Although there are cross-over boat types that blur this definition, rafts are usually kept afloat by using any combination of buoyant materials such as wood, sealed barrels, or inflated air chambers (such as pontoons), and are typically not propelled by an engine. Traditional or primitive rafts are constructed of wood or reeds. </Text>
+		</English>
+		<Italian>
+			<Text>[TAB]Un'imbarcazione primitiva.</Text>
+		</Italian>
+		<Spanish>
+			<Text>[TAB]Una embarcaci&#243;n primitiva.</Text>
+		</Spanish>
+		<Polish>Wczesna jednostka wodna.</Polish>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_UNIT_RAFT_STRATEGY</Tag>
+		<English>
+			<Text>The [COLOR_UNIT_TEXT]Raft[COLOR_REVERT] is the very first unit than can go on water.</Text>
+		</English>
+		<Italian>
+			<Text>La zattera č la prima unitŕ in grado di attraversare le acque costiere.</Text>
+		</Italian>
+		<Spanish>
+			<Text>La Balsa es la primera unidad que puede atravesar el agua.</Text>
+		</Spanish>
+		<Polish>Tratwa to pierwsza jednostka nawodna.</Polish>
+	</TEXT>  
+	<TEXT>
+		<Tag>TXT_KEY_UNIT_CANOE</Tag>
+		<English>
+			<Text>Canoe</Text>
+		</English>
+		<French>
+			<Text>Canoe</Text>
+			<Gender>Male</Gender>
+			<Plural>0</Plural>
+		</French>
+		<Italian>
+			<Text>Canoa</Text>
+		</Italian>
+		<Spanish>
+			<Text>Canoa</Text>
+			<Gender>Female</Gender>
+			<Plural>0</Plural>
+		</Spanish>
+		<Polish>Piroga</Polish>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_UNIT_CANOE_PEDIA</Tag>
+		<English>
+			<Text>[TAB]Early canoes were wooden,often simply hollowed-out tree trunks.  Early canoes have always incorporated the natural materials available to the local people.</Text>
+		</English>
+		<Italian>
+			<Text>[TAB]Le prime canoe erano in legno, spesso semplici tronchi scavati. Le prime canoe hanno sempre utilizzato i materiali naturali disponibili alle persone locali.</Text>
+		</Italian>
+		<Polish>[TAB]A [BOLD]Tratwa[\BOLD] jakakolwiek p&#179;aska konstrukcja s&#179;u&#191;&#185;ca podr&#243;&#191;owaniu na wodzie. Najcz&#234;&#156;ciej wygl&#185;da jak prosta &#179;&#243;d&#159; pozbawiona kad&#179;uba.[NEWLINE][PARAGRAPH:1]Budowane ze zwi&#185;zanych pni drzew, belek, p&#234;ki, trzciny, ga&#179;&#234;zi, konar&#243;w. Utrzymuj&#185; si&#234; same na wodzie. S&#179;u&#191;&#185; do transportu ludzi i towar&#243;w.</Polish>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_UNIT_CANOE_STRATEGY</Tag>
+		<English>
+			<Text>Canoes represent the earliest sea going vessels.</Text>
+		</English>
+		<French>
+			<Text>Les Canoes représentent les premičres embarcations.</Text>
+		</French>
+		<Italian>
+			<Text>La canoa rappresenta i piů antichi vascelli marini.</Text>
+		</Italian>
+		<Spanish>
+			<Text>Las Canoas son una de las primeras embarcaciones marinas.</Text>
+		</Spanish>
+		<Polish>U&#191;yj [COLOR_UNIT_TEXT]Tratw[COLOR_REVERT] do odkrywania terenu. Mog&#185; r&#243;wnie&#191; przewozi&#230; jedn&#185; jednostk&#234;.</Polish>
+	</TEXT>  
+    <TEXT>
+        <Tag>TXT_KEY_UNITCOMBAT_MISSIONARY_C</Tag>
+        <English>Religious Units</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_UNIT_LYNX</Tag>
+		<English>
+			<Text>Lynx</Text>
+		</English>
+		<French>
+			<Text>Lynx</Text>
+		</French>
+		<German>
+			<Text>Luchs:Luchses:Luchs:Luchs:Luchse:Luchse:Luchsen:Luchse</Text>
+			<Gender>Male:Male:Male:Male:Male:Male:Male:Male</Gender>
+			<Plural>0:0:0:0:1:1:1:1</Plural>
+		</German>
+		<Italian>
+			<Text>Lince</Text>
+		</Italian>
+		<Spanish>
+			<Text>Lince</Text>
+			<Gender>Male</Gender>
+			<Plural>0</Plural>
+		</Spanish>
+		<Polish>Ry&#156;</Polish>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_UNIT_LYNX_PEDIA</Tag>
+		<English>
+			<Text>[TAB]A lynx (plural lynx or lynxes) is any of the four species within the Lynx genus of medium-sized wildcats. The name "lynx" originated in Middle English via Latin from Greek word "????", derived from the Indo-European root "*leuk-", meaning "light, brightness", in reference to the luminescence of its reflective eyes. There is considerable confusion about the best way to classify felids at present, and some authorities classify them as part of the genus Felis.[PARAGRAPH:2]Neither the caracal, sometimes called the Persian lynx or African lynx, nor the jungle cat, called the swamp lynx, is a member of the Lynx genus.[PARAGRAPH:2][H1]Appearance[/H1][PARAGRAPH:2]Lynx have short tails and the characteristic tufts of black hair on the tips of their ears. They have a ruff under the neck, which has black bars, is not very visible, and resembles a bow tie. They have large, padded paws for walking on snow, and long whiskers on the face.[PARAGRAPH:2]Their body colour varies from medium brown, to goldish, to beige-white, and is occasionally marked with dark brown spots, especially on the limbs. All species of lynx also have white fur on their chests, bellies and on the insides of their legs, which are extensions of the chest and belly fur. Also, the lynx's colouring, fur height and paw size varies by its climate range?in the Southwestern United States, the fur and colour are short-haired, dark and the paws are smaller and less padded; as the lynx ranges to its colder northern climates, the fur gets progressively thicker (for warmth), the colour gets lighter (for camouflage) and its paws enlarge and become more padded (for snowy environments). The paws may become larger than a human hand or foot.[PARAGRAPH:2]The smallest species are the bobcat and the Canada lynx, while the largest is the Eurasian lynx, with considerable variations within species.[PARAGRAPH:2]Source: Wikipedia</Text>
+		</English>
+		<French>
+			<Text>[TAB]A lynx (plural lynx or lynxes) is any of the four species within the Lynx genus of medium-sized wildcats. The name "lynx" originated in Middle English via Latin from Greek word "????", derived from the Indo-European root "*leuk-", meaning "light, brightness", in reference to the luminescence of its reflective eyes. There is considerable confusion about the best way to classify felids at present, and some authorities classify them as part of the genus Felis.[PARAGRAPH:2]Neither the caracal, sometimes called the Persian lynx or African lynx, nor the jungle cat, called the swamp lynx, is a member of the Lynx genus.[PARAGRAPH:2][H1]Appearance[/H1][PARAGRAPH:2]Lynx have short tails and the characteristic tufts of black hair on the tips of their ears. They have a ruff under the neck, which has black bars, is not very visible, and resembles a bow tie. They have large, padded paws for walking on snow, and long whiskers on the face.[PARAGRAPH:2]Their body colour varies from medium brown, to goldish, to beige-white, and is occasionally marked with dark brown spots, especially on the limbs. All species of lynx also have white fur on their chests, bellies and on the insides of their legs, which are extensions of the chest and belly fur. Also, the lynx's colouring, fur height and paw size varies by its climate range?in the Southwestern United States, the fur and colour are short-haired, dark and the paws are smaller and less padded; as the lynx ranges to its colder northern climates, the fur gets progressively thicker (for warmth), the colour gets lighter (for camouflage) and its paws enlarge and become more padded (for snowy environments). The paws may become larger than a human hand or foot.[PARAGRAPH:2]The smallest species are the bobcat and the Canada lynx, while the largest is the Eurasian lynx, with considerable variations within species.[PARAGRAPH:2]Source: Wikipedia</Text>
+		</French>
+		<Polish>[TAB]A lynx (plural lynx or lynxes) is any of the four species within the Lynx genus of medium-sized wildcats. The name "lynx" originated in Middle English via Latin from Greek word "????", derived from the Indo-European root "*leuk-", meaning "light, brightness", in reference to the luminescence of its reflective eyes. There is considerable confusion about the best way to classify felids at present, and some authorities classify them as part of the genus Felis.[PARAGRAPH:2]Neither the caracal, sometimes called the Persian lynx or African lynx, nor the jungle cat, called the swamp lynx, is a member of the Lynx genus.[PARAGRAPH:2][H1]Appearance[/H1][PARAGRAPH:2]Lynx have short tails and the characteristic tufts of black hair on the tips of their ears. They have a ruff under the neck, which has black bars, is not very visible, and resembles a bow tie. They have large, padded paws for walking on snow, and long whiskers on the face.[PARAGRAPH:2]Their body colour varies from medium brown, to goldish, to beige-white, and is occasionally marked with dark brown spots, especially on the limbs. All species of lynx also have white fur on their chests, bellies and on the insides of their legs, which are extensions of the chest and belly fur. Also, the lynx's colouring, fur height and paw size varies by its climate range in the Southwestern United States, the fur and colour are short-haired, dark and the paws are smaller and less padded; as the lynx ranges to its colder northern climates, the fur gets progressively thicker (for warmth), the colour gets lighter (for camouflage) and its paws enlarge and become more padded (for snowy environments). The paws may become larger than a human hand or foot.[PARAGRAPH:2]The smallest species are the bobcat and the Canada lynx, while the largest is the Eurasian lynx, with considerable variations within species.[PARAGRAPH:2]Source: Wikipedia</Polish>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_UNIT_SUBDUED_LYNX</Tag>
+        <English>Captured Lynx</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_UNIT_GORILLA</Tag>
+		<English>
+			<Text>Gorilla</Text>
+		</English>
+		<French>
+			<Text>Gorille</Text>
+			<Gender>Male</Gender>
+			<Plural>0</Plural>
+		</French>
+		<Spanish>
+			<Text>Gorila</Text>
+			<Gender>Male</Gender>
+			<Plural>0</Plural>
+		</Spanish>
+		<Polish>Goryl</Polish>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_GORILLA_PEDIA</Tag>
+		<English>[TAB]Gorillas, the largest of the living primates, are ground-dwelling omnivores that inhabit the forests of Africa. Gorillas are divided into two species and (still under debate as of 2007) either four or five subspecies. Its DNA is 97%-98% identical to that of a human, and are the next closest living relatives to humans after the two chimpanzee species.</English>
+		<French>[TAB]Les gorilles, le plus grand des primats vivants, sont des omnivores de terre-logement qui habitent les foręts de l'Afrique. Des gorilles sont encore divisés en deux espčces et (sous la discussion en date de 2007) quatre ou cinq sous-espčces. Son ADN est 97%-98% identique ŕ celui d'un humain, et est les prochains parents vivants les plus étroits aux humains aprčs les deux espčces de chimpanzé.</French>
+		<German>[TAB]Gorillas, das größte der lebenden Primas, sind Boden-Wohnung Allesfresser, die die Wälder von Afrika bewohnen. Gorillas werden in zwei Sorten und (noch unter Debatte ab 2007) geteilt, entweder vier oder fünf Unterarten. Seine DNA ist 97%-98% identisch zu dem eines Menschen und ist die folgenden nähsten lebenden Verwandten zu den Menschen nach den zwei Schimpansesorten.</German>
+		<Italian>[TAB]I gorillas, i piů grandi dei primati viventi, sono onnivori della terra-dimora che abitano le foreste dell'Africa. I gorillas sono divisi ancora in due specie e (sotto il dibattito a partire da 2007) quattro o cinque sottospeci. Il relativo DNA č 97%-98% identico a quello di un essere umano ed č i parenti viventi piů vicini seguenti agli esseri umani dopo le due specie dello scimpanzč.</Italian>
+		<Spanish>[TAB]Los gorilas, los más grandes de los primates vivos, son los omnívoros de la tierra-vivienda que habitan los bosques de África. Los gorilas todavía se dividen en dos especies y (bajo discusi&#243;n en fecha 2007) cuatro o cinco subespecies. Su DNA es 97%-98% idéntico a el de un ser humano, y es los parientes vivos más cercanos siguientes a los seres humanos después de las dos especies del chimpancé.</Spanish>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_UNIT_SUBDUED_GORILLA</Tag>
+        <English>Captured Gorilla</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_UNIT_CROC</Tag>
+        <English>Crocodile</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_UNIT_CROCODILE_PEDIA</Tag>
+		<English>
+			<Text>[TAB]A crocodile is any species belonging to the family Crocodylidae (sometimes classified instead as the subfamily Crocodylinae). The term can also be used more loosely to include all extant members of the order Crocodilia: i.e. the true crocodiles, the alligators and caimans (family Alligatoridae) and the gharials (family Gavialidae), as well as the Crocodylomorpha which includes prehistoric crocodile relatives and ancestors.[PARAGRAPH:2]Member species of the family Crocodylidae are large aquatic reptiles that live throughout the tropics in Africa, Asia, the Americas and Australia. Crocodiles tend to congregate in freshwater habitats like rivers, lakes, wetlands and sometimes in brackish water. They feed mostly on vertebrates like fish, reptiles, and mammals, sometimes on invertebrates like molluscs and crustaceans, depending on species. They first appeared during the Eocene epoch, about 55 million years ago.(Source: Wikipedia)</Text>
+		</English>
+		<French>
+			<Text>[TAB]A crocodile is any species belonging to the family Crocodylidae (sometimes classified instead as the subfamily Crocodylinae). The term can also be used more loosely to include all extant members of the order Crocodilia: i.e. the true crocodiles, the alligators and caimans (family Alligatoridae) and the gharials (family Gavialidae), as well as the Crocodylomorpha which includes prehistoric crocodile relatives and ancestors.[PARAGRAPH:2]Member species of the family Crocodylidae are large aquatic reptiles that live throughout the tropics in Africa, Asia, the Americas and Australia. Crocodiles tend to congregate in freshwater habitats like rivers, lakes, wetlands and sometimes in brackish water. They feed mostly on vertebrates like fish, reptiles, and mammals, sometimes on invertebrates like molluscs and crustaceans, depending on species. They first appeared during the Eocene epoch, about 55 million years ago.(Source: Wikipedia)</Text>
+		</French>
+		<German>
+			<Text>[TAB]Krokodile sind Panzerechsen, die zu den Reptilien (Kriechtieren) zählen, obwohl sie auch nahe mit den Vögeln verwandt sind. Dies zeigt sich an einer ganzen Reihe von Gemeinsamkeiten, die wohl darauf beruhen, dass sowohl Krokodile als auch Vögel die letzten noch existierenden Nachfahren der Archosaurier sind.[PARAGRAPH:2]Krokodile leben bis auf wenige Ausnahmen (Salzwasserkrokodil) in Flüssen und Seen in der tropischen und subtropischen Klimazone. Sie können dementsprechend sehr gut schwimmen. Außerdem sind sie durch ihren Körperbau in der Lage, sich gut im Wasser zu tarnen, indem sie soweit untertauchen, dass nur noch Augen und Nasenlöcher aus dem Wasser schauen. Krokodile nähern sich geräuschlos dem Ufer und überraschen ihre Beute, indem sie unvermittelt aus dem Wasser schnellen, wobei sie ihren Schwanz zum Vortrieb nutzen. Sie graben ihre Zähne in das Opfer und halten es mit den gewaltigen Kiefern schraubstockartig fest, so dass es kaum eine Chance zum Entkommen hat. Die Beute wird dann ins Wasser gezogen und ertränkt.[PARAGRAPH:2]Krokodile faszinierten die frühen Menschen schon beim ersten Kontakt durch ihre Kraft und ihre Gefährlichkeit. Sie betrachteten die Tiere mit einer Mischung aus  Angst, Ehrfurcht und Bewunderung, was man an den vielen Mythen und Legenden erkennt, in die sie Einzug gehalten haben. In manchen Kulturen ging der Verehrung sogar soweit, dass sie als heilige Tiere betrachtet und Götter nach ihnen gestaltet wurden (Beispiele: Sobek im Alten Ägypten, Chinesische Drachen).</Text>
+		</German>
+		<Polish>[TAB]Krokodyle (Crocodilia) ? rz&#185;d gad&#243;w, jedynych opr&#243;cz ptak&#243;w wsp&#243;&#179;czesnych przedstawicieli archozaur&#243;w (Archosauria) oraz jedynych &#191;yj&#185;cych przedstawicieli kladu Crurotarsi. Obecnie reprezentowany jest przez trzy rodziny: krokodylowatych, aligatorowatych oraz gawiali. Poszczeg&#243;lne rodziny r&#243;&#191;ni&#185; si&#234; mi&#234;dzy sob&#185; kszta&#179;tem pyska oraz liczb&#185; i uk&#179;adem z&#234;b&#243;w. &#175;yj&#185; w strefie tropikalnej, subtropikalnej i umiarkowanej na wszystkich kontynentach opr&#243;cz Europy i Antarktydy.[PARAGRAPH:2]S&#185; zwierz&#234;tami o jaszczurowatym kszta&#179;cie cia&#179;a, pokryte kostnymi tarczami, ze szcz&#234;kami opatrzonymi z&#234;bami osadzonymi w z&#234;bodo&#179;ach. Cia&#179;o zako&#241;czone silnie rozwini&#234;tym i umi&#234;&#156;nionym ogonem. Dwie pary kr&#243;tkich, silnych odn&#243;&#191;y, z kt&#243;rych przednie maj&#185; palce wolne, tylne spi&#234;te s&#185; w ca&#179;o&#156;ci lub cz&#234;&#156;ciowo b&#179;on&#185; p&#179;awn&#185;. Prowadz&#185; p&#243;&#179;wodny tryb &#191;ycia. Potrafi&#185;, w przeciwie&#241;stwie do innych gad&#243;w, wydawa&#230; g&#179;o&#156;ne d&#159;wi&#234;ki. S&#185; jajorodne, jaja sk&#179;adaj&#185; na l&#185;dzie.(&#159;r&#243;d&#179;o: Wikipedia)</Polish>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_UNIT_SUBDUED_CROC</Tag>
+        <English>Captured Crocodile</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_UNIT_HIPPO</Tag>
+		<Tag>TXT_KEY_UNIT_HIPPO</Tag>
+		<English>
+			<Text>Hippopotamus</Text>
+		</English>
+		<French>
+			<Text>Hippopotame</Text>
+			<Gender>Male</Gender>
+			<Plural>0</Plural>
+		</French>
+		<German>
+			<Text>Flusspferd:Flusspferds:Flusspferd:Flusspferd:Flusspferde:Flusspferde:Flusspferden:Flusspferde</Text>
+			<Gender>Neuter:Neuter:Neuter:Neuter:Neuter:Neuter:Neuter:Neuter</Gender>
+			<Plural>0:0:0:0:1:1:1:1</Plural>
+		</German>
+		<Italian>
+			<Text>Ippopotamo</Text>
+		</Italian>
+		<Spanish>
+			<Text>Hipop&#243;tamo</Text>
+			<Gender>Male</Gender>
+			<Plural>0</Plural>
+		</Spanish>
+		<Polish>Hipopotam</Polish>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_UNIT_HIPPO_PEDIA</Tag>
+        <English>Hippopotamus is a genus of artiodactyl mammal consisting of one extant species, Hippopotamus amphibius, also known as the hippopotamus, and several extinct species. It belongs to the family Hippopotamidae, which also includes the pygmy hippopotamus (Choeropsis liberiensis) and a number of extinct genera.</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_UNIT_SUBDUED_HIPPO</Tag>
+        <English>Captured Hippopotamus</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_UNIT_BISON</Tag>
+		<English>
+			<Text>Bison</Text>
+		</English>
+		<French>
+			<Text>Bison</Text>
+			<Gender>Male</Gender>
+			<Plural>0</Plural>
+		</French>
+		<Italian>
+			<Text>Bisonte</Text>
+		</Italian>
+		<Spanish>
+			<Text>Bisonte</Text>
+			<Gender>Male</Gender>
+			<Plural>0</Plural>
+		</Spanish>
+		<Polish>Bizon</Polish>
+    </TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_UNIT_SUBDUED_BISON</Tag>
+		<English>Captured Bison</English>
+		<French>
+			<Text>Bison (App.)</Text>
+			<Gender>Male</Gender>
+			<Plural>0</Plural>
+		</French>
+		<Italian>
+			<Text>Bisonte addomesticato</Text>
+			<Gender>Male</Gender>
+			<Plural>0</Plural>
+		</Italian>
+		<Polish>Poskromiony Bizon</Polish>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_UNIT_CAMEL</Tag>
+		<English>
+			<Text>Camel</Text>
+		</English>
+		<French>
+			<Text>Chameau</Text>
+			<Gender>Male</Gender>
+			<Plural>0</Plural>
+		</French>
+		<German>
+			<Text>Kamel</Text>
+		</German>
+		<Italian>
+			<Text>Cammello</Text>
+		</Italian>
+		<Spanish>
+			<Text>Camello</Text>
+			<Gender>Male</Gender>
+			<Plural>0</Plural>
+		</Spanish>
+		<Polish>Wielb&#179;&#185;d</Polish>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_UNIT_CAMEL_PEDIA</Tag>
+		<English>
+			<Text>[TAB]Camels are even-toed ungulates within the genus Camelus. The dromedary, one-humped or Arabian camel has a single hump, and the Bactrian camel has two humps. They are native to the dry and desert areas of western Asia and East Africa, and central and east Asia, respectively.</Text>
+		</English>
+		<French>
+			<Text>[TAB]Les chameaux sont les ungulates Θgal-bottΘs avec la pointe du pied dans le genre Camelus. Le dromadaire, one-humped ou le chameau Arabe a une bosse simple, et le chameau de Bactrian a deux bosses. Elles sont indigΦnes des rΘgions sΦches et de dΘsert de l'Asie et de l'Afrique de l'Est occidentales, et centrale et en Asie de l'Est, respectivement.</Text>
+		</French>
+		<German>
+			<Text>[TAB]Kamele sind gleichmΣ▀ig-even-toed ungulates innerhalb der Klasse Camelus. Der Dromedary, one-humped, oder arabisches Kamel hat einen einzelnen Hump, und das Bactrian Kamel hat zwei Humps. Sie sind in das trockene und Wⁿste Bereiche von Westasien und von Ostafrika und zentrale und Ostasien, beziehungsweise gebⁿrtig.</Text>
+		</German>
+		<Italian>
+			<Text>[TAB]I cammelli sono ungulati uniforme-piantati all'interno del genere Camelus. Il dromedary, one-humped o il cammello arabo ha un singolo hump ed il cammello di Bactrian ha due humps. Sono natali regioni del deserto ed asciutte dell'Asia e dell'Africa orientale occidentali ed in Asia centrale ed orientale, rispettivamente.</Text>
+		</Italian>
+		<Spanish>
+			<Text>[TAB]Los camellos son ungulates uniforme-tocados con la punta del pie dentro del gΘnero Camelus. El dromedario, one-humped o el camello ßrabe tiene una sola chepa, y el camello de Bactrian tiene dos chepas. Son nativas las ßreas secas y del desierto de Asia occidental y de ┴frica del este, y central y del este a la Asia, respectivamente.</Text>
+		</Spanish>
+		<Polish>Wielb&#179;&#185;d (Camelus) - rodzaj du&#191;ych ssak&#243;w z rodziny wielb&#179;&#185;dowatych. Fizjologicznie przystosowane do &#191;ycia w warunkach suchego i gor&#185;cego klimatu, s&#185; w wielu krajach wykorzystywane jako zwierz&#234;ta u&#191;ytkowe. Od pozosta&#179;ych przedstawicieli rodziny r&#243;&#191;ni je obecno&#156;&#230; charakterystycznego garbu lub garb&#243;w na grzbiecie, b&#234;d&#185;cych miejscem odk&#179;adania zapas&#243;w t&#179;uszczu. Wielb&#179;&#185;d potrafi w nim zgromadzi&#230; nawet do 45 kg t&#179;uszczu, co ma zwi&#185;zek z drug&#185; charakterystyczn&#185; cech&#185; wielb&#179;&#185;d&#243;w - ich odporno&#156;ci&#185; na d&#179;ugotrwa&#179;y brak wody.</Polish>
+	</TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_UNIT_SUBDUED_CAMEL</Tag>
+        <English>Captured Camel</English>
+    </TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_UNIT_CASSOWARY</Tag>
+		<English>
+			<Text>Cassowary</Text>
+		</English>
+		<French>
+			<Text>Casoar</Text>
+			<Gender>Male</Gender>
+			<Plural>0</Plural>
+		</French>
+		<German>
+			<Text>Kasuar:Kasuars:Kasuar:Kasuar:Kasuare:Kasuare:Kasuaren:Kasaure</Text>
+			<Gender>Male:Male:Male:Male:Male:Male:Male:Male</Gender>
+			<Plural>0:0:0:0:1:1:1:1</Plural>
+		</German>
+		<Italian>
+			<Text>Casuario</Text>
+		</Italian>
+		<Spanish>
+			<Text>Casuario</Text>
+			<Gender>Male</Gender>
+			<Plural>0</Plural>
+		</Spanish>
+		<Polish>Kazuar</Polish>
+	</TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_UNIT_SUBDUED_CASSOWARY</Tag>
+        <English>Captured Cassowary</English>
+    </TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_UNIT_DUCK</Tag>
+		<English>
+			<Text>Duck</Text>
+		</English>
+		<French>
+			<Text>Canard</Text>
+			<Gender>Male</Gender>
+			<Plural>0</Plural>
+		</French>
+		<German>
+			<Text>Ente:Ente:Ente:Ente:Enten:Enten:Enten:Enten</Text>
+			<Gender>Female:Female:Female:Female:Female:Female:Female:Female</Gender>
+			<Plural>0:0:0:0:1:1:1:1</Plural>
+		</German>
+		<Italian>
+			<Text>Oca</Text>
+		</Italian>
+		<Spanish>
+			<Text>Pato</Text>
+			<Gender>Male</Gender>
+			<Plural>0</Plural>
+		</Spanish>
+		<Polish>Kaczka</Polish>
+	</TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_UNIT_SUBDUED_DUCK</Tag>
+        <English>Captured Duck</English>
+    </TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_UNIT_OSTRICH</Tag>
+		<English>
+			<Text>Ostrich</Text>
+		</English>
+		<French>
+			<Text>Autruche</Text>
+			<Gender>Female</Gender>
+			<Plural>0</Plural>
+		</French>
+		<German>
+			<Text>Strau▀:Strau▀es:Strau▀:Strau▀:Strau▀e:Strau▀e:Strau▀en:Strau▀e</Text>
+			<Gender>Male:Male:Male:Male:Male:Male:Male:Male</Gender>
+			<Plural>0:0:0:0:1:1:1:1</Plural>
+		</German>
+		<Italian>
+			<Text>Struzzo</Text>
+		</Italian>
+		<Spanish>
+			<Text>Avestruz</Text>
+			<Gender>Male</Gender>
+			<Plural>0</Plural>
+		</Spanish>
+		<Polish>Stru&#156;</Polish>
+	</TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_UNIT_SUBDUED_OSTRICH</Tag>
+        <English>Captured Ostrich</English>
+    </TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_UNIT_PARROT</Tag>
+		<English>
+			<Text>Parrot</Text>
+		</English>
+		<French>
+			<Text>Perroquet</Text>
+		</French>
+		<Polish>Papuga</Polish>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_UNIT_PARROT_PEDIA</Tag>
+		<English>
+			<Text>[TAB]This is the generic Parrot. It represents the parakeets like the budgerigar, flightless parrots like the New Zealand Kakapo and all the glorously coloured parrots and parakeets of the tropics around the world.</Text>
+		</English>
+		<French>
+			<Text>[TAB]This is the generic Parrot. It represents the parakeets like the budgerigar, flightless parrots like the New Zealand Kakapo and all the glorously coloured parrots and parakeets of the tropics around the world.</Text>
+		</French>
+		<Polish>Papugowe (Psittaciformes) - rz&#185;d ptak&#243;w z podgromady ptak&#243;w nowoczesnych Neornithes. Najliczniejsze w Ameryce Po&#179;udniowej i Australii. Ptaki te charakteryzuj&#185; si&#234; obecno&#156;ci&#185;: masywnego i hakowato zako&#241;czonego dzioba; nabrzmia&#179;&#185; wosk&#243;wk&#185; u nasady dzioba (u wi&#234;kszo&#156;ci gatunk&#243;w); g&#243;rn&#185; szcz&#234;k&#185; ruchom&#185; wzgl&#234;dem czaszki; grubym, mi&#234;sistym j&#234;zykiem.</Polish>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_UNIT_SUBDUED_PARROT</Tag>
+		<English>
+			<Text>Captured Parrot</Text>
+		</English>
+		<French>
+			<Text>Perroquet (App.)</Text>
+		</French>
+		<Polish>Poskromiona Papuga</Polish>
+	</TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_UNIT_PENGUIN</Tag>
+        <English>Penguin</English>
+    </TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_UNIT_EMPEROR_PENGUIN_PEDIA</Tag>
+		<English>[TAB]The emperor penguin (Aptenodytes forsteri) is the tallest and heaviest of all living penguin species and is endemic to Antarctica. The male and female are similar in plumage and size, reaching 122 cm (48 in) in height and weighing from 22 to 45 kg (49 to 99 lb). The dorsal side and head are black and sharply delineated from the white belly, pale-yellow breast and bright-yellow ear patches. Like all penguins it is flightless, with a streamlined body, and wings stiffened and flattened into flippers for a marine habitat.[PARAGRAPH:2]Its diet consists primarily of fish, but can also include crustaceans, such as krill, and cephalopods, such as squid. In hunting, the species can remain submerged up to 18 minutes, diving to a depth of 535 m (1,755 ft). It has several adaptations to facilitate this, including an unusually structured haemoglobin to allow it to function at low oxygen levels, solid bones to reduce barotrauma, and the ability to reduce its metabolism and shut down non-essential organ functions.[PARAGRAPH:2]The only penguin species that breeds during the Antarctic winter, emperor penguins trek 50–120 km (31–75 mi) over the ice to breeding colonies which may include thousands of individuals. The female lays a single egg, which is incubated by the male while the female returns to the sea to feed; parents subsequently take turns foraging at sea and caring for their chick in the colony. The lifespan is typically 20 years in the wild, although observations suggest that some individuals may live to 50 years of age.[PARAGRAPH:2]Source: Wikipedia</English>
+		<French>[TAB]Le Manchot empereur (Aptenodytes forsteri), oiseau endémique de l'Antarctique, est le plus grand et le plus lourd de tous les manchots. Le Manchot empereur est connu pour le cycle de vie bien réglé des adultes qui répètent chaque année le même rituel pour se reproduire et élever leurs petits. Il s'agit de la seule espèce de manchot qui se reproduit au cours de l'hiver antarctique. Il réalise alors un long périple de 50 à 120 km sur la glace pour former des colonies pouvant comprendre des milliers d'individus. Les femelles pondent un unique œuf, que le mâle couve tandis que la femelle retourne vers la mer afin de chercher de la nourriture. Par la suite, les parents partent chercher leur nourriture en mer à tour de rôle, l'un d'entre eux restant avec leur oisillon dans la colonie. L'espérance de vie du Manchot empereur est généralement de 20 ans dans la nature, bien que des observations laissent à penser que certains individus peuvent atteindre l'âge de 50 ans.[PARAGRAPH:2]Source: Wikipedia</French>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_UNIT_SUBDUED_PENGUIN</Tag>
+		<English>Captured Penguin</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_UNIT_PHEASANT</Tag>
+		<English>
+			<Text>Pheasant</Text>
+		</English>
+		<French>
+			<Text>Faisan</Text>
+			<Gender>Male</Gender>
+			<Plural>0</Plural>
+		</French>
+		<German>
+			<Text>Fasan:Fasans:Fasan:Fasan:Fasane:Fasane:Fasanen:Fasane</Text>
+			<Gender>Male:Male:Male:Male:Male:Male:Male:Male</Gender>
+			<Plural>0:0:0:0:1:1:1:1</Plural>
+		</German>
+		<Italian>
+			<Text>Fagiano</Text>
+		</Italian>
+		<Spanish>
+			<Text>Faisßn</Text>
+			<Gender>Male</Gender>
+			<Plural>0</Plural>
+		</Spanish>
+		<Polish>Ba&#191;ant</Polish>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_UNIT_PHEASANT_PEDIA</Tag>
+		<English>
+			<Text>[TAB]Pheasants refer to some members of the Phasianinae (Horsfield, 1821) subfamily of Phasianidae in the order Galliformes.[PARAGRAPH:2]Pheasants are characterised by strong sexual dimorphism, males being highly ornate with bright colours and adornments such as wattles and long tails. Males are usually larger than females and have longer tails. Males play no part in rearing the young. Pheasants typically eat seeds and some insects.[PARAGRAPH:2]The best-known is the Common Pheasant, which is widespread throughout the world in introduced feral populations and in farm operations. Various other pheasant species are popular in aviaries, such as the Golden Pheasant (Chrysolophus pictus).(Source: WikiPedia)</Text>
+		</English>
+		<French>
+			<Text>[TAB]Pheasants refer to some members of the Phasianinae (Horsfield, 1821) subfamily of Phasianidae in the order Galliformes.[PARAGRAPH:2]Pheasants are characterised by strong sexual dimorphism, males being highly ornate with bright colours and adornments such as wattles and long tails. Males are usually larger than females and have longer tails. Males play no part in rearing the young. Pheasants typically eat seeds and some insects.[PARAGRAPH:2]The best-known is the Common Pheasant, which is widespread throughout the world in introduced feral populations and in farm operations. Various other pheasant species are popular in aviaries, such as the Golden Pheasant (Chrysolophus pictus).(Source: WikiPedia)</Text>
+		</French>
+		<German>
+			<Text>[TAB]Fasane (Phasianus colchicus) geh÷ren zur Ordnung der Hⁿhnerv÷gel. Fasane weisen einen deutlichen Sexualdimorphismus auf. WΣhrend die HΣhne ein farbenprΣchtiges Gefieder zur Schau tragen, sind Hⁿhner eher unauffΣllig braun gefΣrbt, wodurch sie sich aber auch besser tarnen k÷nnen. FasanenhΣhne verfⁿgen au▀erdem ⁿber lange, spitze Schwanzfedern. [PARAGRAPH:2]Fasane stammen ursprⁿnglich aus Mittel- oder Ostasien. Zu Jagdzwecken wurde der Vogel aber auch in Europa, den USA und anderen Teilen der Welt angesiedelt. Fasane leben in gemischten Landschaften, die ihnen sowohl genug Deckung, als auch offene FlΣchen zur Nahrungssuche bieten.[PARAGRAPH:2]Der Fasan wird als delikates Wildgeflⁿgel geschΣtzt, seine Federn sind in vielen Kulturen als modische Accessoires begehrt.</Text>
+		</German>
+		<Polish>[TAB]Ba&#191;ant (Phasianus colchicus) ? gatunek &#156;redniej wielko&#156;ci, zasadniczo osiad&#179;ego (cho&#230; samce mog&#185; koczowa&#230;) ptaka z rodziny kurowatych (Phasianidae).[PARAGRAPH:2]Pierwotnie nie zamieszkiwa&#179; Europy poza delt&#185; Wo&#179;gi. By&#179; to ptak azjatycki zamieszkuj&#185;cy Kaukaz i Zakaukazie oraz pas od Iranu po Mand&#191;uri&#234;, Chiny i p&#243;&#179;nocn&#185; cz&#234;&#156;&#230; P&#243;&#179;wyspu Indochi&#241;skiego. Introdukowany w ca&#179;ej Europie, Ameryce P&#243;&#179;nocnej, Japonii, na Hawajach i w Nowej Zelandii. Nie odbywa w&#234;dr&#243;wek. Azja &#140;rodkowa i Po&#179;udniowo-Wschodnia by&#179;a miejscem w kt&#243;rym dawniej dochodzi&#179;o do powstawania i rozprzestrzeniania si&#234; r&#243;&#191;nych gatunk&#243;w ba&#191;antowatych. Za rozprzestrzenienie tego ptaka na zach&#243;d by&#179; odpowiedzialny cz&#179;owiek, kt&#243;ry w czasach Staro&#191;ytnej Grecji i Rzymu (3 300 lat temu) wprowadzi&#179; go na tereny basenu Morza &#140;r&#243;dziemnego, we W&#179;oszech, Francji i Niemczech. Pod koniec &#156;redniowiecza dosz&#179;o do kolejnej fali sztucznego wprowadzania. Wtedy to ba&#191;anty zaaklimatyzowa&#179;y si&#234; w ca&#179;ej umiarkowanej strefie Europy, a tak&#191;e w Ameryce P&#243;&#179;nocnej. Np. w Czechach znano go ju&#191; w XI wieku. Antropogeniczna introdukcja powiod&#179;a si&#234; te&#191; w Japonii, Nowej Zelandii i na Hawajach. O tak du&#191;ym sukcesie zasiedlania i umiej&#234;tno&#156;ci przystosowania do nowych obszar&#243;w zadecydowa&#179;a du&#191;a r&#243;&#191;norodno&#156;&#230; warunk&#243;w jakie panuj&#185; na pierwotnych terenach zasi&#234;gu. Jest to zarazem jedyny kurak, kt&#243;ry sztucznie odchowywany adaptuje si&#234; bez problem&#243;w do &#156;rodowiska naturalnego.[PARAGRAPH:2]To najwi&#234;kszy polny grzebi&#185;cy ptak Europy. Podobnie jak inne ba&#191;antowate ma charakterystycznie pot&#234;&#191;ne nogi (d&#179;u&#191;sze ni&#191; u kuropatwy), kt&#243;re pozwalaj&#185; na szybkie i wytrwa&#179;e poruszanie si&#234; po ziemi. Wyst&#234;puj&#185; tam ostrogi, a stopy zako&#241;czone s&#185; trzema palcami. Pazury s&#185; silne, ale t&#234;po zako&#241;czone, w przeciwie&#241;stwie do ptak&#243;w drapie&#191;nych. S&#179;u&#191;&#185; bowiem do rozgrzebywania gleby i przyziemnej ro&#156;linno&#156;ci. Dzi&#243;b ma specyficzny kszta&#179;t - do&#156;&#230; pot&#234;&#191;ny, na zewn&#185;trz lekko wypuk&#179;y, a koniec g&#243;rnej szcz&#234;ki zachodzi nieco na doln&#185;. Umo&#191;liwia to chwytanie i u&#156;miercanie ofiar. Samce s&#185; znacznie wi&#234;ksze od samic z d&#179;u&#191;szym, ostro zako&#241;czonym ogonem (do 50 cm) i kolorow&#185; szat&#185; godow&#185; - najcz&#234;&#156;ciej zielona g&#179;owa z metalicznym po&#179;yskiem i dwoma ma&#179;ymi czubkami, wok&#243;&#179; oczu naga czerwona sk&#243;ra o kszta&#179;cie p&#179;atk&#243;w, na szyi bia&#179;a obro&#191;a o r&#243;&#191;nej szeroko&#156;ci. Rdzawo z&#179;ote plecy z fioletowym po&#179;yskiem, pi&#243;ra zako&#241;czone jasno. Pstre barki z &#179;uskowym rysunkiem, prz&#243;d br&#185;zowoczarny z po&#179;yskiem, pi&#243;ra szaro zako&#241;czone. Brzuch czarny. Ogon &#191;&#243;&#179;tobrunatny, d&#179;ugi z czarnym pr&#234;gowaniem, znacznie wyd&#179;u&#191;ony. Samica mniejsza, o barwach ochronnych - wierzch popielato-rudy o nieregularnym, poprzecznym jasno-ciemnym pr&#185;&#191;kowaniu, sp&#243;d ja&#156;niejszy, nieomal pozbawiony plam. Stosunkowo cz&#234;sto wyst&#234;puj&#185; osobniki ciemniejsze z przewag&#185; barwy zielonej, fioletowej lub brunatnej. M&#179;ode ptaki wygl&#185;daj&#185; podobnie do doros&#179;ej samicy, ale maj&#185; od niej kr&#243;tszy ogon. Wielko&#156;ci&#185; dor&#243;wnuje kurze domowej. Podobnie jak ona, to ptak towarzyski, tworzy ma&#179;e grupy. Wiek koguta poznaje si&#234; po ostrodze, kt&#243;ra s&#179;u&#191;y w czasie walk z innymi samcami. Na niej od 2 roku &#191;ycia dochodzi jeden pier&#156;cie&#241;, a&#191; do ko&#241;ca &#191;ycia, zatem liczba prze&#191;ytych lat jest o jeden wi&#234;ksza ni&#191; liczba pier&#156;cieni. Najstarszy ba&#191;ant, kt&#243;rego zaobserwowanego mia&#179; 27 lat. Tak dok&#179;adne oznaczenie wieku osobnika jest rzadk&#185; mo&#191;liwo&#156;ci&#185; w przypadku innych ptak&#243;w.(&#159;r&#243;d&#179;o: WikiPedia)</Polish>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_UNIT_SUBDUED_PHEASANT</Tag>
+		<English>Captured Pheasant</English>
+		<French>
+			<Text>Faisan (App.)</Text>
+			<Gender>Male</Gender>
+			<Plural>0</Plural>
+		</French>
+		<Italian>
+			<Text>Fagiano addomesticato</Text>
+			<Gender>Male</Gender>
+			<Plural>0</Plural>
+		</Italian>
+		<Polish>Poskromiony Ba&#191;ant</Polish>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_UNIT_PIGEON</Tag>
+		<English>Pigeon</English>
+		<French>
+			<Text>Pigeon</Text>
+			<Gender>Male</Gender>
+			<Plural>0</Plural>
+		</French>
+		<German>
+			<Text>Taube:Taube:Taube:Taube:Tauben:Tauben:Tauben:Tauben</Text>
+			<Gender>Female:Female:Female:Female:Female:Female:Female:Female</Gender>
+			<Plural>0:0:0:0:1:1:1:1</Plural>
+		</German>
+		<Italian>Piccione</Italian>
+		<Spanish>
+			<Text>Paloma</Text>
+			<Gender>Female</Gender>
+			<Plural>0</Plural>
+		</Spanish>
+		<Polish>Go&#179;&#185;b</Polish>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_UNIT_PIGEON_PEDIA</Tag>
+		<English>[TAB]Pigeons and doves constitute the bird family Columbidae within the order Columbiformes, which include some 300 species of near passerines. In general the terms "dove" and "pigeon" are used somewhat interchangeably. In ornithological practice, there is a tendency for "dove" to be used for smaller species and "pigeon" for larger ones, but this is in no way consistently applied, and historically the common names for these birds involve a great deal of variation between the terms "dove" and "pigeon." This family occurs worldwide, but the greatest variety is in the Indomalaya and Australasia ecozones. Young doves and pigeons are called "squabs."[PARAGRAPH:2]Pigeons and doves are stout-bodied birds with short necks, and have short slender bills with a fleshy cere. The species commonly referred to just as "pigeon" is the Feral Rock Pigeon, common in many cities.[PARAGRAPH:2]Doves and pigeons build relatively flimsy nests from sticks and other debris, which may be placed in trees, on ledges or on the ground, depending on species. They lay one or two eggs, and both parents care for the young, which leave the nest after 7 to 28 days. Doves feed on seeds, fruit and plants. Unlike most other birds (but see flamingo), the doves and pigeons produce "crop milk", which is secreted by a sloughing of fluid-filled cells from the lining of the crop. Both sexes produce this highly nutritious substance to feed to the young.[PARAGRAPH:2]Source: Wikipedia</English>
+		<Polish>[TAB]Go&#179;&#185;b domowy (Columba livia), jest udomowion&#185; form&#185; dzikiego go&#179;&#234;bia skalnego. Udomowienie tego gatunku nast&#185;pi&#179;o prawdopodobnie ok. 4000 lat p.n.e. na Bliskim Wschodzie. R&#243;&#191;norodna hodowla tych ptak&#243;w doprowadzi&#179;a do uzyskania ok. 300 r&#243;&#191;nych podgatunk&#243;w i ras, r&#243;&#191;ni&#185;cych si&#234; mi&#234;dzy sob&#185; wielko&#156;ci&#185;, ubarwieniem, upierzeniem, rozmiarami dzioba i n&#243;g itp. Nale&#191;y wymieni&#230; tutaj najciekawsze pod wzgl&#234;dem wygl&#185;du i zwyczaj&#243;w: turkoty, latawce, prukarze, mewki, pawiki, olbrzymy, kuraki, brodawczaki, pocztowe oraz gar&#179;acze. Ta ostatnia rasa posiada niezwykle rozwini&#234;te wole, kt&#243;re u samc&#243;w w okresie godowym powi&#234;kszaj&#185; si&#234; do niebywa&#179;ych rozmiar&#243;w po nad&#234;ciu powietrzem (mog&#185; si&#234; powi&#234;kszy&#230; nawet do 8 cm).[PARAGRAPH:2]&#159;r&#243;d&#179;o: Wikipedia</Polish>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_UNIT_SUBDUED_PIGEON</Tag>
+		<English>Captured Pigeon</English>
+		<French>
+			<Text>Pigeon (App.)</Text>
+			<Gender>Male</Gender>
+			<Plural>0</Plural>
+		</French>
+		<Italian>
+			<Text>Piccione addomesticato</Text>
+			<Gender>Male</Gender>
+			<Plural>0</Plural>
+		</Italian>
+		<Polish>Poskromiony Go&#179;&#185;b</Polish>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_UNIT_TURKEY</Tag>
+		<English>
+			<Text>Wild Turkey</Text>
+		</English>
+		<French>
+			<Text>Dinde sauvage</Text>
+			<Gender>Female</Gender>
+			<Plural>0</Plural>
+		</French>
+		<German>
+			<Text>Truthuhn:Truthuhns:Truthuhn:Truthuhn:Truthⁿhner:Truthⁿhner:Truthⁿhnern:Truthⁿhner</Text>
+			<Gender>Neuter:Neuter:Neuter:Neuter:Neuter:Neuter:Neuter:Neuter</Gender>
+			<Plural>0:0:0:0:1:1:1:1</Plural>
+		</German>
+		<Italian>
+			<Text>Tacchino selvatico</Text>
+		</Italian>
+		<Spanish>
+			<Text>Pavo salvaje</Text>
+			<Gender>Male</Gender>
+			<Plural>0</Plural>
+		</Spanish>
+		<Polish>Dziki Indyk</Polish>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_UNIT_TURKEY_PEDIA</Tag>
+		<English>
+			<Text>[TAB]The Wild Turkey (Meleagris gallopavo) is native to North America and is the heaviest member of the Galliformes. It is the same species as the domestic turkey, which derives from the South Mexican subspecies of wild turkey (not to be confused with the Meleagris ocellata native to the forests of the Yucatßn Peninsula).[PARAGRAPH:2]Adult wild turkeys have long reddish-yellow to grayish-green legs and a black body. Males, called toms or gobblers, have a large, featherless, reddish head, red throat, and red wattles on the throat and neck. The head has fleshy growths called caruncles. When males are excited, a fleshy flap on the bill expands, and this, the wattles and the bare skin of the head and neck all become engorged with blood, almost concealing the eyes and bill. The long fleshy object over a male's beak is called a snood. When a male turkey is excited, its head turns blue; when ready to fight, it turns red. Each foot has three toes, and males have a spur behind each of their lower legs. (Source: WikiPedia)</Text>
+		</English>
+		<French>
+			<Text>[TAB]The Wild Turkey (Meleagris gallopavo) is native to North America and is the heaviest member of the Galliformes. It is the same species as the domestic turkey, which derives from the South Mexican subspecies of wild turkey (not to be confused with the Meleagris ocellata native to the forests of the Yucatßn Peninsula).[PARAGRAPH:2]Adult wild turkeys have long reddish-yellow to grayish-green legs and a black body. Males, called toms or gobblers, have a large, featherless, reddish head, red throat, and red wattles on the throat and neck. The head has fleshy growths called caruncles. When males are excited, a fleshy flap on the bill expands, and this, the wattles and the bare skin of the head and neck all become engorged with blood, almost concealing the eyes and bill. The long fleshy object over a male's beak is called a snood. When a male turkey is excited, its head turns blue; when ready to fight, it turns red. Each foot has three toes, and males have a spur behind each of their lower legs. (Source: WikiPedia)</Text>
+		</French>
+		<German>
+			<Text>[TAB]Das Truthuhn (Meleagris gallopavo), auch Wildtruthuhn oder Wildes Truthugn genannt, ist die gr÷▀te Art der Hⁿhnerv÷gel. Die MΣnnchen k÷nnen 1 m gro▀ und 10 kg schwer werden, die Weibchen sind etwas kleiner und maximal 4 kg schwer. Truthⁿhner und -hΣhne haben dunkelbraunes und schwarzes Gefieder, welches beim MΣnnchen metallisch schimmert. Kopf und Hals sind nackt und haben eine blassrote Farbe, Gesicht und Scheitel sind blΣulich. Zur Brutzeit k÷nnen diese Farben auch wechseln. Der Hahn besitzt zusΣtzlich einen markanten roten Hautlappen ⁿber dem Schnabel.[PARAGRAPH:2]Truthⁿhner leben hauptsΣchlich in Nordamerika. Sie sind in WΣldern mit dichtem Unterholz und gro▀en Lichtungen heimisch. Die geselligen Tiere leben tagsⁿber am Boden, schlafen aber auf BΣumen oder anderen erh÷hten PlΣtzen. Unter den V÷geln herrscht eine strenge Hackordnung. Junge Truthⁿhner ernΣhren sich von Insekten, ab der sechsten Lebenswoche fressen sie auch Pflanzen. Erwachsene Truthⁿhner ernΣhren sich fast ausschlie▀lich pflanzlich. Zur Verdauung schlucken sie zusΣtzlich Gastrolithen. Wenn im Winter wenig Nahrung zu finden ist, k÷nnen sie bis zu zwei Wochen hungern. Bemerkenswert ist, dass Truthⁿhner in der Lage sind, durch Parthenogenese (Jungfernzeugung) gesunden Nachwuchs zu zeugen, der allerdings dann durchweg mΣnnlichen Geschlechts ist.[PARAGRAPH:2]Das Truthuhn war schon fⁿr die amerikanischen Ureinwohner ⁿberlebenswichtig. Sie nutzten vor allem das Fleisch, aber auch die Federn fⁿr Kleidung, Schmuck und Pfeile. Die Indianer waren es auch, die das Truthuhn domestizierten. Die Population der wilden Truthⁿhner wurde mit der menschlichen Besiedlung und der damit verbundenen Abholzung der WΣlder fast ausgerottet. Durch Schutzbemⁿhungen und Landflucht stabilisierte sich der Bestand wieder.</Text>
+		</German>
+		<Italian>
+			<Text>[TAB]The Wild Turkey (Meleagris gallopavo) is native to North America and is the heaviest member of the Galliformes. It is the same species as the domestic turkey, which derives from the South Mexican subspecies of wild turkey (not to be confused with the Meleagris ocellata native to the forests of the Yucatßn Peninsula).[PARAGRAPH:2]Adult wild turkeys have long reddish-yellow to grayish-green legs and a black body. Males, called toms or gobblers, have a large, featherless, reddish head, red throat, and red wattles on the throat and neck. The head has fleshy growths called caruncles. When males are excited, a fleshy flap on the bill expands, and this, the wattles and the bare skin of the head and neck all become engorged with blood, almost concealing the eyes and bill. The long fleshy object over a male's beak is called a snood. When a male turkey is excited, its head turns blue; when ready to fight, it turns red. Each foot has three toes, and males have a spur behind each of their lower legs. (Source: WikiPedia)</Text>
+		</Italian>
+		<Spanish>
+			<Text>[TAB]The Wild Turkey (Meleagris gallopavo) is native to North America and is the heaviest member of the Galliformes. It is the same species as the domestic turkey, which derives from the South Mexican subspecies of wild turkey (not to be confused with the Meleagris ocellata native to the forests of the Yucatßn Peninsula).[PARAGRAPH:2]Adult wild turkeys have long reddish-yellow to grayish-green legs and a black body. Males, called toms or gobblers, have a large, featherless, reddish head, red throat, and red wattles on the throat and neck. The head has fleshy growths called caruncles. When males are excited, a fleshy flap on the bill expands, and this, the wattles and the bare skin of the head and neck all become engorged with blood, almost concealing the eyes and bill. The long fleshy object over a male's beak is called a snood. When a male turkey is excited, its head turns blue; when ready to fight, it turns red. Each foot has three toes, and males have a spur behind each of their lower legs. (Source: WikiPedia)</Text>
+		</Spanish>
+		<Polish>[TAB]Dziki Indyk (Meleagris gallopavo) ? du&#191;y ptak grzebi&#185;cy z rodziny kurowatych, zamieszkiwa&#179; wulkaniczny p&#179;askowy&#191; na p&#243;&#179;noc od miasta Meksyk, obecnie prawdopodobnie wymar&#179;y, jednak wywodz&#185;cy si&#234; od niego indyk domowy (M. g. gallopavo var. domesticus) jako ptak hodowlany spotykany jest na ca&#179;ym &#156;wiecie.[PARAGRAPH:2]Samce s&#185; znacznie wi&#234;ksze od samic. Upierzenie samca jest czarne, pokryte br&#185;zowo-bia&#179;ym pr&#185;&#191;kowaniem. G&#179;owa i szyja naga, pokryta brodawkami. Korale i grzebie&#241; dobrze wykszta&#179;cone. W zale&#191;no&#156;ci od pory roku naga sk&#243;ra zmienia kolor od niebieskiego i czerwonego po niemal bia&#179;y. Nogi szaro-zielonkawo-&#191;&#243;&#179;te. Samice mniejsze i mniej kontrastowe. Istniej&#185; r&#243;&#191;nice w wielko&#156;ci i upierzeniu mi&#234;dzy poszczeg&#243;lnymi podgatunkami. (&#159;r&#243;d&#179;o: WikiPedia)</Polish>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_UNIT_SUBDUED_TURKEY</Tag>
+		<English>Captured Turkey</English>
+		<French>
+			<Text>Dinde (App.)</Text>
+			<Gender>Female</Gender>
+			<Plural>0</Plural>
+		</French>
+		<Italian>
+			<Text>Tacchino addomesticato</Text>
+			<Gender>Male</Gender>
+			<Plural>0</Plural>
+		</Italian>
+		<Polish>Poskromiony Indyk</Polish>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_UNIT_RHINO</Tag>
+		<English>Rhinoceros</English>
+		<French>
+			<Text>Rhinocéros</Text>
+			<Gender>Male</Gender>
+			<Plural>0</Plural>
+		</French>
+		<Italian>Rinoceronte</Italian>
+		<Polish>Nosoro&#191;ec</Polish>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_UNIT_RHINO_PEDIA</Tag>
+		<English>[TAB]The Indian rhinoceros (Rhinoceros unicornis) is also called greater one-horned rhinoceros and Asian one-horned rhinoceros and belongs to the Rhinocerotidae family. Listed as a vulnerable species, the large mammal is primarily found in parts of north-eastern India and in protected areas in the Terai of Nepal, where populations are confined to the riverine grasslands in the foothills of the Himalayas. Typically weighing between 1,600 to 3,500 kg (3,500 to 7,700 lb), it is the fourth or fifth largest land animal.[PARAGRAPH:2]The Indian rhinoceros once ranged throughout the entire stretch of the Indo-Gangetic Plain but excessive hunting reduced their natural habitat drastically. Today, about 3,000 rhinos live in the wild, 2,000 of which are found in India's Assam alone.[PARAGRAPH:2]Source: Wikipedia</English>
+		<French>[TAB]Le Rhinocéros indien (Rhinoceros unicornis) est un rhinocéros unicorne présent en Asie. C’est la plus grande et la moins rare des trois espèces que compte le continent. Ce mammifère vit plus particulièrement au nord de l’Inde et au Népal.</French>
+		<Italian>[TAB]Il rinoceronte indiano (Rhinoceros unicornis) è chiamato anche grande rinoceronte unicorno e rinoceronte unicorno asiatico, ed appartiene alla famiglia Rhinocerotidae. Incluso tra le specie in pericolo di estinzione, questo grande mammifero viene trovato spesso nell'India nordorientale e in alcune aree protette del Nepal, dove i branchi sono confinati nelle pianure ai piedi dell'Himalaya. Di norma pesa tra 1,600 e 3,500 kg, è il quarto animale terrestre più grande.[PARAGRAPH:2]Il rinoceronte indiano era una volta diffuso in tutta la pianura dell'Indo-Gange, ma la caccia eccessica ha ridotto il suo habitat naturale. Al giorno d'oggi, circa 3000 rinoceronti vivono allo stato selvatico, 2000 dei quali nello stato indiano dell'Assam.[PARAGRAPH:2]Fonte: Wikipedia</Italian>
+		<Polish>[TAB]Nosoro&#191;ec indyjski, nosoro&#191;ec pancerny (Rhinoceros unicornis) - gatunek nosoro&#191;ca o d&#179;ugo&#156;ci cia&#179;a dochodz&#185;cej do 4 m i wysoko&#156;ci w k&#179;&#234;bie ok. 1,7 m. Waga ok. 2000 kg. Maksymalnie do 3000 kg. Na pysku ma tylko jeden r&#243;g. U osobnik&#243;w w niewoli zwykle starty i z tego powodu niewielki. U doros&#179;ych samc&#243;w w naturalnym &#156;rodowisku mo&#191;e dorasta&#230; do 57,2 cm. Gruba sk&#243;ra zwierz&#234;cia tworzy charakterystyczne fa&#179;dy przypominaj&#185;ce tarcze pancerza. Zamieszkuje podmok&#179;e le&#156;ne obszary Nepalu i p&#243;&#179;nocno-wschodnich Indii.</Polish>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_UNIT_SUBDUED_RHINO</Tag>
+		<English>Captured Rhinoceros</English>
+		<French>
+			<Text>Rhinocéros (App.)</Text>
+			<Gender>Male</Gender>
+			<Plural>0</Plural>
+		</French>
+		<Italian>Rinoceronte bianco ammaestrato</Italian>
+		<Polish>Poskromiony Nosoro&#191;ec Bia&#179;y</Polish>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_UNIT_RACCOON</Tag>
+		<English>
+			<Text>Raccoon</Text>
+		</English>
+		<French>
+			<Text>Raton laveur</Text>
+			<Gender>Male</Gender>
+			<Plural>0</Plural>
+		</French>
+		<German>
+			<Text>WaschbΣr:WaschbΣren:WaschbΣren:WaschbΣren:WaschbΣren:WaschbΣren:WaschbΣren:WaschbΣren</Text>
+			<Gender>Male:Male:Male:Male:Male:Male:Male:Male</Gender>
+			<Plural>0:0:0:0:1:1:1:1</Plural>
+		</German>
+		<Italian>
+			<Text>Procione</Text>
+		</Italian>
+		<Spanish>
+			<Text>Mapache</Text>
+			<Gender>Male</Gender>
+			<Plural>0</Plural>
+		</Spanish>
+		<Polish>Szop Pracz</Polish>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_UNIT_RACCOON_PEDIA</Tag>
+		<English>
+			<Text>[TAB]The raccoon, Procyon lotor (sometimes spelled racoon), also known as the common raccoon, North American raccoon, northern raccoon and colloquially as coon, is a medium-sized mammal native to North America. It is the largest of the procyonid family, having a body length of 40 to 70 cm (16 to 28 in) and a body weight of 3.5 to 9 kg (8 to 20 lb). The raccoon is usually nocturnal and is omnivorous, with a diet consisting of about 40% invertebrates, 33% plant foods, and 27% vertebrates. It has a grayish coat, of which almost 90% is dense underfur, which insulates against cold weather. Two of its most distinctive features are its extremely dexterous front paws and its facial mask, which are themes in the mythology of several Native American tribes. Raccoons are noted for their intelligence, with studies showing that they are able to remember the solution to tasks up to three years later.[PARAGRAPH:2]The original habitats of the raccoon are deciduous and mixed forests of North America, but due to their adaptability they have extended their range to mountainous areas, coastal marshes, and urban areas, where many homeowners consider them to be pests. As a result of escapes and deliberate introductions in the mid-20th century, raccoons are now also distributed across the European mainland, the Caucasus region and Japan.[PARAGRAPH:2]Though previously thought to be solitary, there is now evidence that raccoons engage in gender-specific social behavior. Related females often share a common area, while unrelated males live together in groups of up to four animals to maintain their positions against foreign males during the mating season, and other potential invaders. Home range sizes vary anywhere from 3 hectares for females in cities to 50 km2 for males in prairies (7 acres to 20 sq mi). After a gestation period of about 65 days, two to five young, known as "kits", are born in spring. The kits are subsequently raised by their mother until dispersion in late fall. Although captive raccoons have been known to live over 20 years, their average life expectancy in the wild is only 1.8 to 3.1 years. In many areas hunting and traffic accidents are the two most common causes of death.[PARAGRAPH:2]Source: Wikipedia</Text>
+		</English>
+		<French>
+			<Text>[TAB]The raccoon, Procyon lotor (sometimes spelled racoon), also known as the common raccoon, North American raccoon, northern raccoon and colloquially as coon, is a medium-sized mammal native to North America. It is the largest of the procyonid family, having a body length of 40 to 70 cm (16 to 28 in) and a body weight of 3.5 to 9 kg (8 to 20 lb). The raccoon is usually nocturnal and is omnivorous, with a diet consisting of about 40% invertebrates, 33% plant foods, and 27% vertebrates. It has a grayish coat, of which almost 90% is dense underfur, which insulates against cold weather. Two of its most distinctive features are its extremely dexterous front paws and its facial mask, which are themes in the mythology of several Native American tribes. Raccoons are noted for their intelligence, with studies showing that they are able to remember the solution to tasks up to three years later.[PARAGRAPH:2]The original habitats of the raccoon are deciduous and mixed forests of North America, but due to their adaptability they have extended their range to mountainous areas, coastal marshes, and urban areas, where many homeowners consider them to be pests. As a result of escapes and deliberate introductions in the mid-20th century, raccoons are now also distributed across the European mainland, the Caucasus region and Japan.[PARAGRAPH:2]Though previously thought to be solitary, there is now evidence that raccoons engage in gender-specific social behavior. Related females often share a common area, while unrelated males live together in groups of up to four animals to maintain their positions against foreign males during the mating season, and other potential invaders. Home range sizes vary anywhere from 3 hectares for females in cities to 50 km2 for males in prairies (7 acres to 20 sq mi). After a gestation period of about 65 days, two to five young, known as "kits", are born in spring. The kits are subsequently raised by their mother until dispersion in late fall. Although captive raccoons have been known to live over 20 years, their average life expectancy in the wild is only 1.8 to 3.1 years. In many areas hunting and traffic accidents are the two most common causes of death.[PARAGRAPH:2]Source: Wikipedia</Text>
+		</French>
+		<Polish>Szop pracz - gatunek &#156;rednich rozmiar&#243;w ssaka z rodziny szopowatych (Procyonidae) pochodz&#185;cy z Ameryki P&#243;&#179;nocnej. Najwi&#234;kszy przedstawiciel rodziny szopowatych, o ciele d&#179;ugo&#156;ci od 40 do 70 cm i masie 3,5-9 kg, zazwyczaj aktywny w nocy. Szop jest wszystko&#191;erny, a jego dieta zawiera w 40% bezkr&#234;gowce, w 33% - ro&#156;liny i w 27% - kr&#234;gowce. Sier&#156;&#230; szopa o szarym kolorze w 90% sk&#179;ada si&#234; z g&#234;stego podszerstka, kt&#243;ry chroni przed zimnem. Najbardziej charakterystyczne cechy szopa pracza to niezwykle zr&#234;czne przednie &#179;apy i czarny wz&#243;r maski wok&#243;&#179; oczu; s&#185; one elementami mitologii kilku szczep&#243;w Indian. Szopy znane s&#185; z inteligencji; badania wykazuj&#185;, &#191;e zwierz&#234;ta te przechowuj&#185; w pami&#234;ci rozwi&#185;zania zada&#241; nawet przez trzy lata.</Polish>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_UNIT_SUBDUED_RACCOON</Tag>
+		<English>Captured Raccoon</English>
+		<French>
+			<Text>Raton laveur (App.)</Text>
+			<Gender>Male</Gender>
+			<Plural>0</Plural>
+		</French>
+		<Italian>
+			<Text>Procione addomesticato</Text>
+			<Gender>Male</Gender>
+			<Plural>0</Plural>
+		</Italian>
+		<Polish>Poskromiony Szop Pracz</Polish>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_UNIT_BADGER</Tag>
+		<English>Badger</English>
+		<French>
+			<Text>Blaireau</Text>
+			<Gender>Male</Gender>
+			<Plural>0</Plural>
+		</French>
+		<German>
+			<Text>Dachs:Dachses:Dachs:Dachs:Dachse:Dachse:Dachsen:Dachse</Text>
+			<Gender>Male:Male:Male:Male:Male:Male:Male:Male</Gender>
+			<Plural>0:0:0:0:1:1:1:1</Plural>
+		</German>
+		<Italian>Tasso</Italian>
+		<Spanish>
+			<Text>Tej&#243;n</Text>
+			<Gender>Male</Gender>
+			<Plural>0</Plural>
+		</Spanish>
+		<Polish>Borsuk</Polish>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_UNIT_BADGER_PEDIA</Tag>
+		<English>Badgers have rather short, fat bodies, with short legs for digging. They have elongated weasel-like heads with small ears. Their tails vary in length depending on species; the stink badger has a very short tail, while the ferret badger's tail can be 46–51 cm long, depending on age. They have black faces with distinctive white markings, gray bodies with a light-coloured stripe from head to tail, and dark legs with light coloured underbellies. They grow to around 90 centimetres in length including tail. The European badger is one of the largest; the American badger, the hog badger and the honey badger are generally a little smaller and lighter. The stink badgers are smaller still, and the ferret badgers are the smallest of all. They weigh around 9–11 kg on average, with some Eurasian badgers weighing in at around 18 kg.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_UNIT_SUBDUED_BADGER</Tag>
+		<English>Captured Badger</English>
+		<French>
+			<Text>Blaireau (App.)</Text>
+			<Gender>Male</Gender>
+			<Plural>0</Plural>
+		</French>
+		<Italian>
+			<Text>Tasso addomesticato</Text>
+			<Gender>Male</Gender>
+			<Plural>0</Plural>
+		</Italian>
+		<Polish>Poskromiony Borsuk</Polish>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_UNIT_KANGAROO_RED</Tag>
+		<English>
+			<Text>Red Kangaroo</Text>
+		</English>
+		<French>
+			<Text>Kangourou rouge</Text>
+			<Gender>Male</Gender>
+			<Plural>0</Plural>
+		</French>
+		<German>
+			<Text>Rotes RiesenkΣnguru:Roten RiesenkΣngurus:Roten RiesenkΣnguru:Roten RiesenkΣnguru:Rote RiesenkΣngurus:Roten RiesenkΣngurus:Roten RiesenkΣngurus:Roten RiesenkΣngurus</Text>
+			<Gender>Neuter:Neuter:Neuter:Neuter:Neuter:Neuter:Neuter:Neuter</Gender>
+			<Plural>0:0:0:0:1:1:1:1</Plural>
+		</German>
+		<Italian>
+			<Text>Canguro rosso</Text>
+		</Italian>
+		<Spanish>
+			<Text>Canguro rojo</Text>
+			<Gender>Male</Gender>
+			<Plural>0</Plural>
+		</Spanish>
+		<Polish>Kangur Rudy</Polish>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_UNIT_KANGAROO_RED_PEDIA</Tag>
+		<English>
+			<Text>[TAB]The Red Kangaroo (Macropus rufus) is the largest of all kangaroos, the largest mammal native to Australia, and the largest surviving marsupial. It is found across mainland Australia, avoiding only the more fertile areas in the south, the east coast, and the northern rainforests.[PARAGRAPH:2]This species is a very large kangaroo with long, pointed ears and a squared-off muzzle. Males have short, red-brown fur, fading to pale buff below and on the limbs. Females are smaller than males and are blue-grey with a brown tinge, pale grey below, although arid zone females are coloured more like males. It has two forelimbs with small claws, two muscular hind-limbs, which are used for jumping, and a strong tail which is often used to create a tripod when standing upright.[PARAGRAPH:2]The Red Kangaroo's legs work much like a rubber band. The males can leap over 9 metres (30 ft) in one leap.[PARAGRAPH:2]Males grow up to a body length of 3 metres (9.8 ft) long and weigh up to 135 kilograms (300 lb). Females reach a body length of up to 1.1 metres (3.6 ft) long and weigh up to 35 kilograms (77 lb). Tails can be from 0.9 to 1 metre (3.0?3.3 ft) long. The average Red Kangaroo stands approximately 1.5 metres (4.9 ft) tall. Accounts of sizes greater than this are not uncommon, with some large males reportedly reaching approximately 2 metres (6 ft 7 in).[PARAGRAPH:2]The Red Kangaroo maintains its internal temperature at a point of homeostasis about 36 ░C (97 ░F) using a variety of physical, physiological, and behavioural adaptations. These include having an insulating layer of fur, being less active and staying in the shade when temperatures are high, panting, sweating, and licking its forelimbs.[PARAGRAPH:2]The Red Kangaroo's range of vision is approximately 300░, due to the position of its eyes. (Source: Wikipedia)</Text>
+		</English>
+		<French>
+			<Text>[TAB]The Red Kangaroo (Macropus rufus) is the largest of all kangaroos, the largest mammal native to Australia, and the largest surviving marsupial. It is found across mainland Australia, avoiding only the more fertile areas in the south, the east coast, and the northern rainforests.[PARAGRAPH:2]This species is a very large kangaroo with long, pointed ears and a squared-off muzzle. Males have short, red-brown fur, fading to pale buff below and on the limbs. Females are smaller than males and are blue-grey with a brown tinge, pale grey below, although arid zone females are coloured more like males. It has two forelimbs with small claws, two muscular hind-limbs, which are used for jumping, and a strong tail which is often used to create a tripod when standing upright.[PARAGRAPH:2]The Red Kangaroo's legs work much like a rubber band. The males can leap over 9 metres (30 ft) in one leap.[PARAGRAPH:2]Males grow up to a body length of 3 metres (9.8 ft) long and weigh up to 135 kilograms (300 lb). Females reach a body length of up to 1.1 metres (3.6 ft) long and weigh up to 35 kilograms (77 lb). Tails can be from 0.9 to 1 metre (3.0?3.3 ft) long. The average Red Kangaroo stands approximately 1.5 metres (4.9 ft) tall. Accounts of sizes greater than this are not uncommon, with some large males reportedly reaching approximately 2 metres (6 ft 7 in).[PARAGRAPH:2]The Red Kangaroo maintains its internal temperature at a point of homeostasis about 36 ░C (97 ░F) using a variety of physical, physiological, and behavioural adaptations. These include having an insulating layer of fur, being less active and staying in the shade when temperatures are high, panting, sweating, and licking its forelimbs.[PARAGRAPH:2]The Red Kangaroo's range of vision is approximately 300░, due to the position of its eyes. (Source: Wikipedia)</Text>
+		</French>
+		<German>
+			<Text>[TAB]Das Rote RiesenkΣnguru (Macropus rufus) ist mit einer Kopf-Rumpf-LΣnge von bis zu 1,6 m und einer SchwanzlΣnge von 1,2 m das gr÷▀te lebende Beuteltier und das gr÷▀te SΣugetier Australiens. Es verfⁿgt ⁿber krΣftige Hinterbeine, mit denen es weite Sprⁿnge ausfⁿhren kann, und einen ebenso krΣftigen Schwanz, der allein, das komplette K÷rpergewicht tragen kann. MΣnnliche KΣngurus tragen das typische r÷tlich-braune Fell, wΣhrend das der Weibchen eher blaugrau gefΣrbt ist. Au▀erdem sind die MΣnnchen deutlich gr÷▀er und schwerer als die Weibchen.[PARAGRAPH:2]Rote RiesenkΣngurus bewohnen die Steppen, Halbwⁿsten und BuschlΣnder Australiens. Sie leben in lockeren, kleinen Gruppen von mehreren Weibchen und einem MΣnnchen zusammen und verbringen bis zu 10 Stunden tΣglich mit dem Fressen. HauptsΣchlich verzehren sie Gras, aber auch BlΣtter und Baumrinde stehen auf dem Speiseplan. Die hei▀este Zeit des Tages verbringen sie ruhend im Schatten der BΣume, weswegen sie Habitate ohne jeglichen Baumbewuchs meiden. Bei der Nahrungssuche bewegen sie sich auf allen Vieren fort, auf der Flucht oder Wanderung hingegen typisch springend auf den Hinterbeinen. Rote RiesenkΣngurus k÷nnen bis zu 9 m weit und 3 m hoch springen und Geschwindigkeiten von bis zu 60 km/h erreichen.[PARAGRAPH:2]Ausgewachsene RiesenkΣngurus haben kaum natⁿrliche Feinde, da sie sich mit Tritten ihrer krΣftigen Hinterbeine gut zur Wehr setzen und au▀erdem mit ihren schnellen Sprⁿngen leicht Raubtieren entkommen k÷nnen. Sie haben auch die Ankunft der EuropΣer besser verkraftet als viele kleinere KΣnguruarten. Sie werden nur noch selten wegen ihres Fleisches gejagt, ihr Bestand muss aber kontrolliert werden, da sie die gr÷▀ten Nahrungskonkurrenten fⁿr Rinder- und Schafherden sind.</Text>
+		</German>
+		<Polish>[TAB]Kangur rudy, kangur czerwony (Macropus rufus) ? torbacz z rodziny kangurowatych. Du&#191;y ssak ro&#156;lino&#191;erny, najwi&#234;kszy z torbaczy. Wyst&#234;puje pospolicie w ca&#179;ej Australii z wyj&#185;tkiem cz&#234;&#156;ci po&#179;udniowego i wschodniego wybrze&#191;a oraz p&#243;&#179;nocnych las&#243;w r&#243;wnikowych.[PARAGRAPH:2]Du&#191;y lub bardzo du&#191;y kangur o sier&#156;ci od br&#185;zowo-rudawej barwy na grzbiecie do p&#179;owej na brzuchu i ko&#241;czynach. D&#179;ugie, spiczasto zako&#241;czone uszy, t&#234;po zako&#241;czony pysk. Samice wyra&#159;nie mniejsze, o sier&#156;ci z wi&#234;kszym udzia&#179;em koloru szarego. (&#159;r&#243;d&#179;o: Wikipedia)</Polish>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_UNIT_SUBDUED_KANGAROO_RED</Tag>
+		<English>Captured Red Kangaroo</English>
+		<French>
+			<Text>Kangourou rouge (App.)</Text>
+			<Gender>Male</Gender>
+			<Plural>0</Plural>
+		</French>
+		<Italian>
+			<Text>Canguro rosso addomesticato</Text>
+			<Gender>Male</Gender>
+			<Plural>0</Plural>
+		</Italian>
+		<Polish>Poskromiony Kangur Czerwony</Polish>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_UNIT_KOMODO_DRAGON</Tag>
+		<English>
+			<Text>Komodo Dragon</Text>
+		</English>
+		<French>
+			<Text>Dragon de Komodo</Text>
+			<Gender>Male</Gender>
+			<Plural>0</Plural>
+		</French>
+		<German>
+			<Text>Komodowaran:Komodowarans:Komodowaran:Komodowaran:Komodowarane:Komodowarane:Komodowaranen:Komodowarane</Text>
+			<Gender>Male:Male:Male:Male:Male:Male:Male:Male</Gender>
+			<Plural>0:0:0:0:1:1:1:1</Plural>
+		</German>
+		<Italian>
+			<Text>Drago di Komodo</Text>
+		</Italian>
+		<Spanish>
+			<Text>Drag&#243;n de Komodo</Text>
+			<Gender>Male</Gender>
+			<Plural>0</Plural>
+		</Spanish>
+		<Polish>Waran</Polish>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_UNIT_SUBDUED_KOMODO_DRAGON</Tag>
+		<English>Captured Komodo Dragon</English>
+		<French>
+			<Text>Dragon de Komodo (App.)</Text>
+			<Gender>Male</Gender>
+			<Plural>0</Plural>
+		</French>
+		<Italian>
+			<Text>Drago di Komodo addomesticato</Text>
+			<Gender>Male</Gender>
+			<Plural>0</Plural>
+		</Italian>
+		<Polish>Poskromiony Waran z Komodo</Polish>
+	</TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_UNIT_BEES</Tag>
+        <English>Bees</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_UNIT_BEES_PEDIA</Tag>
+        <English>_____</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_UNIT_CAPTURED_BEES</Tag>
+        <English>Captured Bees</English>
+    </TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_UNIT_DARTFROG</Tag>
+		<English>Dart Frog</English>
+		<French>
+			<Text>Grenouille venimeuse</Text>
+			<Gender>Female</Gender>
+			<Plural>0</Plural>
+		</French>
+		<German>
+			<Text>Pfeilgiftfrosch:Pfeilgiftfroschs:Pfeilgiftfrosch:Pfeilgiftfrosch:Pfeilgiftfrösche:Pfeilgiftfrösche:Pfeilgiftfröschen:Pfeilgiftfrösche</Text>
+			<Gender>Male:Male:Male:Male:Male:Male:Male:Male</Gender>
+			<Plural>0:0:0:0:1:1:1:1</Plural>
+		</German>
+		<Italian>Rana freccia</Italian>
+		<Spanish>
+			<Text>Rana punta de flecha</Text>
+			<Gender>Female</Gender>
+			<Plural>0</Plural>
+		</Spanish>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_UNIT_DARTFROG_PEDIA</Tag>
+		<English>
+			<Text>[TAB]Poison dart frog (also dart-poison frog, poison frog or formerly poison arrow frog) is the common name of a group of frogs in the family Dendrobatidae which are native to Central and South America. These species are diurnal and often have brightly-colored bodies. Although all wild dendrobatids are at least somewhat toxic, levels of toxicity vary considerably from one species to the next and from one population to another. Many species are critically endangered. These amphibians are often called "dart frogs" due to the Amerindians' indigenous use of their toxic secretions to poison the tips of blowdarts. However, of over 175 species, only three have been documented as being used for this purpose (curare plants are more commonly used), and none come from the Dendrobates genus, which is characterized by the brilliant color and complex patterns of its members.[PARAGRAPH:2]Source: Wikipedia</Text>
+		</English>
+		<French>
+			<Text>[TAB]Poison dart frog (also dart-poison frog, poison frog or formerly poison arrow frog) is the common name of a group of frogs in the family Dendrobatidae which are native to Central and South America. These species are diurnal and often have brightly-colored bodies. Although all wild dendrobatids are at least somewhat toxic, levels of toxicity vary considerably from one species to the next and from one population to another. Many species are critically endangered. These amphibians are often called "dart frogs" due to the Amerindians' indigenous use of their toxic secretions to poison the tips of blowdarts. However, of over 175 species, only three have been documented as being used for this purpose (curare plants are more commonly used), and none come from the Dendrobates genus, which is characterized by the brilliant color and complex patterns of its members.[PARAGRAPH:2]Source: Wikipedia</Text>
+		</French>
+		<Polish>[TAB]Poison dart frog (also dart-poison frog, poison frog or formerly poison arrow frog) is the common name of a group of frogs in the family Dendrobatidae which are native to Central and South America. These species are diurnal and often have brightly-colored bodies. Although all wild dendrobatids are at least somewhat toxic, levels of toxicity vary considerably from one species to the next and from one population to another. Many species are critically endangered. These amphibians are often called "dart frogs" due to the Amerindians' indigenous use of their toxic secretions to poison the tips of blowdarts. However, of over 175 species, only three have been documented as being used for this purpose (curare plants are more commonly used), and none come from the Dendrobates genus, which is characterized by the brilliant color and complex patterns of its members.[PARAGRAPH:2]Source: Wikipedia</Polish>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_UNIT_SUBDUED_DARTFROG</Tag>
+		<English>Captured Dart Frog</English>
+		<French>
+			<Text>Grenouille venimeuse (App.)</Text>
+			<Gender>Female</Gender>
+			<Plural>0</Plural>
+		</French>
+		<Italian>
+			<Text>Rana freccia addomesticata</Text>
+			<Gender>Female</Gender>
+			<Plural>0</Plural>
+		</Italian>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_UNIT_VIPER</Tag>
+		<English>Viper</English>
+		<French>
+			<Text>Vipère</Text>
+			<Gender>Female</Gender>
+			<Plural>0</Plural>
+		</French>
+		<German>
+			<Text>Otter:Otter:Otter:Otter:Ottern:Ottern:Ottern:Ottern</Text>
+			<Gender>Female:Female:Female:Female:Female:Female:Female:Female</Gender>
+			<Plural>0:0:0:0:1:1:1:1</Plural>
+		</German>
+		<Italian>Vipera</Italian>
+		<Spanish>
+			<Text>Víbora</Text>
+			<Gender>Female</Gender>
+			<Plural>0</Plural>
+		</Spanish>
+		<Polish>&#175;mija</Polish>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_UNIT_VIPER_PEDIA</Tag>
+		<English>[TAB]The Viperidae are a family of venomous snakes found all over the world, except in Antarctica, Australia, Ireland, Madagascar, Hawaii, various other isolated islands, and above the Arctic Circle. All have relatively long, hinged fangs that permit deep penetration and injection of venom. Four subfamilies are currently recognized. They are commonly known as vipers or viperids.[PARAGRAPH:2]All viperids have a pair of relatively long solenoglyphous (hollow) fangs that are used to inject venom from glands located towards the rear of the upper jaws. Each of the two fangs is at the front of the mouth on a short maxillary bone that can rotate back and forth. When not in use, the fangs fold back against the roof of the mouth and are enclosed in a membranous sheath. The left and right fangs can be rotated together or independently. During a strike, the mouth can open nearly 180° and the maxilla rotates forward, erecting the fangs as late as possible so as the fangs do not become damaged. The jaws close on impact and powerful muscles that surround the venom glands contract to inject the venom as the fangs penetrate. This action is very fast; in defensive strikes it can be more a stab than a bite. Viperids use this mechanism primarily for immobilization and digestion of prey. Secondarily it is used for self-defense, though in most cases with non-prey items such as humans they are more likely to give a dry bite (not inject any venom).[PARAGRAPH:2]Almost all vipers have keeled scales, a stocky build with a short tail, and, due to the location of the venom glands, a triangular-shaped head distinct from the neck. The great majority have vertically elliptical, or slit-shaped, pupils that can open wide to cover most of the eye or close almost completely, which helps them to see in a wide range of light levels. Typically, vipers are nocturnal and ambush their prey.[PARAGRAPH:2]Compared to many other snakes, vipers often appear rather sluggish. Most are ovoviviparous, giving birth to live young, but a few lay eggs; the word "viper" is derived from Latin vivo = "I live" and pario = "I give birth".(Source: Wikipedia)</English>
+		<German>[TAB]Mit Ottern oder Vipern bezeichnet man eine über Amerika, Afrika und Eurasien verbreitete Familie von Schlangen, die allesamt giftig sind. Bei Viperngiften handelt es sich hauptsächlich um Blutgifte, die die Blutzellen und das umgebende Gewebe schädigen oder zerstören können und sehr schmerzhaft sind. Das Gift mancher Ottern greift auch das Nervensystem des Opfers an und kann Lähmungen hervorrufen.[PARAGRAPH:2]Ottern erreichen Längen von 30 cm bis über 3 m. Sie haben einen gedrungenen, massigen Körper une einen auffälligen, dreieckigen Kopf, der sich deutlich vom Hals absetzt. Falls alle Vipern haben senkrecht geschlitzte Pupillen, die auf eine dämmerungs- und nachtaktive Lebensweise hindeuten.[PARAGRAPH:2]Ottern verfügen über einen komplexen Giftapparat mit beweglichen, röhrenartigen Giftzähnen. Solange das Maul geschlossen ist, liegen sie eingeklappt in einer Bindegewebsfalte im Gaumendach. Beim Aufreißen des Mauls werden sie durch die Drehung zweier Knochen aufgerichtet, wodurch ein tiefes Eindringen in das Beutetier ermöglicht wird. Gift wird aber nicht immer injiziert. Die Schlangen können auch einen sogenannten trockenen Biss anbringen, wenn sie Angreifer abschrecken wollen, die nicht als Beute geeignet sind. Die meisten Ottern gebären ihre Jungtiere lebend, es gibt aber auch eierlegende Arten.</German>
+		<Polish>[TAB]&#175;mija w&#179;a&#156;ciwa (Viperinae) ? podrodzina w obr&#234;bie rodziny &#191;mijowatych, w podrz&#234;dzie w&#234;&#191;y. Do podrodziny tej nale&#191;y 12 rodzaj&#243;w i oko&#179;o 60 gatunk&#243;w stosunkowo niewielkich w&#234;&#191;y, o d&#179;ugo&#156;ci od kilkunastu do 200 centymetr&#243;w. W podrodzinie tej przewa&#191;a jajo&#191;yworodno&#156;&#230;, cho&#230; wyst&#234;puj&#185; te&#191; gatunki jajorodne. &#175;mije zamieszkuj&#185; r&#243;&#191;ne &#156;rodowiska i rejony geograficzne, r&#243;wnie&#191; subarktyczny. (&#159;r&#243;d&#179;o: Wikipedia)</Polish>
+	</TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_UNIT_FALCON</Tag>
+        <English>Falcon</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_UNIT_TIGER</Tag>
+        <English>Tiger</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_UNIT_CAPTURED_TIGER</Tag>
+        <English>Captured Tiger</English>
+    </TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_UNIT_BANDIT</Tag>
+		<English>
+			<Text>Bandit</Text>
+			<Gender>Male</Gender>
+			<Plural>0</Plural>
+		</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_UNIT_BANDIT_PEDIA</Tag>
+		<English>
+			<Text>As long as there have been footpaths, there have been bandits.  Banditry is common in rural, rugged areas of countries with weak militaries, since such nations do not have the means to defend their borders and control the hinterland.  Bandits prefer wooded, hilly areas, since such environments provide many hiding places.It should be noted that there are social bandits, different from the run-of-the-mill cut-throats who prey on undefended travellers.  Social bandits prey on the wealthy and soldiers of the country they have issue with as a means of protest; such acts are similar in nature to the peasant revolt.</Text>
+		</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_UNIT_BANDIT_STRATEGY</Tag>
+		<English>
+			<Text>Can attack without declaring war, useful for softening up a potential enemy.</Text>
+		</English>
+	</TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_UNIT_BUILDER</Tag>
+        <English>Builder</English>
+    </TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_UNIT_GATHERER</Tag>
+		<English>
+			<Text>Gatherer</Text>
+		</English>
+		<French>
+			<Text>Cueilleuse</Text>
+			<Gender>Female</Gender>
+			<Plural>0</Plural>
+		</French>
+		<Italian>
+			<Text>Raccoglitore</Text>
+		</Italian>
+		<Spanish>
+			<Text>Recolector</Text>
+			<Gender>Male</Gender>
+			<Plural>0</Plural>
+		</Spanish>
+		<Polish>Zbieracz</Polish>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_UNIT_GATHERER_PEDIA</Tag>
+		<English>
+			<Text>A hunter-gatherer society is one whose primary subsistence method involves the direct procurement of edible plants and animals from the wild, foraging and hunting without significant recourse to the domestication of either. Hunter-gatherers obtain most from gathering rather than hunting; up to 80% of the food is obtained by gathering. The demarcation between hunter-gatherers and other societies which rely more upon domestication (see agriculture and pastoralism and neolithic revolution) is not clear-cut, as many contemporary societies combine both strategies to sustain their population.</Text>
+		</English>
+		<French>
+			<Text>A hunter-gatherer society is one whose primary subsistence method involves the direct procurement of edible plants and animals from the wild, foraging and hunting without significant recourse to the domestication of either. Hunter-gatherers obtain most from gathering rather than hunting; up to 80% of the food is obtained by gathering. The demarcation between hunter-gatherers and other societies which rely more upon domestication (see agriculture and pastoralism and neolithic revolution) is not clear-cut, as many contemporary societies combine both strategies to sustain their population.</Text>
+		</French>
+		<Polish>[TAB]Ludy zbieracko-&#179;owieckie - typ spo&#179;ecze&#241;stwa lub gospodarki polegaj&#185;cy na zdobywaniu po&#191;ywienia przez zbieranie jadalnych ro&#156;lin i polowanie bez znacz&#185;cego wysi&#179;ku w kierunku udomowienia jednych czy drugich. Przy czym najcz&#234;&#156;ciej udzia&#179; zbieractwa jest bardziej znacz&#185;cy. Od pocz&#185;tku istnienia ludzko&#156;ci a&#191; po schy&#179;ek epoki mezolitu by&#179;a to jedyna forma gospodarki stosowana przez ludzi. Pierwsi &#179;owcy-zbieracze &#191;yli wy&#179;&#185;cznie na otwartej sawannie i zamiast polowania przeszukiwali okolic&#234; - zdobywali mi&#234;so zwierz&#185;t pad&#179;ych lub upolowanych przez drapie&#191;niki. Techniki &#179;owieckie rozwin&#234;&#179;y si&#234; p&#243;&#159;niej, g&#179;&#243;wnie w &#156;rodkowym i g&#243;rnym paleolicie.</Polish>
+	</TEXT>
+    <!--TEXT>
+        <Tag>TXT_KEY_UNIT_BUILDER_PEDIA</Tag>
+        <English>_____</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_UNIT_BUILDER_STRATEGY</Tag>
+        <English>_____</English>
+    </TEXT-->
+	<TEXT>
+		<Tag>TXT_KEY_UNIT_GREAT_HUNTER</Tag>
+		<English>
+			<Text>Great Hunter</Text>
+		</English>
+		<French>
+			<Text>Chasseur Illustre</Text>
+		</French>
+		<Italian>
+			<Text>Grande cacciatore</Text>
+			<Gender>Male</Gender>
+			<Plural>0</Plural>
+		</Italian>
+		<Spanish>
+			<Text>Gran cazador</Text>
+			<Gender>Male</Gender>
+			<Plural>0</Plural>
+		</Spanish>
+		<Polish>Wielki &#163;owca</Polish>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_UNIT_GREAT_HUNTER_PEDIA</Tag>
+		<English>
+			<Text>Hunting is the practice of killing or trapping any animal, or pursuing it with the intent of doing so. Hunting wildlife or feral animals is most commonly done by humans for food, recreation, or trade. In present-day use, lawful hunting is distinguished from poaching, which is the illegal killing, trapping or capture of the hunted species. The species that are hunted are referred to as game and are usually mammals and birds.</Text>
+		</English>
+		<French>
+			<Text>Chasseur Illustre</Text>
+		</French>
+		<Italian>
+			<Text>Un cacciatore particolarmente esperto.</Text>
+		</Italian>
+		<Spanish>
+			<Text>Un cazador extraordinariamente experimentado.</Text>
+		</Spanish>
+		<Polish>Wielki &#163;owca</Polish>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_UNIT_HUNTER</Tag>
+		<English>Hunter</English>
+		<French>
+			<Text>Chasseur</Text>
+			<Gender>Male</Gender>
+			<Plural>0</Plural>
+		</French>
+		<German>Jäger</German>
+		<Italian>
+			<Text>Cacciatore</Text>
+			<Gender>Male</Gender>
+			<Plural>0</Plural>
+		</Italian>
+		<Spanish>Cazador</Spanish>
+		<Polish>&#163;owca</Polish>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_UNIT_HUNTER_PEDIA</Tag>
+		<English>[TAB]Years of living in the wilderness on their own terms have taught these men a thing or two about the importance of stealth, speed and senses. They specialise in the hunting and subduing of animal units.</English>
+		<Italian>[TAB]Anni di vita nella natura ed in solitudine hanno insegnato a questi uomini una o due cose sull'importanza della silenziosità, della velocità e delle percezioni. Sono specializzati nella caccia e nell'addomesticazione di animali selvaggi.</Italian>
+		<Polish>[TAB]&#163;owy – polowanie by&#179;o jedn&#185; z najwa&#191;niejszych czynno&#156;ci pierwotnych ludzi przez wiele tysi&#185;cleci. Nie by&#179;o w&#243;wczas poj&#234;cia "w&#179;asno&#156;ci" i zwierzyna by&#179;a niczyja. Polowania by&#179;y g&#179;&#243;wnym &#159;r&#243;d&#179;em utrzymania i prze&#191;ycia ludzi – opr&#243;cz po&#191;ywienia pozyskiwano w ten spos&#243;b sk&#243;ry na okrycia, a ko&#156;ci i rogi na proste narz&#234;dzia. Na przestrzeni wiek&#243;w, w wyniku zachodz&#185;cych zmian cywilizacyjnych jak i spo&#179;ecznych, z powodu trzebienia puszcz, rozwoju rolnictwa, polowania przesta&#179;y by&#230; g&#179;&#243;wnym zaj&#234;ciem cz&#179;owieka, a sta&#179;y si&#234; okazj&#185; do wykazania swojej si&#179;y, zr&#234;czno&#156;ci i m&#234;stwa w bezpo&#156;rednich spotkaniach z dzikim zwierzem. Poczynaj&#185;c od ok. X w. &#179;owy zacz&#234;&#179;y by&#230; w coraz wi&#234;kszym stopniu przywilejem ludzi "dobrze urodzonych", cesarzy, kr&#243;l&#243;w, duchowie&#241;stwa i rycerstwa. &#163;owy sta&#179;y si&#234; r&#243;wnie&#191; g&#179;&#243;wnym &#159;r&#243;d&#179;em zaopatrzenia wojsk podczas wypraw wojennych.</Polish>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_UNIT_HUNTER_STRATEGY</Tag>
+		<English>[COLOR_UNIT_TEXT]Hunter units[COLOR_REVERT] specialise in capturing animal units.  They are not as good as [COLOR_UNIT_TEXT]recon units[COLOR_REVERT] when it comes to scouting.</English>
+		<French>Les [COLOR_UNIT_TEXT]unités de chasse[COLOR_REVERT] sont spécialisées dans la capture des unités animales. Elle peuvent éventuellemnt faire de l'exploration, même si elle n'obtiennent pas autant d'avantages que les [COLOR_UNIT_TEXT]unités de reconnaissance units[COLOR_REVERT].</French>
+		<Italian>Le unità di [COLOR_UNIT_TEXT]Cacciatori[COLOR_REVERT] sono specializzate nella cattura di animali. Non sono efficaci come le [COLOR_UNIT_TEXT]Unità da ricognizione[COLOR_REVERT] quando devono esplorare un territorio.</Italian>
+	</TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_UNIT_PILE</Tag>
+        <English>Pile of Stones</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_UNIT_WOODPILE</Tag>
+        <English>Pile of Wood</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_UNIT_FRUITS</Tag>
+        <English>Pile of Fruits</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_UNIT_GRAIN</Tag>
+        <English>Pile of Grain</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_UNIT_PRECIOUS_STONES</Tag>
+        <English>Pile of Precious Stones</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_UNIT_PILE_PEDIA</Tag>
+        <English>A pile of resources.</English>
+    </TEXT>	
+    <TEXT>
+        <Tag>TXT_KEY_UNIT_PILE_STRATEGY</Tag>
+        <English>Use it to hurry production in your city or store it for later use.</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_UNIT_CONSTRUCTOR</Tag>
+        <English>Constructor</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_UNIT_CONSTRUCTOR_PEDIA</Tag>
+        <English>A construction worker is a manual laborer employed in the physical construction of the built environment and its infrastructure.
+
+The term construction worker is a broad and generic term and most construction workers are primarily described by the level and type of work they perform. Labourers carry out a wide range of practical tasks to help tradespersons on construction sites. Labourers clean the construction site on a regular basis. They use tools such as rakes, shovels, and wheelbarrows to remove rubble, scraps of metal, and wood or they might also need to sweep out certain areas, and get building supplies in order.
+
+Construction workers may also colloquially be referred to as "hard hat workers" or "hard hats", as they often wear hardhats for safety. </English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_UNIT_CONSTRUCTOR_STRATEGY</Tag>
+        <English>A better, faster and more expansive worker.</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_UNIT_WORKER_BARBARIAN</Tag>
+        <English>Barbarian Worker</English>
+    </TEXT>
+
+	<TEXT>
+		<Tag>TXT_KEY_UNIT_MUSE</Tag>
+			<English>Muse</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_CONCEPT_MUSE_PEDIA</Tag>
+			<English>In ancient Greek religion and mythology, the Muses are the inspirational goddesses of literature, science, and the arts. They are considered the source of the knowledge embodied in the poetry, lyric songs, and myths that were related orally for centuries in these ancient cultures.
+In current English usage, "muse" can refer in general to a person who inspires an artist, musician, or writer.</English>
+	</TEXT>
+
+	<TEXT>
+		<Tag>TXT_KEY_UNIT_CAMEL_RIDER</Tag>
+		<English>Camel Rider</English>
+		<French>
+			<Text>Chamelier</Text>
+			<Gender>Male</Gender>
+			<Plural>0</Plural>
+		</French>
+		<Italian>Cavalcatore di cammelli</Italian>
+		<Spanish>
+			<Text>Jinete de camello</Text>
+			<Gender>Male</Gender>
+			<Plural>0</Plural>
+		</Spanish>
+		<Polish>Jeździec na Wielbłądzie</Polish>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_UNIT_CAMEL_RIDER_PEDIA</Tag>
+		<English>The first recorded use of the camel as a military animal was by the Arab king Gindibu, who is claimed to have employed as many as 1000 camels at the Battle of Qarqar in 853 BC. A later instance occurred in the Battle of Thymbra in 547 BC, fought between Cyrus the Great of Persia and Croesus of Lydia. According to Xenophon, Cyrus' cavalry were outnumbered by as much as six to one. Acting on information from one of his generals that the Lydian horses shied away from camels, Cyrus formed the camels from his baggage train into an ad hoc camel corps with armed riders replacing packs. Although not technically employed as cavalry, the smell and appearance of the camels was crucial in panicking the mounts of the Lydian cavalry and turning the battle in Cyrus' favor.
+More than sixty years later, the Persian king Xerxes I recruited a large number of Arab mercenaries into his massive army during the Second Persian invasion of Greece, all of whom were equipped with bows and mounted on camels. Herodotus noted that the Arab camelry, including a massive force of Libyan charioteers, numbered as many as twenty thousand men in total strength.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_UNIT_CAMEL_ARCHER</Tag>
+		<English>War Camel</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_UNIT_CAMEL_ARCHER_PEDIA</Tag>
+		<English>The camel was used as a military mount by pre-Islamic civilizations in the Arabian Peninsula. As early as the 1st Century AD Nabatean and Palmyrene armies employed camel-mounted infantry and archers recruited from nomadic tribes of Arabian origin. Typically such levies would dismount and fight on foot rather than from camel-back. Extensive use was made of camels during the initial campaigns of Muhammad and his followers. Subsequently, the Arabs used camel-mounted infantry to outmanoeuvre their Sassanid and Byzantine enemies during the Muslim conquests. </English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_UNIT_CAMEL_KNIGHT</Tag>
+		<English>Camel Knight</English>
+		<French>
+			<Text>Chevalier Chamelier</Text>
+			<Gender>Male</Gender>
+			<Plural>0</Plural>
+		</French>
+		<Italian>Cavaliere su cammello</Italian>
+		<Spanish>
+			<Text>Caballero a camello</Text>
+			<Gender>Male</Gender>
+			<Plural>0</Plural>
+		</Spanish>
+		<Polish>Rycerz na Wielbłądzie</Polish>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_UNIT_CAMEL_KNIGHT_PEDIA</Tag>
+		<English>According to Herodian, the Parthian king Artabanus IV employed a unit consisted of heavily-armored soldiers equipped with spears (kontos) and riding on camels.
+The Roman Empire used locally enlisted camel riders along the Arabian frontier during the 2nd century. The first of these was the Ala I Ulpia Dromoedariorum Palmyrenorum, recruited under the Emperor Trajan from Palmyra. Arab camel troops or dromedarii were employed during the late Roman Empire for escort, desert policing and scouting duties.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_UNIT_CAMEL_GUNNER</Tag>
+		<English>Camel Gunner</English>
+		<French>
+			<Text>Fusilier Chamelier</Text>
+			<Gender>Male</Gender>
+			<Plural>0</Plural>
+		</French>
+		<Italian>Fuciliere su cammello</Italian>
+		<Spanish>
+			<Text>Fusilero a camello</Text>
+			<Gender>Male</Gender>
+			<Plural>0</Plural>
+		</Spanish>
+		<Polish>Strzelec na Wielbłądzie</Polish>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_UNIT_CAMEL_GUNNER_PEDIA</Tag>
+		<English>Napoleon employed a camel corps for his French campaign in Egypt and Syria. During the late 19th and much of the 20th centuries, camel troops were used for desert policing and patrol work in the British, French, German, Spanish and Italian colonial armies. 
+Descendants of such units still form part of the modern Indian, Moroccan and Egyptian armies.
+</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_UNIT_CAMEL_CAVALRY</Tag>
+		<English>Camel Cavalry</English>
+		<French>Cavalerie à dos de Chameau</French>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_UNIT_CAMEL_CAVALRY_PEDIA</Tag>
+		<English>Even in the age of the rifle, desert civilizations, especially those of the Sahara, found that the camel's endurance - and its sand-adapted hooves - gave it a slight edge over the horse as a mount for desert campaigns.  Of course it has its disadvantages, but if camels are all that is readily available to you, you find them a very competitive substitute.</English>
+		<French>Even in the age du rifle, desert civilizations, especially those du Sahara, found that the camel's endurance - and its sand-adapted hooves - gave it a slight edge over the horse as a mount for desert campaigns.  Of course it has its disadvantages, but if camels are all that is readily available to you, you find them a very competitive substitute.</French>
+	</TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_UNIT_NUNCIUS</Tag>
+        <English>Nuncio</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_UNIT_NUNCIUS_PEDIA</Tag>
+        <English>An apostolic nuncio (also known as a papal nuncio or simply as a nuncio) is an ecclesiastical diplomat, serving as an envoy or a permanent diplomatic representative of the Holy See to a state or to an international organization. A nuncio is appointed by and represents the Holy See, and is the head of the diplomatic mission, called an Apostolic Nunciature, which is the equivalent of an embassy. The Holy See is legally distinct from the Vatican City or the Catholic Church. In modern times, a nuncio is usually an archbishop.
+
+An apostolic nuncio is generally equivalent in rank to that of ambassador extraordinary and plenipotentiary, although in Catholic countries the nuncio often ranks above ambassadors in diplomatic protocol. A nuncio performs the same functions as an ambassador and has the same diplomatic privileges. Under the 1961 Vienna Convention on Diplomatic Relations, to which the Holy See is a party, a nuncio is an ambassador like those from any other country. The Vienna Convention allows the host state to grant seniority of precedence to the nuncio over others of ambassadorial rank accredited to the same country, and may grant the deanship of that country's diplomatic corps to the nuncio regardless of seniority. The representative of the Holy See in some situations is called a Delegate or, in the case of the United Nations, Permanent Observer. In the Holy See hierarchy, these usually rank equally to a nuncio, but they do not have formal diplomatic status, though in some countries they have some diplomatic privileges.
+
+In addition, the nuncio serves as the liaison between the Holy See and the Church in that particular nation, supervising the diocesan episcopate (usually a national or multinational conference of bishops which has its own chairman, elected by its members. The nuncio has an important role in the selection of bishops. </English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_UNIT_NUNCIUS_STRATEGY</Tag>
+        <English>The Nuncio is similiar to a Christian Preacher but is much more effective at spreading Christianity both in domestic and in foreign cities.</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_UNIT_RADHANITE</Tag>
+        <English>Radhanite</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_CONCEPT_RADHANITE_PEDIA</Tag>
+        <English>The Radhanites were medieval merchants, some of Jewish origin. Only a limited number of primary sources use the term, and it remains unclear whether they referred to a specific guild, or to a clan, or generically to Jewish merchants in the trans-Eurasian trade network. Jewish merchants operated in trade between the Christian and Islamic worlds during the early Middle Ages (approximately 500–1000). Many trade routes previously established under the Roman Empire continued to function during that period – largely through their efforts. Their trade network covered much of Europe, North Africa, the Middle East, Central Asia and parts of India and China. </English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_UNIT_DASTUR</Tag>
+        <English>Dastur</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_UNIT_DASTUR_PEDIA</Tag>
+        <English>A dastūr, sometimes spelt dustoor, is a term for a Zoroastrian high priest who has authority in religious matters and ranks higher than a mobad or herbad. In this specific sense, the term is used mostly among the Parsis of India. The term has also been used in a secular sense to refer to a prime minister, minister or government councillor.
+
+The first person to be accorded the title Dastur was Meherji Rana (born 1514 at Navsari). He was invited by Akbar to his court in 1578 AD. He was accorded the title in 1579 AD by the local Zoroastrian priests thus establishing a seat (Gaadi, similar to the seat of a Bhattaraka or Sankaracharya). Dastur Kaikhushru Cowasji Ravji became the eighteenth successor to the seat and title of MeherjiRana in 2019. He became a Mobed 59 years earlier. </English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_UNIT_DASTUR_STRATEGY</Tag>
+        <English>Dastur, the Zoroastrian high priest can spread Zoroastrianism to all domestic cities at once and is also able to build Atash Adaran and Atash Behram.</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_UNIT_ZOROASTRIAN_MISSIONARY_PEDIA</Tag>
+        <English>A Mobed, Mowbed, or Mobad is a Zoroastrian cleric of a particular rank. Unlike a herbad (ervad), a mobed is qualified to serve as celebrant priest at the Yasna ceremony. A mobed is also qualified to train other priests.
+
+In general (lay) use, the term is also used as an honorific to denote any priest, of any rank. For instance, Hormizd I appointed Kartir moabadan-moabad, which is frequently translated as "priest of priests", but more precisely indicates "high priest of high priests".
+
+The term "mobed" is a contraction of Middle Persian magu-pati, the first half of the expression apparently deriving from Avestan maga- or magu-, and with Avestan  -paiti meaning "guardian" or "protector"  as in azarpäd. Through Old Persian magush and Ancient Greek magos, Old Iranian magu- is also identified as the origin of the Latin word magus, a "magian". Through the Greek adjective magikos and Old French magique, 'mobed' is distantly related to the English language word "magic".
+
+The word was borrowed into Georgian as Mogwi.
+
+Zoroastrian priests in India are required to be male, but women have been ordained in Iran and North America as a mobedyar, meaning an assistant mobed.</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_UNIT_DISCIPLE_OF_CONFUCIUS</Tag>
+        <English>Disciple of Confucius</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_UNIT_DISCIPLE_OF_CONFUCIUS_PEDIA</Tag>
+        <English>According to Sima Qian, Confucius said: "The disciples who received my instructions, and could themselves comprehend them, were seventy-seven individuals. They were all scholars of extraordinary ability." It was traditionally believed that Confucius had three thousand students, but that only 72 mastered what he taught. Very little is known of most of Confucius's students, but some of them are mentioned in the Analects of Confucius. Many of their biographies are recorded in the Sima Qian's Shiji. The Six Arts were practiced by the 72 disciples.</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_UNIT_COUATL</Tag>
+        <English>Couatl</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_UNIT_COUATL_PEDIA</Tag>
+        <English>Coatl (also spelled cohuatl, couatl, or cuatl) is a Nahuatl word meaning "serpent" or "twin". It is the name of one of the day-signs in the Aztec Calendar.</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_UNIT_HERSIR</Tag>
+        <English>Hersir</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_UNIT_HERSIR_PEDIA</Tag>
+        <English>A Hersir was a local Viking military commander of a hundred (a county subdivision) of about 100 men and owed allegiance to a jarl or king. They were also aspiring landowners, and, like the middle class in many feudal societies, supported the kings in their centralization of power. Originally, the term Hersir referred to a wealthy farmer who owned land and had the status of a leader. Throughout the Viking Age, Hersir was eventually redefined as someone who organized and led raids. In the 10th century, the influence of Hersirs began to decrease due to the development of effective national monarchies in Scandinavia. Hersir was again redefined later on, to mean a local leader or representative. The independence of the Hersir as a military leader eventually vanished, to be replaced only by the title of a royal representative. The "Hávamál", which was the mythical advice of the supreme creator Odin to humankind, contains a number of verses emphasizing the virtue of cautious consideration and strategical attack. This theme, in its oral form, was one of the major influences on the mind of the Viking Hersir.</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_UNIT_KENSEI</Tag>
+        <English>Kensei</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_UNIT_KENSEI_PEDIA</Tag>
+        <English>Kensei (sometimes rendered in English as Kensai, Ken Sai, Kensei, or Kenshei) is a Japanese honorary title given to a warrior of legendary skill in swordsmanship. The literal translation of kensei is "sword saint". Thus, the term is considered by some to imply a higher degree of perfection (possibly also encompassing a moral dimension) than the more commonly used kengo or "sword master". This is not to be confused with the word kenshi, meaning swordsman. Among the most famous kensei is Miyamoto Musashi, although not all would apply the term to him. Other historical kensei are often the founders of popular schools of swordsmanship. Although there is no such written rule, the title carries such prestige that it is commonly understood that there should be no more than one kensei at any given time. </English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_UNIT_KHOPESH</Tag>
+        <English>Khopesh</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_UNIT_KHOPESH_PEDIA</Tag>
+        <English>The khopesh (also vocalized khepesh) is an Egyptian sickle-shaped sword that evolved from battle axes.
+
+A typical khopesh is 50–60 cm (20–24 inches) in length, though smaller examples also exist. The inside curve of the weapon could be used to trap an opponent's arm, or to pull an opponent's shield out of the way. These weapons changed from bronze to iron in the New Kingdom period. The earliest known depiction of a khopesh is from the Stele of Vultures, depicting King Eannatum of Lagash wielding the weapon; this would date the khopesh to at least 2500 BC.
+
+The word khopesh may have been derived from "leg", as in "leg of beef", because of their similarity in shape. The hieroglyph for 'leg' is found as early as during the time of the Coffin Texts (the First Intermediate Period).
+
+The blade is only sharpened on the outside portion of the curved end. The khopesh evolved from the epsilon or similar crescent-shaped axes that were used in warfare. The khopesh fell out of use around 1300 BC. However, in the 196 BC Rosetta Stone, it is referenced as the "sword" determinative in a hieroglyphic block, with the spelled letters of kh, p, and sh to say:
+
+    Shall be set up a statue..., the Avenger of Baq-t-(Egypt), the interpretation whereof is 'Ptolemy, the strong one of Kam-t'-(Egypt), and a statue of the god of the city, giving to him a sword royal of victory, ...
+
+Various pharaohs are depicted with a khopesh, and some have been found in royal graves, such as the two examples found with Tutankhamun.
+
+Although some examples have clearly sharpened edges, many examples have dull edges that apparently were never intended to be sharp. It may therefore be possible that some khopeshes found in high-status graves were ceremonial variants.</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_UNIT_MYRMIDON</Tag>
+        <English>Myrmidon</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_UNIT_MYRMIDON_PEDIA</Tag>
+        <English>The Myrmidons (or Myrmidones) were an ancient nation of Greek mythology. In Homer's Iliad, the Myrmidons are the soldiers commanded by Achilles. Their eponymous ancestor was Myrmidon, a king of Phthiotis who was a son of Zeus and "wide-ruling" Eurymedousa, a princess of Phthiotis. She was seduced by him in the form of an ant. An etiological myth of their origins, simply expanding upon their supposed etymology—the name in Classical Greek was interpreted as "ant-people", from murmekes, "ants"—was first mentioned by Ovid, in Metamorphoses: in Ovid's telling, the Myrmidons were simple worker ants on the island of Aegina.
+
+[BOLD]Ovid's myth of the repopulation of Aegina:[\BOLD]
+
+Hera, queen of the gods, sent a plague to kill all the human inhabitants of Aegina because the island was named for one of the lovers of Zeus. King Aeacus, a son of Zeus and the intended target of Hera along with his mother, prayed to his father for a means to repopulate the island. As the ants of the island were unaffected by the sickness, Zeus responded by transforming them into a race of people, the Myrmidons. They were as fierce and hardy as ants, and intensely loyal to their leader. Because of their antly origins, they wore brown armour.
+
+After a time, Aeacus exiled his two sons, Peleus and Telamon, for murdering their half-brother, Phocis. Peleus went to Phthia and a group of Myrmidons followed him to Thessaly. Peleus's son, Achilles, brought them to Troy to fight in the Trojan War. They feature as the loyal followers of Achilles in most accounts of the Trojan War.
+
+Another tradition states that the Myrmidons had no such remarkable beginnings, but were merely the descendants of Myrmidon, a Thessalian nobleman, who married Peisidice, the daughter of Aeolus, king of Thessaly. Myrmidon was the father of Actor and Antiphus. As king of Phthia, Actor (or his son) invited Peleus to stay in Thessaly. </English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_UNIT_RATHI</Tag>
+        <English>Rathi</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_UNIT_RATHI_PEDIA</Tag>
+        <English>According to Hindu mythology there are 5 classes of warrior excellence.
+
+    Rathi: A warrior capable of attacking 5,000 warriors simultaneously.
+    Atirathi: A warrior capable of contending with 12 Rathi class warriors or 60,000
+    Maharathi’s: A warrior capable of fighting 12 Atirathi class warriors or 720,000
+    Atimaharathi’s: A warrior capable of fighting 12 Maharathi warriors simultaneously
+    Mahamaharathi’s: A warrior capable of fighting 24 Atimaharathi’s simultaneously
+</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_UNIT_ANSAR</Tag>
+        <English>Ansar</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_UNIT_ANSAR_PEDIA</Tag>
+        <English>The Ansar were a group of people consisting of three or four tribes, living in Madinah, who gave aid and protection to prophet Mohammed and his followers. This help came about after a time of which they suffered years of hardships and torture at the hands of the locals of Makkah.
+
+The Ansar were recruited mostly from Mesopotamia and Arabia. They were the most important elements in the later Islamic campaigns against both the Sassanid and Byzantine Empires.
+
+The Muslim inhabitants of Medina who welcomed Muhammad and the other Meccan Muslims when they migrated to Medina from Mecca (in an event known as the Hijra) are also known as Ansar. The Sahabas, or companions of Muhammad, are divided into two categories; of Muhajirun, people who fled from Mecca; and the Ansar, those who welcomed and took in the Muhajirun. The Ansar are vital to Islamic history because they took the fledgling Muslim community in and joined it themselves, turning Islam into a city-state power. In Medina, each Ansar family took in a member of the Muhajirun and offered them a place to stay and protection.
+
+Known for their piety and courage, some famous Ansars are Muath bin Jabal Al-ansari and Sa'ad bin Ubaadah, Sa'ad's great great grandchildren were the Nasrids kings of Granada in Spain from the 13th century to the 15th century.
+
+In the 19th century the term was associated with the followers of the Mahdi and Osman Digna in the Sudan who fought against Anglo-Egyptian forces in a series of wars at the close of the century. Ansar is the name of the Sufi sect of disciples of the Mahdi.
+
+Various political and military groupings in Arab and Muslim countries continue to use the name up to the present, seeking to emulate the famed ancient warriors. </English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_UNIT_WUDANG</Tag>
+        <English>Wudang Monk</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_UNIT_WUDANG_PEDIA</Tag>
+        <English>Wudang quan is a class of Chinese martial arts. The name translates as "Wudang fist." In contemporary China, Chinese martial arts styles are generally classified into two major groups: Wudang (Wutang), named after the Wudang Mountains; and Shaolin, named after the Shaolin Monastery. Whereas Shaolin includes many martial art styles, Wudangquan includes only a few arts that use the focused mind to control the waist, and therefore the body. This typically encompasses Tai ji quan, Xing-Yi chuan and Bagua zhang, but must also include Baji chuan and Wudang Sword. Although the name Wudang simply distinguishes the skills, theories and applications of the internal arts from those of the Shaolin styles, it falsely suggests these arts originated at the Wudang Mountains. The name Wudang comes from a popular Chinese legend that incorrectly purports the genesis of Tai chi chuan and Wudang Sword by an immortal, Taoist hermit named Zhang Sanfeng who lived in the monasteries of Wudang Mountain.
+
+Wudangquan is often used synonymously with Neijia, but strictly speaking Neijia is a broader term that also encompasses, for example, Aikido and Qigong, which are not Wudangquan.</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_UNIT_MACCABEE</Tag>
+        <English>Maccabee</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_UNIT_MACCABEE_PEDIA</Tag>
+        <English>The Maccabees, also spelled Machabees, were a group of Jewish rebel warriors who took control of Judea, which at the time was part of the Seleucid Empire. They founded the Hasmonean dynasty, which ruled from 167 BCE to 37 BCE, being a fully independent kingdom from about 110 to 63 BCE. They reasserted the Jewish religion, partly by forced conversion, expanded the boundaries of Judea by conquest and reduced the influence of Hellenism and Hellenistic Judaism. </English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_UNIT_HOLY_WARRIOR</Tag>
+        <English>[ICON_BULLET][COLOR_CYAN]Holy Warrior[COLOR_REVERT]</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_UNIT_TEMPLAR</Tag>
+        <English>Knights Templar</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_UNIT_TEMPLAR_PEDIA</Tag>
+        <English>The Poor Fellow-Soldiers of Christ and of the Temple of Solomon (Latin: Pauperes commilitones Christi Templique Salomonici), also known as the Order of Solomon's Temple, the Knights Templar or simply the Templars, were a Catholic military order founded in 1119, headquartered on the Temple Mount in Jerusalem through 1128 when they went to meet with Pope Honorius II. They were recognized in 1139 by the papal bull Omne datum optimum. The order was active until 1312 when it was perpetually suppressed by Pope Clement V by the bull Vox in excelso.
+
+The Templars became a favored charity throughout Christendom, and grew rapidly in membership and power. They were prominent in Christian finance. Templar knights, in their distinctive white mantles with a red cross, were amongst the most skilled fighting units of the Crusades. Non-combatant members of the order, who made up as much as 90% of their members, managed a large economic infrastructure throughout Christendom, developing innovative financial techniques that were an early form of banking, building its own network of nearly 1,000 commanderies and fortifications across Europe and the Holy Land, and arguably forming the world's first multinational corporation.
+
+The Templars were closely tied to the Crusades; when the Holy Land was lost, support for the order faded. Rumours about the Templars' secret initiation ceremony created distrust, and King Philip IV of France – deeply in debt to the order – took advantage of this distrust to destroy them and erase his debt. In 1307, he had many of the order's members in France arrested, tortured into giving false confessions, and burned at the stake. Pope Clement V disbanded the order in 1312 under pressure from King Philip. The abrupt reduction in power of a significant group in European society gave rise to speculation, legend, and legacy through the ages. </English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_UNIT_SENTIENT_SYNTH</Tag>
+        <English>Sentient Synth</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_CONCEPT_SENTIENT_SYNTH_PEDIA</Tag>
+        <English>Androids are a staple of science fiction. Isaac Asimov pioneered the fictionalization of the science of robotics and artificial intelligence, notably in his 1950s series I, Robot. One thing common to most fictional androids is that the real-life technological challenges associated with creating thoroughly human-like robots—such as the creation of strong artificial intelligence—are assumed to have been solved. Fictional androids are often depicted as mentally and physically equal or superior to humans—moving, thinking and speaking as fluidly as them.
+
+The tension between the nonhuman substance and the human appearance—or even human ambitions—of androids is the dramatic impetus behind most of their fictional depictions. Some android heroes seek, like Pinocchio, to become human, as in the film Bicentennial Man, or Data in Star Trek: The Next Generation. Others, as in the film Westworld, rebel against abuse by careless humans. Android hunter Deckard in Do Androids Dream of Electric Sheep? and its film adaptation Blade Runner discovers that his targets appear to be, in some ways, more "human" than he is. Android stories, therefore, are not essentially stories "about" androids; they are stories about the human condition and what it means to be human.</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_UNIT_TRUCK</Tag>
+        <English>Truck</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_CONCEPT_TRUCK_PEDIA</Tag>
+        <English>A truck or lorry is a motor vehicle designed to transport cargo, carry specialized payloads, or perform other utilitarian work. Trucks vary greatly in size, power, and configuration, but the vast majority feature body-on-frame construction, with a cabin that is independent of the payload portion of the vehicle. Smaller varieties may be mechanically similar to some automobiles. Commercial trucks can be very large and powerful and may be configured to be mounted with specialized equipment, such as in the case of refuse trucks, fire trucks, concrete mixers, and suction excavators. In American English, a commercial vehicle without a trailer or other articulation is formally a "straight truck" while one designed specifically to pull a trailer is not a truck but a "tractor".
+
+The majority of trucks currently in use are still powered by diesel engines, although small- to medium-size trucks with gasoline engines exist in the US, Canada, and Mexico. The market-share of electrically-powered trucks is growing rapidly, expected to reach 7% globally by 2027, and electric motive force already predominates among both the largest and smallest trucks. In the European Union, vehicles with a gross combination mass of up to 3.5 t (3.4 long tons; 3.9 short tons) are known as light commercial vehicles, and those over as large goods vehicles. </English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_UNIT_COURTESAN</Tag>
+        <English>Courtesan</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_UNIT_COURTESAN_PEDIA</Tag>
+        <English>Courtesan, in modern usage, is a euphemism for a "kept" mistress or prostitute, particularly one with wealthy, powerful, or influential clients. The term historically referred to a courtier, a person who attended the court of a monarch or other powerful person.
+
+In European feudal society, the court was the centre of government as well as the residence of the monarch, and social and political life were often completely mixed together. Prior to the Renaissance, courtesans served to convey information to visiting dignitaries, when servants could not be trusted. In Renaissance Europe, courtiers played an extremely important role in upper-class society. As it was customary during this time for royal couples to lead separate lives—commonly marrying simply to preserve bloodlines and to secure political alliances—men and women would often seek gratification and companionship from people living at court. In fact, the verb 'to court' originally meant "to be or reside at court", and later came to mean "to behave as a courtier" and then 'courtship', or "to pay amorous attention to somebody". The most intimate companion of a ruler was called the "favourite".
+
+In Renaissance usage, the Italian word cortigiana, feminine of cortigiano ("courtier") came to refer to a person who attends the court, and then to a well-educated and independent woman, eventually a trained artist or artisan of dance and singing, especially one associated with wealthy, powerful, or upper-class society who was given luxuries and status in exchange for entertainment and companionship. The word was borrowed by English from Italian through the French form courtisane during the 16th century, especially associated to the meaning of donna di palazzo.
+
+A male figure comparable to the courtesan was the Italian cicisbeo, the French chevalier servant, the Spanish cortejo or estrecho.
+
+The courtesans of East Asia, particularly those of the Japanese empire, held a different social role than that of their European counterparts. Examples of Japanese courtesans included the oiran class, who were more focused on the aspect of entertainment than European courtesans.
+
+Courtesans of ancient India known as ganikas were the center of city life. According to historian Sanjay K. Gautam, the courtesan in India was "a symbol of both sexual-erotic and aesthetic pleasure".</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_UNIT_COURTESAN_STRATEGY</Tag>
+        <English>Courtesans are espionage units available for Deciever leaders only. It has access to special promotions not available to other espionage units.</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_UNIT_BREAD_PIT_EXECUTIVE</Tag>
+        <English>Bread Pit Executive</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_UNIT_FISHDOM_EXECUTIVE</Tag>
+        <English>Fishdom Executive</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_UNIT_OYSTER_WORLD_EXECUTIVE</Tag>
+        <English>Oyster World Executive</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_UNIT_MEATING_PLACE_EXECUTIVE</Tag>
+        <English>Meeting Place Executive</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_UNIT_HARDWEAR_EXECUTIVE</Tag>
+        <English>HardWear Executive</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_UNIT_WIS_DOME_EXECUTIVE</Tag>
+        <English>Wis-Dome Executive</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_UNIT_MR_TEA_EXECUTIVE</Tag>
+        <English>Mr. Tea Executive</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_UNIT_PPP_EXECUTIVE</Tag>
+        <English>Prancing Pony Pubs Executive</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_UNIT_GAIA_BP_EXECUTIVE</Tag>
+        <English>Gaia Bio Products Executive</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_UNIT_SKYBORNE_EXECUTIVE</Tag>
+        <English>Skyborne Executive</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_UNIT_SVENSGAARD_EXECUTIVE</Tag>
+        <English>Svensgaard Executive</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_UNIT_PANZER_EXECUTIVE</Tag>
+        <English>General Panzer Executive</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_UNIT_LUTTINEN_EXECUTIVE</Tag>
+        <English>Luttinen Cybernetics Executive</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_UNIT_MORGAN_EXECUTIVE</Tag>
+        <English>Morgan Energetics Executive</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_UNIT_FERROUS_EXECUTIVE</Tag>
+        <English>Ferrous Corp Executive</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_UNIT_OCTAN_EXECUTIVE</Tag>
+        <English>Octan Executive</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_UNIT_GIRLSFRIEND_EXECUTIVE</Tag>
+        <English>GirlsFriend Executive</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_UNIT_RELIQUARIA_EXECUTIVE</Tag>
+        <English>Reliquaria Executive</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_UNIT_CIVITALIS_EXECUTIVE</Tag>
+        <English>Civitalis Executive</English>
+    </TEXT>
+	<TEXT>
+	  <Tag>TXT_KEY_UNIT_ONLY_DEFENSIVE_EXCEPT</Tag>
+	  <English>[ICON_BULLET]Can Only Attack %s1</English>
+	</TEXT>
+<!--
+    <TEXT>
+        <Tag>______</Tag>
+        <English>_____</English>
+    </TEXT>
+-->
+</Civ4GameText>

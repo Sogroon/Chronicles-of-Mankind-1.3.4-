@@ -1,0 +1,16 @@
+<?xml version="1.0"?>
+<!-- Sid Meier's Civilization 4 Beyond the Sword -->
+<!-- Modified by the Civ Gold Team -->
+<!-- -->
+<Civ4ArtDefines xmlns="x-schema:Cockacoeske_CIV4ArtDefinesSchema.xml">
+	<LeaderheadArtInfos>
+		<LeaderheadArtInfo>
+			<Type>ART_DEF_LEADER_PINE_LEAF</Type>
+			<Button>Art/Pine_Leaf/Pine_Leaf.dds</Button>
+			<NIF>Art/Pine_Leaf/hatshepsut.nif</NIF>
+			<KFM>Art/Pine_Leaf/hatshepsut.kfm</KFM>
+			<NoShaderNIF>Art/Pine_Leaf/hatshepsut.nif</NoShaderNIF>
+			<BackgroundKFM>Art/Pine_Leaf/hatshepsut_bg.kfm</BackgroundKFM>
+		</LeaderheadArtInfo>
+	</LeaderheadArtInfos>
+</Civ4ArtDefines>

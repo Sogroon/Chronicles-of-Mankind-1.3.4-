@@ -1,0 +1,16 @@
+<?xml version="1.0"?>
+<!-- Sid Meier's Civilization 4 Beyond the Sword -->
+<!-- Modified by the Civ Gold Team -->
+<!-- -->
+<Civ4ArtDefines xmlns="x-schema:CIV4ArtDefinesSchema.xml">
+	<LeaderheadArtInfos>
+		<LeaderheadArtInfo>
+			<Type>ART_DEF_LEADER_MONGKUT</Type>
+			<Button>art/Mongkut/MongkutButton.dds</Button>
+			<NIF>art/Mongkut/Tachnechobrus.nif</NIF>
+			<KFM>art/Mongkut/Tachnechobrus.kfm</KFM>
+			<NoShaderNIF>art/Mongkut/Tachnechobrus.nif</NoShaderNIF>
+			<BackgroundKFM>art/Mongkut/Tachnechobrus_Background.kfm</BackgroundKFM>
+		</LeaderheadArtInfo>
+	</LeaderheadArtInfos>
+</Civ4ArtDefines>

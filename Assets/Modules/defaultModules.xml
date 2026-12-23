@@ -1,0 +1,7 @@
+<?xml version='1.0'?>
+<!-- This file contains a list of the default AND modules -->
+<root>
+    <module>Formations</module>
+    <module>Interface</module>
+    <module>Modern_flags</module>
+</root>

@@ -1,0 +1,18 @@
+<?xml version="1.0"?>
+<!-- edited with XMLSPY v2004 rel. 2 U (http://www.xmlspy.com) by Firaxis Games (Firaxis Games) -->
+<!-- Sid Meier's Civilization 4 -->
+<!-- Copyright Firaxis Games 2005 -->
+<!-- -->
+<!-- Leaderhead art path information -->
+<Civ4ArtDefines xmlns="x-schema:Brunhild_CIV4ArtDefinesSchema.xml">
+	<LeaderheadArtInfos>
+		<LeaderheadArtInfo>
+			<Type>ART_DEF_LEADER_BRUNHILD</Type>
+			<Button>Art/Leaderheads/Brunhild/brunhild.dds</Button>
+			<NIF>Art/Leaderheads/Brunhild/Brunhild.nif</NIF>
+			<KFM>Art/Leaderheads/Brunhild/ragnar_lodbrok.kfm</KFM>
+			<NoShaderNIF>Art/Leaderheads/Brunhild/Brunhild.nif</NoShaderNIF>
+			<BackgroundKFM>Art/Leaderheads/Brunhild/Pericles_BG.kfm</BackgroundKFM>
+		</LeaderheadArtInfo>
+	</LeaderheadArtInfos>
+</Civ4ArtDefines>

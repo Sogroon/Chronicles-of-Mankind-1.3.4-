@@ -1,0 +1,192 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Civ4GameText>
+    <TEXT>
+        <Tag>TXT_KEY_IMPROVEMENT_FISHING_COMMUNITY</Tag>
+        <English>Fishing Community</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_IMPROVEMENT_FISHING_COMMUNITY_PEDIA</Tag>
+        <English>When building a Fishing Community a Ferry route is also created that works just like a Tunnel.
+
+A fishing village is a village, usually located near a fishing ground, with an economy based on catching fish and harvesting seafood.</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_BUILD_FISHING_COMMUNITY</Tag>
+        <English>Build Fishing Community (with Ferry)</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_BUILD_FISHING_COMMUNITY_NO_FERRY</Tag>
+        <English>Build Fishing Community (without Ferry)</English>
+    </TEXT>
+
+
+    <TEXT>
+        <Tag>TXT_KEY_IMPROVEMENT_FISHING_VILLAGE</Tag>
+        <English>Fishing Village</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_IMPROVEMENT_FISHING_VILLAGE_PEDIA</Tag>
+        <English>When building a Fishing Village a Ferry route is also created that works just like a Tunnel.
+
+A fishing village is a village, usually located near a fishing ground, with an economy based on catching fish and harvesting seafood.</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_BUILD_FISHING_VILLAGE</Tag>
+        <English>Build Fishing Village (with Ferry)</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_BUILD_FISHING_VILLAGE_NO_FERRY</Tag>
+        <English>Build Fishing Village (without Ferry)</English>
+    </TEXT>
+
+
+    <TEXT>
+        <Tag>TXT_KEY_IMPROVEMENT_FISHING_TOWN</Tag>
+        <English>Fishing Town</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_IMPROVEMENT_FISHING_TOWN_PEDIA</Tag>
+        <English>When building a Fishing Town a Ferry route is also created that works just like a Tunnel.
+
+A fishing village is a village, usually located near a fishing ground, with an economy based on catching fish and harvesting seafood.</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_BUILD_FISHING_TOWN</Tag>
+        <English>Build Fishing Town (with Ferry)</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_BUILD_FISHING_TOWN_NO_FERRY</Tag>
+        <English>Build Fishing Town (with Ferry)</English>
+    </TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_GATHERING_FOOD</Tag>
+		<English>
+			<Text>Gathering [ICON_FOOD]</Text>
+		</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_GATHERING_HAMMERS</Tag>
+		<English>
+			<Text>Gathering [ICON_PRODUCTION]</Text>
+		</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_GATHERING_COMMERCE</Tag>
+		<English>
+			<Text>Gathering [ICON_COMMERCE]</Text>
+		</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_GATHERING_FINISH</Tag>
+		<English>
+			<Text>Finish Gathering</Text>
+		</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_IMPROVEMENT_SPECIALIST_HELP</Tag>
+		<English>
+			<Text>Free specialist in nearby city</Text>
+		</English>
+	</TEXT>
+
+	<TEXT>
+		<Tag>TXT_KEY_IMPROVEMENT_SUBURB</Tag>
+		<English>
+			<Text>Suburb</Text>
+		</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_IMPROVEMENT_SUBURB_PEDIA</Tag>
+		<English>
+			<Text>A suburb or suburban area is a mixed-use or residential area, existing either as part of a city or urban area or as a separate residential community within commuting distance of a city. Suburbs might have their political jurisdiction, especially in the United States, but this is not always the case, especially in the United Kingdom where suburbs are located within the administrative boundaries of cities. In most English-speaking countries, suburban areas are defined in contrast to central or inner-city areas, but in Australian English and South African English, suburb has become largely synonymous with what is called a "neighborhood" in other countries and the term extends to inner-city areas. In some areas, such as Australia, India, China, New Zealand, the United Kingdom, and parts of the United States and Canada, new suburbs are routinely annexed by adjacent cities. In others, such as Morocco, France, and much of the United States and Canada, many suburbs remain separate municipalities or are governed as part of a larger local government area such as a county. In the United States, beyond the suburbs are exurbs, or "exurban areas", with less density but linked to the metropolitan area economically and by commuters.
+
+Suburbs first emerged on a large scale in the 19th and 20th centuries as a result of improved rail and road transport, which led to an increase in commuting. In general, they have lower population densities than inner city neighborhoods within a metropolitan area, and most residents commute to central cities or other business districts; however, there are many exceptions, including industrial suburbs, planned communities, and satellite cities. Suburbs tend to proliferate around cities that have an abundance of adjacent flat land.</Text>
+		</English>
+	</TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_BUILD_TERRAFORM_COAST</Tag>
+        <English>Create a body of water</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_IMPROVEMENT_SEAFORT</Tag>
+        <English>Sea Fort</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_IMPROVEMENT_SEAFORT_PEDIA</Tag>
+        <English>A sea fort is (in its classic form) a fort completely surrounded by water by virtue of being off a coast. It may be a fortified island, built on a large part of an island or a tidal island, a construction built on the sea bed, or consist of steel towers erected on the seabed. The builders have sought to command a sea lane or block a potential landing place. Being surrounded by water impedes a land attack.</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_IMPROVEMENT_NAVAL_BASE</Tag>
+        <English>Naval Base</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_IMPROVEMENT_NAVAL_BASE_PEDIA</Tag>
+        <English>A naval base, navy base, or military port is a military base, where warships and naval ships are docked when they have no mission at sea or need to restock. Ships may also undergo repairs. Some naval bases are temporary homes to aircraft that usually stay on ships but are undergoing maintenance while the ship is in port.</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_IMPROVEMENT_AFF</Tag>
+        <English>Aquataic Forcefield</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_IMPROVEMENT_AFF_PEDIA</Tag>
+        <English>In speculative fiction, a force field, sometimes known as an energy shield, force shield, force bubble, defence shield or deflector shield, is a barrier made of things like energy, negative energy, dark energy, electromagnetic fields, gravitational fields, electric fields, quantum fields, plasma, particles, radiation, solid light, or pure force. It protects a person, area, or object from attacks or intrusions or even deflects energy attacks back at the attacker. This fictional technology is created as a field of energy without mass that acts as a wall, so that objects affected by the particular force relating to the field are unable to pass through the field and reach the other side, are deflected or destroyed. This concept has become a staple of many science-fiction works, so much that authors frequently do not even bother to explain or justify them to their readers, treating them almost as established fact and attributing whatever capabilities the plot requires. </English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_BUILD_SEA_FORT</Tag>
+        <English>Build Sea Fort</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_BUILD_NAVAL_BASE</Tag>
+        <English>Build Naval Base</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_BUILD_AFF</Tag>
+        <English>Build Aquataic Forcefield</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_BUILD_CREATE_ISLAND</Tag>
+        <English>Change water to land</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_IMPROVEMENT_CREATE_ISLAND_PEDIA</Tag>
+        <English>______</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_IMPROVEMENT_GPP_IN_CITY</Tag>
+        <English>in City</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_IMPROVEMENT_FREE_SPECIALIST_THRESHOLD</Tag>
+        <English>1/%d1 Free Specialist in City</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_IMPROVEMENT_REQUIRES_VICINITY</Tag>
+        <English>[ICON_BULLET]Buildable adjacent to: </English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_IMPROVEMENT_REQUIRES_UPGRADE</Tag>
+        <English>[ICON_BULLET]Buildable by upgrading: </English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_MISC_HELP_IMPROVEMENT_COMMERCE</Tag>
+        <English>+%d1%c2 from Improvements</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_IMPROVEMENT_PRESERVE</Tag>
+        <English>Nature Preserve</English>
+    </TEXT>
+
+<!--    <TEXT>
+        <Tag>_____</Tag>
+        <English>______</English>
+    </TEXT>
+    <TEXT>
+        <Tag>_____</Tag>
+        <English>______</English>
+    </TEXT>
+    <TEXT>
+        <Tag>_____</Tag>
+        <English>______</English>
+    </TEXT>-->
+
+</Civ4GameText>

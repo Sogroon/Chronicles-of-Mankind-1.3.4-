@@ -1,0 +1,16 @@
+<?xml version="1.0"?>
+<!-- Sid Meier's Civilization 4 Beyond the Sword -->
+<!-- Modified by the Civ Gold Team -->
+<!-- -->
+<Civ4ArtDefines xmlns="x-schema:Itzcoatl_CIV4ArtDefinesSchema.xml">
+	<LeaderheadArtInfos>
+		<LeaderheadArtInfo>
+			<Type>ART_DEF_LEADER_ITZCOATL</Type>
+			<Button>art/Itzcoatl/Itzcoatl.dds</Button>
+			<NIF>art/Itzcoatl/Arawak.nif</NIF>
+			<KFM>art/Itzcoatl/Arawak.kfm</KFM>
+			<NoShaderNIF>art/Itzcoatl/Arawak.nif</NoShaderNIF>
+			<BackgroundKFM>art/Itzcoatl/Arawak_BG.kfm</BackgroundKFM>
+		</LeaderheadArtInfo>
+	</LeaderheadArtInfos>
+</Civ4ArtDefines>

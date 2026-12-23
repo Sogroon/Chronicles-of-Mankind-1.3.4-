@@ -1,0 +1,2969 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Civ4GameText>
+    <TEXT>
+        <Tag>TXT_KEY_BONUS_ALCOHOL</Tag>
+        <English>Alcohol</English>
+        <French>Alcool</French>
+        <German>Alkohol</German>
+        <Polish>Alkohol</Polish>
+        <Russian>Алкоголь</Russian>
+        <Czech>Alkohol</Czech>
+        <Japanese>酒</Japanese>
+        <Korean>술</Korean>
+        <Brazilian>Álcool</Brazilian>
+        <Danish>Alkohol</Danish>
+        <Italian>Alcol</Italian>
+        <Arabic>كحول</Arabic>
+        <Greek>Αλκοόλ</Greek>
+        <Bulgarian>Алкохол</Bulgarian>
+        <Portuguese>Álcool</Portuguese>
+        <ChineseSimp>烈酒</ChineseSimp>
+        <Turkish>Alkol</Turkish>
+        <Ukrainian>Алкоголь</Ukrainian>
+        <Hungarian>Alkohol</Hungarian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_BONUS_ALUMINUM</Tag>
+        <English>Aluminum</English>
+        <French>
+            <Text>Aluminium</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </French>
+        <German>
+            <Text>Aluminium</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </German>
+        <Italian>
+            <Text>Alluminio</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Italian>
+        <Spanish>
+            <Text>Aluminio</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Spanish>
+        <Finnish>alumiini:alumiinin:alumiinia</Finnish>
+        <Hungarian>Alumínium</Hungarian>
+        <Polish>Aluminium</Polish>
+        <Russian>Алюминий:Алюминий:Алюминия:Алюминием:Алюминию</Russian>
+        <Czech>Hliník</Czech>
+        <Japanese>アルミニウム</Japanese>
+        <Korean>알루미늄</Korean>
+        <ChineseSimp>铝</ChineseSimp>
+        <Portuguese>
+            <Text>Alumínio</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Portuguese>
+        <Brazilian>Alumínio</Brazilian>
+        <Danish>Aluminium</Danish>
+        <Arabic>الألومنيوم</Arabic>
+        <Catalan>Alumini</Catalan>
+        <Greek>Αλουμίνιο</Greek>
+        <Bulgarian>Алуминий</Bulgarian>
+        <Turkish>Aluminyum</Turkish>
+        <Ukrainian>Алюміній</Ukrainian>
+        <Dutch>Aluminium</Dutch>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_BONUS_AMMO</Tag>
+        <English>Ammunition</English>
+        <French>
+            <Text>Munitions</Text>
+            <Gender>Female</Gender>
+            <Plural>1</Plural>
+        </French>
+        <German>Munition</German>
+        <Polish>Amunicja</Polish>
+        <Russian>Боеприпасы</Russian>
+        <Czech>Střelivo</Czech>
+        <Japanese>弾薬</Japanese>
+        <Korean>탄약</Korean>
+        <Spanish>Municiones</Spanish>
+        <Brazilian>Munições</Brazilian>
+        <Arabic>الألومنيوم</Arabic>
+        <Bulgarian>Амуниции</Bulgarian>
+        <Italian>Munizioni</Italian>
+        <Portuguese>Munições</Portuguese>
+        <ChineseSimp>弹药</ChineseSimp>
+        <Greek>Πυρομαχικά</Greek>
+        <Turkish>Cephane</Turkish>
+        <Ukrainian>Боєприпаси</Ukrainian>
+        <Dutch>Munitie</Dutch>
+        <Hungarian>Lőszer</Hungarian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_BONUS_ANCIENTTEMPLE</Tag>
+        <English>Ancient Relics</English>
+        <French>
+            <Text>Reliques anciennes</Text>
+            <Gender>Female</Gender>
+            <Plural>1</Plural>
+        </French>
+        <German>Antike Ruinen</German>
+        <Polish>Staroëytne Relikty</Polish>
+        <Russian>Античный храм</Russian>
+        <Czech>Starobylé trosky</Czech>
+        <Japanese>古代寺院</Japanese>
+        <Korean>고대 유물</Korean>
+        <Spanish>Reliquias antiguas</Spanish>
+        <Brazilian>Relíquias Antigas</Brazilian>
+        <Danish>Gamle relikvier</Danish>
+        <Arabic>الآثار القديمة</Arabic>
+        <Bulgarian>Древни реликви</Bulgarian>
+        <Italian>Antiche reliquie</Italian>
+        <Portuguese>Relíquias Antigas</Portuguese>
+        <ChineseSimp>古代遗迹</ChineseSimp>
+        <Greek>Αρχαία απομεινάρια</Greek>
+        <Turkish>Antik Kalıntılar</Turkish>
+        <Ukrainian>Стародавні реліквії</Ukrainian>
+        <Dutch>oude relikwieën</Dutch>
+        <Hungarian>Ősi ereklyék</Hungarian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_BONUS_APPLE</Tag>
+        <English>Apple</English>
+        <French>Pommes</French>
+        <German>Apfel</German>
+        <Finnish>Omena</Finnish>
+        <Polish>Jabłka</Polish>
+        <Russian>Яблоки</Russian>
+        <Czech>Jablko</Czech>
+        <Japanese>リンゴ</Japanese>
+        <Korean>사과</Korean>
+        <Spanish>Manzana</Spanish>
+        <Brazilian>Maçã</Brazilian>
+        <Danish>Æble</Danish>
+        <Italian>Mela:Mele</Italian>
+        <Arabic>تفاح</Arabic>
+        <Bulgarian>Ябълка</Bulgarian>
+        <Portuguese>Maçã</Portuguese>
+        <ChineseSimp>苹果</ChineseSimp>
+        <Greek>Μήλο</Greek>
+        <Turkish>Elma</Turkish>
+        <Ukrainian>Яблука</Ukrainian>
+        <Dutch>Appel</Dutch>
+        <Hungarian>Alma</Hungarian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_BONUS_AVAILABLE_PLAYER</Tag>
+        <English>[SPACE](%s2_player has %d1_num_bonus)[SPACE]</English>
+        <French>[SPACE](%s2_player a %d1_num_bonus)[SPACE]</French>
+        <German>[SPACE](%s2_player hat %d1_num_bonus)[SPACE]</German>
+        <Italian>[SPACE](%s2_player possiede %d1_num_bonus)[SPACE]</Italian>
+        <Spanish>[SPACE](%s2_player tiene %d1_num_bonus)[SPACE]</Spanish>
+        <Hungarian>[SPACE](%s2_player %d1_num_bonus plusszal rendelkezik)[SPACE]</Hungarian>
+        <Polish>[SPACE](%s2_player ma %d1_num_bonus)[SPACE]</Polish>
+        <Russian>[SPACE](%s2_player получает %d1_num_bonus)[SPACE]</Russian>
+        <Czech>[SPACE](%s2_player má %d1_num_bonus)[SPACE]</Czech>
+        <Japanese>[SPACE]（%s2_playerには%d1_num_bonus）[SPACE]</Japanese>
+        <Korean>[SPACE](%s2_player에 %d1_num_bonus)[SPACE]</Korean>
+        <ChineseSimp>[SPACE](%s2_player拥有%d1_num_bonus)[SPACE]</ChineseSimp>
+        <Brazilian>[SPACE](%s2_player possui %d1_num_bonus)[SPACE]</Brazilian>
+        <Portuguese>[SPACE](%s2_player possui %d1_num_bonus)[SPACE]</Portuguese>
+        <Greek>[SPACE](%s2_player έχει %d1_num_bonus)[SPACE]</Greek>
+        <Turkish>[SPACE](%s2_player %d1_num_bonus sahip) [SPACE]</Turkish>
+        <Ukrainian>[SPACE](%s2_player має %d1_num_bonus)[SPACE]</Ukrainian>
+        <Dutch>[SPACE](%s2_player heeft %d1_num_bonus)[SPACE]</Dutch>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_BONUS_BANANA</Tag>
+        <English>Banana</English>
+        <French>
+            <Text>Banane</Text>
+            <Gender>Female</Gender>
+            <Plural>0</Plural>
+        </French>
+        <German>
+            <Text>Banane</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </German>
+        <Italian>
+            <Text>Banana:Banane</Text>
+            <Gender>Female</Gender>
+            <Plural>0:1</Plural>
+        </Italian>
+        <Spanish>
+            <Text>Plátanos</Text>
+            <Gender>Male</Gender>
+            <Plural>1</Plural>
+        </Spanish>
+        <Finnish>banaani:banaanin:banaania</Finnish>
+        <Hungarian>Banán</Hungarian>
+        <Polish>Banany</Polish>
+        <Russian>Бананы:Бананы:Бананов:Бананами:Бананам</Russian>
+        <Czech>Banán</Czech>
+        <Japanese>バナナ</Japanese>
+        <Korean>바나나</Korean>
+        <ChineseSimp>香蕉</ChineseSimp>
+        <Danish>Banan</Danish>
+        <Arabic>موز</Arabic>
+        <Catalan>Plàtans</Catalan>
+        <Bulgarian>Банан</Bulgarian>
+        <Greek>Μπανάνα</Greek>
+        <Turkish>Muz</Turkish>
+        <Ukrainian>Банани</Ukrainian>
+        <Dutch>Banaan</Dutch>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_BONUS_BAUXITE</Tag>
+        <English>Bauxite ore</English>
+        <French>Bauxite</French>
+        <German>Bauxit-Erz</German>
+        <Polish>Boksyt</Polish>
+        <Russian>Бокситовая руда</Russian>
+        <Czech>Bauxitová ruda</Czech>
+        <Japanese>ボーキサイト鉱石</Japanese>
+        <Korean>보크사이트 광석</Korean>
+        <Spanish>Minerales de bauxita</Spanish>
+        <Brazilian>Minério de Bauxita</Brazilian>
+        <Danish>Bauxit sten</Danish>
+        <Arabic>خام البوكسيت</Arabic>
+        <Italian>Minerale di bauxite</Italian>
+        <Portuguese>Minério de Bauxita</Portuguese>
+        <ChineseSimp>铝土矿</ChineseSimp>
+        <Greek>Ορυκτός βωξίτης</Greek>
+        <Turkish>Boksit Cevheri</Turkish>
+        <Ukrainian>Бокситова руда</Ukrainian>
+        <Dutch>Bauxieterts</Dutch>
+        <Hungarian>Bauxitérc</Hungarian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_BONUS_BAUXITE_NEW</Tag>
+        <English>Bauxite</English>
+        <Polish>Boksyt</Polish>
+        <German>Bauxit</German>
+        <Czech>Bauxit</Czech>
+        <Spanish>Bauxita</Spanish>
+        <Brazilian>Bauxita</Brazilian>
+        <Danish>Bauxit</Danish>
+        <Korean>보크사이트</Korean>
+        <Arabic>بوكسيت</Arabic>
+        <Portuguese>Bauxita</Portuguese>
+        <Russian>Бокситы</Russian>
+        <ChineseSimp>铝土</ChineseSimp>
+        <Greek>Βωξίτης</Greek>
+        <Turkish>Boksit</Turkish>
+        <Ukrainian>Боксити</Ukrainian>
+        <Dutch>Bauxiet</Dutch>
+        <Hungarian>Bauxit</Hungarian>
+        <Japanese>ボーキサイト</Japanese>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_BONUS_BIOFUEL</Tag>
+        <English>Biofuel</English>
+        <French>Biocarburant</French>
+        <German>Biotreibstoff</German>
+        <Polish>Biopaliwo</Polish>
+        <Russian>Биотопливо</Russian>
+        <Czech>Biopalivo</Czech>
+        <Korean>바이오연료</Korean>
+        <Spanish>Biocombustibles</Spanish>
+        <Brazilian>Biocombustível</Brazilian>
+        <Danish>Biobrændstof</Danish>
+        <Italian>Biocarburante</Italian>
+        <Arabic>الوقود الحيوي</Arabic>
+        <Bulgarian>Биогориво</Bulgarian>
+        <Portuguese>Biocombustível</Portuguese>
+        <ChineseSimp>生物燃料</ChineseSimp>
+        <Greek>Βιοκαύσιμα</Greek>
+        <Turkish>Biyoyakıt</Turkish>
+        <Ukrainian>Біопаливо</Ukrainian>
+        <Dutch>Biologische brandstof</Dutch>
+        <Hungarian>Bioüzemanyag</Hungarian>
+        <Japanese>バイオ燃料</Japanese>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_BONUS_CANNABIS</Tag>
+        <English>Cannabis</English>
+        <French>
+            <Text>Chanvre</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </French>
+        <German>
+            <Text>Hanf</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </German>
+        <Italian>
+            <Text>Canapa</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Italian>
+        <Spanish>
+            <Text>Canamo</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Spanish>
+        <Polish>Konopie</Polish>
+        <Russian>Конопля</Russian>
+        <Czech>Konopí</Czech>
+        <Japanese>麻</Japanese>
+        <Korean>삼</Korean>
+        <Brazilian>Cânhamo</Brazilian>
+        <Danish>Hamp</Danish>
+        <Arabic>قنب</Arabic>
+        <Portuguese>Cânhamo</Portuguese>
+        <ChineseSimp>麻</ChineseSimp>
+        <Greek>Κάνναβη</Greek>
+        <Turkish>Kenevir</Turkish>
+        <Ukrainian>Конопля</Ukrainian>
+        <Dutch>Hennep</Dutch>
+        <Hungarian>Kender</Hungarian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_BONUS_CEMENT</Tag>
+        <English>Cement</English>
+        <French>Ciment</French>
+        <German>Zement</German>
+        <Russian>Цемент</Russian>
+        <Japanese>セメント</Japanese>
+        <Korean>시멘트</Korean>
+        <Spanish>Cemento</Spanish>
+        <Brazilian>Cimento</Brazilian>
+        <Italian>Cemento</Italian>
+        <Arabic>أسمنت</Arabic>
+        <Bulgarian>Цимент</Bulgarian>
+        <Portuguese>Cimento</Portuguese>
+        <ChineseSimp>水泥</ChineseSimp>
+        <Greek>Τσιμέντο</Greek>
+        <Turkish>Çimento</Turkish>
+        <Ukrainian>Цемент</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_BONUS_CHEMICALS</Tag>
+        <English>Chemicals</English>
+        <French>
+            <Text>Produits chimiques</Text>
+            <Gender>Male</Gender>
+            <Plural>1</Plural>
+        </French>
+        <German>Chemikalien</German>
+        <Polish>Chemikalia</Polish>
+        <Russian>Химикаты</Russian>
+        <Czech>Chemikálie</Czech>
+        <Korean>화학 약품</Korean>
+        <Spanish>Productos químicos</Spanish>
+        <Brazilian>Produtos Químicos</Brazilian>
+        <Danish>Kemikalier</Danish>
+        <Arabic>المواد الكيميائية</Arabic>
+        <Bulgarian>Химикали</Bulgarian>
+        <Italian>Sostanze chimiche</Italian>
+        <Portuguese>Produtos Químicos</Portuguese>
+        <ChineseSimp>化学品</ChineseSimp>
+        <Greek>Χημικά</Greek>
+        <Turkish>Kimyasallar</Turkish>
+        <Ukrainian>Хімікати</Ukrainian>
+        <Dutch>Chemicaliën</Dutch>
+        <Hungarian>Vegyszerek</Hungarian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_BONUS_CLAM</Tag>
+        <English>Clam</English>
+        <French>
+            <Text>Coquillage</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </French>
+        <German>
+            <Text>Muschel</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </German>
+        <Italian>
+            <Text>Mollusco:Molluschi</Text>
+            <Gender>Male</Gender>
+            <Plural>0:1</Plural>
+        </Italian>
+        <Spanish>
+            <Text>Almejas</Text>
+            <Gender>Female</Gender>
+            <Plural>1</Plural>
+        </Spanish>
+        <Finnish>simpukka:simpukan:simpukkaa</Finnish>
+        <Hungarian>Kagyló</Hungarian>
+        <Polish>Małëe</Polish>
+        <Russian>Моллюски:Моллюски:Моллюсков:Моллюсками:Моллюскам</Russian>
+        <Czech>Škeble</Czech>
+        <Japanese>貝</Japanese>
+        <Korean>조개</Korean>
+        <ChineseSimp>蛤蜊</ChineseSimp>
+        <Portuguese>
+            <Text>Ostras</Text>
+            <Gender>Female</Gender>
+            <Plural>1</Plural>
+        </Portuguese>
+        <Brazilian>Ostras</Brazilian>
+        <Danish>Musling</Danish>
+        <Arabic>الكتوم</Arabic>
+        <Catalan>Cloïsses</Catalan>
+        <Bulgarian>Мида</Bulgarian>
+        <Greek>Οστρακοειδές</Greek>
+        <Turkish>Midye</Turkish>
+        <Ukrainian>Молюски</Ukrainian>
+        <Dutch>Mossel</Dutch>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_BONUS_COAL</Tag>
+        <English>Coal</English>
+        <French>
+            <Text>Charbon</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </French>
+        <German>
+            <Text>Kohle</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </German>
+        <Italian>
+            <Text>Carbone</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Italian>
+        <Spanish>
+            <Text>Carbón</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Spanish>
+        <Finnish>hiili:hiilen:hiiltä</Finnish>
+        <Hungarian>Szén</Hungarian>
+        <Polish>Węgiel</Polish>
+        <Russian>Уголь:Уголь:Угля:Углем:Углю</Russian>
+        <Czech>Uhlí</Czech>
+        <Japanese>石炭</Japanese>
+        <Korean>석탄</Korean>
+        <ChineseSimp>煤炭</ChineseSimp>
+        <Portuguese>
+            <Text>Carvão</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Portuguese>
+        <Brazilian>Carvão</Brazilian>
+        <Danish>Kul</Danish>
+        <Arabic>الفحم</Arabic>
+        <Catalan>Carbó</Catalan>
+        <Bulgarian>Въглища</Bulgarian>
+        <Greek>Άνθρακας</Greek>
+        <Dutch>Steenkool</Dutch>
+        <Turkish>Kömür</Turkish>
+        <Ukrainian>Вугілля</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_BONUS_COFFEE</Tag>
+        <English>Coffee</English>
+        <French>
+            <Text>Café</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </French>
+        <German>
+            <Text>Kaffee</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </German>
+        <Italian>
+            <Text>Caffè</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Italian>
+        <Spanish>
+            <Text>Cafe</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Spanish>
+        <Polish>Kawa</Polish>
+        <French>
+            <Text>Café</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </French>
+        <Russian>Кофе</Russian>
+        <Czech>Káva</Czech>
+        <Japanese>コーヒー</Japanese>
+        <Korean>커피</Korean>
+        <Brazilian>Café</Brazilian>
+        <Danish>Kaffe</Danish>
+        <Arabic>قهوة</Arabic>
+        <Bulgarian>Кафе</Bulgarian>
+        <Portuguese>Café</Portuguese>
+        <ChineseSimp>咖啡</ChineseSimp>
+        <Greek>Καφές</Greek>
+        <Turkish>Kahve</Turkish>
+        <Ukrainian>Кава</Ukrainian>
+        <Dutch>Koffie</Dutch>
+        <Hungarian>Kávé</Hungarian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_BONUS_COPPER</Tag>
+        <English>Copper</English>
+        <French>
+            <Text>Cuivre</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </French>
+        <German>
+            <Text>Kupfer</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </German>
+        <Italian>
+            <Text>Rame</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Italian>
+        <Spanish>
+            <Text>Cobre</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Spanish>
+        <Finnish>kupari:kuparin:kuparia</Finnish>
+        <Hungarian>Réz</Hungarian>
+        <Polish>Miedé</Polish>
+        <Russian>Медь:Медь:Меди:Медью:Меди</Russian>
+        <Czech>Měď</Czech>
+        <Japanese>銅</Japanese>
+        <Korean>구리</Korean>
+        <ChineseSimp>铜</ChineseSimp>
+        <Portuguese>
+            <Text>Cobre</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Portuguese>
+        <Brazilian>Cobre</Brazilian>
+        <Danish>Kobber</Danish>
+        <Arabic>النحاس</Arabic>
+        <Catalan>Coure</Catalan>
+        <Bulgarian>Мед</Bulgarian>
+        <Greek>Χαλκός</Greek>
+        <Turkish>Bakır</Turkish>
+        <Ukrainian>Мідь</Ukrainian>
+        <Dutch>Koper</Dutch>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_BONUS_CORN</Tag>
+        <English>Corn</English>
+        <French>
+            <Text>Maïs</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </French>
+        <German>
+            <Text>Mais</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </German>
+        <Italian>
+            <Text>Granoturco</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Italian>
+        <Spanish>
+            <Text>Maíz</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Spanish>
+        <Finnish>maissi:maissin:maissia</Finnish>
+        <Hungarian>Kukorica</Hungarian>
+        <Polish>Kukurydza</Polish>
+        <Russian>Кукуруза:Кукурузу:Кукурузы:Кукурузой:Кукурузе</Russian>
+        <Czech>Kukuřice</Czech>
+        <Japanese>トウモロコシ</Japanese>
+        <Korean>옥수수</Korean>
+        <ChineseSimp>玉米</ChineseSimp>
+        <Portuguese>
+            <Text>Milho</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Portuguese>
+        <Brazilian>Milho</Brazilian>
+        <Danish>Majs</Danish>
+        <Arabic>الذرة</Arabic>
+        <Catalan>Blat de moro</Catalan>
+        <Bulgarian>Царевица</Bulgarian>
+        <Greek>Καλαμπόκι</Greek>
+        <Turkish>Mısır</Turkish>
+        <Ukrainian>Кукурудза</Ukrainian>
+        <Dutch>Maïs</Dutch>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_BONUS_COTTON</Tag>
+        <English>Cotton</English>
+        <French>
+            <Text>Coton</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </French>
+        <German>
+            <Text>Baumwolle</Text>
+            <Gender>Female</Gender>
+            <Plural>0</Plural>
+        </German>
+        <Italian>
+            <Text>Cotone</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Italian>
+        <Spanish>
+            <Text>Algodon</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Spanish>
+        <Polish>Bawełna</Polish>
+        <Russian>Хлопок</Russian>
+        <Czech>Bavlna</Czech>
+        <Japanese>綿</Japanese>
+        <Korean>면</Korean>
+        <Brazilian>Algodão</Brazilian>
+        <Danish>Bomuld</Danish>
+        <Arabic>القطن</Arabic>
+        <Bulgarian>Памук</Bulgarian>
+        <Portuguese>Algodão</Portuguese>
+        <ChineseSimp>棉花</ChineseSimp>
+        <Greek>Βαμβάκι</Greek>
+        <Turkish>Pamuk</Turkish>
+        <Ukrainian>Бавовна</Ukrainian>
+        <Dutch>Katoen</Dutch>
+        <Hungarian>Pamut</Hungarian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_BONUS_COW</Tag>
+        <English>Cow</English>
+        <French>
+            <Text>Bovins</Text>
+            <Gender>Male</Gender>
+            <Plural>1</Plural>
+        </French>
+        <German>
+            <Text>Kuh</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </German>
+        <Italian>
+            <Text>Bovino:Bovini</Text>
+            <Gender>Male</Gender>
+            <Plural>0:1</Plural>
+        </Italian>
+        <Spanish>
+            <Text>Reses</Text>
+            <Gender>Female</Gender>
+            <Plural>1</Plural>
+        </Spanish>
+        <Finnish>nauta:naudan:nautaa</Finnish>
+        <Hungarian>Szarvasmarha</Hungarian>
+        <Polish>Krowy</Polish>
+        <Russian>Коровы:Коров:Коров:Коровами:Коровам</Russian>
+        <Czech>Kráva</Czech>
+        <Japanese>牛</Japanese>
+        <Korean>소</Korean>
+        <ChineseSimp>牛群</ChineseSimp>
+        <Portuguese>
+            <Text>Vacas</Text>
+            <Gender>Male</Gender>
+            <Plural>1</Plural>
+        </Portuguese>
+        <Brazilian>Vacas</Brazilian>
+        <Danish>Køer</Danish>
+        <Arabic>بقر</Arabic>
+        <Catalan>Vaques</Catalan>
+        <Bulgarian>Крава</Bulgarian>
+        <Greek>Αγελάδα</Greek>
+        <Turkish>İnek</Turkish>
+        <Ukrainian>Корови</Ukrainian>
+        <Dutch>Koe</Dutch>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_BONUS_CRAB</Tag>
+        <English>Crab</English>
+        <French>
+            <Text>Crabe</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </French>
+        <German>
+            <Text>Krabbe</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </German>
+        <Italian>
+            <Text>Crostaceo:Crostacei</Text>
+            <Gender>Male</Gender>
+            <Plural>0:1</Plural>
+        </Italian>
+        <Spanish>
+            <Text>Cangrejos</Text>
+            <Gender>Male</Gender>
+            <Plural>1</Plural>
+        </Spanish>
+        <Finnish>rapu:ravun:rapua</Finnish>
+        <Hungarian>Rák</Hungarian>
+        <Polish>Kraby</Polish>
+        <Russian>Крабы:Крабов:Крабов:Крабами:Крабам</Russian>
+        <Czech>Krab</Czech>
+        <Japanese>蟹</Japanese>
+        <Korean>게</Korean>
+        <ChineseSimp>螃蟹</ChineseSimp>
+        <Portuguese>
+            <Text>Caranguejos</Text>
+            <Gender>Male</Gender>
+            <Plural>1</Plural>
+        </Portuguese>
+        <Brazilian>Caranguejos</Brazilian>
+        <Danish>Krabbe</Danish>
+        <Arabic>سرطان البحر</Arabic>
+        <Catalan>Crancs</Catalan>
+        <Bulgarian>Рак</Bulgarian>
+        <Greek>Καβούρι</Greek>
+        <Turkish>Yengeç</Turkish>
+        <Ukrainian>Краби</Ukrainian>
+        <Dutch>Krab</Dutch>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_BONUS_DEER</Tag>
+        <English>Deer</English>
+        <French>
+            <Text>Cervidés</Text>
+            <Gender>Male</Gender>
+            <Plural>1</Plural>
+        </French>
+        <German>
+            <Text>Wild</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </German>
+        <Italian>
+            <Text>Cervo:Cervi</Text>
+            <Gender>Male</Gender>
+            <Plural>0:1</Plural>
+        </Italian>
+        <Spanish>
+            <Text>Ciervos</Text>
+            <Gender>Male</Gender>
+            <Plural>1</Plural>
+        </Spanish>
+        <Finnish>kauris:kauriin:kaurista</Finnish>
+        <Hungarian>Szarvas</Hungarian>
+        <Polish>Jelenie</Polish>
+        <Russian>Олени:Оленей:Оленей:Оленями:Оленям</Russian>
+        <Czech>Vysoká zvěř</Czech>
+        <Japanese>鹿</Japanese>
+        <Korean>사슴</Korean>
+        <ChineseSimp>野鹿</ChineseSimp>
+        <Portuguese>
+            <Text>Cervos</Text>
+            <Gender>Male</Gender>
+            <Plural>1</Plural>
+        </Portuguese>
+        <Brazilian>Cervos</Brazilian>
+        <Danish>Rådyr</Danish>
+        <Arabic>الغزلان</Arabic>
+        <Catalan>Cérvols</Catalan>
+        <Bulgarian>Елен</Bulgarian>
+        <Greek>Ελάφι</Greek>
+        <Turkish>Geyik</Turkish>
+        <Ukrainian>Олені</Ukrainian>
+        <Dutch>Hert</Dutch>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_BONUS_DIESEL</Tag>
+        <English>Oil Products</English>
+        <French>
+            <Text>Produits pétroliers</Text>
+            <Gender>Male</Gender>
+            <Plural>1</Plural>
+        </French>
+        <German>Ölprodukte</German>
+        <Polish>Produkty Naftowe</Polish>
+        <French>
+            <Text>Produits pétroliers</Text>
+            <Gender>Male</Gender>
+            <Plural>1</Plural>
+        </French>
+        <Russian>Нефтепродукты</Russian>
+        <Czech>Ropné produkty</Czech>
+        <Japanese>石油製品</Japanese>
+        <Korean>기름생산물</Korean>
+        <Spanish>Productos derivados del petróleo</Spanish>
+        <Brazilian>Produtos de Petróleo</Brazilian>
+        <Danish>Olieprodukter</Danish>
+        <Arabic>منتجات النفط</Arabic>
+        <Bulgarian>Петролни продукти</Bulgarian>
+        <Portuguese>Produtos de Petróleo</Portuguese>
+        <Italian>Prodotti oleosi</Italian>
+        <ChineseSimp>石油制品</ChineseSimp>
+        <Greek>Προϊόντα πετρελαίου</Greek>
+        <Turkish>Petrol Ürünleri</Turkish>
+        <Ukrainian>Нафтопродукти</Ukrainian>
+        <Dutch>Olieproducten</Dutch>
+        <Hungarian>Olajtermékek</Hungarian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_BONUS_DRAMA</Tag>
+        <English>Hit Musicals</English>
+        <French>
+            <Text>Comédies musicales</Text>
+            <Gender>Male</Gender>
+            <Plural>1</Plural>
+        </French>
+        <German>
+            <Text>Musicals</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </German>
+        <Italian>
+            <Text>Musical di successo</Text>
+            <Gender>Male</Gender>
+            <Plural>1</Plural>
+        </Italian>
+        <Spanish>
+            <Text>Musicales de éxito</Text>
+            <Gender>Male</Gender>
+            <Plural>1</Plural>
+        </Spanish>
+        <Finnish>menestysmusikaali:menestysmusikaalin:menestysmusikaalia</Finnish>
+        <Hungarian>Sikeres musicalek</Hungarian>
+        <Polish>Przeboje Operowe</Polish>
+        <Russian>Популярные мюзиклы:Популярные мюзиклы:Популярных мюзиклов:Популярными мюзиклами:Популярным мюзиклам</Russian>
+        <Czech>Divadelní hity</Czech>
+        <Japanese>ヒットミュージカル</Japanese>
+        <Korean>인기 뮤지컬</Korean>
+        <ChineseSimp>热门音乐剧</ChineseSimp>
+        <Portuguese>
+            <Text>Musicais</Text>
+            <Gender>Male</Gender>
+            <Plural>1</Plural>
+        </Portuguese>
+        <Brazilian>Musicais</Brazilian>
+        <Danish>Hit Musicaller</Danish>
+        <Catalan>Musicals d'èxit</Catalan>
+        <Arabic>أحسن الأغاني</Arabic>
+        <Greek>Μουσικές επιτυχίες</Greek>
+        <Turkish>Hit Müzikler</Turkish>
+        <Ukrainian>Найкращі мюзикли</Ukrainian>
+        <Dutch>Succesmusicals</Dutch>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_BONUS_DURASTEEL</Tag>
+        <English>Durasteel</English>
+        <Ukrainian>Дюрасталь</Ukrainian>
+        <Italian>Duracciaio</Italian>
+        <Korean>듀라스틸</Korean>
+        <Russian>Дюрасталь</Russian>
+        <Arabic>حديد مقوى</Arabic>
+        <Greek>Σκληρατσάλι</Greek>
+        <Polish>Durastal</Polish>
+        <Hungarian>Duracél</Hungarian>
+        <ChineseSimp>耐用钢</ChineseSimp>
+        <German>Durastahl</German>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_BONUS_DYE</Tag>
+        <English>Dye</English>
+        <French>
+            <Text>Teinture</Text>
+            <Gender>Female</Gender>
+            <Plural>0</Plural>
+        </French>
+        <German>
+            <Text>Färbemittel</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </German>
+        <Italian>
+            <Text>Tintura</Text>
+            <Gender>Female</Gender>
+            <Plural>0</Plural>
+        </Italian>
+        <Spanish>
+            <Text>Tintura</Text>
+            <Gender>Female</Gender>
+            <Plural>0</Plural>
+        </Spanish>
+        <Finnish>väri:värin:väriä</Finnish>
+        <Hungarian>Festék</Hungarian>
+        <Polish>Barwniki</Polish>
+        <Russian>Краситель:Краситель:Красителя:Красителем:Красителю</Russian>
+        <Czech>Barvivo</Czech>
+        <Japanese>染料</Japanese>
+        <Korean>염료</Korean>
+        <ChineseSimp>染料</ChineseSimp>
+        <Portuguese>
+            <Text>Tintura</Text>
+            <Gender>Female</Gender>
+            <Plural>0</Plural>
+        </Portuguese>
+        <Brazilian>Tintura</Brazilian>
+        <Danish>Farvestoffer</Danish>
+        <Arabic>صبغ</Arabic>
+        <Catalan>Tints</Catalan>
+        <Greek>Βαφή</Greek>
+        <Turkish>Boya</Turkish>
+        <Ukrainian>Барвники</Ukrainian>
+        <Dutch>Verf</Dutch>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_BONUS_EXPORTS_PLAYER</Tag>
+        <English>[SPACE](%s2_player is exporting %d1_num_bonus)[SPACE]</English>
+        <French>[SPACE](%s2_player exporte %d1_num_bonus)[SPACE]</French>
+        <German>[SPACE](%s2_player exportiert %d1_num_bonus)[SPACE]</German>
+        <Polish>[SPACE](%s2_player eksportuje %d1_num_bonus)[SPACE]</Polish>
+        <Czech>[SPACE](%s2_player vyváží %d1_num_bonus)[SPACE]</Czech>
+        <Korean>[SPACE](%s2_player의 수출: %d1_num_bonus)[SPACE]</Korean>
+        <Spanish>[SPACE](%s2_player esta exportando %d1_num_bonus)[SPACE]</Spanish>
+        <Brazilian>[SPACE](%s2_player está exportando %d1_num_bonus)[SPACE]</Brazilian>
+        <Italian>[SPACE](%s2_il giocatore sta esportando %d1_num_bonus)[SPACE]</Italian>
+        <Danish>[SPACE](%s2_player eksporterer %d1_num_bonus)[SPACE]</Danish>
+        <Portuguese>[SPACE](%s2_player está exportando %d1_num_bonus)[SPACE]</Portuguese>
+        <Russian>[SPACE](%s2_player экспортирует %d1_num_bonus)[SPACE]</Russian>
+        <ChineseSimp>[SPACE](%s2_player正在出口 %d1_num_bonus)[SPACE]</ChineseSimp>
+        <Greek>[SPACE](%s2_player εξάγει %d1_num_bonus)[SPACE]</Greek>
+        <Turkish>[SPACE](%s2_player  ihracar ediyor: %d1_num_bonus)[SPACE]</Turkish>
+        <Ukrainian>[SPACE](%s2_player експортує %d1_num_bonus)[SPACE]</Ukrainian>
+        <Dutch>[SPACE](%s2_player exporteert %d1_num_bonus)[SPACE]</Dutch>
+        <Hungarian>[SPACE](%s2_player exportál %d1_num_bonus) nyersanyagot[SPACE]</Hungarian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_BONUS_FERTILIZERS</Tag>
+        <English>Fertilizers</English>
+        <French>Engrais</French>
+        <German>Düngemittel</German>
+        <Polish>Nawozy</Polish>
+        <Russian>Удобрения</Russian>
+        <Czech>Hnojiva</Czech>
+        <Korean>비료</Korean>
+        <Spanish>Fertilizantes</Spanish>
+        <Brazilian>Fertilizantes</Brazilian>
+        <Danish>Gødning</Danish>
+        <Italian>Fertilizzanti</Italian>
+        <Arabic>الأسمدة</Arabic>
+        <Portuguese>Fertilizantes</Portuguese>
+        <ChineseSimp>肥料</ChineseSimp>
+        <Greek>Λιπάσματα</Greek>
+        <Turkish>Gübre</Turkish>
+        <Ukrainian>Добрива</Ukrainian>
+        <Dutch>Meststoffen</Dutch>
+        <Hungarian>Műtrágya</Hungarian>
+        <Japanese>肥料</Japanese>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_BONUS_FISH</Tag>
+        <English>Fish</English>
+        <French>
+            <Text>Poisson</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </French>
+        <German>
+            <Text>Fisch</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </German>
+        <Italian>
+            <Text>Pesce:Pesci</Text>
+            <Gender>Male</Gender>
+            <Plural>0:1</Plural>
+        </Italian>
+        <Spanish>
+            <Text>Pescado</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Spanish>
+        <Finnish>kala:kalan:kalaa</Finnish>
+        <Hungarian>Hal</Hungarian>
+        <Polish>Ryby</Polish>
+        <Russian>Рыба:Рыбу:Рыбы:Рыбой:Рыбе</Russian>
+        <Czech>Ryba</Czech>
+        <Japanese>魚</Japanese>
+        <Korean>물고기</Korean>
+        <ChineseSimp>鱼群</ChineseSimp>
+        <Portuguese>
+            <Text>Peixes</Text>
+            <Gender>Male</Gender>
+            <Plural>1</Plural>
+        </Portuguese>
+        <Brazilian>Peixes</Brazilian>
+        <Danish>Fisk</Danish>
+        <Arabic>الأسماك</Arabic>
+        <Catalan>Peix</Catalan>
+        <Greek>Ψάρι</Greek>
+        <Turkish>Balık</Turkish>
+        <Ukrainian>Риба</Ukrainian>
+        <Dutch>Vis</Dutch>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_BONUS_FOSSILS</Tag>
+        <English>Fossils</English>
+        <Czech>Fosílie</Czech>
+        <French>Fossiles</French>
+        <Italian>Fossili</Italian>
+        <Brazilian>Fósseis</Brazilian>
+        <Russian>Окаменелости</Russian>
+        <Greek>Aπολιθώματα</Greek>
+        <Korean>화석</Korean>
+        <Polish>Skamieniałości</Polish>
+        <Turkish>Fosil</Turkish>
+        <Portuguese>Fósseis</Portuguese>
+        <German>Fossilien</German>
+        <Spanish>Fósiles</Spanish>
+        <Ukrainian>Окам'янілості</Ukrainian>
+        <ChineseSimp>化石</ChineseSimp>
+        <Dutch>Fossielen</Dutch>
+        <Arabic>حفريات</Arabic>
+        <Hungarian>Kövületek</Hungarian>
+        <Japanese>化石</Japanese>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_BONUS_FUR</Tag>
+        <English>Fur</English>
+        <French>
+            <Text>Fourrure</Text>
+            <Gender>Female</Gender>
+            <Plural>0</Plural>
+        </French>
+        <German>
+            <Text>Pelz</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </German>
+        <Italian>
+            <Text>Pellicce</Text>
+            <Gender>Female</Gender>
+            <Plural>1</Plural>
+        </Italian>
+        <Spanish>
+            <Text>Pieles</Text>
+            <Gender>Female</Gender>
+            <Plural>1</Plural>
+        </Spanish>
+        <Finnish>turkis:turkiksen:turkista</Finnish>
+        <Hungarian>Prém</Hungarian>
+        <Polish>Futro</Polish>
+        <Russian>Пушнина:Пушнину:Пушнины:Пушниной:Пушнине</Russian>
+        <Czech>Kožešina</Czech>
+        <Japanese>毛皮</Japanese>
+        <Korean>가죽</Korean>
+        <ChineseSimp>毛皮</ChineseSimp>
+        <Portuguese>
+            <Text>Peles</Text>
+            <Gender>Female</Gender>
+            <Plural>1</Plural>
+        </Portuguese>
+        <Brazilian>Peles</Brazilian>
+        <Danish>Pels</Danish>
+        <Arabic>الفراء</Arabic>
+        <Catalan>Pells</Catalan>
+        <Greek>Γούνα</Greek>
+        <Turkish>Kürk</Turkish>
+        <Ukrainian>Хутро</Ukrainian>
+        <Dutch>Vacht</Dutch>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_BONUS_GEMS</Tag>
+        <English>Gems</English>
+        <French>
+            <Text>Pierres précieuses</Text>
+            <Gender>Female</Gender>
+            <Plural>1</Plural>
+        </French>
+        <German>
+            <Text>Edelsteine</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </German>
+        <Italian>
+            <Text>Gemme</Text>
+            <Gender>Female</Gender>
+            <Plural>1</Plural>
+        </Italian>
+        <Spanish>
+            <Text>Gemas</Text>
+            <Gender>Female</Gender>
+            <Plural>1</Plural>
+        </Spanish>
+        <Finnish>jalokivet:jalokivien:jalokiviä</Finnish>
+        <Hungarian>Drágakő</Hungarian>
+        <Polish>Klejnoty</Polish>
+        <Russian>Драгоценные камни:Драгоценные камни:Драгоценных камней:Драгоценными камнями:Драгоценным камням</Russian>
+        <Czech>Drahokamy</Czech>
+        <Japanese>宝石</Japanese>
+        <Korean>보석</Korean>
+        <ChineseSimp>宝石</ChineseSimp>
+        <Portuguese>
+            <Text>Pedras Preciosas</Text>
+            <Gender>Female</Gender>
+            <Plural>1</Plural>
+        </Portuguese>
+        <Brazilian>Pedras Preciosas</Brazilian>
+        <Danish>Ædelsten</Danish>
+        <Arabic>الأحجار الكريمة</Arabic>
+        <Catalan>Gemmes</Catalan>
+        <Greek>Πολύτιμοι λίθοι</Greek>
+        <Turkish>Mücevher</Turkish>
+        <Ukrainian>Дорогоцінне каміння</Ukrainian>
+        <Dutch>Edelstenen</Dutch>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_BONUS_GLASS</Tag>
+        <English>Glassware</English>
+        <French>Verrerie</French>
+        <German>Glaswaren</German>
+        <Polish>Wyroby Szklane</Polish>
+        <Russian>Стекло</Russian>
+        <Czech>Skleněné zboží</Czech>
+        <Japanese>ガラス製品</Japanese>
+        <Korean>유리용품</Korean>
+        <Spanish>Cristalería</Spanish>
+        <Brazilian>Artigos de Vidro</Brazilian>
+        <Danish>Glasvarer</Danish>
+        <Italian>Cristallo</Italian>
+        <Arabic>الأواني الزجاجية</Arabic>
+        <Portuguese>Artigos de Vidro</Portuguese>
+        <ChineseSimp>玻璃制品</ChineseSimp>
+        <Greek>Είδη υαλουργίας</Greek>
+        <Turkish>Züccaciye</Turkish>
+        <Ukrainian>Скляний посуд</Ukrainian>
+        <Dutch>Glaswerk</Dutch>
+        <Hungarian>Üvegáru</Hungarian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_BONUS_GOLD</Tag>
+        <English>Gold</English>
+        <French>
+            <Text>Or</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </French>
+        <Italian>
+            <Text>Oro</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Italian>
+        <Spanish>
+            <Text>Oro</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Spanish>
+        <Finnish>kulta:kullan:kultaa</Finnish>
+        <Hungarian>Arany</Hungarian>
+        <Polish>Złoto</Polish>
+        <Russian>Золото:Золото:Золота:Золотом:Золоту</Russian>
+        <Czech>Zlato</Czech>
+        <Japanese>金</Japanese>
+        <Korean>금</Korean>
+        <ChineseSimp>黄金</ChineseSimp>
+        <Portuguese>
+            <Text>Ouro</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Portuguese>
+        <Brazilian>Ouro</Brazilian>
+        <Danish>Guld</Danish>
+        <Arabic>الذهب</Arabic>
+        <Catalan>Or</Catalan>
+        <Greek>Χρυσός</Greek>
+        <Turkish>Altın</Turkish>
+        <Ukrainian>Золото</Ukrainian>
+        <Dutch>Goud</Dutch>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_BONUS_HAPPY</Tag>
+        <English>Happy: +%d1_Change[ICON_HAPPY]</English>
+        <French>Moral : +%d1_Change[ICON_HAPPY]</French>
+        <German>Glücklich: +%d1_Change[ICON_HAPPY]</German>
+        <Italian>Felicità: +%d1_Change[ICON_HAPPY]</Italian>
+        <Spanish>Feliz: +%d1_Change [ICON_HAPPY]</Spanish>
+        <Finnish>Onnellisuus: +%d1_Change[ICON_HAPPY]</Finnish>
+        <Hungarian>Boldogság: +%d1_Change[ICON_HAPPY]</Hungarian>
+        <Polish>Zadowolenie: +%d1_Change[ICON_HAPPY]</Polish>
+        <Russian>Счастье: +%d1_Change[ICON_HAPPY]</Russian>
+        <Czech>Šťastný: +%d1_Change[ICON_HAPPY]</Czech>
+        <Japanese>満足: [ICON_HAPPY]+%d1_Change</Japanese>
+        <Korean>[ICON_BULLET]행복: +%d1_Change[ICON_HAPPY]</Korean>
+        <ChineseSimp>快乐: +%d1_Change[ICON_HAPPY]</ChineseSimp>
+        <Portuguese>Felicidade: +%d1_Change[ICON_HAPPY]</Portuguese>
+        <Brazilian>Felicidade: +%d1_Change[ICON_HAPPY]</Brazilian>
+        <Danish>Glæde: +%d1_Change[ICON_HAPPY]</Danish>
+        <Arabic>السعادة: +%d1_Change[ICON_HAPPY]</Arabic>
+        <Catalan>Feliç: +%d1_Change [ICON_HAPPY]</Catalan>
+        <Greek> Χαρούμενοι: +%d1_Change[ICON_HAPPY]</Greek>
+        <Turkish>Mutluluk: +%d1_Change[ICON_HAPPY]</Turkish>
+        <Ukrainian>Щастя: +%d1_Change[ICON_HAPPY]</Ukrainian>
+        <Dutch>Gelukkig: +%d1_Change[ICON_HAPPY]</Dutch>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_BONUS_HEALTHY</Tag>
+        <English>Healthy: +%d1_Change[ICON_HEALTHY]</English>
+        <French>Santé : +%d1_Change[ICON_HEALTHY]</French>
+        <German>Gesund: +%d1_Change[ICON_HEALTHY]</German>
+        <Italian>Sanità: +%d1_Change[ICON_HEALTHY]</Italian>
+        <Spanish>Saludable: +%d1_Change [ICON_HEALTHY]</Spanish>
+        <Finnish>Terveys: +%d1_Change[ICON_HEALTHY]</Finnish>
+        <Hungarian>Egészség: +%d1_Change[ICON_HEALTHY]</Hungarian>
+        <Polish>Zdrowie: +%d1_Change[ICON_HEALTHY]</Polish>
+        <Russian>Здоровье: +%d1_Change[ICON_HEALTHY]</Russian>
+        <Czech>Zdravý: +%d1_Change[ICON_HEALTHY]</Czech>
+        <Japanese>衛生: [ICON_HEALTHY]+%d1_Change</Japanese>
+        <Korean>[ICON_BULLET]위생: +%d1_Change[ICON_HEALTHY]</Korean>
+        <ChineseSimp>健康: +%d1_Change[ICON_HEALTHY]</ChineseSimp>
+        <Portuguese>Saúde: +%d1_Change[ICON_HEALTHY]</Portuguese>
+        <Brazilian>Saúde: +%d1_Change[ICON_HEALTHY]</Brazilian>
+        <Danish>Sundhed: +%d1_Change[ICON_HEALTHY]</Danish>
+        <Arabic>الصحة: +%d1_Change[ICON_HEALTHY]</Arabic>
+        <Catalan>Saludable: +%d1_Change [ICON_HEALTHY]</Catalan>
+        <Greek>Υγιείς: +%d1_Change[ICON_HEALTHY]</Greek>
+        <Turkish>Sağlık: +%d1_Change[ICON_HEALTHY]</Turkish>
+        <Ukrainian>Здоров'я: +%d1_Change[ICON_HEALTHY]</Ukrainian>
+        <Dutch>Gezond: +%d1_Change[ICON_HEALTHY]</Dutch>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_BONUS_HORSE</Tag>
+        <English>Horse</English>
+        <French>
+            <Text>Cheval</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </French>
+        <German>
+            <Text>Pferd</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </German>
+        <Italian>
+            <Text>Cavallo:Cavalli</Text>
+            <Gender>Male</Gender>
+            <Plural>0:1</Plural>
+        </Italian>
+        <Spanish>
+            <Text>Caballos</Text>
+            <Gender>Male</Gender>
+            <Plural>1</Plural>
+        </Spanish>
+        <Finnish>hevonen:hevosen:hevosia</Finnish>
+        <Hungarian>Ló</Hungarian>
+        <Polish>Konie</Polish>
+        <Russian>Лошади:Лошадей:Лошадей:Лошадями:Лошадям</Russian>
+        <Czech>Kůň</Czech>
+        <Japanese>馬</Japanese>
+        <Korean>말</Korean>
+        <ChineseSimp>马匹</ChineseSimp>
+        <Portuguese>
+            <Text>Cavalos</Text>
+            <Gender>Male</Gender>
+            <Plural>1</Plural>
+        </Portuguese>
+        <Brazilian>Cavalos</Brazilian>
+        <Danish>Heste</Danish>
+        <Arabic>الحصان</Arabic>
+        <Catalan>Cavalls</Catalan>
+        <Greek>Άλογο</Greek>
+        <Turkish>At</Turkish>
+        <Ukrainian>Коні</Ukrainian>
+        <Dutch>Paard</Dutch>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_BONUS_IMPORTS_PLAYER</Tag>
+        <English>[SPACE](%s2_player is importing %d1_num_bonus)[SPACE]</English>
+        <French>[SPACE](%s2_player importe %d1_num_bonus)[SPACE]</French>
+        <German>[SPACE](%s2_player importiert %d1_num_bonus)[SPACE]</German>
+        <Polish>[SPACE](%s2_player importuje %d1_num_bonus)[SPACE]</Polish>
+        <Czech>[SPACE](%s2_player dováží %d1_num_bonus)[SPACE]</Czech>
+        <Korean>[SPACE](%s2_player의 수입: %d1_num_bonus)[SPACE]</Korean>
+        <Spanish>[SPACE](%s2_player esta importando %d1_num_bonus)[SPACE]</Spanish>
+        <Brazilian>[SPACE](%s2_player está importando %d1_num_bonus)[SPACE]</Brazilian>
+        <Italian>[SPACE](%s2_il giocatore sta importando %d1_num_bonus)[SPACE]</Italian>
+        <Danish>[SPACE](%s2_player importerer %d1_num_bonus)[SPACE]</Danish>
+        <Portuguese>[SPACE](%s2_player está importando %d1_num_bonus)[SPACE]</Portuguese>
+        <Russian>[SPACE](%s2_player импортирует %d1_num_bonus)[SPACE]</Russian>
+        <ChineseSimp>[SPACE](%s2_player 正在进口 %d1_num_bonus)[SPACE]</ChineseSimp>
+        <Greek>[SPACE](%s2_player εισάγει %d1_num_bonus)[SPACE]</Greek>
+        <Turkish>[SPACE](%s2_player ithal ediyor: %d1_num_bonus)[SPACE]</Turkish>
+        <Ukrainian>[SPACE](%s2_player імпортує %d1_num_bonus)[SPACE]</Ukrainian>
+        <Dutch>[SPACE](%s2_player importeert %d1_num_bonus)[SPACE]</Dutch>
+        <Hungarian>[SPACE](%s2_player importál %d1_num_bonus) nyersanyagot[SPACE]</Hungarian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_BONUS_INCENSE</Tag>
+        <English>Incense</English>
+        <French>
+            <Text>Encens</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </French>
+        <German>
+            <Text>Weihrauch</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </German>
+        <Italian>
+            <Text>Incenso</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Italian>
+        <Spanish>
+            <Text>Incienso</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Spanish>
+        <Finnish>suitsuke:suitsukkeen:suitsuketta</Finnish>
+        <Hungarian>Tömjén</Hungarian>
+        <Polish>Kadzidło</Polish>
+        <Russian>Благовония:Благовония:Благовоний:Благовониями:Благовониям</Russian>
+        <Czech>Kadidlo</Czech>
+        <Japanese>香料</Japanese>
+        <Korean>향료</Korean>
+        <ChineseSimp>薰香</ChineseSimp>
+        <Portuguese>
+            <Text>Incenso</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Portuguese>
+        <Brazilian>Incenso</Brazilian>
+        <Danish>Røgelse</Danish>
+        <Arabic>بخور</Arabic>
+        <Catalan>Encens</Catalan>
+        <Greek>Θυμίαμα</Greek>
+        <Turkish>Tütsü</Turkish>
+        <Ukrainian>Ладан</Ukrainian>
+        <Dutch>Wierook</Dutch>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_BONUS_IRON</Tag>
+        <English>Iron</English>
+        <French>
+            <Text>Fer</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </French>
+        <German>
+            <Text>Eisen</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </German>
+        <Italian>
+            <Text>Ferro</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Italian>
+        <Spanish>
+            <Text>Hierro</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Spanish>
+        <Finnish>rauta:raudan:rautaa</Finnish>
+        <Hungarian>Vas</Hungarian>
+        <Polish>Ëelazo</Polish>
+        <Russian>Железо:Железо:Железа:Железом:Железу</Russian>
+        <Czech>Železo</Czech>
+        <Japanese>鉄</Japanese>
+        <Korean>철</Korean>
+        <ChineseSimp>铁</ChineseSimp>
+        <Portuguese>
+            <Text>Ferro</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Portuguese>
+        <Brazilian>Ferro</Brazilian>
+        <Danish>Jern</Danish>
+        <Arabic>الحديد</Arabic>
+        <Catalan>Ferro</Catalan>
+        <Greek>Σίδηρος</Greek>
+        <Turkish>Demir</Turkish>
+        <Ukrainian>Залізо</Ukrainian>
+        <Dutch>Ijzer</Dutch>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_BONUS_IVORY</Tag>
+        <English>Ivory</English>
+        <French>
+            <Text>Ivoire</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </French>
+        <German>
+            <Text>Elfenbein</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </German>
+        <Italian>
+            <Text>Avorio</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Italian>
+        <Spanish>
+            <Text>Marfil</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Spanish>
+        <Finnish>norsunluu:norsunluun:norsunluuta</Finnish>
+        <Hungarian>Elefántcsont</Hungarian>
+        <Polish>Koäâ Słoniowa</Polish>
+        <Russian>Слоновая кость:Слоновую кость:Слоновой кости:Слоновой костью:Слоновой кости</Russian>
+        <Czech>Slonovina</Czech>
+        <Japanese>象牙</Japanese>
+        <Korean>상아</Korean>
+        <ChineseSimp>象牙</ChineseSimp>
+        <Portuguese>
+            <Text>Marfim</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Portuguese>
+        <Brazilian>Marfim</Brazilian>
+        <Danish>Elfenben</Danish>
+        <Arabic>العاج</Arabic>
+        <Catalan>Ivori</Catalan>
+        <Greek>Ελεφαντόδοντο</Greek>
+        <Turkish>Fil Dişi</Turkish>
+        <Ukrainian>Слонова кістка</Ukrainian>
+        <Dutch>Ivoor</Dutch>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_BONUS_LEAD</Tag>
+        <English>Lead</English>
+        <French>Plomb</French>
+        <German>Blei</German>
+        <Italian>Piombo</Italian>
+        <Spanish>Plomo</Spanish>
+        <Finnish>Lyijy</Finnish>
+        <Polish>Ołów</Polish>
+        <Russian>Свинец</Russian>
+        <Czech>Olovo</Czech>
+        <Japanese>鉛</Japanese>
+        <Korean>납</Korean>
+        <Brazilian>Chumbo</Brazilian>
+        <Danish>Bly</Danish>
+        <Arabic>رصاص</Arabic>
+        <Portuguese>Chumbo</Portuguese>
+        <ChineseSimp>铅</ChineseSimp>
+        <Greek>Μόλυβδος</Greek>
+        <Turkish>Kurşun</Turkish>
+        <Ukrainian>Свинець</Ukrainian>
+        <Dutch>Lood</Dutch>
+        <Hungarian>Ólom</Hungarian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_BONUS_LEMON</Tag>
+        <English>Lemons</English>
+        <French>
+            <Text>Citrons</Text>
+            <Gender>Male</Gender>
+            <Plural>1</Plural>
+        </French>
+        <German>
+            <Text>Zitronen</Text>
+            <Gender>Female</Gender>
+            <Plural>0</Plural>
+        </German>
+        <Italian>
+            <Text>Limoni</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Italian>
+        <Spanish>
+            <Text>Limones</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Spanish>
+        <Polish>Cytryny</Polish>
+        <Russian>Лимоны</Russian>
+        <Czech>Citróny</Czech>
+        <Japanese>レモン</Japanese>
+        <Korean>레몬</Korean>
+        <Brazilian>Limões</Brazilian>
+        <Danish>Citroner</Danish>
+        <Arabic>الليمون</Arabic>
+        <Portuguese>Limões</Portuguese>
+        <ChineseSimp>柠檬</ChineseSimp>
+        <Greek>Λεμόνια</Greek>
+        <Turkish>Limon</Turkish>
+        <Ukrainian>Лимони</Ukrainian>
+        <Dutch>Citroenen</Dutch>
+        <Hungarian>Citrom</Hungarian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_BONUS_MARBLE</Tag>
+        <English>Marble</English>
+        <French>
+            <Text>Marbre</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </French>
+        <German>
+            <Text>Marmor</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </German>
+        <Italian>
+            <Text>Marmo</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Italian>
+        <Spanish>
+            <Text>Mármol</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Spanish>
+        <Finnish>marmori:marmorin:marmoria</Finnish>
+        <Hungarian>Márvány</Hungarian>
+        <Polish>Marmur</Polish>
+        <Russian>Мрамор:Мрамор:Мрамора:Мрамором:Мрамору</Russian>
+        <Czech>Mramor</Czech>
+        <Japanese>大理石</Japanese>
+        <Korean>대리석</Korean>
+        <ChineseSimp>大理石</ChineseSimp>
+        <Portuguese>
+            <Text>Mármore</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Portuguese>
+        <Brazilian>Mármore</Brazilian>
+        <Danish>Marmor</Danish>
+        <Arabic>الرخام</Arabic>
+        <Catalan>Marbre</Catalan>
+        <Greek>Μάρμαρο</Greek>
+        <Turkish>Mermer</Turkish>
+        <Ukrainian>Мармур</Ukrainian>
+        <Dutch>Marmer</Dutch>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_BONUS_METHANE</Tag>
+        <English>Methane Ice</English>
+        <French>Méthane gelé</French>
+        <German>Methanhydrat</German>
+        <Polish>Metanowy Lód</Polish>
+        <Russian>Метановый лед</Russian>
+        <Czech>Metan hydrát</Czech>
+        <Japanese>メタンハイドレート</Japanese>
+        <Korean>메탄 하이드레이트</Korean>
+        <Spanish>Hielo de metano</Spanish>
+        <Brazilian>Metano Congelado</Brazilian>
+        <Danish>Metanis</Danish>
+        <Arabic>جليد الميثان</Arabic>
+        <Italian>Metano ghiacciato</Italian>
+        <Portuguese>Metano Congelado</Portuguese>
+        <ChineseSimp>可燃冰</ChineseSimp>
+        <Greek>Πάγος μεθανίου.</Greek>
+        <Turkish>Metan Buu</Turkish>
+        <Ukrainian>Метановий лід</Ukrainian>
+        <Dutch>Methaanijs</Dutch>
+        <Hungarian>Metánjég</Hungarian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_BONUS_MOVIES</Tag>
+        <English>Hit Movies</English>
+        <French>
+            <Text>Films</Text>
+            <Gender>Male</Gender>
+            <Plural>1</Plural>
+        </French>
+        <German>
+            <Text>Filmhits</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </German>
+        <Italian>
+            <Text>Film di successo</Text>
+            <Gender>Male</Gender>
+            <Plural>1</Plural>
+        </Italian>
+        <Spanish>
+            <Text>Películas de éxito</Text>
+            <Gender>Female</Gender>
+            <Plural>1</Plural>
+        </Spanish>
+        <Finnish>menestyselokuva:menestyselokuvan:menestyselokuvaa</Finnish>
+        <Hungarian>Sikerfilmek</Hungarian>
+        <Polish>Przeboje Filmowe</Polish>
+        <Russian>Популярные фильмы:Популярные фильмы:Популярных фильмов:Популярными фильмами:Популярным фильмам</Russian>
+        <Czech>Filmové hity</Czech>
+        <Japanese>ヒット映画</Japanese>
+        <Korean>인기 영화</Korean>
+        <ChineseSimp>卖座电影</ChineseSimp>
+        <Portuguese>
+            <Text>Filmes</Text>
+            <Gender>Male</Gender>
+            <Plural>1</Plural>
+        </Portuguese>
+        <Brazilian>Filmes</Brazilian>
+        <Danish>Hit film</Danish>
+        <Catalan>Pel·lícules d'èxit</Catalan>
+        <Arabic>أحسن الأفلام</Arabic>
+        <Greek>Επιτυχημένες ταινίες</Greek>
+        <Turkish>Hit Filmler</Turkish>
+        <Ukrainian>Найкращі фільми</Ukrainian>
+        <Dutch>Succesfilms</Dutch>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_BONUS_MUSIC</Tag>
+        <English>Hit Singles</English>
+        <French>
+            <Text>Chansons</Text>
+            <Gender>Male</Gender>
+            <Plural>1</Plural>
+        </French>
+        <German>
+            <Text>Hitsingles</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </German>
+        <Italian>
+            <Text>Canzoni di successo</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Italian>
+        <Spanish>
+            <Text>Canciones de éxito</Text>
+            <Gender>Female</Gender>
+            <Plural>1</Plural>
+        </Spanish>
+        <Finnish>menestyskappale:menestyskappaleen:menestyskappaletta</Finnish>
+        <Hungarian>Sláger</Hungarian>
+        <Polish>Przeboje Muzyczne</Polish>
+        <Russian>Популярные песни:Популярные песни:Популярных песен:Популярными песнями:Популярным песням</Russian>
+        <Czech>Hudební hity</Czech>
+        <Japanese>ヒット曲</Japanese>
+        <Korean>인기 음악</Korean>
+        <ChineseSimp>热门单曲</ChineseSimp>
+        <Portuguese>
+            <Text>Músicas</Text>
+            <Gender>Female</Gender>
+            <Plural>1</Plural>
+        </Portuguese>
+        <Brazilian>Músicas</Brazilian>
+        <Danish>Hit singler</Danish>
+        <Catalan>Cançons d'èxit</Catalan>
+        <Arabic>أحسن الأغاني المنفردة</Arabic>
+        <Greek>Επιτυχημένα singles</Greek>
+        <Turkish>Hit Parçalar</Turkish>
+        <Ukrainian>Найкращі пісні</Ukrainian>
+        <Dutch>Successingles</Dutch>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_BONUS_NANOBOTS</Tag>
+        <English>Nanobots</English>
+        <French>Nanorobots</French>
+        <Polish>Nanoboty</Polish>
+        <German>Nanoroboter</German>
+        <Russian>Наноботы</Russian>
+        <Czech>Nanoboti</Czech>
+        <Japanese>ナノロボット</Japanese>
+        <Korean>나노봇</Korean>
+        <Danish>Nanorobotter</Danish>
+        <Arabic>النانوبوت</Arabic>
+        <Italian>Nanobot</Italian>
+        <ChineseSimp>纳米机器人</ChineseSimp>
+        <Greek>Νανορομπότ</Greek>
+        <Turkish>Nanobotlar</Turkish>
+        <Ukrainian>Наноботи</Ukrainian>
+        <Hungarian>Nanobot</Hungarian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_BONUS_NANOTUBES</Tag>
+        <English>Nanotubes</English>
+        <French>
+            <Text>Nano-tubes</Text>
+            <Gender>Male</Gender>
+            <Plural>1</Plural>
+        </French>
+        <German>Nanoröhrchen</German>
+        <Polish>Nanorurki</Polish>
+        <Russian>Нанотрубки</Russian>
+        <Czech>Nanotrubice</Czech>
+        <Korean>나노튜브</Korean>
+        <Spanish>Nanotubos</Spanish>
+        <Brazilian>Nanotubos</Brazilian>
+        <Danish>Nanorør</Danish>
+        <Arabic>الأنابيب النانوية</Arabic>
+        <Portuguese>Nanotubos</Portuguese>
+        <Italian>Nanotubi</Italian>
+        <ChineseSimp>纳米管</ChineseSimp>
+        <Greek>Νανοσωλήνες</Greek>
+        <Turkish>Nanotüp</Turkish>
+        <Ukrainian>Нанотрубки</Ukrainian>
+        <Dutch>Nanobuisjes</Dutch>
+        <Hungarian>Nanocső</Hungarian>
+        <Japanese>カーボンナノチューブ</Japanese>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_BONUS_OBSIDIAN</Tag>
+        <English>Obsidian</English>
+        <French>Obsidienne</French>
+        <Polish>Obsydian</Polish>
+        <Russian>Обсидиан</Russian>
+        <Czech>Obsidián</Czech>
+        <Japanese>黒曜石</Japanese>
+        <Korean>흑요석</Korean>
+        <Spanish>Obsidiana</Spanish>
+        <Italian>Ossidiana</Italian>
+        <Brazilian>Obsidiana</Brazilian>
+        <Arabic>سبج</Arabic>
+        <Portuguese>Obsidiana</Portuguese>
+        <ChineseSimp>黑曜石</ChineseSimp>
+        <Greek>Οψιδιανός</Greek>
+        <Turkish>Obsidyen</Turkish>
+        <Ukrainian>Обсидіан</Ukrainian>
+        <Dutch>Lavaglas</Dutch>
+        <Hungarian>Obszidián</Hungarian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_BONUS_OIL</Tag>
+        <English>Oil</English>
+        <French>
+            <Text>Pétrole</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </French>
+        <German>
+            <Text>Öl</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </German>
+        <Italian>
+            <Text>Petrolio</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Italian>
+        <Spanish>
+            <Text>Petróleo</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Spanish>
+        <Finnish>öljy:öljyn:öljyä</Finnish>
+        <Hungarian>Olaj</Hungarian>
+        <Polish>Ropa</Polish>
+        <Russian>Нефть:Нефть:Нефти:Нефтью:Нефти</Russian>
+        <Czech>Ropa</Czech>
+        <Japanese>石油</Japanese>
+        <Korean>석유</Korean>
+        <ChineseSimp>石油</ChineseSimp>
+        <Portuguese>
+            <Text>Petróleo</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Portuguese>
+        <Brazilian>Petróleo</Brazilian>
+        <Danish>Olie</Danish>
+        <Arabic>زيت</Arabic>
+        <Catalan>Petroli</Catalan>
+        <Greek>Πετρέλαιο</Greek>
+        <Turkish>Petrol</Turkish>
+        <Ukrainian>Нафта</Ukrainian>
+        <Dutch>Olie</Dutch>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_BONUS_OLIVES</Tag>
+        <English>Olives</English>
+        <German>
+            <Text>Oliven</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </German>
+        <Spanish>
+            <Text>Aceitunas</Text>
+            <Gender>Female</Gender>
+            <Plural>0</Plural>
+        </Spanish>
+        <Finnish>oliivit:oliivien:oliiveja</Finnish>
+        <Hungarian>Olíva</Hungarian>
+        <Polish>Oliwki</Polish>
+        <Russian>Оливки:Оливки:Оливок:Оливками:Оливкам</Russian>
+        <Czech>Olivy</Czech>
+        <Japanese>オリーブ</Japanese>
+        <Korean>올리브</Korean>
+        <ChineseSimp>橄榄</ChineseSimp>
+        <Brazilian>Azeitonas</Brazilian>
+        <Danish>Oliven</Danish>
+        <Arabic>الزيتون</Arabic>
+        <Portuguese>Azeitonas</Portuguese>
+        <Greek>Ελιές</Greek>
+        <Turkish>Zeytin</Turkish>
+        <Ukrainian>Оливки</Ukrainian>
+        <Dutch>Olijven</Dutch>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_BONUS_PAPER</Tag>
+        <English>Paper</English>
+        <French>Papier</French>
+        <Polish>Papier</Polish>
+        <German>Papier</German>
+        <Spanish>Papel</Spanish>
+        <Finnish>paperi:paperin:paperia</Finnish>
+        <Hungarian>Papír</Hungarian>
+        <Italian>Carta</Italian>
+        <Russian>Бумага:Бумагу:Бумаги:Бумагой:Бумаге</Russian>
+        <Czech>Papír</Czech>
+        <Japanese>紙</Japanese>
+        <Korean>종이</Korean>
+        <ChineseSimp>造纸</ChineseSimp>
+        <Portuguese>Papel</Portuguese>
+        <Brazilian>Papel</Brazilian>
+        <Danish>Papir</Danish>
+        <Arabic>ورق</Arabic>
+        <Greek>Χαρτί</Greek>
+        <Turkish>Kağıt</Turkish>
+        <Ukrainian>Папір</Ukrainian>
+        <Dutch>Papier</Dutch>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_BONUS_PEARLS</Tag>
+        <English>Pearls</English>
+        <French>
+            <Text>Perles</Text>
+            <Gender>Female</Gender>
+            <Plural>1</Plural>
+        </French>
+        <German>
+            <Text>Perlen</Text>
+            <Gender>Female</Gender>
+            <Plural>0</Plural>
+        </German>
+        <Italian>
+            <Text>Perle</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Italian>
+        <Spanish>
+            <Text>Perlas</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Spanish>
+        <Polish>Perły</Polish>
+        <Russian>Жемчуг</Russian>
+        <Czech>Perly</Czech>
+        <Japanese>真珠</Japanese>
+        <Korean>진주</Korean>
+        <Brazilian>Pérolas</Brazilian>
+        <Danish>Perler</Danish>
+        <Arabic>اللؤلؤ</Arabic>
+        <Portuguese>Pérolas</Portuguese>
+        <ChineseSimp>珍珠</ChineseSimp>
+        <Greek>Μαργαριτάρια</Greek>
+        <Turkish>İnci</Turkish>
+        <Ukrainian>Перлини</Ukrainian>
+        <Dutch>Parels</Dutch>
+        <Hungarian>Gyöngy</Hungarian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_BONUS_PERSONAL_REPLICATORS</Tag>
+        <English>Replicators</English>
+        <French>Réplicateurs</French>
+        <German>Replikatoren</German>
+        <Polish>Replikatory</Polish>
+        <Russian>Репликаторы (копировщики)</Russian>
+        <Czech>Replikátoři</Czech>
+        <Korean>리플리케이터</Korean>
+        <Spanish>Replicantes</Spanish>
+        <Brazilian>Replicadores</Brazilian>
+        <Danish>Replikatorer</Danish>
+        <Arabic>مثاليان</Arabic>
+        <Portuguese>Replicadores</Portuguese>
+        <Italian>Replicatori</Italian>
+        <ChineseSimp>复制器</ChineseSimp>
+        <Greek>Αντιγραφείς</Greek>
+        <Turkish>Çoğaltıcı</Turkish>
+        <Ukrainian>Реплікатори</Ukrainian>
+        <Hungarian>Replikátor</Hungarian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_BONUS_PERSONAL_REPLICATORS_HELP</Tag>
+        <English>Reduces the cost of unit upgrades by 50%</English>
+        <French>Réduit le coût des améliorations d'unités de 50%</French>
+        <German>Reduziert die Kosten von Einheitenmodernisierungen um 50%</German>
+        <Polish>Zmniejsza koszt ulepszania jednostek o 50%</Polish>
+        <Czech>Zmenší náklady na povýšení jednotky o 50%</Czech>
+        <Korean>유닛 업그레이드 비용 50% 감소</Korean>
+        <Spanish>Reduce el costo de las mejoras de unidades por 50%</Spanish>
+        <Brazilian>Reduz o Custo das Atualizações da Unidade em 50%</Brazilian>
+        <Danish>Reducerer omkostningerne ved enhedsopgraderinger med 50%</Danish>
+        <Italian>Riduce il costo del miglioramento delle unità del 50%</Italian>
+        <Arabic>يقلل من تكلفة ترقيات الوحدة بنسبة 50%</Arabic>
+        <Portuguese>Reduz o Custo das Atualizações da Unidade em 50%</Portuguese>
+        <Russian>Уменьшает стоимость модернизации отрядов на 50%</Russian>
+        <ChineseSimp>减少单位升级费用50%</ChineseSimp>
+        <Greek>Μειώνει το κόστος αναβάθμισης μονάδας κατά 50%</Greek>
+        <Turkish>Ünite yükseltmesinin maliyetini %50 düşürür</Turkish>
+        <Ukrainian>Знижує витрати на модернізацію юніта на 50%</Ukrainian>
+        <Dutch>Verlaagt de kosten van eenheidsupgrades met 50%</Dutch>
+        <Hungarian>50%-kal csökkenti az egységek fejlesztési költségét</Hungarian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_BONUS_PIG</Tag>
+        <English>Pig</English>
+        <French>
+            <Text>Cochon</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </French>
+        <German>
+            <Text>Schwein</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </German>
+        <Italian>
+            <Text>Maiale:Maiali</Text>
+            <Gender>Male</Gender>
+            <Plural>0:1</Plural>
+        </Italian>
+        <Spanish>
+            <Text>Cerdos</Text>
+            <Gender>Male</Gender>
+            <Plural>1</Plural>
+        </Spanish>
+        <Finnish>sika:sian:sikaa</Finnish>
+        <Hungarian>Sertés</Hungarian>
+        <Polish>Äwinie</Polish>
+        <Russian>Свиньи:Свиней:Свиней:Свиньями:Свиньям</Russian>
+        <Czech>Prase</Czech>
+        <Japanese>豚</Japanese>
+        <Korean>돼지</Korean>
+        <ChineseSimp>家猪</ChineseSimp>
+        <Portuguese>
+            <Text>Porcos</Text>
+            <Gender>Male</Gender>
+            <Plural>1</Plural>
+        </Portuguese>
+        <Brazilian>Porcos</Brazilian>
+        <Danish>Grise</Danish>
+        <Arabic>خنزير</Arabic>
+        <Catalan>Porcs</Catalan>
+        <Greek>Γουρούνι</Greek>
+        <Turkish>Domuz</Turkish>
+        <Ukrainian>Свині</Ukrainian>
+        <Dutch>Varken</Dutch>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_BONUS_POTATO</Tag>
+        <English>Potatoes</English>
+        <French>
+            <Text>Pommes de terre</Text>
+            <Gender>Male</Gender>
+            <Plural>1</Plural>
+        </French>
+        <German>
+            <Text>Kartoffeln</Text>
+            <Gender>Female</Gender>
+            <Plural>0</Plural>
+        </German>
+        <Italian>
+            <Text>Patate</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Italian>
+        <Spanish>
+            <Text>Papas</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Spanish>
+        <Polish>Ziemniaki</Polish>
+        <Russian>Картофель</Russian>
+        <Czech>Brambory</Czech>
+        <Japanese>イモ</Japanese>
+        <Korean>감자</Korean>
+        <Brazilian>Batatas</Brazilian>
+        <Danish>Kartofler</Danish>
+        <Arabic>البطاطا</Arabic>
+        <Portuguese>Batatas</Portuguese>
+        <ChineseSimp>土豆</ChineseSimp>
+        <Greek>Πατάτες</Greek>
+        <Turkish>Patates</Turkish>
+        <Ukrainian>Картопля</Ukrainian>
+        <Dutch>Aardappelen</Dutch>
+        <Hungarian>Burgonya</Hungarian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_BONUS_POTTERY</Tag>
+        <English>Pottery</English>
+        <French>
+            <Text>Poterie</Text>
+            <Gender>Female</Gender>
+            <Plural>0</Plural>
+        </French>
+        <German>Keramik</German>
+        <Polish>Garnki</Polish>
+        <Spanish>Alfarería</Spanish>
+        <Finnish>savenvalanta:savenvalannan:savenvalantaa</Finnish>
+        <Hungarian>Agyagáru</Hungarian>
+        <Italian>Ceramica</Italian>
+        <Russian>Гончарное дело:Гончарное дело:Гончарного дела:Гончарным делом:Гончарному делу</Russian>
+        <Czech>Hrnčířské výrobky</Czech>
+        <Japanese>陶器</Japanese>
+        <Korean>토기</Korean>
+        <ChineseSimp>制陶</ChineseSimp>
+        <Portuguese>Cerâmica</Portuguese>
+        <Brazilian>Cerâmica</Brazilian>
+        <Danish>Keramik</Danish>
+        <Arabic>الفخار</Arabic>
+        <Catalan>Ceràmica</Catalan>
+        <Greek>Κεραμικά</Greek>
+        <Turkish>Çömlekçilik</Turkish>
+        <Ukrainian>Гончарні вироби</Ukrainian>
+        <Dutch>Pottenbakkerij</Dutch>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_BONUS_REVEALED_BY</Tag>
+        <English>[ICON_BULLET]Revealed by [COLOR_TECH_TEXT]%s1_TechName[COLOR_REVERT]</English>
+        <French>[ICON_BULLET]Apparaît avec : [COLOR_TECH_TEXT]%s1_TechName[COLOR_REVERT]</French>
+        <German>[ICON_BULLET]Durch die Technologie [COLOR_TECH_TEXT]%s1_TechName[COLOR_REVERT] verfügbar</German>
+        <Italian>[ICON_BULLET]Una scoperta [NUM1:del:della:dei:delle] [COLOR_TECH_TEXT]%s1_TechName[COLOR_REVERT]</Italian>
+        <Spanish>[ICON_BULLET]Se descubre gracias [NUM1:al:a la:a los:a las] [COLOR_TECH_TEXT]%s1_TechName[COLOR_REVERT]</Spanish>
+        <Finnish>[ICON_BULLET]Havaitaan, kun on keksitty [COLOR_TECH_TEXT]%s1_TechName[COLOR_REVERT]</Finnish>
+        <Hungarian>[ICON_BULLET][COLOR_TECH_TEXT]%s1_TechName[COLOR_REVERT] fedte fel</Hungarian>
+        <Polish>[ICON_BULLET]Odkryte dzięki: [COLOR_TECH_TEXT]%s1_TechName[COLOR_REVERT]</Polish>
+        <Russian>[ICON_BULLET]Нужно знание [COLOR_TECH_TEXT]%s1:3_TechName[COLOR_REVERT]</Russian>
+        <Czech>[ICON_BULLET]Odhaleno [COLOR_TECH_TEXT]%s1_TechName[COLOR_REVERT]</Czech>
+        <Japanese>[ICON_BULLET] [COLOR_TECH_TEXT]%s1_TechName[COLOR_REVERT]により発見</Japanese>
+        <Korean>[ICON_BULLET][COLOR_TECH_TEXT]%s1_TechName 기술 개발로 발견[COLOR_REVERT]</Korean>
+        <ChineseSimp>[ICON_BULLET]启用资源需要 [COLOR_TECH_TEXT]%s1_TechName[COLOR_REVERT]</ChineseSimp>
+        <Portuguese>[ICON_BULLET]Revelado por: [COLOR_TECH_TEXT]%s1_TechName[COLOR_REVERT]</Portuguese>
+        <Brazilian>[ICON_BULLET]Revelado por: [COLOR_TECH_TEXT]%s1_TechName[COLOR_REVERT]</Brazilian>
+        <Catalan>[ICON_BULLET]Revelat gràcies a la tecnologia [COLOR_TECH_TEXT]%s1_TechName[COLOR_REVERT]</Catalan>
+        <Danish>[ICON_BULLET]Afsløret af [COLOR_TECH_TEXT]%s1_TechName[COLOR_REVERT]</Danish>
+        <Arabic>[ICON_BULLET]اكتُشِفَت من طرف [COLOR_TECH_TEXT]%s1_TechName[COLOR_REVERT]</Arabic>
+        <Greek>[ICON_BULLET]Αποκαλύφθηκε από [COLOR_TECH_TEXT]%s1_TechName[COLOR_REVERT]</Greek>
+        <Turkish>[ICON_BULLET][COLOR_TECH_TEXT]%s1_TechName[COLOR_REVERT] tarafından ortaya çıkarılır.</Turkish>
+        <Ukrainian>[ICON_BULLET]Виявляє [COLOR_TECH_TEXT]%s1_TechName[COLOR_REVERT]</Ukrainian>
+        <Dutch>[ICON_BULLET]Onthuld door [COLOR_TECH_TEXT]%s1_TechName[COLOR_REVERT]</Dutch>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_BONUS_RICE</Tag>
+        <English>Rice</English>
+        <French>
+            <Text>Riz</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </French>
+        <German>
+            <Text>Reis</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </German>
+        <Italian>
+            <Text>Riso</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Italian>
+        <Spanish>
+            <Text>Arroz</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Spanish>
+        <Finnish>riisi:riisin:riisiä</Finnish>
+        <Hungarian>Rizs</Hungarian>
+        <Polish>Ryë</Polish>
+        <Russian>Рис:Рис:Риса:Рисом:Рису</Russian>
+        <Czech>Rýže</Czech>
+        <Japanese>米</Japanese>
+        <Korean>쌀</Korean>
+        <ChineseSimp>稻米</ChineseSimp>
+        <Portuguese>
+            <Text>Arroz</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Portuguese>
+        <Brazilian>Arroz</Brazilian>
+        <Danish>Ris</Danish>
+        <Arabic>الأرز</Arabic>
+        <Catalan>Arròs</Catalan>
+        <Greek>Ρύζι</Greek>
+        <Turkish>Pirinç</Turkish>
+        <Ukrainian>Рис</Ukrainian>
+        <Dutch>Rijst</Dutch>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_BONUS_RUBBER</Tag>
+        <English>Rubber</English>
+        <French>Caoutchouc</French>
+        <German>Kautschuk</German>
+        <Italian>Gomma</Italian>
+        <Spanish>Caucho</Spanish>
+        <Polish>Kauczuk</Polish>
+        <Russian>Каучук</Russian>
+        <Czech>Guma</Czech>
+        <Japanese>ゴム</Japanese>
+        <Korean>고무</Korean>
+        <Brazilian>Borracha</Brazilian>
+        <Danish>Gummi</Danish>
+        <Arabic>المطاط</Arabic>
+        <Portuguese>Borracha</Portuguese>
+        <ChineseSimp>橡胶</ChineseSimp>
+        <Greek>Καουτσούκ</Greek>
+        <Turkish>Kauçuk</Turkish>
+        <Ukrainian>Гума</Ukrainian>
+        <Hungarian>Gumi</Hungarian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_BONUS_SALT</Tag>
+        <English>Salt</English>
+        <French>
+            <Text>Sel</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </French>
+        <German>
+            <Text>Salz</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </German>
+        <Italian>
+            <Text>Sale</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Italian>
+        <Spanish>
+            <Text>Sal</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Spanish>
+        <Polish>Sól</Polish>
+        <Russian>Соль</Russian>
+        <Czech>Sůl</Czech>
+        <Japanese>塩</Japanese>
+        <Korean>소금</Korean>
+        <Brazilian>Sal</Brazilian>
+        <Arabic>الملح</Arabic>
+        <Portuguese>Sal</Portuguese>
+        <ChineseSimp>盐</ChineseSimp>
+        <Greek>Αλάτι</Greek>
+        <Turkish>Tuz</Turkish>
+        <Ukrainian>Сіль</Ukrainian>
+        <Dutch>Zout</Dutch>
+        <Hungarian>Só</Hungarian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_BONUS_SEMICONDUCTORS</Tag>
+        <English>Microchips</English>
+        <French>Semi-conducteurs</French>
+        <German>Mikrochips</German>
+        <Polish>Mikroczipy</Polish>
+        <Russian>Микрочипы</Russian>
+        <Czech>Mikročipy</Czech>
+        <Japanese>マイクロチップ</Japanese>
+        <Korean>마이크로칩</Korean>
+        <Danish>Semikonduktorer</Danish>
+        <Italian>Microchip</Italian>
+        <Arabic>الرقائق</Arabic>
+        <Portuguese>Semicondutores</Portuguese>
+        <ChineseSimp>微芯片</ChineseSimp>
+        <Greek>Μικροτσίπ</Greek>
+        <Turkish>Mikroçip</Turkish>
+        <Ukrainian>Мікросхеми</Ukrainian>
+        <Hungarian>Mikrochip</Hungarian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_BONUS_SHEEP</Tag>
+        <English>Sheep</English>
+        <French>
+            <Text>Mouton</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </French>
+        <German>
+            <Text>Schaf</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </German>
+        <Italian>
+            <Text>Pecora:Pecore</Text>
+            <Gender>Female</Gender>
+            <Plural>0:1</Plural>
+        </Italian>
+        <Spanish>
+            <Text>Ovejas</Text>
+            <Gender>Female</Gender>
+            <Plural>1</Plural>
+        </Spanish>
+        <Finnish>lammas:lampaan:lammasta</Finnish>
+        <Hungarian>Juh</Hungarian>
+        <Polish>Owce</Polish>
+        <Russian>Овцы:Овец:Овец:Овцами:Овцам</Russian>
+        <Czech>Ovce</Czech>
+        <Japanese>羊</Japanese>
+        <Korean>양</Korean>
+        <ChineseSimp>绵羊</ChineseSimp>
+        <Portuguese>
+            <Text>Ovelhas</Text>
+            <Gender>Female</Gender>
+            <Plural>1</Plural>
+        </Portuguese>
+        <Brazilian>Ovelhas</Brazilian>
+        <Danish>Får</Danish>
+        <Arabic>الأغنام</Arabic>
+        <Catalan>Ovelles</Catalan>
+        <Greek>Πρόβατο</Greek>
+        <Turkish>Koyun</Turkish>
+        <Ukrainian>Вівці</Ukrainian>
+        <Dutch>Schapen</Dutch>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_BONUS_SHRIMP</Tag>
+        <English>Shrimp</English>
+        <French>
+            <Text>Crevette</Text>
+            <Gender>Female</Gender>
+            <Plural>0</Plural>
+        </French>
+        <German>Schrimps</German>
+        <Polish>Krewetki</Polish>
+        <Russian>Креветки</Russian>
+        <Czech>Mořský ráček</Czech>
+        <Japanese>海老</Japanese>
+        <Korean>새우</Korean>
+        <Spanish>Camarón</Spanish>
+        <Brazilian>Camarão</Brazilian>
+        <Danish>Rejer</Danish>
+        <Italian>Gamberi</Italian>
+        <Arabic>الجمبري</Arabic>
+        <Portuguese>Camarão</Portuguese>
+        <ChineseSimp>虾</ChineseSimp>
+        <Greek>Γαρίδα</Greek>
+        <Turkish>Karides</Turkish>
+        <Ukrainian>Креветки</Ukrainian>
+        <Dutch>Garnaal</Dutch>
+        <Hungarian>Garnélarák</Hungarian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_BONUS_SILK</Tag>
+        <English>Silk</English>
+        <French>
+            <Text>Soie</Text>
+            <Gender>Female</Gender>
+            <Plural>0</Plural>
+        </French>
+        <German>
+            <Text>Seide</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </German>
+        <Italian>
+            <Text>Seta</Text>
+            <Gender>Female</Gender>
+            <Plural>0</Plural>
+        </Italian>
+        <Spanish>
+            <Text>Seda</Text>
+            <Gender>Female</Gender>
+            <Plural>0</Plural>
+        </Spanish>
+        <Finnish>silkki:silkin:silkkiä</Finnish>
+        <Hungarian>Selyem</Hungarian>
+        <Polish>Jedwab</Polish>
+        <Russian>Шелк:Шелк:Шелка:Шелком:Шелку</Russian>
+        <Czech>Hedvábí</Czech>
+        <Japanese>絹</Japanese>
+        <Korean>비단</Korean>
+        <ChineseSimp>丝绸</ChineseSimp>
+        <Portuguese>
+            <Text>Seda</Text>
+            <Gender>Female</Gender>
+            <Plural>0</Plural>
+        </Portuguese>
+        <Brazilian>Seda</Brazilian>
+        <Danish>Silke</Danish>
+        <Arabic>الحرير</Arabic>
+        <Catalan>Seda</Catalan>
+        <Greek>Μετάξι</Greek>
+        <Turkish>İpek</Turkish>
+        <Ukrainian>Шовк</Ukrainian>
+        <Dutch>Zijde</Dutch>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_BONUS_SILVER</Tag>
+        <English>Silver</English>
+        <French>
+            <Text>Argent</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </French>
+        <German>
+            <Text>Silber</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </German>
+        <Italian>
+            <Text>Argento</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Italian>
+        <Spanish>
+            <Text>Plata</Text>
+            <Gender>Female</Gender>
+            <Plural>0</Plural>
+        </Spanish>
+        <Finnish>hopea:hopean:hopeaa</Finnish>
+        <Hungarian>Ezüst</Hungarian>
+        <Polish>Srebro</Polish>
+        <Russian>Серебро:Серебро:Серебра:Серебром:Серебру</Russian>
+        <Czech>Stříbro</Czech>
+        <Japanese>銀</Japanese>
+        <Korean>은</Korean>
+        <ChineseSimp>白银</ChineseSimp>
+        <Portuguese>
+            <Text>Prata</Text>
+            <Gender>Female</Gender>
+            <Plural>0</Plural>
+        </Portuguese>
+        <Brazilian>Prata</Brazilian>
+        <Danish>Sølv</Danish>
+        <Arabic>فضة</Arabic>
+        <Catalan>Plata</Catalan>
+        <Greek>Ασήμι</Greek>
+        <Dutch>Zilver</Dutch>
+        <Turkish>Gümüş</Turkish>
+        <Ukrainian>Срібло</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_BONUS_SMART_MEDICINE</Tag>
+        <English>Smart Medicine</English>
+        <French>
+            <Text>Médicine intelligente</Text>
+            <Gender>Female</Gender>
+            <Plural>0</Plural>
+        </French>
+        <German>Intelligente Medizin</German>
+        <Polish>Inteligentne Leki</Polish>
+        <French>
+            <Text>Médicine intelligente</Text>
+            <Gender>Female</Gender>
+            <Plural>0</Plural>
+        </French>
+        <Russian>"Умные" медикаменты</Russian>
+        <Czech>Chytrá léčiva</Czech>
+        <Korean>스마트 약품</Korean>
+        <Spanish>Medicina inteligente</Spanish>
+        <Brazilian>Medicamentos Inteligentes</Brazilian>
+        <Danish>Inteligent medicin</Danish>
+        <Portuguese>Medicamentos Inteligentes</Portuguese>
+        <Arabic>دواء ذكي</Arabic>
+        <Italian>Medicina rapida</Italian>
+        <ChineseSimp>智能药品</ChineseSimp>
+        <Greek>Έξυπνα φάρμακα</Greek>
+        <Turkish>Akıllı Tıp</Turkish>
+        <Ukrainian>Розумні ліки</Ukrainian>
+        <Dutch>Slimme medicijnen</Dutch>
+        <Hungarian>Okosgyógyszer</Hungarian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_BONUS_SPICES</Tag>
+        <English>Spices</English>
+        <French>
+            <Text>Epices</Text>
+            <Gender>Female</Gender>
+            <Plural>1</Plural>
+        </French>
+        <German>
+            <Text>Gewürze</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </German>
+        <Italian>
+            <Text>Spezie</Text>
+            <Gender>Female</Gender>
+            <Plural>1</Plural>
+        </Italian>
+        <Spanish>
+            <Text>Especias</Text>
+            <Gender>Female</Gender>
+            <Plural>1</Plural>
+        </Spanish>
+        <Finnish>mausteet:mausteiden:mausteita</Finnish>
+        <Hungarian>Fűszerek</Hungarian>
+        <Polish>Przyprawy</Polish>
+        <Russian>Специи:Специи:Специй:Специями:Специям</Russian>
+        <Czech>Koření</Czech>
+        <Japanese>香辛料</Japanese>
+        <Korean>향신료</Korean>
+        <ChineseSimp>香料</ChineseSimp>
+        <Portuguese>
+            <Text>Especiarias</Text>
+            <Gender>Female</Gender>
+            <Plural>1</Plural>
+        </Portuguese>
+        <Brazilian>Especiarias</Brazilian>
+        <Danish>Krydderier</Danish>
+        <Arabic>التوابل</Arabic>
+        <Catalan>Espècies</Catalan>
+        <Greek>Μπαχαρικά</Greek>
+        <Turkish>Baharat</Turkish>
+        <Ukrainian>Спеції</Ukrainian>
+        <Dutch>Kruiden</Dutch>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_BONUS_STEEL</Tag>
+        <English>Steel</English>
+        <French>Acier</French>
+        <German>Stahl</German>
+        <Polish>Stal</Polish>
+        <Spanish>Acero</Spanish>
+        <Finnish>teräs:teräksen:terästä</Finnish>
+        <Hungarian>Acél</Hungarian>
+        <Italian>Acciaio</Italian>
+        <Russian>Сталь</Russian>
+        <Czech>Ocel</Czech>
+        <Japanese>鋼鉄</Japanese>
+        <Korean>강철</Korean>
+        <ChineseSimp>炼钢</ChineseSimp>
+        <Portuguese>Aço</Portuguese>
+        <Brazilian>Aço</Brazilian>
+        <Danish>Stål</Danish>
+        <Arabic>الفولاذ</Arabic>
+        <Catalan>Acer</Catalan>
+        <Greek>Χάλυβας</Greek>
+        <Turkish>Çelik</Turkish>
+        <Ukrainian>Сталь</Ukrainian>
+        <Dutch>Staal</Dutch>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_BONUS_STONE</Tag>
+        <English>Stone</English>
+        <French>
+            <Text>Pierre</Text>
+            <Gender>Female</Gender>
+            <Plural>0</Plural>
+        </French>
+        <German>
+            <Text>Stein</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </German>
+        <Italian>
+            <Text>Pietra</Text>
+            <Gender>Female</Gender>
+            <Plural>0</Plural>
+        </Italian>
+        <Spanish>
+            <Text>Piedra</Text>
+            <Gender>Female</Gender>
+            <Plural>0</Plural>
+        </Spanish>
+        <Finnish>kivi:kiven:kiveä</Finnish>
+        <Hungarian>Kõ</Hungarian>
+        <Polish>Kamień</Polish>
+        <Russian>Камень:Камень:Камня:Камнем:Камню</Russian>
+        <Czech>Kámen</Czech>
+        <Japanese>石材</Japanese>
+        <Korean>석재</Korean>
+        <ChineseSimp>花岗石</ChineseSimp>
+        <Portuguese>
+            <Text>Pedra</Text>
+            <Gender>Female</Gender>
+            <Plural>0</Plural>
+        </Portuguese>
+        <Brazilian>Pedra</Brazilian>
+        <Danish>Sten</Danish>
+        <Arabic>الحجر</Arabic>
+        <Catalan>Pedra</Catalan>
+        <Greek>Πέτρα</Greek>
+        <Turkish>Taş</Turkish>
+        <Ukrainian>Камінь</Ukrainian>
+        <Dutch>Steen</Dutch>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_BONUS_SUGAR</Tag>
+        <English>Sugar</English>
+        <French>
+            <Text>Sucre</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </French>
+        <German>
+            <Text>Zucker</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </German>
+        <Italian>
+            <Text>Zucchero</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Italian>
+        <Spanish>
+            <Text>Azúcar</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Spanish>
+        <Finnish>sokeri:sokerin:sokeria</Finnish>
+        <Hungarian>Cukor</Hungarian>
+        <Polish>Cukier</Polish>
+        <Russian>Сахар:Сахар:Сахара:Сахаром:Сахару</Russian>
+        <Czech>Cukr</Czech>
+        <Japanese>砂糖</Japanese>
+        <Korean>설탕</Korean>
+        <ChineseSimp>食糖</ChineseSimp>
+        <Portuguese>
+            <Text>Açúcar</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Portuguese>
+        <Brazilian>Açúcar</Brazilian>
+        <Danish>Sukker</Danish>
+        <Arabic>السكر</Arabic>
+        <Catalan>Sucre</Catalan>
+        <Greek>Ζάχαρη</Greek>
+        <Turkish>Şeker</Turkish>
+        <Ukrainian>Цукор</Ukrainian>
+        <Dutch>Suiker</Dutch>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_BONUS_SULPHUR</Tag>
+        <English>Sulphur</English>
+        <French>
+            <Text>Soufre</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </French>
+        <German>
+            <Text>Schwefel</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </German>
+        <Italian>
+            <Text>Zolfo</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Italian>
+        <Spanish>
+            <Text>Azufre</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Spanish>
+        <Polish>Siarka</Polish>
+        <Russian>Сера</Russian>
+        <Czech>Síra</Czech>
+        <Japanese>硫黄</Japanese>
+        <Korean>황</Korean>
+        <Brazilian>Enxofre</Brazilian>
+        <Danish>Svovl</Danish>
+        <Arabic>الكبريت</Arabic>
+        <Portuguese>Enxofre</Portuguese>
+        <ChineseSimp>硫磺</ChineseSimp>
+        <Greek>Θείο</Greek>
+        <Turkish>Sülfür</Turkish>
+        <Ukrainian>Сірка</Ukrainian>
+        <Dutch>Zwavel</Dutch>
+        <Hungarian>Kén</Hungarian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_BONUS_SYNTHETIC_RUBBER</Tag>
+        <English>Synthetic Rubber</English>
+        <French>Caoutchouc synthétique</French>
+        <German>Kunstkautschuk</German>
+        <Polish>Guma Syntetyczna</Polish>
+        <Russian>Синтетический каучук</Russian>
+        <Czech>Syntetický kaučuk</Czech>
+        <Japanese>合成ゴム</Japanese>
+        <Korean>합성 고무</Korean>
+        <Spanish>Caucho sintético</Spanish>
+        <Brazilian>Borracha Sintética</Brazilian>
+        <Danish>Syntetisk gummi</Danish>
+        <Arabic>المطاط الصناعي</Arabic>
+        <Italian>Gomma sintetica</Italian>
+        <Portuguese>Borracha Sintética</Portuguese>
+        <ChineseSimp>合成橡胶</ChineseSimp>
+        <Greek>Συνθετικό καουτσούκ</Greek>
+        <Turkish>Yapay Kauçuk</Turkish>
+        <Ukrainian>Синтетичний каучук</Ukrainian>
+        <Dutch>Synthetisch rubber</Dutch>
+        <Hungarian>Szintetikus gumi</Hungarian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_BONUS_TEA</Tag>
+        <English>Tea</English>
+        <French>
+            <Text>Thé</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </French>
+        <German>
+            <Text>Tee</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </German>
+        <Italian>
+            <Text>Tè</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Italian>
+        <Spanish>
+            <Text>Té</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Spanish>
+        <Polish>Herbata</Polish>
+        <Spanish>
+            <Text>Té</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Spanish>
+        <French>
+            <Text>Thé</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </French>
+        <Italian>
+            <Text>Tè</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Italian>
+        <Russian>Чай</Russian>
+        <Czech>Čaj</Czech>
+        <Japanese>茶</Japanese>
+        <Korean>차</Korean>
+        <Brazilian>Chá</Brazilian>
+        <Danish>Te</Danish>
+        <Arabic>الشاي</Arabic>
+        <Portuguese>Chá</Portuguese>
+        <ChineseSimp>茶</ChineseSimp>
+        <Greek>Τσάϊ</Greek>
+        <Turkish>Çay</Turkish>
+        <Ukrainian>Чай</Ukrainian>
+        <Dutch>Thee</Dutch>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_BONUS_THERMAL_VENT</Tag>
+        <English>Geothermal Energy</English>
+        <French>Energie géothermique</French>
+        <German>Geothermale Energie</German>
+        <Polish>Energia Geotermalna</Polish>
+        <Russian>Геотермальная энергия</Russian>
+        <Czech>Geotermální energie</Czech>
+        <Japanese>地熱エネルギー</Japanese>
+        <Korean>지열 에너지</Korean>
+        <Spanish>Energía geotérmica</Spanish>
+        <Brazilian>Energia Geotérmica</Brazilian>
+        <Danish>Geotermisk energi</Danish>
+        <Italian>Energia geotermica</Italian>
+        <Arabic>الطاقة الحرارية الأرضية</Arabic>
+        <Portuguese>Energia Geotérmica</Portuguese>
+        <ChineseSimp>地热能</ChineseSimp>
+        <Greek>Γεωθερμική Ενέργεια</Greek>
+        <Turkish>Jeotermal Enerji</Turkish>
+        <Ukrainian>Геотермальна енергія</Ukrainian>
+        <Dutch>Geothermie</Dutch>
+        <Hungarian>Geotermikus energia</Hungarian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_BONUS_TOBACCO</Tag>
+        <English>Tobacco</English>
+        <French>Tabac</French>
+        <German>Tabak</German>
+        <Spanish>Tabaco</Spanish>
+        <Polish>Tabaka</Polish>
+        <Russian>Табак</Russian>
+        <Czech>Tabák</Czech>
+        <Japanese>煙草</Japanese>
+        <Brazilian>Tabaco</Brazilian>
+        <Danish>Tobak</Danish>
+        <Italian>Tabacco</Italian>
+        <Korean>담배</Korean>
+        <Arabic>التبغ</Arabic>
+        <Portuguese>Tabaco</Portuguese>
+        <ChineseSimp>烟草</ChineseSimp>
+        <Greek>Καπνός </Greek>
+        <Turkish>Tütün</Turkish>
+        <Ukrainian>Тютюн</Ukrainian>
+        <Dutch>Tabak</Dutch>
+        <Hungarian>Tabak</Hungarian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_BONUS_UNHAPPY</Tag>
+        <English>Unhappy: +%d1_Change[ICON_UNHAPPY]</English>
+        <French>Moral : +%d1_Change[ICON_UNHAPPY]</French>
+        <German>Unglücklich: +%d1_Change[ICON_UNHAPPY]</German>
+        <Italian>Infelicità: +%d1_Change[ICON_UNHAPPY]</Italian>
+        <Spanish>Infeliz: +%d1_Change [ICON_UNHAPPY]</Spanish>
+        <Finnish>Tyytymättömyys: +%d1_Change[ICON_UNHAPPY]</Finnish>
+        <Hungarian>Boldogtalanság: +%d1_Change[ICON_UNHAPPY]</Hungarian>
+        <Polish>Niezadowolenie: +%d1_Change[ICON_UNHAPPY]</Polish>
+        <Russian>Несчастье: +%d1_Change[ICON_UNHAPPY]</Russian>
+        <Czech>Nešťastný: +%d1_Change[ICON_UNHAPPY]</Czech>
+        <Japanese>不満: [ICON_UNHAPPY]+%d1_Change</Japanese>
+        <Korean>[ICON_BULLET]불행: +%d1_Change[ICON_UNHAPPY]</Korean>
+        <ChineseSimp>不满: +%d1_Change[ICON_UNHAPPY]</ChineseSimp>
+        <Portuguese>Infelicidade: +%d1_Change[ICON_UNHAPPY]</Portuguese>
+        <Brazilian>Infelicidade: +%d1_Change[ICON_UNHAPPY]</Brazilian>
+        <Danish>Ulykke: +%d1_Change[ICON_UNHAPPY]</Danish>
+        <Catalan>Infeliç: +%d1_Change [ICON_UNHAPPY]</Catalan>
+        <Arabic>غير سعيد: +%d1_Change[ICON_UNHAPPY]</Arabic>
+        <Greek>Δυσαρεστημένοι: +%d1_Change[ICON_UNHAPPY]</Greek>
+        <Turkish>Mutsuzluk: +%d1_Change[ICON_UNHAPPY]</Turkish>
+        <Ukrainian>Нещастя: +%d1_Change[ICON_UNHAPPY]</Ukrainian>
+        <Dutch>Ongelukkig: +%d1_Change[ICON_UNHAPPY]</Dutch>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_BONUS_UNHEALTHY</Tag>
+        <English>Unhealthy: +%d1_Change[ICON_UNHEALTHY]</English>
+        <French>Maladie : +%d1_Change[ICON_UNHEALTHY]</French>
+        <German>Krank: +%d1_Change[ICON_UNHEALTHY]</German>
+        <Italian>Malasanità: +%d1_Change[ICON_UNHEALTHY]</Italian>
+        <Spanish>Insalubre: +%d1_Change [ICON_UNHEALTHY]</Spanish>
+        <Finnish>Pahoinvointi: +%d1_Change[ICON_UNHEALTHY]</Finnish>
+        <Hungarian>Betegség: +%d1_Change[ICON_UNHEALTHY]</Hungarian>
+        <Polish>Choroba: +%d1_Change[ICON_UNHEALTHY]</Polish>
+        <Russian>Болезни: +%d1_Change[ICON_UNHEALTHY]</Russian>
+        <Czech>Nezdravý: +%d1_Change[ICON_UNHEALTHY]</Czech>
+        <Japanese>不衛生: [ICON_UNHEALTHY]+%d1_Change</Japanese>
+        <Korean>[ICON_BULLET]비위생: +%d1_Change[ICON_UNHEALTHY]</Korean>
+        <ChineseSimp>疾病: +%d1_Change[ICON_UNHEALTHY]</ChineseSimp>
+        <Portuguese>Insalubridade: +%d1_Change[ICON_UNHEALTHY]</Portuguese>
+        <Brazilian>Insalubridade: +%d1_Change[ICON_UNHEALTHY]</Brazilian>
+        <Danish>Usundhed: +%d1_Change[ICON_UNHEALTHY]</Danish>
+        <Catalan>Insalubre: +%d1_Change [ICON_UNHEALTHY]</Catalan>
+        <Arabic>غير صحي: +%d1_Change[ICON_UNHEALTHY]</Arabic>
+        <Greek>Άρρωστοι: +%d1_Change[ICON_UNHEALTHY]</Greek>
+        <Turkish>Sağlıksızlık: +%d1_Change[ICON_UNHEALTHY]</Turkish>
+        <Ukrainian>Хвороби: +%d1_Change[ICON_UNHEALTHY]</Ukrainian>
+        <Dutch>Ongezond: +%d1_Change[ICON_UNHEALTHY]</Dutch>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_BONUS_URANIUM</Tag>
+        <English>Uranium</English>
+        <German>
+            <Text>Uran</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </German>
+        <Italian>
+            <Text>Uranio</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Italian>
+        <Spanish>
+            <Text>Uranio</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Spanish>
+        <Finnish>uraani:uraanin:uraania</Finnish>
+        <Hungarian>Uránium</Hungarian>
+        <Polish>Uran</Polish>
+        <Russian>Уран:Уран:Урана:Ураном:Урану</Russian>
+        <Czech>Uran</Czech>
+        <Japanese>ウラン</Japanese>
+        <Korean>우라늄</Korean>
+        <ChineseSimp>铀</ChineseSimp>
+        <Portuguese>
+            <Text>Urânio</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Portuguese>
+        <Brazilian>Urânio</Brazilian>
+        <Danish>Uran</Danish>
+        <Arabic>اليورانيوم</Arabic>
+        <Catalan>Urani</Catalan>
+        <Greek>Ουράνιο</Greek>
+        <Turkish>Uranyum</Turkish>
+        <Ukrainian>Уран</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_BONUS_VULCANIZED_RUBBER</Tag>
+        <English>Vulcanized Rubber</English>
+        <French>Caoutchouc vulcanisé</French>
+        <German>Vulkanisierter Kautschuk</German>
+        <Polish>Guma</Polish>
+        <Russian>Вулканизированный каучук</Russian>
+        <Czech>Vulkanizovaná guma</Czech>
+        <Japanese>硫化ゴム</Japanese>
+        <Korean>가황 고무</Korean>
+        <Spanish>Caucho vulcanizado</Spanish>
+        <Brazilian>Borracha Vulcanizada</Brazilian>
+        <Danish>Vulkaniseret gummi</Danish>
+        <Arabic>مطاط مبركن</Arabic>
+        <Italian>Gomma vulcanizzata</Italian>
+        <Portuguese>Borracha Vulcanizada</Portuguese>
+        <ChineseSimp>硫化橡胶</ChineseSimp>
+        <Greek>Βουλκανισμένο ελαστικό</Greek>
+        <Turkish>Vulkanize Kauçuk</Turkish>
+        <Ukrainian>Вулканізований каучук</Ukrainian>
+        <Dutch>Vulkanisch rubber</Dutch>
+        <Hungarian>Vulkanizált gumi</Hungarian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_BONUS_WHALE</Tag>
+        <English>Whale</English>
+        <French>
+            <Text>Baleine</Text>
+            <Gender>Female</Gender>
+            <Plural>0</Plural>
+        </French>
+        <German>
+            <Text>Wal</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </German>
+        <Italian>
+            <Text>Balena:Balene</Text>
+            <Gender>Female</Gender>
+            <Plural>0:1</Plural>
+        </Italian>
+        <Spanish>
+            <Text>Ballenas</Text>
+            <Gender>Female</Gender>
+            <Plural>1</Plural>
+        </Spanish>
+        <Finnish>valas:valaan:valaita</Finnish>
+        <Hungarian>Bálna</Hungarian>
+        <Polish>Wieloryby</Polish>
+        <Russian>Киты:Китов:Китов:Китами:Китам</Russian>
+        <Czech>Velryba</Czech>
+        <Japanese>鯨</Japanese>
+        <Korean>고래</Korean>
+        <ChineseSimp>鲸鱼</ChineseSimp>
+        <Portuguese>
+            <Text>Baleias</Text>
+            <Gender>Female</Gender>
+            <Plural>1</Plural>
+        </Portuguese>
+        <Brazilian>Baleias</Brazilian>
+        <Danish>Hval</Danish>
+        <Arabic>الحوت</Arabic>
+        <Catalan>Balenes</Catalan>
+        <Greek>Φάλαινα</Greek>
+        <Turkish>Balina</Turkish>
+        <Ukrainian>Кити</Ukrainian>
+        <Dutch>Walvis</Dutch>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_BONUS_WHEAT</Tag>
+        <English>Wheat</English>
+        <French>
+            <Text>Blé</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </French>
+        <German>
+            <Text>Weizen</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </German>
+        <Italian>
+            <Text>Frumento</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Italian>
+        <Spanish>
+            <Text>Trigo</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Spanish>
+        <Finnish>vehnä:vehnän:vehnää</Finnish>
+        <Hungarian>Búza</Hungarian>
+        <Polish>Pszenica</Polish>
+        <Russian>Пшеница:Пшеницу:Пшеницы:Пшеницой:Пшенице</Russian>
+        <Czech>Pšenice</Czech>
+        <Japanese>小麦</Japanese>
+        <Korean>밀</Korean>
+        <ChineseSimp>小麦</ChineseSimp>
+        <Portuguese>
+            <Text>Trigo</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Portuguese>
+        <Brazilian>Trigo</Brazilian>
+        <Danish>Hvede</Danish>
+        <Arabic>القمح</Arabic>
+        <Catalan>Blat</Catalan>
+        <Greek>Στάχι</Greek>
+        <Turkish>Buğday</Turkish>
+        <Ukrainian>Пшениця</Ukrainian>
+        <Dutch>Tarwe</Dutch>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_BONUS_WINE</Tag>
+        <English>Wine</English>
+        <French>
+            <Text>Vin</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </French>
+        <German>
+            <Text>Wein</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </German>
+        <Italian>
+            <Text>Vino</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Italian>
+        <Spanish>
+            <Text>Vino</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Spanish>
+        <Finnish>viini:viinin:viiniä</Finnish>
+        <Hungarian>Szőlő</Hungarian>
+        <Polish>Wino</Polish>
+        <Russian>Вино:Вино:Вина:Вином:Вину</Russian>
+        <Czech>Víno</Czech>
+        <Japanese>ワイン</Japanese>
+        <Korean>포도주</Korean>
+        <ChineseSimp>酒类</ChineseSimp>
+        <Portuguese>
+            <Text>Vinho</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Portuguese>
+        <Brazilian>Vinho</Brazilian>
+        <Danish>Vin</Danish>
+        <Arabic>النبيذ</Arabic>
+        <Catalan>Vi</Catalan>
+        <Greek>Κρασί</Greek>
+        <Turkish>Şarap</Turkish>
+        <Ukrainian>Вино</Ukrainian>
+        <Dutch>Wijn</Dutch>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_BONUS_WITH_IMPROVEMENT</Tag>
+        <English>(with %s1_ImpName)</English>
+        <French>(avec %s1_ImpName)</French>
+        <German>(durch die Modernisierung %s1_ImpName)</German>
+        <Italian>(con [NUM1:il:la:gli:le] %s1_ImpName)</Italian>
+        <Spanish>(con %s1_ImpName)</Spanish>
+        <Finnish>(%s1:2_ImpName vuoksi)</Finnish>
+        <Hungarian>(%s1_ImpName szükséges)</Hungarian>
+        <Polish>(z %s1_ImpName)</Polish>
+        <Russian>(нуж[NUM1:ен:на:но:ны] [COLOR_HIGHLIGHT_TEXT]%s1_ImpName[COLOR_REVERT])</Russian>
+        <Czech>(s %s1_ImpName)</Czech>
+        <Japanese>（ %s1_ImpNameにより）</Japanese>
+        <Korean>[ICON_BULLET]( %s1_ImpName에서)</Korean>
+        <ChineseSimp>(需要: %s1_ImpName)</ChineseSimp>
+        <Portuguese>(com %s1_ImpName)</Portuguese>
+        <Brazilian>(com %s1_ImpName)</Brazilian>
+        <Danish>(med %s1_ImpName)</Danish>
+        <Catalan>(amb %s1_ImpName)</Catalan>
+        <Arabic>(مع %s1_ImpName)</Arabic>
+        <Greek>(με %s1_ImpName)</Greek>
+        <Turkish>(ile%s1_ImpName)</Turkish>
+        <Ukrainian>(з %s1_ImpName)</Ukrainian>
+        <Dutch>(met %s1_ImpName)</Dutch>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_BONUS_WOOL</Tag>
+        <English>Wool</English>
+        <French>
+            <Text>Laine</Text>
+            <Gender>Female</Gender>
+            <Plural>0</Plural>
+        </French>
+        <German>Wolle</German>
+        <Polish>Wełna</Polish>
+        <Russian>Шерсть</Russian>
+        <Czech>Vlna</Czech>
+        <Japanese>毛織物</Japanese>
+        <Korean>양모</Korean>
+        <Spanish>Lana</Spanish>
+        <Brazilian>Lã</Brazilian>
+        <Danish>Uld</Danish>
+        <Italian>Lana</Italian>
+        <Arabic>الصوف</Arabic>
+        <Portuguese>Lã</Portuguese>
+        <ChineseSimp>羊毛</ChineseSimp>
+        <Greek>Μαλλί</Greek>
+        <Turkish>Yün</Turkish>
+        <Ukrainian>Вовна</Ukrainian>
+        <Dutch>Wol</Dutch>
+        <Hungarian>Gyapjú</Hungarian>
+    </TEXT>
+</Civ4GameText>

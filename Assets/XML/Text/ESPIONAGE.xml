@@ -1,0 +1,2040 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Civ4GameText>
+    <TEXT>
+        <Tag>TXT_KEY_ESPIONAGE_AGAINST_PLAYER</Tag>
+        <English>[ICON_ESPIONAGE] Ratio with %s1_player: %d2/%d3[NEWLINE]</English>
+        <French>[ICON_ESPIONAGE] Rapport avec %s1_player : %d2/%d3[NEWLINE]</French>
+        <German>[ICON_ESPIONAGE] Verhältnis zu %s1_player: %d2/%d3[NEWLINE]</German>
+        <Italian>[ICON_ESPIONAGE] rapporto con %s1_player: %d2/%d3[NEWLINE]</Italian>
+        <Spanish>[ICON_ESPIONAGE] Proporción con %s1_player: %d2/%d3[NEWLINE]</Spanish>
+        <Hungarian>[ICON_ESPIONAGE] Arány %s1_player ellen: %d2/%d3[NEWLINE]</Hungarian>
+        <Polish>[ICON_ESPIONAGE] Proporcja z %s1_player: %d2/%d3[NEWLINE]</Polish>
+        <Russian>[ICON_ESPIONAGE] Пропорция с %s1_player: %d2/%d3[NEWLINE]</Russian>
+        <Japanese>[ICON_ESPIONAGE]%s1_playerとの比率：%d2/%d3[NEWLINE]</Japanese>
+        <Korean>[ICON_ESPIONAGE]%s1_player와의 비율: %d2/%d3[NEWLINE]</Korean>
+        <ChineseSimp>[ICON_ESPIONAGE] 针对%s1_player支出比率: %d2/%d3[NEWLINE]</ChineseSimp>
+        <Czech>[ICON_ESPIONAGE] poměr s %s1_player: %d2/%d3[NEWLINE]</Czech>
+        <Brazilian>[ICON_ESPIONAGE] Relação com %s1_player: %d2/%d3[NEWLINE]</Brazilian>
+        <Portuguese>[ICON_ESPIONAGE] Relação com %s1_player: %d2/%d3[NEWLINE]</Portuguese>
+        <Ukrainian>[ICON_ESPIONAGE] співвідношення з %s1_player: %d2/%d3[NEWLINE]</Ukrainian>
+        <Turkish>[ICON_ESPIONAGE] %s1_player ile Oranı: %d2/%d3[NEWLINE]</Turkish>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_ESPIONAGE_AI_SPENDING_TOGGLE</Tag>
+        <English>Show AI Espionage</English>
+        <French>Voir l'espionnage de l'IA</French>
+        <German>KI-Spionage</German>
+        <Spanish>Mostrar Espionaje IA</Spanish>
+        <Polish>Pokaë Szpiegostwo AI</Polish>
+        <Korean>AI 첩보 보기</Korean>
+        <Czech>Ukázat vyzvědačství umělé inteligence</Czech>
+        <Italian>Mostra lo spionaggio dell'IA</Italian>
+        <Brazilian>Mostrar Espionagem AI</Brazilian>
+        <Portuguese>Mostrar Espionagem AI</Portuguese>
+        <Russian>Показать шпионаж ИИ</Russian>
+        <ChineseSimp>显示AI间谍</ChineseSimp>
+        <Danish>Vis AI spionage</Danish>
+        <Hungarian>Az MI kémkedésének mutatása</Hungarian>
+        <Ukrainian>Показати AI шпигунства</Ukrainian>
+        <Turkish>AI Casusluğunu göster</Turkish>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_ESPIONAGE_BASE_COST</Tag>
+        <English>%d1 [ICON_ESPIONAGE]: Base Cost</English>
+        <French>%d1 [ICON_ESPIONAGE] : coût de base</French>
+        <German>%d1 [ICON_ESPIONAGE]: Basiskosten</German>
+        <Italian>%d1 [ICON_ESPIONAGE]: costo di base</Italian>
+        <Spanish>%d1 [ICON_ESPIONAGE]: Coste base</Spanish>
+        <Hungarian>%d1 [ICON_ESPIONAGE]: Alapár</Hungarian>
+        <Polish>%d1 [ICON_ESPIONAGE]: Koszt bazowy</Polish>
+        <Russian>%d1 [ICON_ESPIONAGE]: Базовая цена</Russian>
+        <Japanese>%d1[ICON_ESPIONAGE]：基本費用</Japanese>
+        <Korean>기본 비용 %d1 [ICON_ESPIONAGE]</Korean>
+        <ChineseSimp>%d1 [ICON_ESPIONAGE]: 基准花费</ChineseSimp>
+        <Czech>%d1 [ICON_ESPIONAGE]: základní cena</Czech>
+        <Brazilian>Custo Base: %d1 [ICON_ESPIONAGE]</Brazilian>
+        <Portuguese>%d1 [ICON_ESPIONAGE]: Custo Base</Portuguese>
+        <Danish>%d1 [ICON_ESPIONAGE]: Basisomkostninger</Danish>
+        <Ukrainian>%d1 [ICON_ESPIONAGE]: Базова вартість</Ukrainian>
+        <Turkish>%d1 [ICON_ESPIONAGE]: Temel Ücreti</Turkish>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_ESPIONAGE_BUY_CITY</Tag>
+        <English>Bribe City</English>
+        <French>Corrompre la ville</French>
+        <German>Stadt bestechen</German>
+        <Italian>Corrompi città</Italian>
+        <Spanish>Sobornar ciudad</Spanish>
+        <Hungarian>Város megvesztegetése</Hungarian>
+        <Polish>Przekupienie miasta</Polish>
+        <Russian>Подкупить город</Russian>
+        <Japanese>都市買収</Japanese>
+        <Korean>도시를 매수합니다.</Korean>
+        <ChineseSimp>贿赂城市</ChineseSimp>
+        <Czech>Podplatit město</Czech>
+        <Brazilian>Subornar Cidade</Brazilian>
+        <Bulgarian>Подкупи града</Bulgarian>
+        <Portuguese>Subornar Cidade</Portuguese>
+        <Arabic>رشوة المدينة</Arabic>
+        <Danish>Bestik by</Danish>
+        <Greek>Δωροδόκισε Πόλη</Greek>
+        <Turkish>Şehre Rüşvet Ver</Turkish>
+        <Ukrainian>Підкупити місто</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_ESPIONAGE_BUY_TECH</Tag>
+        <English>Steal Technology</English>
+        <French>Voler une technologie</French>
+        <German>Technologie stehlen</German>
+        <Italian>Ruba tecnologia</Italian>
+        <Spanish>Robar tecnología</Spanish>
+        <Finnish>Varasta teknologia</Finnish>
+        <Hungarian>Technológia ellopása</Hungarian>
+        <Polish>Kradnij technologię</Polish>
+        <Russian>Украсть технологию</Russian>
+        <Japanese>テクノロジー奪取</Japanese>
+        <Korean>기술을 훔칩니다.</Korean>
+        <ChineseSimp>窃取科技</ChineseSimp>
+        <Czech>Ukrást technologii</Czech>
+        <Brazilian>Roubar Tecnologia</Brazilian>
+        <Bulgarian>Открадни технологии</Bulgarian>
+        <Portuguese>Roubar Tecnologia</Portuguese>
+        <Arabic>سرقة التكنولوجيا</Arabic>
+        <Danish>Stjæl teknologi</Danish>
+        <Greek>Κλεψε Τεχνολογία</Greek>
+        <Turkish>Teknoloji Çal</Turkish>
+        <Ukrainian>Вкрасти технологію</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_ESPIONAGE_CAN_SEE_DEMOGRAPHICS</Tag>
+        <English>Can See Demographics</English>
+        <French>Voir données démographiques</French>
+        <German>Demografie sichtbar</German>
+        <Italian>Visione demografica</Italian>
+        <Spanish>Puede ver estadísticas</Spanish>
+        <Hungarian>Láthatóvá válnak a demográfiai adatok</Hungarian>
+        <Polish>Podglád demografii</Polish>
+        <Russian>Можно видеть демографическую информацию</Russian>
+        <Japanese>「その他のデータ」を見る</Japanese>
+        <Korean>인구 통계를 봅니다.</Korean>
+        <ChineseSimp>可查看统计报表</ChineseSimp>
+        <Czech>Lze vidět údaje o obyvatelstvu</Czech>
+        <Brazilian>Pode Ver Demografia</Brazilian>
+        <Bulgarian>Може да вижда население</Bulgarian>
+        <Portuguese>Pode Ver Demografia</Portuguese>
+        <Danish>Kan se demografi</Danish>
+        <Turkish>Demografiyi Görebilir</Turkish>
+        <Ukrainian>Можна дивитися Демографію</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_ESPIONAGE_CANNOT_DO_MISSION</Tag>
+        <English>That Mission cannot be used there right now.</English>
+        <French>Cette mission ne peut être exécutée pour l'instant.</French>
+        <German>Diese Mission kann dort im Augenblick nicht ausgeführt werden.</German>
+        <Italian>Questa missione non può essere eseguita qui.</Italian>
+        <Spanish>Esta misión no se puede realizar allí ahora mismo.</Spanish>
+        <Hungarian>Ez az akció jelenleg nem használható.</Hungarian>
+        <Polish>Ta misja nie moëe byâ w tej chwili wykonana.</Polish>
+        <Russian>Эта миссия не может быть выполнена там в данный момент.</Russian>
+        <Japanese>その任務を今そこで行うことはできません。</Japanese>
+        <Korean>이 임무는 당장 사용할 수 없습니다.</Korean>
+        <ChineseSimp>目前无法执行此项任务.</ChineseSimp>
+        <Czech>Misi zde nelze momentálně provést.</Czech>
+        <Brazilian>Essa missão não pode ser realizada lá agora.</Brazilian>
+        <Portuguese>Essa missão não pode ser realizada lá agora.</Portuguese>
+        <Danish>Denne mission kan ikke bruges her lige nu.</Danish>
+        <Turkish>Misyon şu anda yapılamaz.</Turkish>
+        <Ukrainian>Цю місію не можна виконати зараз.</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_ESPIONAGE_CHANCE_OF_SUCCESS</Tag>
+        <English>Chance of Success: %d1%%</English>
+        <French>Chance de réussite : %d1%%</French>
+        <German>Erfolgschance: %d1%%</German>
+        <Italian>Probabilità di successo: %d1%%.</Italian>
+        <Spanish>Posibilidades de éxito: %d1%%</Spanish>
+        <Finnish>Onnistumistodennäköisyys: %d1%%</Finnish>
+        <Hungarian>A siker esélye: %d1%%</Hungarian>
+        <Polish>Szansa powodzenia: %d1%%</Polish>
+        <Russian>Вероятность успеха: %d1%%</Russian>
+        <Japanese>成功確率：%d1%%</Japanese>
+        <Korean>성공 가능성: %d1%%</Korean>
+        <ChineseSimp>成功几率: %d1%%</ChineseSimp>
+        <Czech>Naděje na úspěch: %d1%%</Czech>
+        <Brazilian>Chance de Sucesso: %d1%%</Brazilian>
+        <Portuguese>Chance de Sucesso: %d1%%</Portuguese>
+        <Danish>Sandsynlighed for succes: %d1%%</Danish>
+        <Greek>Πιθανότητα επιτυχίας: %d1%%</Greek>
+        <Turkish>Kazanma Şansın: %d1%%</Turkish>
+        <Ukrainian>Вірогідність успіху: %d1%%</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_ESPIONAGE_CHOOSE_TARGET</Tag>
+        <English>Choose Your Target</English>
+        <French>Choisir votre cible</French>
+        <German>Wählt Euer Ziel aus</German>
+        <Italian>Scegli il bersaglio</Italian>
+        <Spanish>Elegir el objetivo</Spanish>
+        <Hungarian>Válaszd ki a célpontot</Hungarian>
+        <Polish>Wybierz cel</Polish>
+        <Russian>Выберите цель</Russian>
+        <Japanese>目標を選ぶ</Japanese>
+        <Korean>목표를 선택하세요.</Korean>
+        <ChineseSimp>选择目标</ChineseSimp>
+        <Czech>Vybrat cíl</Czech>
+        <Brazilian>Escolha Seu Alvo</Brazilian>
+        <Arabic>اختر هدفك</Arabic>
+        <Bulgarian>Избери цел</Bulgarian>
+        <Portuguese>Escolha Seu Alvo</Portuguese>
+        <Danish>Vælg mål</Danish>
+        <Greek>Επέλεξε τον στόχο σου</Greek>
+        <Turkish>Hedefini Seç</Turkish>
+        <Ukrainian>Оберіть вашу ціль</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_ESPIONAGE_CITY_INSERT_CULTURE</Tag>
+        <English>Spread Culture</English>
+        <French>Propager la culture</French>
+        <German>Kultur verbreiten</German>
+        <Italian>Diffondi cultura</Italian>
+        <Spanish>Propagar cultura</Spanish>
+        <Finnish>Levitä kulttuuriasi</Finnish>
+        <Hungarian>Kultúra terjesztése</Hungarian>
+        <Polish>Rozszerz wpływy kulturowe</Polish>
+        <Russian>Распространить культуру</Russian>
+        <Japanese>文化伝播</Japanese>
+        <Korean>문화를 퍼뜨립니다.</Korean>
+        <ChineseSimp>文化渗透</ChineseSimp>
+        <Czech>Šířit kulturu</Czech>
+        <Brazilian>Difundir Cultura</Brazilian>
+        <Portuguese>Difundir Cultura</Portuguese>
+        <Arabic>نشر الثقافة</Arabic>
+        <Danish>Spred kultur</Danish>
+        <Greek>Εξάπλωση Κουλτούρας</Greek>
+        <Turkish>Kültür Yay</Turkish>
+        <Ukrainian>Поширити культуру</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_ESPIONAGE_CITY_POISON_WATER</Tag>
+        <English>Poison Water</English>
+        <French>Empoisonner l'eau</French>
+        <German>Wasser vergiften</German>
+        <Italian>Avvelena l'acqua</Italian>
+        <Spanish>Envenenar agua</Spanish>
+        <Finnish>Myrkytä juomavesi</Finnish>
+        <Hungarian>Víz megmérgezése</Hungarian>
+        <Polish>Zatruj éródła wody</Polish>
+        <Russian>Отравить воду</Russian>
+        <Japanese>水源への毒混入</Japanese>
+        <Korean>물에 독을 넣습니다.</Korean>
+        <ChineseSimp>毒化水源</ChineseSimp>
+        <Czech>Otrávit vodu</Czech>
+        <Brazilian>Envenenar Água</Brazilian>
+        <Bulgarian>Отровна вода</Bulgarian>
+        <Portuguese>Envenenar Água</Portuguese>
+        <Arabic>تسميم المياه</Arabic>
+        <Danish>Forgift vandforsyning</Danish>
+        <Greek>Δηλητηρίασε Νερό</Greek>
+        <Turkish>Suyu Zehirle</Turkish>
+        <Ukrainian>Отруїти воду</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_ESPIONAGE_CITY_REVOLT</Tag>
+        <English>Support City Revolt</English>
+        <French>Soutenir la révolte de la ville</French>
+        <German>Stadt-Revolte unterstützen</German>
+        <Italian>Supporta rivolta cittadina</Italian>
+        <Spanish>Apoyar rebelión en la ciudad</Spanish>
+        <Finnish>Tue kaupungin kapinointia</Finnish>
+        <Hungarian>Városlázadás támogatása</Hungarian>
+        <Polish>Wesprzyj bunt w mieäcie</Polish>
+        <Russian>Поддержать восстание в городе</Russian>
+        <Japanese>都市反乱を支援</Japanese>
+        <Korean>도시 반란을 지원합니다.</Korean>
+        <ChineseSimp>策动叛乱</ChineseSimp>
+        <Czech>Podpořit vzpouru ve městě</Czech>
+        <Brazilian>Apoiar Revolta da Cidade</Brazilian>
+        <Portuguese>Apoiar Revolta da Cidade</Portuguese>
+        <Danish>Støt byoprør</Danish>
+        <Turkish>Şehir İsyanını Destekle</Turkish>
+        <Ukrainian>Підтримати міських повстанців</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_ESPIONAGE_CITY_UNHAPPINESS</Tag>
+        <English>Foment Unhappiness</English>
+        <French>Comploter du mécontentement</French>
+        <German>Unzufriedenheit schüren</German>
+        <Italian>Alimenta infelicità</Italian>
+        <Spanish>Fomentar la infelicidad</Spanish>
+        <Finnish>Lietso tyytymyttömyyttä</Finnish>
+        <Hungarian>Boldogtalanság szítása</Hungarian>
+        <Polish>Wzbudé niezadowolenie</Polish>
+        <Russian>Посеять недовольство</Russian>
+        <Japanese>不満を煽る</Japanese>
+        <Korean>불만을 선동합니다.</Korean>
+        <ChineseSimp>煽动不满</ChineseSimp>
+        <Czech>Podněcovat nespokojenost</Czech>
+        <Brazilian>Fomentar Infelicidade</Brazilian>
+        <Portuguese>Fomentar Infelicidade</Portuguese>
+        <Danish>Skab utilfredshed</Danish>
+        <Turkish>Mutsuzluğu Azdır</Turkish>
+        <Ukrainian>Збільшити нещастя</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_ESPIONAGE_CITY_VISIBILITY</Tag>
+        <English>City Visibility</English>
+        <French>Afficher la ville</French>
+        <German>Stadtsichtbarkeit</German>
+        <Italian>Visibilità città</Italian>
+        <Spanish>Visibilidad de la ciudad</Spanish>
+        <Hungarian>Város láthatósága</Hungarian>
+        <Polish>Widzialnoäâ miasta</Polish>
+        <Russian>Видимость города</Russian>
+        <Japanese>都市の視界</Japanese>
+        <Korean>도시 시계</Korean>
+        <ChineseSimp>可查看城市</ChineseSimp>
+        <Czech>Viditelnost města</Czech>
+        <Brazilian>Visibilidade da Cidade</Brazilian>
+        <Portuguese>Visibilidade da Cidade</Portuguese>
+        <Danish>Bysynlighed</Danish>
+        <Turkish>Şehrin Görülmesi</Turkish>
+        <Ukrainian>Видимість міста</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_ESPIONAGE_CORPORATION_REMOVED</Tag>
+        <English>The people of %s1 have boycotted %s2!!!</English>
+        <French>Le peuple de %s1 boycotte %s2!!!</French>
+        <Polish>Ludzie z %s1 bojkotujá %s2!!!</Polish>
+        <Korean>%s1 시민은 %s2 불매운동을 합니다!!!</Korean>
+        <Czech>Lidé z %s1 bojkotovali %s2!!!</Czech>
+        <Spanish>La gente de %s1 ha boicoteado %s2 !!!</Spanish>
+        <Italian>La popolazione di %s1 ha boicottato %s2!!!</Italian>
+        <Brazilian>O povo de %s1 tem boicotado %s2!!!</Brazilian>
+        <German>Die Leute von %s1 haben %s2 boykottiert!!!</German>
+        <Portuguese>O povo de %s1 tem boicotado %s2!!!</Portuguese>
+        <ChineseSimp>%s1 的人民表示拒绝 %s2!!!</ChineseSimp>
+        <Danish>Befolkningen i %s1 har boykottet %s2!!!</Danish>
+        <Russian>Люди %s1 бойкотировали %s2!!!</Russian>
+        <Ukrainian>Мешканці %s1 бойкотували %s2!!!</Ukrainian>
+        <Turkish>%s1 insanları %s2'i boykot etti!!!</Turkish>
+        <Hungarian>%s1 város lakói bojkottálták a %s2 vállalatot!!!</Hungarian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_ESPIONAGE_CORPORATION_REMOVED_CAUGHT</Tag>
+        <English>The people of %s1 have been tricked by %s2 spies into boycotting %s3!</English>
+        <French>Le peuple de %s1, incité par un espion %s2, boycotte %s3 !</French>
+        <Polish>Ludzie z %s1 zostali oszukani przez szpiega %s2 który usunáł koroporację w %s3!</Polish>
+        <Korean>%s1 시민은 %s2 스파이의 속임수로 %s3 불매운동을 합니다!</Korean>
+        <Czech>Lidé z %s1 byli oklamáni %s2 tajnými agenty a bojkotují %s3!</Czech>
+        <Spanish>La gente de %s1 ha sido engañada por %s2 espías para boicotear %s3 !</Spanish>
+        <Italian>La popolazione di %s1 è stata convinta da spie %s2 a boicottare %s3!</Italian>
+        <Brazilian>O povo de %s1 tem sido enganado por espiões %s2 para boicotar %s3!</Brazilian>
+        <German>Die Leute von %s1 wurden durch die Spione von %s2 dazu gebracht, %s3 zu boykottieren!</German>
+        <Portuguese>O povo de %s1 tem sido enganado por espiões %s2 para boicotar %s3!</Portuguese>
+        <ChineseSimp>%s1的人民已被%s2间谍欺骗因而抵制%s3!</ChineseSimp>
+        <Danish>Befolkningen i% s1 er blevet lokket af %s2 spioner til at boykotte %s3!</Danish>
+        <Russian>Люди %s1 обманным путем шпионов %s2 бойкотировали %s3!</Russian>
+        <Ukrainian>Мешканці %s1 були обмануті шпигунами %s2 в їхньому бойкоті %s3!</Ukrainian>
+        <Hungarian>%s1 város lakóit %s2 kémek felbuzdították a%s3 vállalat bojkottjára!</Hungarian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_ESPIONAGE_COST</Tag>
+        <English>%d1%% [ICON_ESPIONAGE] Cost</English>
+        <French>%d1%% [ICON_ESPIONAGE] Coût</French>
+        <German>%d1%% [ICON_ESPIONAGE] Kosten</German>
+        <Italian>[ICON_ESPIONAGE] Costo %d1%%</Italian>
+        <Spanish>%d1%% de coste [ICON_ESPIONAGE]</Spanish>
+        <Hungarian>%d1%% Ár</Hungarian>
+        <Polish>%d1%% [ICON_ESPIONAGE] Koszt</Polish>
+        <Russian>Цена %d1%% [ICON_ESPIONAGE]</Russian>
+        <Japanese>%d1%%[ICON_ESPIONAGE]費用</Japanese>
+        <Korean>비용 %d1%%</Korean>
+        <ChineseSimp>%d1%% [ICON_ESPIONAGE] 花费</ChineseSimp>
+        <Czech>%d1%% [ICON_ESPIONAGE] cena</Czech>
+        <Brazilian>%d1%% [ICON_ESPIONAGE] Custo</Brazilian>
+        <Portuguese>%d1%% [ICON_ESPIONAGE] Custo</Portuguese>
+        <Danish>%d1%% [ICON_ESPIONAGE] Omkostninger</Danish>
+        <Ukrainian>%d1%% [ICON_ESPIONAGE] Вартість</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_ESPIONAGE_COST_TOTAL</Tag>
+        <English>%d1 [ICON_ESPIONAGE]: Total Cost</English>
+        <French>%d1 [ICON_ESPIONAGE] : coût total</French>
+        <German>%d1 [ICON_ESPIONAGE]: Gesamtkosten</German>
+        <Italian>%d1 [ICON_ESPIONAGE]: costo totale</Italian>
+        <Spanish>%d1 [ICON_ESPIONAGE]: Coste total</Spanish>
+        <Hungarian>%d1 [ICON_ESPIONAGE]: Teljes ár</Hungarian>
+        <Polish>%d1 [ICON_ESPIONAGE]: Koszt razem</Polish>
+        <Russian>%d1 [ICON_ESPIONAGE]: Полная Цена</Russian>
+        <Japanese>%d1[ICON_ESPIONAGE]：合計費用</Japanese>
+        <Korean>전체 비용 %d1 [ICON_ESPIONAGE]</Korean>
+        <ChineseSimp>%d1 [ICON_ESPIONAGE]: 总花费</ChineseSimp>
+        <Czech>%d1 [ICON_ESPIONAGE]: Celková cena</Czech>
+        <Brazilian>%d1 [ICON_ESPIONAGE]: Custo Total</Brazilian>
+        <Portuguese>%d1 [ICON_ESPIONAGE]: Custo Total</Portuguese>
+        <Danish>%d1 [ICON_ESPIONAGE]: Totale omkostninger</Danish>
+        <Ukrainian>%d1 [ICON_ESPIONAGE]: Загальна вартість</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_ESPIONAGE_COUNTERESPIONAGE</Tag>
+        <English>Perform Counterespionage</English>
+        <French>Contre-espionnage</French>
+        <German>Spionageabwehr ausführen</German>
+        <Italian>Effettua controspionaggio</Italian>
+        <Spanish>Contraespionaje</Spanish>
+        <Hungarian>Kémelhárítási akció végrehajtása</Hungarian>
+        <Polish>Kontrwywiad</Polish>
+        <Russian>Контрразведка</Russian>
+        <Japanese>防諜活動</Japanese>
+        <Korean>방첩 활동을 수행합니다.</Korean>
+        <ChineseSimp>反间谍行动</ChineseSimp>
+        <Czech>Provádět kontrašpionáž</Czech>
+        <Brazilian>Executar Contra-Espionagem</Brazilian>
+        <Portuguese>Executar Contra-Espionagem</Portuguese>
+        <Danish>Udfør counterespionage</Danish>
+        <Turkish>Karşı Casusluk Gerçekleştir</Turkish>
+        <Ukrainian>Задіяти контррозвідку</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_ESPIONAGE_COUNTERESPIONAGE_MOD</Tag>
+        <English>%D1%%: for Counterespionage</English>
+        <French>%D1%% : pour le contre-espionnage</French>
+        <German>%D1%%: für Gegenspionage</German>
+        <Italian>%D1%%: per il controspionaggio</Italian>
+        <Spanish>%D1%%: Por contraespionaje</Spanish>
+        <Hungarian>%D1%%: A kémelhárításért</Hungarian>
+        <Polish>%D1%%: za kontrwywiad</Polish>
+        <Russian>%D1%%: за контр-шпионаж</Russian>
+        <Japanese>%D1%%：防諜により</Japanese>
+        <Korean>방첩 활동으로 %D1%%</Korean>
+        <ChineseSimp>%D1%%: 由于反间谍行动</ChineseSimp>
+        <Czech>%D1%%: za kontrašpionáž</Czech>
+        <Brazilian>%D1%%: de Contra-Espionagem</Brazilian>
+        <Portuguese>%D1%%: de Contra-Espionagem</Portuguese>
+        <Danish>%D1%%: for counterespionage</Danish>
+        <Ukrainian>%D1%%: для контррозвідки</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_ESPIONAGE_CULTURE</Tag>
+        <English>Espionage</English>
+        <French>
+            <Text>Espionnage</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </French>
+        <German>
+            <Text>Spionage</Text>
+            <Gender>Female</Gender>
+            <Plural>0</Plural>
+        </German>
+        <Italian>
+            <Text>Spionaggio</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Italian>
+        <Spanish>
+            <Text>Espionaje</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Spanish>
+        <Finnish>Vakoilu</Finnish>
+        <Hungarian>Kémkedés</Hungarian>
+        <Polish>Szpiegostwo</Polish>
+        <Russian>Шпионаж</Russian>
+        <Japanese>諜報</Japanese>
+        <Korean>첩보</Korean>
+        <ChineseSimp>谍报</ChineseSimp>
+        <Czech>Vyzvědačství</Czech>
+        <Brazilian>Espionagem</Brazilian>
+        <Danish>Spionage</Danish>
+        <Portuguese>Espionagem</Portuguese>
+        <Arabic>التجسس</Arabic>
+        <Turkish>Casusluk</Turkish>
+        <Ukrainian>Шпигунство</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_ESPIONAGE_CULTURE_MOD</Tag>
+        <English>%D1%%: for City Culture</English>
+        <French>%D1%% : pour la culture de la ville</French>
+        <German>%D1%%: für städtische Kultur</German>
+        <Italian>%D1%%: per la cultura della città</Italian>
+        <Spanish>%D1%%: Por la cultura de la ciudad</Spanish>
+        <Hungarian>%D1%%: A városkultúráért</Hungarian>
+        <Polish>%D1%%: za kulturę w mieäcie</Polish>
+        <Russian>%D1%%: за Культуру Города </Russian>
+        <Japanese>%D1%%：都市の文化により</Japanese>
+        <Korean>도시 문화로 %D1%%</Korean>
+        <ChineseSimp>%D1%%: 由于城市文化</ChineseSimp>
+        <Czech>%D1%%: za kulturu města</Czech>
+        <Brazilian>%D1%%: de Cultura da Cidade</Brazilian>
+        <Portuguese>%D1%%: de Cultura da Cidade</Portuguese>
+        <Danish>%D1%%: for byens kultur</Danish>
+        <Ukrainian>%D1%%: для міської культури</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_ESPIONAGE_DEFENSE_MOD</Tag>
+        <English>%D1%%: for City Espionage Defense</English>
+        <French>%D1%% : pour la défense de la ville contre l'espionnage</French>
+        <German>%D1%%: für städtische Spionageabwehr</German>
+        <Italian>%D1%%: per la difesa cittadina dallo spionaggio</Italian>
+        <Spanish>%D1%%: Por defensa contra el espionaje de la ciudad</Spanish>
+        <Hungarian>%D1%%: A város kémkedés elleni védelméért</Hungarian>
+        <Polish>%D1%%: za obronę szpiegowská miasta</Polish>
+        <Russian>%D1%%: за защиту города от Шпионажа</Russian>
+        <Japanese>%D1%%：都市の防諜対策により</Japanese>
+        <Korean>도시 첩보 방어로 %D1%%</Korean>
+        <ChineseSimp>%D1%%: 由于城市间谍防御能力</ChineseSimp>
+        <Czech>%D1%%: za obranu města před vyzvědačstvím</Czech>
+        <Brazilian>%D1%%: de Defesa da Cidade contra Espionagem</Brazilian>
+        <Portuguese>%D1%%: de Defesa da Cidade contra Espionagem</Portuguese>
+        <Ukrainian>%D1%%: для міського захисту від шпигунства</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_ESPIONAGE_DESTROY_BUILDING</Tag>
+        <English>Sabotage Building</English>
+        <French>Saboter le bâtiment</French>
+        <German>Gebäude sabotieren</German>
+        <Italian>Sabota edifici</Italian>
+        <Spanish>Sabotear edificio</Spanish>
+        <Hungarian>Épület szabotálása</Hungarian>
+        <Polish>Sabotaë budynku</Polish>
+        <Russian>Саботаж строительства</Russian>
+        <Japanese>建物破壊</Japanese>
+        <Korean>건물을 파괴합니다.</Korean>
+        <ChineseSimp>破坏城市建筑</ChineseSimp>
+        <Czech>Sabotovat budovu</Czech>
+        <Brazilian>Sabotar Edifício</Brazilian>
+        <Portuguese>Sabotar Edifício</Portuguese>
+        <Arabic>تخريب المبنى</Arabic>
+        <Turkish>Binayı Sabote Et</Turkish>
+        <Ukrainian>Саботаж будівлі</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_ESPIONAGE_DESTROY_IMPROVEMENT</Tag>
+        <English>Sabotage Improvement</English>
+        <French>Saboter l'aménagement</French>
+        <German>Modernisierung sabotieren</German>
+        <Italian>Sabota miglioramenti</Italian>
+        <Spanish>Sabotear mejora</Spanish>
+        <Hungarian>Fejlesztés szabotálása</Hungarian>
+        <Polish>Sabotaë ulepszeń</Polish>
+        <Russian>Саботаж улучшения</Russian>
+        <Japanese>資源活用施設破壊</Japanese>
+        <Korean>자원 활용 시설을 파괴합니다.</Korean>
+        <ChineseSimp>破坏区域设施</ChineseSimp>
+        <Czech>Sabotovat vylepšení</Czech>
+        <Brazilian>Sabotar Melhoria</Brazilian>
+        <Portuguese>Sabotar Melhoria</Portuguese>
+        <Arabic>تخريب التطور</Arabic>
+        <Turkish>Geliştirmeyi Sabote Et</Turkish>
+        <Ukrainian>Саботаж поліпшення</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_ESPIONAGE_DESTROY_PRODUCTION</Tag>
+        <English>Sabotage Production</English>
+        <French>Sabotage de production</French>
+        <German>Produktion sabotieren</German>
+        <Italian>Sabota produzione</Italian>
+        <Spanish>Sabotear la producción</Spanish>
+        <Hungarian>Elõállítás szabotálása</Hungarian>
+        <Polish>Sabotaë produkcji</Polish>
+        <Russian>Саботировать Производство</Russian>
+        <Japanese>生産を妨害</Japanese>
+        <Korean>생산을 방해합니다.</Korean>
+        <ChineseSimp>破坏生产</ChineseSimp>
+        <Czech>Sabotovat výrobu</Czech>
+        <Brazilian>Sabotar Produção</Brazilian>
+        <Portuguese>Sabotar Produção</Portuguese>
+        <Arabic>تخريب الإنتاج</Arabic>
+        <Turkish>Üretimi Sabote Et</Turkish>
+        <Ukrainian>Саботаж виробництва</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_ESPIONAGE_DESTROY_PROJECT</Tag>
+        <English>Sabotage Project</English>
+        <French>Sabotage de projet</French>
+        <German>Projekt sabotieren</German>
+        <Italian>Sabota progetto</Italian>
+        <Spanish>Sabotear proyecto</Spanish>
+        <Hungarian>Projekt szabotálása</Hungarian>
+        <Polish>Sabotaë projektu</Polish>
+        <Russian>Саботировать Проект</Russian>
+        <Japanese>プロジェクト妨害</Japanese>
+        <Korean>개발 계획을 방해합니다.</Korean>
+        <ChineseSimp>破坏工程</ChineseSimp>
+        <Czech>Sabotovat projekt</Czech>
+        <Brazilian>Sabotar Projeto</Brazilian>
+        <Portuguese>Sabotar Projeto</Portuguese>
+        <Arabic>تخريب مشروع</Arabic>
+        <Turkish>Projeyi Sabote Et</Turkish>
+        <Ukrainian>Саботаж проекту</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_ESPIONAGE_DISTANCE_MOD</Tag>
+        <English>%D1%%: for Distance</English>
+        <French>%D1%% : pour la distance</French>
+        <German>%D1%%: für Entfernung</German>
+        <Italian>%D1%%: per la distanza</Italian>
+        <Spanish>%D1%%: Por distancia</Spanish>
+        <Hungarian>%D1%%: A távolságért</Hungarian>
+        <Polish>%D1%%: za odległoäâ</Polish>
+        <Russian>%D1%%: за Удаленность</Russian>
+        <Japanese>%D1%%：遠隔度により</Japanese>
+        <Korean>거리로 %D1%%</Korean>
+        <ChineseSimp>%D1%%: 由于城市防御能力</ChineseSimp>
+        <Czech>%D1%%: za vzdálenost</Czech>
+        <Brazilian>%D1%%: por Distância</Brazilian>
+        <Portuguese>%D1%%: por Distância</Portuguese>
+        <Ukrainian>%D1%%: за відстань</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_ESPIONAGE_EMBASSY_MOD</Tag>
+        <English>%d1%: For Having an Embassy in their Nation.</English>
+        <French>%d1%: pour avoir une ambassade dans leur nation.</French>
+        <German>%d1%: Für eine Botschaft in ihrer Nation.</German>
+        <Polish>%d1%: Od posiadania ambasady w tym narodzie.</Polish>
+        <Korean>%d1%: 그들 국가에 대사관이 있음.</Korean>
+        <Czech>%d1%: za ambasádu v jejich zemi.</Czech>
+        <Spanish>%d1%: para tener una embajada en su país.</Spanish>
+        <Italian>%d1%: Per l'ambasciata nella loro nazione.</Italian>
+        <Brazilian>%d1%: Por possuir uma Embaixada nessa Nação</Brazilian>
+        <Portuguese>%d1%: Por possuir uma Embaixada nessa Nação</Portuguese>
+        <Russian>%d1%: для имеющих посольства в своей стране.</Russian>
+        <Ukrainian>%d1%: за наявність посольства в їхній державі.</Ukrainian>
+        <ChineseSimp>%d1%: 由于在他们国家建立大使馆</ChineseSimp>
+        <Hungarian>%d1%: Van nagykövetség náluk.</Hungarian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_ESPIONAGE_EMPIRE_SIZE_MOD</Tag>
+        <English>%D1%%: for Empire Size</English>
+        <Italian>%D1%%: per la dimensione dell'impero</Italian>
+        <Polish>%D1%%: za rozmiar imperium</Polish>
+        <Brazilian>%D1%%: por Tamanho do Império</Brazilian>
+        <Russian>%D1%%: за размер Империи</Russian>
+        <Ukrainian>%D1%%: за розмір імперії</Ukrainian>
+        <ChineseSimp>%D1%%: 由于帝国大小</ChineseSimp>
+        <Czech>%D1%%: za velikost říše</Czech>
+        <German>%D1%%: für Emperiumsgröße</German>
+        <Spanish>%D1%%: para Tamaño del Imperio</Spanish>
+        <Hungarian>%D1%%: a birodalom méretéért</Hungarian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_ESPIONAGE_EP_RATIO_MOD</Tag>
+        <English>%D1%%: for Espionage Point Spending</English>
+        <French>%D1%% : pour les points d'espionnage dépensés</French>
+        <German>%D1%%: für Spionagepunkt-Aufwendung</German>
+        <Italian>%D1%%: per la spesa dei punti spionaggio</Italian>
+        <Spanish>%D1%%: Por gasto en puntos de espionaje</Spanish>
+        <Hungarian>%D1%%: A ráköltött Kémkedési pontért</Hungarian>
+        <Polish>%D1%%: za wydawane punkty szpiegostwa</Polish>
+        <Russian>%D1%%: за расходы на Шпионские Очки</Russian>
+        <Japanese>%D1%%：諜報ポイント使用により</Japanese>
+        <Korean>첩보 점수 소비로 %D1%%</Korean>
+        <ChineseSimp>%D1%%: 由于谍报点数消耗</ChineseSimp>
+        <Czech>%D1%%: za výdaje na špionáž</Czech>
+        <Brazilian>%D1%%: por Ponto de Espionagem Gasto</Brazilian>
+        <Portuguese>%D1%%: por Ponto de Espionagem Gasto</Portuguese>
+        <Ukrainian>%D1%%: за витрату балів шпигунства</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_ESPIONAGE_HELP_ANARCHY</Tag>
+        <English>Cause %s1_player to enter Anarchy for %d2 [NUM2:turn:turns]</English>
+        <French>Répandre l'anarchie chez %s1_player pendant %d2 [NUM2:tour:tours]</French>
+        <German>Bei %s1_player bricht für %d2 [NUM2:Runde:Runden] Anarchie aus</German>
+        <Italian>Spingi %s1_player all'Anarchia per %d2 [NUM2:turno:turni]</Italian>
+        <Spanish>Hacer que %s1_player entre en la anarquía durante %d2 [NUM2:turno:turnos]</Spanish>
+        <Hungarian>%s1_player %d2 [NUM2:körig] anarchiába esik</Hungarian>
+        <Polish>Powoduje ëe gracz %s1_player popada w anarchię na %d2 [NUM2:turę:tury]</Polish>
+        <Russian>Ввергнуть %s1:2_player в состояние анархии на %d2 хо[NUM2:д:дов]</Russian>
+        <Japanese>%d2ターンの間、%s1_playerを無政府状態にします</Japanese>
+        <Korean>%s1_player에 %d2턴 동안 무정부상태를 유발합니다.</Korean>
+        <ChineseSimp>%s1_player进入无政府状态, 持续%d2回合</ChineseSimp>
+        <Czech>Přivodí %s1_player anarchii na %d2 [NUM2:kolo:kol]</Czech>
+        <Brazilian>Causa a entrada de %s1_player em Anarquia por %d2 [NUM2:turno:turnos]</Brazilian>
+        <Portuguese>Causa a entrada de %s1_player em Anarquia por %d2 [NUM2:turno:turnos]</Portuguese>
+        <Ukrainian>Спонукати %s1_player розпочати анархію на %d2 [NUM2:хід:ходів]</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_ESPIONAGE_HELP_BRIBE</Tag>
+        <English>Bribe the loyalty of %s1_name</English>
+        <French>Acheter la loyauté de : %s1_name</French>
+        <German>Die Loyalität von %s1_name kaufen</German>
+        <Italian>Compra la lealtà di %s1_name</Italian>
+        <Spanish>Comprar la lealtad de %s1_name</Spanish>
+        <Hungarian>%s1_name elõkelõségének lefizetése</Hungarian>
+        <Polish>Przekup: %s1_name</Polish>
+        <Russian>Подкупить лояльность: %s1_name</Russian>
+        <Japanese>%s1_nameを買収して味方にします</Japanese>
+        <Korean>%s1_name의 충성심을 뇌물로 매수합니다.</Korean>
+        <ChineseSimp>策反%s1_name</ChineseSimp>
+        <Czech>Zaplat si věrnost %s1_name</Czech>
+        <Brazilian>Subornar para obter a lealdade de %s1_name</Brazilian>
+        <Portuguese>Subornar para obter a lealdade de %s1_name</Portuguese>
+        <Ukrainian>Купити лояльність до %s1_name</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_ESPIONAGE_HELP_COUNTERESPIONAGE</Tag>
+        <English>Add %d1%% to the cost of %s2_civ_adjective espionage missions against you (lasts for %d3 [NUM3:turn:turns])</English>
+        <French>Ajouter %d1%% au coût des missions d'espionnage %s2:4_civ_adjective lancées contre vous (dure %d3 [NUM3:tour:tours])</French>
+        <German>Kosten der gegen Sie gerichteten %s2:2_civ_adjective Spionagemissionen um %d1%% erhöhen (dauert %d3 [NUM3:Runde:Runden])</German>
+        <Italian>Aggiungi %d1%% al costo delle missioni di spionaggio %s2_civ_adjective contro di te (dura per %d3 [NUM3:turno:turni])</Italian>
+        <Spanish>Añadir un %d1%% al coste de las misiones de espionaje %s2:4_civ_adjective contra ti (dura %d3 [NUM3:turno:turnos])</Spanish>
+        <Hungarian>%d1%%-ot ad %s2_civ_short_name kémkedési akcióinak pontjához veled szemben (%d3 [NUM3:körig] tart)</Hungarian>
+        <Polish>Dodaje %d1%% do kosztu misji szpiegowskich cywilizacji %s2_civ_adjective przeciwko tobie (kończy się po %d3 [NUM3:turze:turach])</Polish>
+        <Russian>Добавить %d1%% к стоимости %s2:4_civ_adjective шпионских миссий против вас (действует %d3 хо[NUM3:д:дов])</Russian>
+        <Japanese>我が国に対する%s2_civ_adjectiveの諜報任務の費用を%d1%%増額します(有効期間%d3ターン）</Japanese>
+        <Korean>%d1%%를 %s2_civ_adjective의 당신에 대한 첩보 미션의 비용에 추가합니다. (%d3턴 동안 지속)</Korean>
+        <ChineseSimp>使敌方针对你的谍报行动花费%d1%%(目标国家: %s2_civ_adjective, 持续%d3回合)</ChineseSimp>
+        <Czech>Přidá %d1%% k ceně %s2_civ_adjective špionážních misí proti tobě (potrvá %d3 [NUM3:kolo:kol])</Czech>
+        <Brazilian>Adiciona %d1%% ao custo das missões de espionagem %s2_civ_adjective contra você  (dura por %d3 [NUM3:turno:turnos])</Brazilian>
+        <Portuguese>Adiciona %d1%% ao custo das missões de espionagem %s2_civ_adjective contra você  (dura por %d3 [NUM3:turno:turnos])</Portuguese>
+        <Ukrainian>Додати %d1%% вартості до %s2_civ_adjective шпигунських місій проти вас (триває %d3 [NUM3:хід:ходів])</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_ESPIONAGE_HELP_DESTROY_IMPROVEMENT</Tag>
+        <English>Sabotage %s1_improvement</English>
+        <French>Saboter %s1_improvement</French>
+        <German>%s1_improvement sabotieren</German>
+        <Italian>Sabota %s1_improvement</Italian>
+        <Spanish>Sabotear %s1_improvement</Spanish>
+        <Hungarian>%s1_improvement szabotálása</Hungarian>
+        <Polish>Sabotuj %s1_improvement</Polish>
+        <Russian>Саботировать %s1:2_improvement</Russian>
+        <Japanese>%s1_improvementを破壊します</Japanese>
+        <Korean>%s1_improvement를 파괴합니다.</Korean>
+        <ChineseSimp>破坏%s1_improvement</ChineseSimp>
+        <Czech>Sabotuje %s1_improvement</Czech>
+        <Brazilian>Sabotar %s1_improvement</Brazilian>
+        <Portuguese>Sabotar %s1_improvement</Portuguese>
+        <Ukrainian>Саботаж %s1_improvement</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_ESPIONAGE_HELP_DESTROY_PRODUCTION</Tag>
+        <English>Sabotage current production (%d1[ICON_PRODUCTION])</English>
+        <French>Saboter la production actuelle (%d1[ICON_PRODUCTION])</French>
+        <German>Aktuelle Produktion sabotieren (%d1[ICON_PRODUCTION])</German>
+        <Italian>Sabota la produzione corrente (%d1[ICON_PRODUCTION])</Italian>
+        <Spanish>Sabotear producción actual (%d1 [ICON_PRODUCTION])</Spanish>
+        <Hungarian>Aktuális termelés szabotálása (%d1[ICON_PRODUCTION])</Hungarian>
+        <Polish>Sabotuj aktualná produkcję (%d1[ICON_PRODUCTION])</Polish>
+        <Russian>Саботировать текущее производство (%d1[ICON_PRODUCTION])</Russian>
+        <Japanese>現在の生産([ICON_PRODUCTION]%d1)を妨害します</Japanese>
+        <Korean>현재의 생산(%d1[ICON_PRODUCTION])을 파괴합니다.</Korean>
+        <ChineseSimp>破坏建设项目(%d1[ICON_PRODUCTION])</ChineseSimp>
+        <Czech>Sabotuje současnou výrobu (%d1[ICON_PRODUCTION])</Czech>
+        <Brazilian>Sabotar Produção Atual (%d1[ICON_PRODUCTION])</Brazilian>
+        <Portuguese>Sabotar Produção Atual (%d1[ICON_PRODUCTION])</Portuguese>
+        <Ukrainian>Саботаж поточного виробництва (%d1[ICON_PRODUCTION])</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_ESPIONAGE_HELP_DESTROY_UNIT</Tag>
+        <English>Assassinate %s1_unit_name</English>
+        <French>Assassiner : %s1_unit_name</French>
+        <German>%s1_unit_name ermorden</German>
+        <Italian>Uccidi %s1_unit_name</Italian>
+        <Spanish>Asesinar [NUM1:al:a la:a los:a las] %s1_unit_name</Spanish>
+        <Hungarian>%s1_unit_name meggyilkolása</Hungarian>
+        <Polish>Zabij: %s1_unit_name</Polish>
+        <Russian>Уничтожить %s1:2_unit_name</Russian>
+        <Japanese>%s1_unit_nameを暗殺します</Japanese>
+        <Korean>%s1_unit_name를 암살합니다.</Korean>
+        <ChineseSimp>暗杀%s1_unit_name</ChineseSimp>
+        <Czech>Spáchá atentát na %s1_unit_name</Czech>
+        <Brazilian>Assassinar %s1_unit_name</Brazilian>
+        <Arabic>اغتيال %s1_unit_name</Arabic>
+        <Portuguese>Assassinar %s1_unit_name</Portuguese>
+        <Ukrainian>Вбивство %s1_unit_name</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_ESPIONAGE_HELP_INSERT_CULTURE</Tag>
+        <English>Spread %d2[ICON_CULTURE] to %s1_city (%d3%%)</English>
+        <French>Étendre %d2[ICON_CULTURE] à %s1_city (%d3%%)</French>
+        <German>%d2[ICON_CULTURE] Kultur in %s1_city (%d3%%) verbreiten</German>
+        <Italian>Diffondi %d2[ICON_CULTURE] a %s1_city (%d3%%)</Italian>
+        <Spanish>Propagar %d2[ICON_CULTURE] a %s1_city (%d3%%)</Spanish>
+        <Hungarian>%d2[ICON_CULTURE] elterjesztése %s1_city városában (%d3%%)</Hungarian>
+        <Polish>Rozprzestrzeń %d2[ICON_CULTURE] do miasta %s1_city (%d3%%)</Polish>
+        <Russian>Распространить %d2[ICON_CULTURE] в город %s1_city (%d3%%)</Russian>
+        <Japanese>%d2[ICON_CULTURE]を%s1_cityに広める(%d3%%)</Japanese>
+        <Korean>%s1_city (%d3%%)로 %d2[ICON_CULTURE] 퍼트립니다.</Korean>
+        <ChineseSimp>将%d2[ICON_CULTURE]文化传播到%s1_city（%d3%%）</ChineseSimp>
+        <Czech>Rozšíří %d2[ICON_CULTURE] do %s1_city (%d3%%)</Czech>
+        <Brazilian>Difundir %d2[ICON_CULTURE] para %s1_city (%d3%%)</Brazilian>
+        <Portuguese>Difundir %d2[ICON_CULTURE] para %s1_city (%d3%%)</Portuguese>
+        <Ukrainian>Поширити %d2[ICON_CULTURE] на %s1_city (%d3%%)</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_ESPIONAGE_HELP_NUKE</Tag>
+        <English>Causes a nuclear detonation in the city of %s1. (May cause war and injure friendly units)</English>
+        <French>Provoque une détonation nucléaire dans la ville de %s1. (peut entaîner une guerre, et causer des dommages aux unités amies)</French>
+        <Polish>Spowoduje wybuch jádrowy w mieäcie %s1. (Moëe wywołaâ wojnę oraz uszkodziâ przyjazne jednostki)</Polish>
+        <Korean>%s1 도시에 핵 폭발을 일으킵니다. (전쟁 및 우호 유닛 부상 유발 가능)</Korean>
+        <Czech>Způsobí jadernou explozi v %s1. (Může zapříčinit válku nebo zranit spojenecké jednotky)</Czech>
+        <Spanish>Causa una detonación nuclear en la ciudad de %s1. (Puede causar guerra y dañar las unidades amistosas)</Spanish>
+        <Italian>Provoca un'esplosione nucleare nella città di %s1. (Potrebbe causare una guerra e danneggiare unità amiche)</Italian>
+        <Brazilian>Causa uma detonação nuclear na cidade de %s1. (Pode causar guerra e ferir unidades amigas)</Brazilian>
+        <German>Verursacht eine nukleare Explosion in der Stadt %s1. (Verursacht eventuell Krieg und verletzt befreundete Einheiten).</German>
+        <Portuguese>Causa uma detonação nuclear na cidade de %s1. (Pode causar guerra e ferir unidades amigas)</Portuguese>
+        <Russian>Вызывает ядерный взрыв в городе %s1. (Может привести к войне и повредить дружественные войска)</Russian>
+        <Ukrainian>Спричинити вибух ядерних боєприпасів у місті %s1. (Може викликати війну та пошкодити дружні підрозділи)</Ukrainian>
+        <ChineseSimp> 在%s1的城市内引爆一枚核弹. (这样可能会导致战争以及伤害到友方单位)</ChineseSimp>
+        <Hungarian>Nukleáris robbanást okoz %s1 városában.  (Háború törhet ki és megsérülhetnek baráti egységek)</Hungarian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_ESPIONAGE_HELP_POISON</Tag>
+        <English>Cause %d1%F2 in %s3_city (fully recovers after %d4 [NUM4:turn:turns])</English>
+        <French>Provoquer %d1%F2 dans la ville : %s3_city (guérison totale après %d4 [NUM4:tour:tours])</French>
+        <German>%d1%F2 in %s3_city verursachen (nach %d4 [NUM4:Runde:Runden] vollständig wiederhergestellt)</German>
+        <Italian>Provoca %d1%F2 a %s3_city (recupera pienamente dopo %d4 [NUM4:turno:turni])</Italian>
+        <Spanish>Provocar %d1 %F2 en %s3_city (se recuperará totalmente tras %d4 [NUM4:turno:turnos])</Spanish>
+        <Hungarian>%d1%F2 %s3_city városában (a teljes helyreállítás %d4 [NUM4:kört] vesz igénybe)</Hungarian>
+        <Polish>Powoduje %d1%F2 w mieäcie: %s3_city (skończy się po %d4 [NUM4:turze:turach])</Polish>
+        <Russian>Вызвать %d1%F2 в %s3_city (полностью восстановится после %d4 [NUM4:хода:ходов])</Russian>
+        <Japanese>%s3_cityにて%d1%F2を発生させます(完全に復活するまで%d4ターン)</Japanese>
+        <Korean>%s3_city에 %d1%F2를 유발합니다. (%d4턴 후에 완전 회복)</Korean>
+        <ChineseSimp>造成%d1%F2, 所在城市: %s3_city (%d4回合后恢复)</ChineseSimp>
+        <Czech>Způsobí %d1%F2 v %s3_city (plně se obnoví za %d4 [NUM4:kolo:kol])</Czech>
+        <Brazilian>Causa %d1%F2 em %s3_city (recuperação total após %d4 [NUM4:turno:turnos])</Brazilian>
+        <Portuguese>Causa %d1%F2 em %s3_city (recuperação total após %d4 [NUM4:turno:turnos])</Portuguese>
+        <Ukrainian>Спричинити %d1%F2 в %s3_city (повне відновлення через %d4 [NUM4:хід:ходів])</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_ESPIONAGE_HELP_POWER</Tag>
+        <English>Will disable the power grid in %s1 for %d2 [NUM2:turn:turns].</English>
+        <French>Désactive l'aprovisionnement en électricité dans %s1 pour %d2 [NUM2:tour:tours].</French>
+        <Polish>Wyłáczy prád w %s1 na %d2 [NUM2:turę:tury].</Polish>
+        <Korean>%d2턴 동안 %s1의 전력망을 파괴합니다.</Korean>
+        <Czech>Vyřadí rozvodnou síť v %s1 na %d2 [NUM2:kolo:kol].</Czech>
+        <Spanish>Desactivará la central eléctrica en %s1 por %d2 [NUM2:turne:turnes].</Spanish>
+        <Italian>Mette fuori uso la rete elettrica di %s1 per %d2 [NUM2:turn:turns].</Italian>
+        <Brazilian>Desligará a Rede de Energia em %s1 por %d2 [NUM2:turno:turnos].</Brazilian>
+        <German>Schaltet das Stromnetz in %s1 für %d2 [NUM2:turn:turns] ab.</German>
+        <Portuguese>Desligará a Rede de Energia em %s1 por %d2 [NUM2:turno:turnos].</Portuguese>
+        <Russian>Отключить энергосистемы в %s1 на %d2 [NUM2:turn:turns].</Russian>
+        <Ukrainian>Відімкнення від енергосистеми %s1 на %d2 [NUM2:хід:ходів].</Ukrainian>
+        <ChineseSimp>将会使%s1 的电力网瘫痪%d2 回合[NUM2:turn:turns].</ChineseSimp>
+        <Hungarian>Kiiktatja az elektromos hálózatot %s1 városában %d2 [NUM2:turn:turns] körig.</Hungarian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_ESPIONAGE_HELP_REMOVE_RELIGIONS</Tag>
+        <English>Will remove %s1 from %s2.</English>
+        <French>Faire disparaître la religion %s1 de %s2.</French>
+        <Polish>Usunie %s1 z %s2.</Polish>
+        <Korean>%s2(으)로부터 %s1(이)가 제거됩니다.</Korean>
+        <Czech>Odstraní %s1 z %s2.</Czech>
+        <Spanish>Quitará %s1 de %s2.</Spanish>
+        <Italian>Rimuove %s1 da %s2.</Italian>
+        <Brazilian>Removerá %s1 de %s2.</Brazilian>
+        <German>Wird %s1 von %s2 entfernen.</German>
+        <Portuguese>Removerá %s1 de %s2.</Portuguese>
+        <Russian>Удалит %s1 из %s2.</Russian>
+        <Ukrainian>Видаляє %s1 з %s2.</Ukrainian>
+        <ChineseSimp>将会从 %s2中移除%s1 </ChineseSimp>
+        <Hungarian>Eltávolítja a %s1 vallást %s2 városból.</Hungarian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_ESPIONAGE_HELP_REVOLT</Tag>
+        <English>Cause %s1_city to revolt for %d2 [NUM2:turn:turns]</English>
+        <French>Provoquer la révolte de la ville : %s1_city pendant %d2 [NUM2:tour:tours]</French>
+        <German>%d2 [NUM2:Runde:Runden] eine Revolte in %s1_city verursachen</German>
+        <Italian>Provoca una rivolta a %s1_city per %d2 [NUM2:turno:turni]</Italian>
+        <Spanish>Provocar en %s1_city una revuelta durante %d2 [NUM2:turno:turnos]</Spanish>
+        <Hungarian>%d2 [NUM2:körig] tartó lázongást okoz %s1_city városában</Hungarian>
+        <Polish>Powoduje rewoltę w mieäcie: %s1_city na %d2 [NUM2:tury:tury]</Polish>
+        <Russian>Заставить %s1_city бунтовать %d2 [NUM2:ход:хода]</Russian>
+        <Japanese>%s1_cityにて%d2ターンの間、反乱を起こします</Japanese>
+        <Korean>%s1_city에 %d2턴동안 반란을 일으킵니다.</Korean>
+        <ChineseSimp>策动%s1_city暴乱, 持续%d2回合</ChineseSimp>
+        <Czech>Způsobí v %s1_city vzpouru na %d2 [NUM2:kolo:kol]</Czech>
+        <Brazilian>Causa revolta em %s1_city por %d2 [NUM2:turno:turnos]</Brazilian>
+        <Portuguese>Causa revolta em %s1_city por %d2 [NUM2:turno:turnos]</Portuguese>
+        <Ukrainian>Спонукати %s1_city до бунту на %d2 [NUM2:хід:ходів]</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_ESPIONAGE_HELP_REVOLTUTION</Tag>
+        <English>Causes Rebel Factions in %s1 to gain popular support.</English>
+        <French>Permet aux factions rebelles de %s1 d'obtenir plus de soutien du peuple.</French>
+        <Polish>Wywoła rebelię w mieäcie %s1.</Polish>
+        <Korean>%s1의 반란 파벌이 대중의 지지를 얻도록 합니다.</Korean>
+        <Czech>Zvýší odbojovým frakcím v %s1 lidovou podporu.</Czech>
+        <Spanish>Causa las facciones rebeldes en %s1 a ganar popular apoyo.</Spanish>
+        <Italian>Fa in modo che le fazioni ribelli in %s1 guadagnino il supporto popolare.</Italian>
+        <Brazilian>Faz com que Facções Rebeldes em %s1 ganhem apoio popular.</Brazilian>
+        <German>Verursacht Rebellenfraktionen in %s1, um populäre Unterstützung zu gewinnen.</German>
+        <Portuguese>Faz com que Facções Rebeldes em %s1 ganhem apoio popular.</Portuguese>
+        <Russian>Поддержать радикальные повстанческие группировки в %s1 чтобы добиться народного восстания.</Russian>
+        <Ukrainian>Створити повстанську фракцію в %s1, щоб отримати підтримку суспільства.</Ukrainian>
+        <Hungarian>A lázadók %s1 városban megnyerik a közvélemény támogatását</Hungarian>
+        <ChineseSimp>导致叛军获得%s的民众支持</ChineseSimp>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_ESPIONAGE_HELP_SABATOGE_RESEARCH</Tag>
+        <English>Will sabotage all of %s1's research in %s2</English>
+        <French>Saboter les recherches de %s2 à %s1</French>
+        <Polish>Sabotuje wszystkie badania %s1 w %s2</Polish>
+        <Korean>%s2의 %s1 연구가 파괴됩니다</Korean>
+        <Czech>Sabotuje všechen %s1ův výzkum v %s2</Czech>
+        <Spanish>Saboteará la investigación de %s1 en %s2</Spanish>
+        <Italian>Sabota tutta la ricerca di %s1 in %s2</Italian>
+        <Brazilian>Sabotará todas as pesquisas de %s1's em %s2</Brazilian>
+        <German>Wird sämtliche Forschung von %s1 in %s2 sabotieren.</German>
+        <Portuguese>Sabotará todas as pesquisas de %s1's em %s2</Portuguese>
+        <Russian>Произвести саботаж всех исследований %s1's в %s2</Russian>
+        <Ukrainian>Саботувати всі дослідження %s1 в %s2</Ukrainian>
+        <Hungarian>Szabotálja a teljes %s1's kutatást %s2 városban</Hungarian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_ESPIONAGE_HELP_STEAL_TECH</Tag>
+        <English>Gain knowledge of %s1_tech</English>
+        <French>Acquérir la connaissance de : %s1_tech</French>
+        <German>Technologie %s1_tech ausspionieren</German>
+        <Italian>Ottieni la conoscenza di %s1_tech</Italian>
+        <Spanish>Adquirir el conocimiento [NUM1:del:de la:de los:de las] %s1_tech</Spanish>
+        <Hungarian>%s1_tech tudományának megszerzése</Hungarian>
+        <Polish>Zdobycie technologii: %s1_tech</Polish>
+        <Russian>Заполучить технологию %s1:3_tech</Russian>
+        <Japanese>%s1_techの知識を手に入れます</Japanese>
+        <Korean>%s1_tech의 지식을 얻습니다.</Korean>
+        <ChineseSimp>窃取%s1_tech</ChineseSimp>
+        <Czech>Získá znalosti o %s1_tech</Czech>
+        <Brazilian>Obter Conhecimento de %s1_tech</Brazilian>
+        <Portuguese>Obter Conhecimento de %s1_tech</Portuguese>
+        <Ukrainian>Отримати знання про %s1_tech</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_ESPIONAGE_HELP_STEAL_TREASURY</Tag>
+        <English>Steal %d1[ICON_GOLD] from the %s2_civ_adjective treasury</English>
+        <French>Dérober %d1[ICON_GOLD] au trésor %s2:1_civ_adjective</French>
+        <German>%d1[ICON_GOLD] aus der %s2:2_civ_adjective Schatzkammer stehlen</German>
+        <Italian>Ruba %d1[ICON_GOLD] dal tesoro %s2_civ_adjective</Italian>
+        <Spanish>Robar %d1 [ICON_GOLD] del tesoro %s2:1_civ_adjective</Spanish>
+        <Hungarian>%d1[ICON_GOLD] ellopása %s2_civ_short_name államkincstárából</Hungarian>
+        <Polish>Kradzieë %d1[ICON_GOLD] %s2:1_civ_adjective złota</Polish>
+        <Russian>Украсть %d1[ICON_GOLD] из %s2:9_civ_adjective казны</Russian>
+        <Japanese>%s2_civ_adjectiveの国庫から[ICON_GOLD]%d1を奪います</Japanese>
+        <Korean>%s2_civ_adjective의 국고로부터 %d1[ICON_GOLD]을 훔칩니다.</Korean>
+        <ChineseSimp>窃取%d1[ICON_GOLD], 目标国家: %s2_civ_adjective</ChineseSimp>
+        <Czech>Ukradne %d1[ICON_GOLD] z %s2_civ_adjective pokladnice</Czech>
+        <Brazilian>Roubar %d1[ICON_GOLD] do Tesouro %s2_civ_adjective </Brazilian>
+        <Portuguese>Roubar %d1[ICON_GOLD] do Tesouro %s2_civ_adjective </Portuguese>
+        <Ukrainian>Вкрасти %d1[ICON_GOLD] зі скарбниці %s2_civ_adjective</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_ESPIONAGE_HELP_SWITCH_CIVIC</Tag>
+        <English>Induce %s1_player to switch to %s2_civic</English>
+        <French>Pousser %s1_player à adopter la doctrine : %s2_civic</French>
+        <German>%s1_player zum Wechsel zur Staatsform %s2_civic verleiten</German>
+        <Italian>Induci %s1_player a passare a %s2_civic</Italian>
+        <Spanish>Inducir a %s1_player a pasarse [NUM2:al:a la:a los:a las] %s2_civic</Spanish>
+        <Hungarian>%s1_player rábírása, hogy váltson %s2_civic civ-viszonyra</Hungarian>
+        <Polish>Nakłoń gracza: %s1_player do zmiany ustroju na: %s2_civic</Polish>
+        <Russian>Заставить %s1:2_player принять %s2:2_civic</Russian>
+        <Japanese>%s1_playerを%s2_civicへと誘導します</Japanese>
+        <Korean>%s1_player가 %s2_civic체제로 바꾸도록 유도합니다.</Korean>
+        <ChineseSimp>诱使%s1_player推行%s2_civic</ChineseSimp>
+        <Czech>Přiměje %s1_player přijmout %s2_civic</Czech>
+        <Brazilian>Induizr %s1_player a adotar %s2_civic</Brazilian>
+        <Portuguese>Induizr %s1_player a adotar %s2_civic</Portuguese>
+        <Ukrainian>Спонукати %s1_player перейти до %s2_civic</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_ESPIONAGE_HELP_WAR_WEARINESS</Tag>
+        <English>Will temporarily increase the war weariness in %s1 by %d2%.</English>
+        <French>Augmente temporairement le mécontentement lié à la guerre de %d2% dans la ville de %s1.</French>
+        <Polish>Zwiększy niezadowolenie wojenne w %s1 przez %d2%.</Polish>
+        <Korean>%s1에 전쟁 피로감을 %d2% 만큼 일시적으로 증가시킵니다.</Korean>
+        <Czech>Dočasně zvýší podrážděnost válkou v %s1 o %d2%.</Czech>
+        <Spanish>Aumentará temporalmente el cansancio de la guerra en %s1 por %d2%.</Spanish>
+        <Italian>Aumenta temporaneamente la stanchezza della guerra in %s1 del %d2%.</Italian>
+        <Brazilian>Aumentará temporariamente a fadiga de guerra em %s1 por %d2%.</Brazilian>
+        <German>Die Kriegsmüdigkeit in %s1 wird vorübergehend um %d2% erhöht.</German>
+        <Portuguese>Aumentará temporariamente a fadiga de guerra em %s1 por %d2%.</Portuguese>
+        <Russian>Временно увеличится усталость от войны в %s1 на %d2%.</Russian>
+        <Ukrainian>Буде тимчасово тимчасово збільшена військова втома в %s1 від %d2%.</Ukrainian>
+        <ChineseSimp>会暂时将的%s1厌战度提升至 %d2%.</ChineseSimp>
+        <Hungarian>Átmenetileg növeli a háborús fáradtságot %s1 városban %d2%-kal.</Hungarian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_ESPIONAGE_INCITE_REVOLUTION</Tag>
+        <English>Citizens in %s1 have begun rioting and looting after a notorious rebel faction killed the city governor in his mansion.</English>
+        <French>Les citoyens de %s1 se soulèvent et pillent la ville à la suite de l'assassinat du gouverneur par une faction rebelle.</French>
+        <Polish>Obywatele %s1 rozpoczeli zamieszki oraz grabieë po zabójstwie gubernatora miasta, w jego rezydencji przez rebeliantów.</Polish>
+        <Korean>악명높은 반군 파벌이 도시 관료를 그의 저택에서 살해하자 %s1 시민의 폭동과 약탈이 시작되었습니다.</Korean>
+        <Czech>Občané v %s1 začali drancovat a dělat nepořádek poté, co známá rebelská frakce zabila starostu v jeho sídle.</Czech>
+        <Spanish>Ciudadanos en %s1 han comenzado disturbios y saqueos después de que una facción rebelde asesinado el alcalde de la ciudad en su mansión.</Spanish>
+        <Italian>La popolazione di %s1 ha dato il via a ribellioni e saccheggi dopo che una nota fazione ribelle ha ucciso il governatore della città nella sua residenza.</Italian>
+        <Brazilian>Cidadãos em %s1 começaram tumultos e saques após uma facção rebelde notória matar o governador da cidade em sua mansão.</Brazilian>
+        <German>Die Bürger in %s1 haben mit Ausschreitungen und Plünderungen begonnen, nachdem der Stadtgouverneur in seiner Villa durch eine berüchtigte Rebellenfraktion ermordet wurde.</German>
+        <Portuguese>Cidadãos em %s1 começaram tumultos e saques após uma facção rebelde notória matar o governador da cidade em sua mansão.</Portuguese>
+        <Russian>В %s1 начались беспорядки и мародерства после повышения активности радикальных повстанческих группировок! Убит глава города в его особняке.</Russian>
+        <Ukrainian>Мешканці %s1 почали заворушення і грабежі після того, як сумнозвісні повстанські угруповання вбили міського губернатора в його особняку.</Ukrainian>
+        <Hungarian>%s1 városban zavargások és fosztogatások kezdődtek miután egy hírhedt lázadó csoport a kastélyában megölte a városi kormányzót.</Hungarian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_ESPIONAGE_INCITE_REVOLUTION_CAUGHT</Tag>
+        <English>Citizens in %s1 have begun rioting and looting after a spy from %s2 framed a notorious rebel faction for the death of the city governor.</English>
+        <French>Les citoyens de %s1 se soulèvent et pillent la ville à la suite de l'accusation proférée par un espion de %s2 concernant la mort du gouverneur, apparemment tué par une faction rebelle.</French>
+        <Polish>Obywatele %s1 rozpoczeli zamieszki oraz grabieë po zabójstwie gubernatora miasta, w jego rezydencji przez rebeliantów na zlecenia szpiega z %s2.</Polish>
+        <Korean>%s2 스파이가 도시 관료의 죽음에 대해 악명높은 반군 파벌에게 누명을 씌운 후 %s1 시민의 폭동과 약탈이 시작되었습니다.</Korean>
+        <Czech>Občané v %s1 začali drancovat a dělat nepořádek poté, co špeh z %s2 zaonačil smrt starosty jako čin známé rebelské frakce.</Czech>
+        <Spanish>Ciudadanos en %s1 han comenzado disturbios y saqueos después de que un espía de %s2 enmarcan una facción rebelde notorio por la muerte del gobernador de la ciudad.</Spanish>
+        <Italian>I cittadini di %s1 hanno dato il via a ribellioni e saccheggi dopo che una spia %s2 ha incastrato una nota fazione ribelle nell'omicidio del governatore della città.</Italian>
+        <Brazilian>Cidadãos em %s1 começaram tumultos e saques após um espião de %s2 responsabilizar uma facção rebelde notória pela morte do governador da cidade.</Brazilian>
+        <German>Die Bürger in %s1 haben mit Ausschreitungen und Plünderungen begonnen, nachdem ein Spion aus %s2 eine berüchtigte Rebellenfraktion dazu gebracht hat, den Stadtgouverneur zu ermorden.</German>
+        <Portuguese>Cidadãos em %s1 começaram tumultos e saques após um espião de %s2 responsabilizar uma facção rebelde notória pela morte do governador da cidade.</Portuguese>
+        <Russian>Граждане в %s1 устраивают беспорядки и мародерства после того как шпион из %s2 поддержал повстанческие группировки! Это уже привело к смерти главы города.</Russian>
+        <Ukrainian>Мешканці %s1 почали заворушення і грабежі після того, як шпигун з %s2 утворив сумнозвісні повстанські угруповання для вбивства міського губернатора.</Ukrainian>
+        <Hungarian>%s1 városban zavargások és fosztogatások kezdődtek miután egy %s2 kém egy hírhedt lázadó csoport segítségével megszervezte a városi kormányzó meggyilkolását.</Hungarian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_ESPIONAGE_INVESTIGATE_CITY</Tag>
+        <English>Investigate City</English>
+        <French>Enquêter sur la ville</French>
+        <German>Stadt erkunden</German>
+        <Italian>Infiltrati nella città</Italian>
+        <Spanish>Investigar ciudad</Spanish>
+        <Hungarian>Város átvizsgálása</Hungarian>
+        <Polish>Podglád miasta</Polish>
+        <Russian>Исследовать города</Russian>
+        <Japanese>都市を調査</Japanese>
+        <Korean>도시를 조사합니다.</Korean>
+        <ChineseSimp>调查城市</ChineseSimp>
+        <Czech>Prozkoumat město</Czech>
+        <Brazilian>Investigar Cidade</Brazilian>
+        <Portuguese>Investigar Cidade</Portuguese>
+        <Ukrainian>Проникнути в місто</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_ESPIONAGE_MISSION_PERFORMED</Tag>
+        <English>Espionage Mission undertaken successfully!</English>
+        <French>Mission d'espionnage réussie !</French>
+        <German>Spionagemission war erfolgreich!</German>
+        <Italian>Missione di spionaggio portata a termine con successo!</Italian>
+        <Spanish>¡La misión de espionaje se ha realizado con éxito!</Spanish>
+        <Hungarian>A kémkedési akció sikeresen végrehajtva!</Hungarian>
+        <Polish>Misja szpiegowska powiodła się!</Polish>
+        <Russian>Шпионская миссия успешно завершена!</Russian>
+        <Japanese>諜報任務に成功しました！</Japanese>
+        <Korean>첩보 임무를 성공적으로 착수했습니다!</Korean>
+        <ChineseSimp>谍报行动成功完成!</ChineseSimp>
+        <Czech>Výzvědná mise úspěšná!</Czech>
+        <Brazilian>Missão de Espionagem realizada com sucesso!</Brazilian>
+        <Portuguese>Missão de Espionagem realizada com sucesso!</Portuguese>
+        <Ukrainian>Шпигунська місія проведена успішно!</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_ESPIONAGE_MISSIONS_SPY</Tag>
+        <English>Must be enacted by Spy units in an opponent's city or other valid plot</English>
+        <French>Doit être exécutée par des espions dans une ville ennemie ou dans un autre site autorisé</French>
+        <German>Muss von Spionageeinheiten in einer gegnerischen Stadt oder auf einem anderen gültigen Geländefeld ausgeführt werden.</German>
+        <Italian>Dev'essere eseguita da una Spia in città nemiche o altre caselle valide</Italian>
+        <Spanish>Lo han de realizar unidades de espías en la ciudad de un oponente o en otra casilla válida</Spanish>
+        <Hungarian>A kém egység hajthatja végre egy ellenséges városban vagy egy érvényes mezõn</Hungarian>
+        <Polish>Moëe zostaâ wykonana jedynie w wypadku, gdy Szpieg znajduje się w mieäcie przeciwnika lub w innym dozwolonym miejscu</Polish>
+        <Russian>Должно быть начато подразделением Шпионов в городе противника или в другом подходящем месте </Russian>
+        <Japanese>相手の都市など適切なスクエアにいるスパイが実行しなければなりません。</Japanese>
+        <Korean>상대의 도시 등 적절한 땅에 있는 스파이가 해야 합니다.</Korean>
+        <ChineseSimp>需要由间谍单位在敌方城市或其他地点执行任务</ChineseSimp>
+        <Czech>Musí být provedeno výzvědnou jednotkou v soupeřově městě nebo jiném platném poli.</Czech>
+        <Brazilian>Deve ser ordenada por unidades Espiãs em uma cidade do adversário ou em outra área válida</Brazilian>
+        <Portuguese>Deve ser ordenada por unidades Espiãs em uma cidade do adversário ou em outra área válida</Portuguese>
+        <Ukrainian>Потрібно відправити шпигунський підрозділ в місто суперника або іншу прийнятну клітину</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_ESPIONAGE_MISSIONS_TAB</Tag>
+        <English>Missions</English>
+        <German>Missionen</German>
+        <Spanish>Misiones</Spanish>
+        <Polish>Misje</Polish>
+        <Hungarian>Küldetések</Hungarian>
+        <Italian>Missioni</Italian>
+        <Russian>Миссии</Russian>
+        <Japanese>任務</Japanese>
+        <Korean>임무</Korean>
+        <ChineseSimp>任务</ChineseSimp>
+        <Czech>Mise</Czech>
+        <Brazilian>Missões</Brazilian>
+        <Portuguese>Missões</Portuguese>
+        <Arabic>البعثات</Arabic>
+        <Ukrainian>Місії</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_ESPIONAGE_NO_ACTIVE_MISSIONS</Tag>
+        <English>Spies Cannot Enter Our Borders</English>
+        <French>Les espions ne peuvent pas franchir nos frontières</French>
+        <German>Spione können unsere Grenzen nicht überwinden</German>
+        <Italian>Le spie non possono entrare nei nostri confini</Italian>
+        <Spanish>Los espías no pueden atravesar nuestras fronteras</Spanish>
+        <Hungarian>A kémek nem léphetik át határainkat</Hungarian>
+        <Polish>Szpiedzy nie mogá przekraczaâ naszych granic</Polish>
+        <Russian>Шпионы не могут проникнуть через наши границы</Russian>
+        <Japanese>スパイは我が国の国境を越えて入ってこられません。</Japanese>
+        <Korean>스파이는 우리 국경을 넘을 수 없습니다.</Korean>
+        <ChineseSimp>间谍无法进入我国领土</ChineseSimp>
+        <Czech>Špehové nemohou vstoupit na naše území</Czech>
+        <Brazilian>Espiões não podem adentrar nossas fronteiras</Brazilian>
+        <Portuguese>Espiões não podem adentrar nossas fronteiras</Portuguese>
+        <Ukrainian>Шпигуни не можуть перетнути наші кордони</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_ESPIONAGE_NUM_EPS</Tag>
+        <English>%d1 EPs</English>
+        <French>EXP %d1</French>
+        <German>%d1 SP</German>
+        <Italian>%d1 PS</Italian>
+        <Spanish>%d1 PE</Spanish>
+        <Hungarian>%d1 Kémkedési pont</Hungarian>
+        <Polish>%d1 PSZ</Polish>
+        <Russian>%d1 ОШ</Russian>
+        <Japanese>%d1諜報ポイント</Japanese>
+        <Korean>첩보 포인트 %d1</Korean>
+        <ChineseSimp>%d1 谍报点数(EP)</ChineseSimp>
+        <Czech>%d1 VB</Czech>
+        <Brazilian>%d1 PEs</Brazilian>
+        <Portuguese>%d1 PEs</Portuguese>
+        <Ukrainian>%d1 балів шпигунства</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_ESPIONAGE_NUM_EPS_PER_TURN</Tag>
+        <English>+%d1 per Turn</English>
+        <French>+%d1 par tour</French>
+        <German>+%d1 pro Runde</German>
+        <Italian>+%d1 per turno</Italian>
+        <Spanish>+%d1 por turno</Spanish>
+        <Hungarian>+%d1 körönként</Hungarian>
+        <Polish>+%d1 na turę</Polish>
+        <Russian>+%d1 за ход</Russian>
+        <Japanese>+%d1/ターン</Japanese>
+        <Korean>+%d1/턴</Korean>
+        <ChineseSimp>+%d1/回合</ChineseSimp>
+        <Czech>+%d1 za kolo</Czech>
+        <Brazilian>+%d1 por Turno</Brazilian>
+        <Portuguese>+%d1 por Turno</Portuguese>
+        <Ukrainian>+%d1 за хід</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_ESPIONAGE_PASSIVE_AUTOMATIC</Tag>
+        <English>Active automatically when enough points have been accumulated</English>
+        <French>Automatiquement activé quand suffisamment de points ont été cumulés</French>
+        <German>Automatisch aktiv, wenn genügend Punkte gesammelt wurden</German>
+        <Italian>Attiva automaticamente quando ci sono abbastanza punti spionaggio</Italian>
+        <Spanish>Activar automáticamente cuando se hayan acumulado puntos suficientes</Spanish>
+        <Hungarian>Automatikusan végrehajtódik, amint elég pont gyûlt össze</Hungarian>
+        <Polish>Uaktywniane automatycznie po uzbieraniu odpowiedniej liczby punktów</Polish>
+        <Russian>Автоматически активировать при накоплении досточных очков шпионажа</Russian>
+        <Japanese>十分なポイントが貯まったら自動的に実行可能になります。</Japanese>
+        <Korean>충분한 점수를 모으면 자동으로 실행할 수 있습니다.</Korean>
+        <ChineseSimp>积累足够点数后自然生效</ChineseSimp>
+        <Czech>Aktivní automaticky jakmile se nahromadí dostatek výzvědných bodů</Czech>
+        <Brazilian>Ativar automaticamente quando pontos suficientes forem acumulados</Brazilian>
+        <Portuguese>Ativar automaticamente quando pontos suficientes forem acumulados</Portuguese>
+        <Ukrainian>Активувати автоматично при накопиченні достатньої кількості балів</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_ESPIONAGE_PLAYER_ANARCHY</Tag>
+        <English>Spread Anarchy</English>
+        <French>Propager l'anarchie</French>
+        <German>Anarchie verbreiten</German>
+        <Italian>Diffondi anarchia</Italian>
+        <Spanish>Propagar anarquía</Spanish>
+        <Hungarian>Anarchia terjesztése</Hungarian>
+        <Polish>Rozprzestrzeń anarchię</Polish>
+        <Russian>Посеять анархию</Russian>
+        <Japanese>無政府状態を広める</Japanese>
+        <Korean>무정부 상태를 퍼뜨립니다.</Korean>
+        <ChineseSimp>制造混乱</ChineseSimp>
+        <Czech>Šířit anarchii</Czech>
+        <Brazilian>Espalhar Anarquia</Brazilian>
+        <Portuguese>Espalhar Anarquia</Portuguese>
+        <Arabic>نشر الفوضى</Arabic>
+        <Ukrainian>Поширити Анархію</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_ESPIONAGE_PLAYER_REMOVE_CORPORATIONS</Tag>
+        <English>Remove Corporations</English>
+        <French>Démanteler les corporations</French>
+        <Polish>Usuń Korporację</Polish>
+        <Korean>주식회사 제거</Korean>
+        <Czech>Odstranit korporace</Czech>
+        <Spanish>Retire las corporaciones</Spanish>
+        <Italian>Rimuovi le multinazionali</Italian>
+        <Brazilian>Remover Corporações</Brazilian>
+        <German>Kapitalgesellschaften entfernen</German>
+        <Portuguese>Remover Corporações</Portuguese>
+        <Arabic>إزالة الشركات</Arabic>
+        <Russian>Уничтожить корпорацию</Russian>
+        <Ukrainian>Винищити корпорації</Ukrainian>
+        <ChineseSimp>移除公司</ChineseSimp>
+        <Hungarian>Vállalat eltávolítása</Hungarian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_ESPIONAGE_PLAYER_REMOVE_RELIGIONS</Tag>
+        <English>Remove Religions</English>
+        <French>Faire disparaître les religions</French>
+        <Polish>Usuń Religie</Polish>
+        <Korean>종교 제거</Korean>
+        <Czech>Odstranit náboženství</Czech>
+        <Spanish>Retire las religiones</Spanish>
+        <Italian>Rimuovi le religioni</Italian>
+        <Brazilian>Remover Religiões</Brazilian>
+        <German>Religionen entfernen</German>
+        <Portuguese>Remover Religiões</Portuguese>
+        <Arabic>إزالة الأديان</Arabic>
+        <Russian>Устранить религию</Russian>
+        <Ukrainian>Винищити релігії</Ukrainian>
+        <ChineseSimp>移除宗教</ChineseSimp>
+        <Hungarian>Vallás eltávolítása</Hungarian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_ESPIONAGE_PLAYER_SABATOGE_RESEARCH</Tag>
+        <English>Sabotage Research</English>
+        <French>Saboter la recherche</French>
+        <Polish>Sabotuj Badania</Polish>
+        <Korean>연구 파괴공작</Korean>
+        <Czech>Sabotovat výzkum</Czech>
+        <Spanish>Sabotea la investigación</Spanish>
+        <Italian>Sabota la ricerca</Italian>
+        <Brazilian>Sabotar Pesquisa</Brazilian>
+        <German>Sabatogeforschung</German>
+        <Portuguese>Sabotar Pesquisa</Portuguese>
+        <Russian>Саботировать науку</Russian>
+        <Arabic>تخريب البحث العلمي </Arabic>
+        <Ukrainian>Саботувати дослідження</Ukrainian>
+        <ChineseSimp>破坏研究</ChineseSimp>
+        <Hungarian>Kutatás szabotálása</Hungarian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_ESPIONAGE_PLAYER_WAR_WEARINESS</Tag>
+        <English>Stage Anti-War Rally</English>
+        <French>Organiser un rassemblement pacifiste</French>
+        <Polish>Etap Pochodów Anty-Wojennych</Polish>
+        <Korean>반전 집회 선동</Korean>
+        <Czech>Uspořádat protiválečné shromáždění</Czech>
+        <Spanish>Organiza una manifestación contra la guerra</Spanish>
+        <Italian>Inscena manifestazioni contro la guerra.</Italian>
+        <Brazilian>Organizar Comício Anti-Guerra</Brazilian>
+        <German>Friedenskundgebung veranstalten</German>
+        <Portuguese>Organizar Comício Anti-Guerra</Portuguese>
+        <Russian>Провести антивоенную акцию</Russian>
+        <Ukrainian>Організувати антивоєнний мітинг</Ukrainian>
+        <Hungarian>Háborúellenes gyűlés szervezése</Hungarian>
+        <ChineseSimp>反战集会</ChineseSimp>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_ESPIONAGE_POPULATION_MOD</Tag>
+        <English>%D1%%: for City Size</English>
+        <French>%D1%% : pour la taille de la ville</French>
+        <German>%D1%%: für Stadtgröße</German>
+        <Italian>%D1%%: per dimensione della città</Italian>
+        <Spanish>%D1%%: Por tamaño de la ciudad</Spanish>
+        <Hungarian>%D1%%: A városméretért</Hungarian>
+        <Polish>%D1%%: za rozmiar miasta</Polish>
+        <Russian>%D1%%: за Размер Города</Russian>
+        <Japanese>%D1%%：都市の規模により</Japanese>
+        <Korean>도시 크기로 %D1%%</Korean>
+        <ChineseSimp>%D1%%: 由于城市规模</ChineseSimp>
+        <Czech>%D1%%: za velikost města</Czech>
+        <Brazilian>%D1%%: por Tamanho de Cidade</Brazilian>
+        <Portuguese>%D1%%: por Tamanho de Cidade</Portuguese>
+        <Ukrainian>%D1%%: від розміру міста</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_ESPIONAGE_POWER_CUT</Tag>
+        <English>A defect in a power generator in the city of %s1 has led to a temporary loss of power.</English>
+        <French>Un défaut d'un générateur d'une centrale électrique de la ville de %s1 a conduit à une coupure de l'électricité.</French>
+        <Polish>Uszkodzenia w generatorach prádu w mieäcie %s1 doprowadziły do chwilowej utraty mocy.</Polish>
+        <Korean>%s1 도시 발전기의 결함으로 일시적인 전력공급 중단이 초래되었습니다.</Korean>
+        <Czech>Porucha generátoru energie v %s1 způsobila dočasnou ztrátu elektřiny.</Czech>
+        <Spanish>Un defecto en un generador de energía en la ciudad de %s1 ha llevado a una pérdida temporal de la energía.</Spanish>
+        <Italian>Un danno alla centrale elettrica nella città di %s1 ha causato un temporaneo black-out.</Italian>
+        <Brazilian>Um defeito em um gerador de energia na cidade de %s1 levou a uma perda temporária de energia.</Brazilian>
+        <German>Ein Defekt in einem Stromgenerator in der Stadt %s1 hat zu einem temporären Energieausfall geführt.</German>
+        <Portuguese>Um defeito em um gerador de energia na cidade de %s1 levou a uma perda temporária de energia.</Portuguese>
+        <Russian>Дефект в генераторе энергии в городе %s1 привело к временной потере мощностей.</Russian>
+        <Ukrainian>Дефект в електрогенераторі міста %s1 призвів до тимчасового браку електроенергії.</Ukrainian>
+        <ChineseSimp>%s1 的电力网出现故障将导致临时停电</ChineseSimp>
+        <Hungarian>A generátorokban keletkezett hiba %s1 városában ideiglenes áramkimaradáshoz vezetett.</Hungarian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_ESPIONAGE_POWER_CUT_CAUGHT</Tag>
+        <English>Power plants in the city of %s1 have been temporarily disabled by a spy from %s2.</English>
+        <French>Les centrales électriques de la ville de %s1 ont été désactivées. On suspecte l'intervention d'un espion de %s2.</French>
+        <Polish>Elektrownie z miasta %s1 zostały uszkodzone przez szpiega z %s2.</Polish>
+        <Korean>%s2 스파이에 의해 %s1 도시의 발전소가 일시적으로 가동을 멈추었습니다.</Korean>
+        <Czech>Elektrárny v %s1 byli dočasně vyřazeny špehem z %s2.</Czech>
+        <Spanish>Centrales en la ciudad de %s1 han sido temporalmente desactivadas por un espía de %s2.</Spanish>
+        <Italian>Le centrali elettriche della città di %s1 sono state messe temporaneamente fuori uso da una spia %s2.</Italian>
+        <Brazilian>Usinas de energia na cidade de %s1 foram temporariamente desligadas por um espião de %s2.</Brazilian>
+        <German>Kraftwerke in der Stadt %s1 wurden durch einen Spion vom %s2 vorübergehend deaktiviert.</German>
+        <Portuguese>Usinas de energia na cidade de %s1 foram temporariamente desligadas por um espião de %s2.</Portuguese>
+        <Russian>Электростанции в городе %s1 были временно отключены шпионом из %s2.</Russian>
+        <Ukrainian>Електростанції міста %s1 були тимчасово відключені шпигуном з %s2.</Ukrainian>
+        <ChineseSimp>因为一个来自%s2的间谍，%s1 的发电厂暂时停止运作</ChineseSimp>
+        <Hungarian>%s1 város erőműveit ideiglenesen kiiktatta egy %s2 kém.</Hungarian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_ESPIONAGE_RELIGION_MOD</Tag>
+        <English>%D1%%: for our State Religion</English>
+        <French>%D1%% : pour notre religion d'état</French>
+        <German>%D1%%: für unsere Staatsreligion</German>
+        <Italian>%D1%%: per la religione ufficiale</Italian>
+        <Spanish>%D1%%: Por nuestra religión oficial</Spanish>
+        <Hungarian>%D1%%: Az államvallásért</Hungarian>
+        <Polish>%D1%%: za religię państwowá</Polish>
+        <Russian>%D1%%: за нашу Госрелигию</Russian>
+        <Japanese>%D1%%：我が国の国教により</Japanese>
+        <Korean>국교로 %D1%%</Korean>
+        <ChineseSimp>%D1%%: 由于本国官方信仰</ChineseSimp>
+        <Czech>%D1%%: za naše státní náboženství</Czech>
+        <Brazilian>Por nossa Religião Oficial: %D1%%</Brazilian>
+        <Portuguese>%D1%%: por nossa Religião Oficial</Portuguese>
+        <Ukrainian>%D1%%: від нашої державної релігії</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_ESPIONAGE_RELIGION_REMOVED</Tag>
+        <English>The people of %s1 have abandonded their faith in %s2!!!</English>
+        <French>Le peuple de %s1 a abandonné sa croyance en la religion %s2 !!!</French>
+        <Polish>Ludzie z %s1 opuszczajá wiarę w %s2!!!</Polish>
+        <Korean>%s1 시민은 %s2에 대한 믿음을 버렸습니다!!!</Korean>
+        <Czech>Občané %s1 se vzdali své víry v %s2!!!</Czech>
+        <Spanish>La gente de %s1 tiene abandonded su fe en %s2 !!!</Spanish>
+        <Italian>I cittadini di %s1 hanno abbandonato la loro fede in %s2!!!</Italian>
+        <Brazilian>O povo de %s1 abandonou a sua fé em %s2!!!</Brazilian>
+        <German>Die Menschen in %s1 haben ihren Glauben in %s2 verloren!!!</German>
+        <Portuguese>O povo de %s1 abandonou a sua fé em %s2!!!</Portuguese>
+        <Russian>Люди в %s1 имеют забросили их веру в %s2!!!</Russian>
+        <Ukrainian>Люди з %s1 відкинули свою віру в %s2!!!</Ukrainian>
+        <Hungarian>%s1 lakói elhagyták hitüket %s2 városában!!!</Hungarian>
+        <ChineseSimp> %s1 的人民已经在%s2失去他们的信仰!!!</ChineseSimp>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_ESPIONAGE_RELIGION_REMOVED_CAUGHT</Tag>
+        <English>The people of %s1 have been tricked by %s2 spies into abandoning their faith in %s3!</English>
+        <French>Le peuple de %s1, incité par un espion %s2, est en train d'abandonner sa croyance en la religion %s3 !</French>
+        <Polish>Ludzie z %s1 zostali oszukani przez szpiega %s2 który usunáł ich wiarę w %s3!</Polish>
+        <Korean>%s1 시민은 %s2 스파이의 속임수로 %s3에 대한 믿음을 버렸습니다!</Korean>
+        <Czech>Občané %s1 byli oklamání špehy z %s2 a vzdali se své víry v %s3!</Czech>
+        <Spanish>La gente de %s1 ha sido engañada por espías de %s2 a abandonar su fe en %s3 !</Spanish>
+        <Italian>La popolazione di %s1 è stata convinta da spie %s2 ad abbandonare la loro fede in %s3!</Italian>
+        <Brazilian>O povo de %s1 foi enganado por espiões %s2 para abandonar sua fé em %s3!</Brazilian>
+        <German>The Leite von %s1 wurden durch einen Spion von %s2 dazu gebracht, ihren Glauben in %s3 aufzugeben!</German>
+        <Portuguese>O povo de %s1 foi enganado por espiões %s2 para abandonar sua fé em %s3!</Portuguese>
+        <Russian>Людей в %s1 обманным путем %s2 шпион заставил отказаться от их веры в %s3!</Russian>
+        <Ukrainian>Люди з %s1 були обмануті шпигунами %s2, відкинувши свою віру в %s3!</Ukrainian>
+        <Hungarian>%s1 város lakóit %s2 kémek meggyőzték, hogy hagyják el %s3 hitüket!</Hungarian>
+        <ChineseSimp> %s1的人民已被 %s2 间谍欺骗 在%s3丢失他们的信仰!</ChineseSimp>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_ESPIONAGE_RESEARCH_SABATAGED</Tag>
+        <English>All of our research in %s1 has been destroyed!</English>
+        <French>Tous nos travaux de recherche à %s1 ont été détruits !</French>
+        <Polish>Wszystkie badania w %s1 zostały zniszczone!</Polish>
+        <Korean>%s1의 모든 연구가 파괴되었습니다!</Korean>
+        <Czech>Všechen náš výzkum %s1 byl zmařen!</Czech>
+        <Spanish>Toda nuestra investigación en %s1 ha sido destruida !</Spanish>
+        <Italian>Tutta la nostra ricerca in %s1 è stata distrutta!</Italian>
+        <Brazilian>Toda a nossa pesquisa em %s1 foi destruída!</Brazilian>
+        <German>Unsere gesamte Forschung in %s1 wurde zerstört!</German>
+        <Portuguese>Toda a nossa pesquisa em %s1 foi destruída!</Portuguese>
+        <Russian>Все наши исследования в %s1 были утеряны!</Russian>
+        <Ukrainian>Всі наші дослідження в %s1 було знищено!</Ukrainian>
+        <ChineseSimp>我们在%s1 的研究已经被全部摧毁！</ChineseSimp>
+        <Hungarian>Minden %s1 kutatási eredményünk megsemmisült!</Hungarian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_ESPIONAGE_RESEARCH_SABATAGED_CAUGHT</Tag>
+        <English>All of our research in %s1 has been destroyed by a %s2 spy!</English>
+        <French>Tous nos travaux de recherche à %s1 ont été détruits par un espion %s2 !</French>
+        <Polish>Wszystkie badania w %s1 zostały zniszczone przez szpiega %s2 !</Polish>
+        <Korean>%s1의 모든 연구가 %s2 스파이에 의해 파괴되었습니다!</Korean>
+        <Czech>Všechen náš výzkum %s1 byl zničen %s2 špehem!</Czech>
+        <Spanish>Toda nuestra investigación en %s1 ha sido destruida por un espía de %s2!</Spanish>
+        <Italian>Tutta la nostra ricerca in %s1 è stata distrutta da una spia %s2!</Italian>
+        <Brazilian>Toda a nossa pesquisa em %s1 foi destruída por um espião %s2!</Brazilian>
+        <German>All unsere Forschung in %s1 wurde zerstört durch einen Spion von %s2!</German>
+        <Portuguese>Toda a nossa pesquisa em %s1 foi destruída por um espião %s2!</Portuguese>
+        <Russian>Все наши исследования в %s1 были утеряны из-за действий %s2 шпиона!</Russian>
+        <Ukrainian>Всі наші дослідження в %s1 було знищено шпигуном з %s2!</Ukrainian>
+        <Hungarian>Minden %s1 kutatási eredményünket megsemmisítette egy %s2 kém!</Hungarian>
+        <ChineseSimp>我们 %s1 的研究已经被 %s2 的间谍所摧毁!</ChineseSimp>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_ESPIONAGE_SCREEN</Tag>
+        <English>Espionage Screen</English>
+        <French>Écran d'espionnage</French>
+        <German>Spionagebildschirm</German>
+        <Italian>Schermata dello spionaggio</Italian>
+        <Spanish>Pantalla de espionaje</Spanish>
+        <Hungarian>Kémkedési képernyõ</Hungarian>
+        <Polish>Ekran szpiegostwa</Polish>
+        <Russian>Экран шпионажа</Russian>
+        <Japanese>諜報画面</Japanese>
+        <Korean>첩보 화면</Korean>
+        <ChineseSimp>谍报界面</ChineseSimp>
+        <Czech>Přehled vyzvědačství</Czech>
+        <Brazilian>Tela de Espionagem</Brazilian>
+        <Portuguese>Tela de Espionagem</Portuguese>
+        <Ukrainian>Екран шпигунства</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_ESPIONAGE_SCREEN_COST</Tag>
+        <English>Cost</English>
+        <French>Coût</French>
+        <German>Kosten</German>
+        <Italian>Costo</Italian>
+        <Spanish>Coste</Spanish>
+        <Hungarian>Ár</Hungarian>
+        <Polish>Koszt</Polish>
+        <Russian>Стоимость</Russian>
+        <Japanese>コスト</Japanese>
+        <Korean>비용</Korean>
+        <ChineseSimp>花费</ChineseSimp>
+        <Czech>Cena</Czech>
+        <Brazilian>Custo</Brazilian>
+        <Portuguese>Custo</Portuguese>
+        <Ukrainian>Вартість</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_ESPIONAGE_SCREEN_MISSIONS</Tag>
+        <English>Missions</English>
+        <German>Missionen</German>
+        <Italian>Missioni</Italian>
+        <Spanish>Misiones</Spanish>
+        <Hungarian>Küldetések</Hungarian>
+        <Polish>Misje</Polish>
+        <Russian>Миссии</Russian>
+        <Japanese>任務</Japanese>
+        <Korean>임무</Korean>
+        <ChineseSimp>任务</ChineseSimp>
+        <Czech>Mise</Czech>
+        <Brazilian>Missões</Brazilian>
+        <Portuguese>Missões</Portuguese>
+        <Arabic>البعثات</Arabic>
+        <Ukrainian>Місії</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_ESPIONAGE_SCREEN_PASSIVE_EFFECTS</Tag>
+        <English>Passive Effects</English>
+        <French>Effets passifs</French>
+        <German>Passive Auswirkungen</German>
+        <Italian>Effetti passivi</Italian>
+        <Spanish>Efectos pasivos</Spanish>
+        <Hungarian>Passzív hatások</Hungarian>
+        <Polish>Bierny efekt</Polish>
+        <Russian>Пассивные эффекты</Russian>
+        <Japanese>受動的効果</Japanese>
+        <Korean>수동적 효과</Korean>
+        <ChineseSimp>被动效果</ChineseSimp>
+        <Czech>Pasivní efekty</Czech>
+        <Brazilian>Efeitos Passivos</Brazilian>
+        <Portuguese>Efeitos Passivos</Portuguese>
+        <Arabic>الآثار السلبية</Arabic>
+        <Ukrainian>Пасивні ефекти</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_ESPIONAGE_SCREEN_SPENDING_WEIGHT</Tag>
+        <English>Weight</English>
+        <French>Poids</French>
+        <German>Gewicht.</German>
+        <Italian>Peso</Italian>
+        <Spanish>Peso</Spanish>
+        <Hungarian>Súly</Hungarian>
+        <Polish>Waga</Polish>
+        <Russian>Вес</Russian>
+        <Japanese>重要性</Japanese>
+        <Korean>가중치</Korean>
+        <ChineseSimp>权重</ChineseSimp>
+        <Czech>Váha</Czech>
+        <Brazilian>Peso</Brazilian>
+        <Portuguese>Peso</Portuguese>
+        <Arabic>الوزن</Arabic>
+        <Ukrainian>Вплив</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_ESPIONAGE_SCREEN_TOTAL_NUM_EPS</Tag>
+        <English>Total EPs Made Per Turn: %D1_Num</English>
+        <French>Total de PE gagnés par tour : %D1_Num</French>
+        <German>Gesamt-SP pro Runde: %D1_Num</German>
+        <Italian>PS totali per turno: %D1_Num</Italian>
+        <Spanish>Total de PE ganados por turno: %D1_Num</Spanish>
+        <Hungarian>Körönkénti összes Kémkedési pont: %D1_Num</Hungarian>
+        <Polish>Liczba punktów szpiegostwa na turę: %D1_Num</Polish>
+        <Russian>Всего ОШ сделано за ход: %D1_Num</Russian>
+        <Japanese>ターン当たりの諜報ポイント生産合計：%D1_Num</Japanese>
+        <Korean>턴 당 생산 첩보 점수 총계: %D1_Num</Korean>
+        <ChineseSimp>每回合总谍报点数: %D1_Num</ChineseSimp>
+        <Czech>Celkem výzvědných bodů za toto kolo: %D1_Num</Czech>
+        <Brazilian>Total de Pontos de Espionagem feitos por turno: %D1_Num</Brazilian>
+        <Portuguese>Total de Pontos de Espionagem feitos por turno: %D1_Num</Portuguese>
+        <Ukrainian>Всього балів шпигунства за хід: %D1_Num</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_ESPIONAGE_SEE_RESEARCH</Tag>
+        <English>Can See Research</English>
+        <French>Peut voir l'état des recherches</French>
+        <German>Forschung sichtbar</German>
+        <Italian>Visione ricerche</Italian>
+        <Spanish>Puede ver investigación</Spanish>
+        <Hungarian>Láthatóvá válnak a kutatások</Hungarian>
+        <Polish>Podglád badań</Polish>
+        <Russian>Можно увидеть исследования</Russian>
+        <Japanese>研究を見る</Japanese>
+        <Korean>연구를 봅니다.</Korean>
+        <ChineseSimp>可查看科研状况</ChineseSimp>
+        <Czech>Lze vidět výzkum</Czech>
+        <Brazilian>Pode Ver Pesquisa</Brazilian>
+        <Portuguese>Pode Ver Pesquisa</Portuguese>
+        <Ukrainian>Можна бачити дослідження</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_ESPIONAGE_SPY_STATIONARY_MOD</Tag>
+        <English>%D1%%: for Stationary Spy</English>
+        <French>%D1%% : pour un espion immobile</French>
+        <German>%D1%%: für stationären Spion</German>
+        <Italian>%D1%%: per la spia stazionaria</Italian>
+        <Spanish>%D1%%: Por espía estacionario</Spanish>
+        <Hungarian>%D1%%: Az ott állomásozó kémért</Hungarian>
+        <Polish>%D1%%: za stacjonujácego szpiega</Polish>
+        <Russian>%D1%%: за постоянного Шпиона</Russian>
+        <Japanese>%D1%%：駐留スパイにより</Japanese>
+        <Korean>고정 스파이로 %D1%%</Korean>
+        <ChineseSimp>%D1%%: 由于间谍潜伏</ChineseSimp>
+        <Czech>%D1%%: za setrvávajícího špeha</Czech>
+        <Brazilian>%D1%%: por Espião estacionado</Brazilian>
+        <Portuguese>%D1%%: por Espião estacionado</Portuguese>
+        <Ukrainian>%D1%%: за нерухомість шпигуна</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_ESPIONAGE_SPY_SUCCESS</Tag>
+        <English>Upon completing the mission the %s1_unit has returned safely to %s2_city.</English>
+        <French>Après avoir complété la mission, [NUM1:votre:votre:vos:vos] %s1_unit [NUM1:est revenu sain et sauf:est revenue saine et sauve:sont revenus sains et saufs:sont revenues saines et sauves] à %s2_city.</French>
+        <German>Nach Beendigung der Mission ist die Einheit %s1_unit sicher nach %s2_city zurückgekehrt.</German>
+        <Italian>Dopo aver completato la missione, l'unità %s1_unit è tornata sana e salva a %s2_city.</Italian>
+        <Spanish>Tras completar la misión, [NUM1:el:la:los:las] %s1_unit [NUM1:ha:ha:han:han] vuelto a salvo a %s2_city.</Spanish>
+        <Hungarian>A %s1_unit a sikeres akció végrehajtása után biztonságban visszatért %s2_city városába.</Hungarian>
+        <Polish>Po zakończeniu misji jednostka: %s1_unit powróciła bezpiecznie do miasta: %s2_city.</Polish>
+        <Russian>По завершении задания %s1_unit вернул[NUM1:ся:ась:ось:ись] в город %s2_city в целости и сохранности.</Russian>
+        <Japanese>%s1_unitは任務を完了し、無事%s2_cityに帰還しました。</Japanese>
+        <Korean>%s1_unit(은)는 임무를 완료하고 안전하게 %s2_city(으)로 돌아왔습니다.</Korean>
+        <ChineseSimp>%s1_unit已完成任务并安全返回%s2_city.</ChineseSimp>
+        <Czech>Po splnění mise se %s1_unit bezpečně vrátil do %s2_city.</Czech>
+        <Brazilian>Por terminar a missão o %s1_unit retornou em segurança para %s2_city.</Brazilian>
+        <Portuguese>Por terminar a missão o %s1_unit retornou em segurança para %s2_city.</Portuguese>
+        <Ukrainian>По завершенню місії %s1_unit безпечно повернувся до %s2_city.</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_ESPIONAGE_SPYVSPY_TAB</Tag>
+        <English>Spy v Spy</English>
+        <French>CONTRE-ESPIONNAGE</French>
+        <German>Gegenspionage</German>
+        <Spanish>Espía v Espía</Spanish>
+        <Polish>Szpieg vs. Szpieg</Polish>
+        <Korean>스파이v스파이</Korean>
+        <Czech>Špeh proti Špehovi</Czech>
+        <Italian>Spia contro Spia</Italian>
+        <Brazilian>Espinão vs. Espião</Brazilian>
+        <Portuguese>Espinão vs. Espião</Portuguese>
+        <Arabic>جاسوس ضد جاسوس</Arabic>
+        <Russian>Шпион за шпиона</Russian>
+        <Ukrainian>Шпигун проти шпигуна</Ukrainian>
+        <ChineseSimp>间谍 VS 间谍</ChineseSimp>
+        <Hungarian>Kém vs kém</Hungarian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_ESPIONAGE_STEAL_TREASURY</Tag>
+        <English>Steal Treasury</English>
+        <French>Voler le trésor</French>
+        <German>Schatzkammer ausrauben</German>
+        <Italian>Ruba tesoro</Italian>
+        <Spanish>Robar tesoro</Spanish>
+        <Hungarian>Államkassza megcsapolása</Hungarian>
+        <Polish>Kradzieë ze skarbca</Polish>
+        <Russian>Обворовать казначейство</Russian>
+        <Japanese>国庫奪取</Japanese>
+        <Korean>국고를 훔칩니다.</Korean>
+        <ChineseSimp>盗窃国库</ChineseSimp>
+        <Czech>Vykrást pokladnici</Czech>
+        <Brazilian>Roubar Tesouro</Brazilian>
+        <Portuguese>Roubar Tesouro</Portuguese>
+        <Arabic>سرقة الخزنة</Arabic>
+        <Ukrainian>Поцупити скарбницю</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_ESPIONAGE_SWITCH_CIVIC</Tag>
+        <English>Influence Civics</English>
+        <French>Influencer les civils</French>
+        <German>Staatsform beeinflussen</German>
+        <Italian>Influenza forme di governo</Italian>
+        <Spanish>Influir en principios</Spanish>
+        <Hungarian>Civ-viszonyok befolyásolása</Hungarian>
+        <Polish>Wpływaj na doktryny</Polish>
+        <Russian>Воздействовать на институты власти</Russian>
+        <Japanese>体制変革</Japanese>
+        <Korean>사회 체제에 영향을 줍니다.</Korean>
+        <ChineseSimp>影响政策</ChineseSimp>
+        <Czech>Ovlivnit zřízení</Czech>
+        <Brazilian>Influenciar Opção Cívica</Brazilian>
+        <Portuguese>Influenciar Opção Cívica</Portuguese>
+        <Arabic>التأثير في المدنيات</Arabic>
+        <Ukrainian>Вплинути на інститути влади</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_ESPIONAGE_SWITCH_RELIGION</Tag>
+        <English>Influence Religion</English>
+        <French>Influencer la religion</French>
+        <German>Religion beeinflussen</German>
+        <Italian>Influenza religione</Italian>
+        <Spanish>Influir en religión</Spanish>
+        <Hungarian>Vallás befolyásolása</Hungarian>
+        <Polish>Wpływaj na religię</Polish>
+        <Russian>Воздействовать на религию</Russian>
+        <Japanese>国教変更</Japanese>
+        <Korean>국교에 영향을 줍니다.</Korean>
+        <ChineseSimp>影响信仰</ChineseSimp>
+        <Czech>Ovlivnit náboženství</Czech>
+        <Brazilian>Influenciar Religião</Brazilian>
+        <Portuguese>Influenciar Religião</Portuguese>
+        <Ukrainian>Вплинути на релігію</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_ESPIONAGE_TARGET_CITY_BOUGHT</Tag>
+        <English>The loyalty of the city of %s1_CityName was bought by enemy infiltrators!</English>
+        <French>La loyauté de la ville %s1_CityName a été achetée par des ennemis infiltrés !</French>
+        <German>Die Loyalität der Stadt %s1_CityName wurde von feindlichen Spionen gekauft!</German>
+        <Italian>Infiltrati nemici hanno comperato la lealtà della città di %s1_CityName!</Italian>
+        <Spanish>¡Los enemigos infiltrados han comprado la lealtad de la ciudad de %s1_CityName!</Spanish>
+        <Hungarian>%s1_CityName városunk hûségét megvásárolták ellenséges kémek!</Hungarian>
+        <Polish>Nasze miasto (%s1_CityName) zostało przekupione przez wrogi wywiad!</Polish>
+        <Russian>Лояльность города %s1_CityName была куплена вражескими лазутчиками!</Russian>
+        <Japanese>敵スパイの工作により、都市%s1_CityNameの忠誠度が下がりました！</Japanese>
+        <Korean>적 스파이가 도시 %s1_CityName의 충성심을 낮췄습니다!</Korean>
+        <ChineseSimp>敌方间谍策反了我们的%s1_CityName城!</ChineseSimp>
+        <Czech>Věrnost %s1_CityName byla koupena nepřátelskými špehy!</Czech>
+        <Brazilian>A lealdade da cidade de %s1_CityName foi comprada por inimigos infiltrados!</Brazilian>
+        <Portuguese>A lealdade da cidade de %s1_CityName foi comprada por inimigos infiltrados!</Portuguese>
+        <Ukrainian>Лояльність міста %s1_CityName було куплено ворожими шпигунами!</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_ESPIONAGE_TARGET_CITY_CULTURE_INSERTED</Tag>
+        <English>Elements loyal to another empire have spread propaganda within the city of %s1_CityName!</English>
+        <French>Des fidèles d'un autre empire ont répandu de la propagande dans la ville de %s1_CityName !</French>
+        <German>Elemente, die einem anderen Reich treu sind, haben in %s1_CityName Propaganda verbreitet!</German>
+        <Italian>Elementi leali a un altro impero hanno diffuso propaganda nella città di %s1_CityName!</Italian>
+        <Spanish>¡Los elementos leales a otro imperio han hecho propaganda en la ciudad de %s1_CityName!</Spanish>
+        <Hungarian>Egy idegen nemzethez tartozó elemek propaganda tevékenységet folytattak %s1_CityName városában!</Hungarian>
+        <Polish>Grupy wierne innemu imperium głoszá swojá propagandę w mieäcie %s1_CityName!</Polish>
+        <Russian>Некто лояльный другой империи распространил пропаганду в городе %s1_CityName!</Russian>
+        <Japanese>他国と内通する輩が都市%s1_CityNameでプロパガンダを広めました！</Japanese>
+        <Korean>다른 제국과 내통하는 패거리들이 도시 %s1_CityName 내에서 유언 비어를 퍼뜨렸습니다!</Korean>
+        <ChineseSimp>来自别国的文化在我们的%s1_CityName城传播!</ChineseSimp>
+        <Czech>Složky věrné jiné říši rozšířili propagandu v %s1_CityName!</Czech>
+        <Brazilian>Elementos leais a outro Império espalharam propaganda dentro da cidade de %s1_CityName!</Brazilian>
+        <Portuguese>Elementos leais a outro Império espalharam propaganda dentro da cidade de %s1_CityName!</Portuguese>
+        <Ukrainian>Особи, вірні іншій імперії, поширюють свою пропаганду в місті %s1_CityName!</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_ESPIONAGE_TARGET_CITY_POISONED</Tag>
+        <English>The Water Supply of the city of %s1_CityName was poisoned by enemy infiltrators!</English>
+        <French>>L'eau de la ville de %s1_CityName a été empoisonnée par des ennemis infiltrés !</French>
+        <German>Die Wasservorräte der Stadt %s1_CityName wurden von feindlichen Spionen vergiftet!</German>
+        <Italian>Infiltrati nemici hanno avvelenato la riserva d'acqua della città di %s1_CityName!</Italian>
+        <Spanish>¡Los enemigos infiltrados han envenenado el agua de la ciudad de %s1_CityName!</Spanish>
+        <Hungarian>%s1_CityName vízkészletét megmérgezték ellenséges kémek!</Hungarian>
+        <Polish>éródła wody w mieäcie %s1_CityName zostały zatrute przez wrogi wywiad!</Polish>
+        <Russian>Вода в городе %s1_CityName была отравлена вражескими лазутчиками!</Russian>
+        <Japanese>敵スパイが都市%s1_CityNameの水源に毒を混入しました！</Japanese>
+        <Korean>적 스파이가 도시 %s1_CityName의 상수도에 독을 넣었습니다!</Korean>
+        <ChineseSimp>敌方间谍在%s1_CityName城的供水系统中投毒!</ChineseSimp>
+        <Czech>Zásobárny vody v %s1_CityName byly otráveny nepřátelskými špehy!</Czech>
+        <Brazilian>O suprimento de água da cidade de %s1_CityName foi envenenado por inimigos infiltrados!</Brazilian>
+        <Portuguese>O suprimento de água da cidade de %s1_CityName foi envenenado por inimigos infiltrados!</Portuguese>
+        <Ukrainian>Водопостачання міста %s1_CityName було отруєне ворожими шпигунами!</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_ESPIONAGE_TARGET_CITY_REVOLT</Tag>
+        <English>Enemy infiltrators have assassinated the governor of the city of %s1_CityName!</English>
+        <French>Des ennemis infiltrés ont assassiné le gouverneur de la ville de %s1_CityName !</French>
+        <German>Feindliche Spione haben den Stadtverwalter von %s1_CityName ermordet!</German>
+        <Italian>Infiltrati nemici hanno assassinato il governatore della città di %s1_CityName!</Italian>
+        <Spanish>¡Los enemigos infiltrados han asesinado al gobernante de la ciudad de %s1_CityName!</Spanish>
+        <Hungarian>Ellenséges kémek meggyilkolták a kormányzót %s1_CityName városában!</Hungarian>
+        <Polish>Wrogi wywiad dokonał udanego zamachu na ëycie gubernatora miasta %s1_CityName!</Polish>
+        <Russian>Вражеские лазутчики убили правителя города %s1_CityName!</Russian>
+        <Japanese>敵スパイにより都市%s1_CityNameの行政官が暗殺されました！</Japanese>
+        <Korean>적 스파이가 도시 %s1_CityName의 통치자를 암살했습니다!</Korean>
+        <ChineseSimp>敌方间谍阴谋刺杀了%s1_CityName城的市长!</ChineseSimp>
+        <Czech>Nepřátelští špehové spáchali atentát na starostu města %s1_CityName!</Czech>
+        <Brazilian>Inimigos infiltrados assassinaram o governador de %s1_CityName!</Brazilian>
+        <Portuguese>Inimigos infiltrados assassinaram o governador de %s1_CityName!</Portuguese>
+        <Ukrainian>Ворожі агенти вбили губернатора міста %s1_CityName!</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_ESPIONAGE_TARGET_CITY_UNHAPPY</Tag>
+        <English>Enemy infiltrators have fomented unrest within the city of %s1_CityName!</English>
+        <French>Des ennemis infiltrés ont fomenté une émeute dans la ville de %s1_CityName !</French>
+        <German>Feindliche Spione haben Unruhen in der Stadt %s1_CityName verbreitet!</German>
+        <Italian>Infiltrati nemici hanno fomentato una rivolta nella città di %s1_CityName!</Italian>
+        <Spanish>¡Los enemigos infiltrados han fomentado la agitación en la ciudad de %s1_CityName!</Spanish>
+        <Hungarian>Ellenséges kémek nyugtalanságot ébresztettek %s1_CityName városában!</Hungarian>
+        <Polish>Wrogi wywiad doprowadził do wzrostu niezadowolenia w mieäcie %s1_CityName!</Polish>
+        <Russian>Вражеские лазутчики вызвали общественные беспорядки в городе %s1_CityName!</Russian>
+        <Japanese>敵スパイが都市%s1_CityNameで暴動を煽っています！</Japanese>
+        <Korean>적 스파이가 도시 %s1_CityName 내의 불만을 선동했습니다!</Korean>
+        <ChineseSimp>敌方间谍在我们的%s1_CityName城煽动不满情绪!</ChineseSimp>
+        <Czech>Nepřátelští špehové podpořili nepokoje ve městě %s1_CityName!</Czech>
+        <Brazilian>Inimigos infiltrados fomentaram protestos na cidade de %s1_CityName!</Brazilian>
+        <Portuguese>Inimigos infiltrados fomentaram protestos na cidade de %s1_CityName!</Portuguese>
+        <Ukrainian>Ворожі агенти розпалили масові заворушення в місті %s1_CityName!</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_ESPIONAGE_TARGET_COUNTERESPIONAGE</Tag>
+        <English>Enemy spies appear to be extra vigilant to our espionage efforts in the near future.</English>
+        <French>Les espions ennemis semblent porter une attention particulière à nos tentatives d'espionnage.</French>
+        <German>Feindliche Spione werden unsere Spionage-Unternehmungen demnächst gut im Auge behalten.</German>
+        <Italian>Pare che le spie nemiche saranno molto attente a scoprire i nostri tentativi di spionaggio nell'immediato futuro.</Italian>
+        <Spanish>Parece que los espías enemigos no perderán de vista a nuestros agentes de ahora en adelante.</Spanish>
+        <Hungarian>A közeljövõben az ellenséges kémek különösen éberek lesznek titkosszolgálatunkkal szemben.</Hungarian>
+        <Polish>Wygláda na to, ëe w najbliëszym okresie wrogi wywiad będzie bardzo bacznie przygládał się naszym misjom szpiegowskim.</Polish>
+        <Russian>В ближайшем будущем вражеские шпионы будут особено внимательны к нашим усилиям по шпионажу.</Russian>
+        <Japanese>今後、敵のスパイは我々の諜報活動に一段と目を光らせるようです。</Japanese>
+        <Korean>가까운 장래에 적 스파이가 우리의 첩보 시도에 한층 더 조심할 것 같습니다.</Korean>
+        <ChineseSimp>敌方间谍机构组织了针对我国的反间谍行动.</ChineseSimp>
+        <Czech>Nepřátelští špehové se zdají být obzvláště bdělí vůči našim výzvědným snahám v nejbližší budoucnosti.</Czech>
+        <Brazilian>Espiões inimigos parecem estar extra vigilantes com nossos esforços de espionagem no futuro próximo.</Brazilian>
+        <Portuguese>Espiões inimigos parecem estar extra vigilantes com nossos esforços de espionagem no futuro próximo.</Portuguese>
+        <Ukrainian>Ворожі шпигуна дуже пильно слідкуватимуть за зусиллями наших агентів у найближчому майбутньому.</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_ESPIONAGE_TARGET_PLAYER_ANARCHY</Tag>
+        <English>Enemy infiltrators have supported a rebellion within our lands!</English>
+        <French>Des ennemis infiltrés ont soutenu une rébellion sur nos terres !</French>
+        <German>Feindliche Spione haben einen Aufstand in unserem Land angefacht!</German>
+        <Italian>Infiltrati nemici hanno aiutato una ribellione nei nostri territori!</Italian>
+        <Spanish>¡Los enemigos infiltrados han apoyado una rebelión en nuestras propias tierras!</Spanish>
+        <Hungarian>Ellenséges kémek lázadást szítottak földjeinken!</Hungarian>
+        <Polish>Wrogi wywiad wspomógł bunt w naszym imperium!</Polish>
+        <Russian>Вражеские лазутчики поддержали восстание в наших землях!</Russian>
+        <Japanese>敵スパイが国内の反乱を支援しています！</Japanese>
+        <Korean>적 스파이가 우리 나라 안의 반란을 지원했습니다!</Korean>
+        <ChineseSimp>敌方间谍在我国领土上策动了一场叛乱!</ChineseSimp>
+        <Czech>Nepřátelští špehové podpořili povstání na našich územích!</Czech>
+        <Brazilian>Inimigos infiltrados apoiaram uma rebelião nas nossas terras!</Brazilian>
+        <Portuguese>Inimigos infiltrados apoiaram uma rebelião nas nossas terras!</Portuguese>
+        <Ukrainian>Ворожі агенти підтримали повстання на наших землях!</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_ESPIONAGE_TARGET_PLAYER_ANARCHY_CAUGHT</Tag>
+        <English>%s1 infiltrators have supported a rebellion within our lands!</English>
+        <French>Des espions %s1 infiltrés ont apporté leur soutien aux rebelles dans notre territoire !!</French>
+        <Polish>Donosiciele %s1 doprowadzili do wybuchu rebeli na naszych ziemiach!</Polish>
+        <Korean>%s1 잠입자는 우리 영토의 반군을 지원하고 있습니다!</Korean>
+        <Czech>%s1 špehové podpořili povstání na našich územích!</Czech>
+        <Spanish>Infiltrados de %s1 han apoyado una rebelión dentro de nuestras tierras.</Spanish>
+        <Italian>Infiltrati %s1 hanno supportato una ribellione all'interno dei nostri confini!</Italian>
+        <Brazilian>%s1 infiltrados apoiaram uma rebelião nas nossas terras!</Brazilian>
+        <German>Eindringlinge aus %s1 haben eine Rebellion in unserem Land unterstützt!</German>
+        <Portuguese>%s1 infiltrados apoiaram uma rebelião nas nossas terras!</Portuguese>
+        <Russian>%s1 диверсанты поддержали восстание внутри нашей земли!</Russian>
+        <Ukrainian>%s1 агенти підтримали повстання на наших землях!</Ukrainian>
+        <ChineseSimp>%s1 的间谍在我国领土上策动了一场叛乱</ChineseSimp>
+        <Hungarian>%s1 kémek lázadást szítottak földjeinken! !</Hungarian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_ESPIONAGE_TARGET_PRODUCTION_DESTROYED_IN</Tag>
+        <English>All %s1_buildName progress in %s2_CityName was destroyed by enemy infiltrators!</English>
+        <French>Toutes les progressions du bâtiment : %s1_buildName dans %s2_CityName ont été détruites par les infiltrateurs ennemis !</French>
+        <German>Der gesamte Fortschritt bei der Errichtung des Gebäudes %s1_buildName in %s2_CityName wurde von gegnerischen Eindringlingen zerstört!</German>
+        <Italian>Tutti i progressi in %s1_buildName presso %s2_CityName sono stati distrutti da nemici infiltrati!</Italian>
+        <Spanish>¡Los infiltrados enemigos han destruido todo el progreso [NUM1:del:de la:de los:de las] %s1_buildName en %s2_CityName!</Spanish>
+        <Hungarian>%s1_buildName elõállításának teljes folyamata megszakadt %s2_CityName városában egy idegen behatoló miatt</Hungarian>
+        <Polish>Sabotaë w mieäcie %s2_CityName. Nasza dotychczasowa produkcja (%s1_buildName) została zniszczona!</Polish>
+        <Russian>Все наработки для %s1:3_buildName в городе %s2_CityName были учичтожены вражескими диверсантами!</Russian>
+        <Japanese>%s2_CityNameで生産が進んでいたすべての%s1_buildNameが敵スパイによって破壊されました！</Japanese>
+        <Korean>적 스파이가 %s2_CityName에서 진행하던 모든 %s1_buildName를 파괴했습니다!</Korean>
+        <ChineseSimp>%s1_buildName的建设遭敌方间谍破坏, 所在地: %s2_CityName!</ChineseSimp>
+        <Czech>Všechen pokrok ve stavbě %s1_buildName v %s2_CityName byl zmařen nepřátelskými špehy!</Czech>
+        <Brazilian>Todo progresso de %s1_buildName em %s2_CityName foi destruído por inimigos infiltrados!</Brazilian>
+        <Portuguese>Todo progresso de %s1_buildName em %s2_CityName foi destruído por inimigos infiltrados!</Portuguese>
+        <Ukrainian>Весь прогрес %s1_buildName в %s2_CityName був зруйнований ворожими шпигунами!</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_ESPIONAGE_TARGET_SOMETHING_ASSASSINATED</Tag>
+        <English>A %s1_ThingName was assassinated by enemy infiltrators at %s2_CityName!</English>
+        <French>Un %s1_ThingName a été assassiné par des ennemis infiltrés à %s2_CityName !</French>
+        <German>Ein %s1_ThingName wurde von feindlichen Eindringlingen in %s2_CityName ermordet!</German>
+        <Italian>[NUM1:Un:Una] %s1_ThingName [NUM1:è stato assassinato:è stata assassinata] da infiltrati nemici vicino %s2_CityName!</Italian>
+        <Spanish>¡%s1_ThingName ha sido asesinado por agentes enemigos en la ciudad de %s2_CityName!</Spanish>
+        <Polish>Wrodzy inwigilatorzy dokonali zabójstwa na %s1_ThingName w mieäcie: %s2_CityName!</Polish>
+        <Russian>A %s1_ThingName было уничтожено вражескими шпионами в городе %s2_CityName!</Russian>
+        <Czech>%s1_ThingName byl zavražděn v %s2_CityName!</Czech>
+        <Brazilian>Um %s1_ThingName foi assassinado por inimigos infiltrados em %s2_CityName!</Brazilian>
+        <Portuguese>Um %s1_ThingName foi assassinado por inimigos infiltrados em %s2_CityName!</Portuguese>
+        <Korean>적 스파이가 %s2_CityName의 %s1_ThingName을(를) 암살했습니다!</Korean>
+        <Ukrainian>%s1_ThingName було вбито ворожими агентами в %s2_CityName!</Ukrainian>
+        <ChineseSimp>A %s1_ThingName 被在 %s2_CityName 的敌方间谍暗杀</ChineseSimp>
+        <Hungarian>Ellenséges kémek meggyilkoltak egy %s1_ThingName lakót %s2_CityName városában!</Hungarian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_ESPIONAGE_TARGET_SOMETHING_BRIBED</Tag>
+        <English>A %s1_ThingName was bribed by enemy infiltrators!</English>
+        <French>Un %s1_ThingName a été corrumpu par des ennemis infiltrés !</French>
+        <German>Ein %s1_ThingName wurde von feindlichen Eindringlingen bestochen!</German>
+        <Italian>Infiltrati nemici sono riusciti a corrompere [NUM1:un:una:dei:delle] %s1_ThingName!</Italian>
+        <Spanish>¡[NUM1:Un:Una] %s1_ThingName ha sido [NUM1:sobornado:sobornada] por agentes enemigos!</Spanish>
+        <Polish>Wrodzy inwigilatorzy przekupili %s1_ThingName!</Polish>
+        <Russian>A %s1_ThingName был подкуплен вражескими шпионами!</Russian>
+        <Czech>%s1_ThingName byl uplacen nepřátelskými špehy!</Czech>
+        <Brazilian>Um %s1_ThingName foi subornado por inimigos infiltrados!</Brazilian>
+        <Portuguese>Um %s1_ThingName foi subornado por inimigos infiltrados!</Portuguese>
+        <Korean>적 스파이가 %s1_ThingName을(를) 매수했습니다!</Korean>
+        <Ukrainian>%s1_ThingName було підкуплено ворожими агентами!</Ukrainian>
+        <Hungarian>Ellenséges kémek megvesztegettek egy %s1_ThingName lakót.</Hungarian>
+        <ChineseSimp>A %s1_ThingName 已经被敌方间谍所收买</ChineseSimp>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_ESPIONAGE_TARGET_SOMETHING_BRIBED_NEAR_CITY</Tag>
+        <English>A %s1_ThingName was bribed by enemy infiltrators near %s2_CityName!</English>
+        <French>Un %s1_ThingName a été corrompu par des ennemis infiltrés près de %s2_CityName !</French>
+        <German>Ein %s1_ThingName wurde von feindlichen Eindringlingen nahe %s2_CityName bestochen!</German>
+        <Italian>Infiltrati nemici sono riusciti a corrompere [NUM1:un:una:dei:delle] %s1_ThingName vicino %s2_CityName!</Italian>
+        <Spanish>¡[NUM1:Un:Una] %s1_ThingName ha sido [NUM1:sobornado:sobornada] por agentes enemigos cerca de %s2_CityName!</Spanish>
+        <Polish>Wrodzy inwigilatorzy przekupili: %s1_ThingName w pobliëu miasta: %s2_CityName!</Polish>
+        <Russian>A %s1_ThingName был подкуплен вражескими шпионами около %s2_CityName!</Russian>
+        <Czech>%s1_ThingName byl uplacen nepřátelskými špehy poblíž %s2_CityName!</Czech>
+        <Brazilian>Um %s1_ThingName foi subornado por inimigos infiltrados próximos a %s2_CityName!</Brazilian>
+        <Portuguese>Um %s1_ThingName foi subornado por inimigos infiltrados próximos a %s2_CityName!</Portuguese>
+        <Korean>%s2_CityName 주변의 적 스파이가 %s1_ThingName을(를) 매수했습니다!</Korean>
+        <Ukrainian>%s1_ThingName було підкуплено ворожими агентами біля міста %s2_CityName!</Ukrainian>
+        <Hungarian>Ellenséges kémek megvesztegettek egy %s1_ThingName lakót %s2_CityName város közelében!</Hungarian>
+        <ChineseSimp>A %s1_ThingName 被在 %s2_CityName 的敌方间谍所收买</ChineseSimp>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_ESPIONAGE_TARGET_SOMETHING_DESTROYED</Tag>
+        <English>A %s1_ThingName was destroyed by enemy infiltrators!</English>
+        <French>Un %s1_ThingName a été détruit par des ennemis infiltrés !</French>
+        <German>Ein %s1_ThingName wurde von feindlichen Eindringlingen zerstört!</German>
+        <Italian>[NUM1:Un:Una] %s1_ThingName [NUM1:è stato distrutto:è stata distrutta] da infiltrati nemici!</Italian>
+        <Spanish>¡[NUM1:Un:Una] %s1_ThingName ha sido [NUM1:destruido:destruida] por agentes enemigos!</Spanish>
+        <Hungarian>Egy %s1_ThingName megsemmisült ellenséges kémek miatt!</Hungarian>
+        <Polish>Wrodzy inwigilatorzy zniszczyli %s1_ThingName!</Polish>
+        <Russian>A %s1_ThingName было уничтожено вражескими шпионами!</Russian>
+        <Japanese>%s1_ThingNameが敵スパイによって破壊されました！</Japanese>
+        <Korean>적 스파이가 %s1_ThingName를 파괴했습니다!</Korean>
+        <ChineseSimp>敌方间谍摧毁了我们的%s1_ThingName!</ChineseSimp>
+        <Czech>%s1_ThingName byl zničen nepřátelskými špehy!</Czech>
+        <Brazilian>Um %s1_ThingName foi destruído por inimigos infiltrados!</Brazilian>
+        <Portuguese>Um %s1_ThingName foi destruído por inimigos infiltrados!</Portuguese>
+        <Ukrainian>%s1_ThingName було знищено ворожими агентами!</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_ESPIONAGE_TARGET_SOMETHING_DESTROYED_IN</Tag>
+        <English>A %s1_BldngName in %s2_CityName was destroyed by enemy infiltrators!</English>
+        <French>[NUM1:Un:Une] %s1_BldngName [NUM1:a été détruit:a été détruite] à %s2_CityName par des ennemis infiltrés !</French>
+        <German>Das Gebäude %s1_BldngName in %s2_CityName wurde von feindlichen Spionen zerstört!</German>
+        <Italian>Infiltrati nemici hanno distrutto [NUM1:un:una] %s1_BldngName a %s2_CityName!</Italian>
+        <Spanish>¡Los enemigos infiltrados han destruido [NUM1:un:una:unos:unas] %s1_BldngName en %s2_CityName!</Spanish>
+        <Hungarian>Egy %s1_BldngName %s2_CityName városában megsemmisült ellenséges kémek miatt!</Hungarian>
+        <Polish>W mieäcie %s2_CityName  dokonano sabotaëu! (%s1_BldngName)</Polish>
+        <Russian>%s1_BldngName в городе %s2_CityName разруше[NUM1:н:на:но:ны] вражескими лазутчиками!</Russian>
+        <Japanese>%s2_CityNameにある%s1_BldngNameが敵スパイによって破壊されました！</Japanese>
+        <Korean>적 스파이가 %s2_CityName의 %s1_BldngName를 파괴했습니다!</Korean>
+        <ChineseSimp>敌方间谍摧毁了我们的%s1_BldngName, 所在城市: %s2_CityName!</ChineseSimp>
+        <Czech>%s1_BldngName v %s2_CityName byl zničen nepřátelskými špehy!</Czech>
+        <Brazilian>Um %s1_BldngName em %s2_CityName foi destruído por inimigos infiltrados!</Brazilian>
+        <Portuguese>Um %s1_BldngName em %s2_CityName foi destruído por inimigos infiltrados!</Portuguese>
+        <Ukrainian>%s1_BldngName в місті %s2_CityName було знищено ворожими агентами!</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_ESPIONAGE_TARGET_SOMETHING_DESTROYED_NEAR_CITY</Tag>
+        <English>A %s1_ThingName was destroyed by enemy infiltrators near %s2_CityName!</English>
+        <French>Un %s1_ThingName a été détruit par des ennemis infiltrés près de %s2_CityName!</French>
+        <German>Ein %s1_ThingName wurde von feindlichen Eindringlingen nahe %s2_CityName zerstört!</German>
+        <Italian>[NUM1:Un:Una] %s1_ThingName [NUM1:è stato distrutto:è stata distrutta] da infiltrati nemici vicino %s2_CityName!</Italian>
+        <Spanish>¡[NUM1:Un:Una] %s1_ThingName ha sido [NUM1:destruido:destruida] por agentes enemigos cerca de %s2_CityName!</Spanish>
+        <Polish>Wrodzy inwigilatorzy zniszczyli %s1_ThingName w pobliëu miasta: %s2_CityName!</Polish>
+        <Russian>A %s1_ThingName было уничтожено вражескими шпионами около %s2_CityName!</Russian>
+        <Czech>%s1_ThingName byl zničen nepřátelskými špehy poblíž %s2_CityName!</Czech>
+        <Brazilian>Um %s1_ThingName foi destruído por inimigos infiltrados próximos a %s2_CityName!</Brazilian>
+        <Portuguese>Um %s1_ThingName foi destruído por inimigos infiltrados próximos a %s2_CityName!</Portuguese>
+        <Korean>%s2_CityName 주변의 적 스파이가 %s1_ThingName을(를) 파괴했습니다!</Korean>
+        <Ukrainian>%s1_ThingName було знищено ворожими агентами біля міста %s2_CityName!</Ukrainian>
+        <Hungarian>Ellenséges kémek megsemmisítettek egy %s1_ThingName épületet %s2_CityName város közelében!</Hungarian>
+        <ChineseSimp>A %s1_ThingName 被在 %s2_CityName 的敌方间谍所摧毁</ChineseSimp>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_ESPIONAGE_TARGET_STEAL_TREASURY</Tag>
+        <English>A portion of our state treasury was looted by enemy infiltrators!</English>
+        <French>Une partie de notre trésor a été pillée par des ennemis infiltrés !</French>
+        <German>Feindliche Spione haben einen Teil unseres Staatsschatzes erbeutet!</German>
+        <Italian>Infiltrati nemici hanno rubato una parte del nostro tesoro di stato!</Italian>
+        <Spanish>¡Los enemigos infiltrados han saqueado parte de nuestro tesoro!</Spanish>
+        <Hungarian>Az államkincstárunk egy részét ellopták ellenséges kémek!</Hungarian>
+        <Polish>Nasz skarbiec został spládrowany przez wrogi wywiad!</Polish>
+        <Russian>Часть государственной казны была разграблена вражескими лазутчиками!</Russian>
+        <Japanese>国庫の一部が敵スパイに盗まれました！</Japanese>
+        <Korean>적 스파이가 국고의 일부를 약탈했습니다!</Korean>
+        <ChineseSimp>敌方间谍盗窃了我们的国库!</ChineseSimp>
+        <Czech>Část naší pokladny byla vyrabována nepřátelskými špehy!</Czech>
+        <Brazilian>Uma parte do nosso tesouro estatal foi saqueada por inimigos infiltrados!</Brazilian>
+        <Portuguese>Uma parte do nosso tesouro estatal foi saqueada por inimigos infiltrados!</Portuguese>
+        <Ukrainian>Частину нашої державної скарбниці розграбували ворожі агенти!</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_ESPIONAGE_TARGET_SWITCH_CIVIC</Tag>
+        <English>Enemy infiltrators have taken control of the government and imposed %s1_CivicName upon our nation!</English>
+        <French>Des ennemis infiltrés ont pris le contrôle du gouvernement et imposé la doctrine %s1_CivicName à notre nation !</French>
+        <German>Feindliche Spione haben die Kontrolle über die Regierung übernommen und unserer Nation die Staatsform %s1_CivicName aufgezwungen!</German>
+        <Italian>Infiltrati nemici hanno preso il controllo del governo e hanno imposto alla nostra nazione la forma di governo %s1_CivicName!</Italian>
+        <Spanish>¡Los enemigos infiltrados se han hecho con el control del gobierno y han impuesto [NUM1:el:la:los:las] %s1_CivicName en nuestra propia nación!</Spanish>
+        <Hungarian>Ellenséges kémek megszerezték az irányítást kormányunkban és ráerõltették nemzetünkre a %s1_CivicName állami viszonyt.</Hungarian>
+        <Polish>Wrogi wywiad wpłynáł na nasz rzád i doprowadził do przyjęcia doktryny %s1_CivicName!</Polish>
+        <Russian>Вражеские лазутчики захватили контроль над правительством и установили у нас %s1:2_CivicName!</Russian>
+        <Japanese>敵スパイが政府の実権を掌握し、我が国に%s1_CivicNameを強要しました！</Japanese>
+        <Korean>적 스파이가 정부 실권을 장악하고 우리 나라에 %s1_CivicName를 강요했습니다!</Korean>
+        <ChineseSimp>敌方间谍暗中操纵我国政府机构实施%s1_CivicName!</ChineseSimp>
+        <Czech>Nepřátelští špehové převzali kontrolu nad vládou a zavedli %s1_CivicName v naší zemi.</Czech>
+        <Brazilian>Inimigos infiltrados tomaram controle do governo e impuseram %s1_CivicName a nossa nação!</Brazilian>
+        <Portuguese>Inimigos infiltrados tomaram controle do governo e impuseram %s1_CivicName a nossa nação!</Portuguese>
+        <Ukrainian>Ворожі агенти взяли контроль над урядом і оголосили про перехід нашої держави до %s1_CivicName!</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_ESPIONAGE_TARGET_SWITCH_RELIGION</Tag>
+        <English>Enemy infiltrators have taken control of the clergy and imposed %s1_ReligionName upon our nation!</English>
+        <French>Des ennemis infiltrés ont pris le contrôle du clergé et imposé la religion %s1_ReligionName à notre nation !</French>
+        <German>Feindliche Spione haben die Kontrolle über die Geistlichkeit übernommen und unserer Nation die Religion %s1_ReligionName aufgezwungen!</German>
+        <Italian>Infiltrati nemici hanno preso il controllo del clero e hanno imposto alla nostra nazione la religione %s1_ReligionName!</Italian>
+        <Spanish>¡Los enemigos infiltrados se han hecho con el control del gobierno y han impuesto el %s1_ReligionName en nuestra propia nación!</Spanish>
+        <Hungarian>Ellenséges kémek beszivárogtak a klérusba és ráerõltették népünkre a %s1_ReligionName vallást!</Hungarian>
+        <Polish>Wrogi wywiad wpłynáł na nasz kler i doprowadził  do uznania religii %s1_ReligionName à za panujácá!</Polish>
+        <Russian>Вражеские лазутчики захватили контроль над церковью и ввели у нас %s1:2_ReligionName!</Russian>
+        <Japanese>敵スパイが宗教界を乗っ取り、我が国に%s1_ReligionNameを強要しました！</Japanese>
+        <Korean>적 스파이가 종교계를 장악하고 우리 나라에 %s1_ReligionName를 강요했습니다!</Korean>
+        <ChineseSimp>敌方间谍暗中操纵我国宗教机构尊奉%s1_ReligionName!</ChineseSimp>
+        <Czech>Nepřátelští špehové převzali kontrolu nad duchovenstvem a zavedli %s1_ReligionName v naší zemi.</Czech>
+        <Brazilian>Inimigos infiltrados tomaram controle do clero e impuseram %s1_ReligionName a nossa nação!</Brazilian>
+        <Portuguese>Inimigos infiltrados tomaram controle do clero e impuseram %s1_ReligionName a nossa nação!</Portuguese>
+        <Ukrainian>Ворожі агенти взяли контроль над духовенством і оголосили про перехід нашої держави до %s1_ReligionName!</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_ESPIONAGE_TARGET_TECH_BOUGHT</Tag>
+        <English>The secrets of %s1_TechName were stolen by enemy infiltrators!</English>
+        <French>Les secrets de la technologie %s1_TechName ont été volés par des ennemis infiltrés !</French>
+        <German>Die Geheimnisse der Technologie %s1_TechName wurden von feindlichen Spionen gestohlen!</German>
+        <Italian>Infiltrati nemici hanno rubato i segreti della tecnologia %s1_TechName!</Italian>
+        <Spanish>¡Los enemigos infiltrados han robado los secretos [NUM1:del:de la:de los:de las] %s1_TechName!</Spanish>
+        <Hungarian>A %s1_TechName titkát ellopták ellenséges kémek!</Hungarian>
+        <Polish>Wrogi wywiad wykradł nam znajomoäâ technologii %s1_TechName!</Polish>
+        <Russian>Секрет %s1:3_TechName был украден вражескими лазутчиками!</Russian>
+        <Japanese>%s1_TechNameの秘密が敵スパイに奪われました！</Japanese>
+        <Korean>적 스파이가 %s1_TechName의 비밀을 훔쳤습니다!</Korean>
+        <ChineseSimp>敌方间谍窃取了机密的%s1_TechName相关资料!</ChineseSimp>
+        <Czech>Taje %s1_TechName byly ukradeny nepřátelskými špehy!</Czech>
+        <Brazilian>Os segredos de %s1_TechName foram roubados por inimigos infiltrados!</Brazilian>
+        <Portuguese>Os segredos de %s1_TechName foram roubados por inimigos infiltrados!</Portuguese>
+        <Ukrainian>Секрети %s1_TechName було вкрадено ворожими агентами!</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_ESPIONAGE_TARGET_UNIT_BOUGHT</Tag>
+        <English>The loyalty of a %s1_UnitName was bought by enemy infiltrators!</English>
+        <French>La loyauté [NUM1:d'un:d'une] %s1_UnitName a été achetée par des ennemis infiltrés !</French>
+        <German>Die Loyalität der Einheit %s1_UnitName wurde von feindlichen Spionen gekauft!</German>
+        <Italian>Infiltrati nemici hanno comperato la lealtà dell'unità %s1_UnitName!</Italian>
+        <Spanish>¡Los enemigos infiltrados han comprado la lealtad [NUM1:de un:de una:de unos:de unas] %s1_UnitName!</Spanish>
+        <Hungarian>Egy %s1_UnitName egység hûségét megvásárolták ellenséges kémek!</Hungarian>
+        <Polish>Nasza jednostka (%s1_UnitName) została przekupiona przez wrogi wywiad!</Polish>
+        <Russian>Лояльность подразделения %s1:6_UnitName была куплена вражескими лазутчиками!</Russian>
+        <Japanese>敵スパイの工作により、%s1_UnitNameの忠誠度が下がりました！</Japanese>
+        <Korean>적 스파이가 %s1_UnitName의 충성심을 낮췄습니다!</Korean>
+        <ChineseSimp>敌方间谍策反了我们的%s1_UnitName单位!</ChineseSimp>
+        <Czech>Věrnost %s1_UnitName byla koupena nepřátelskými špehy!</Czech>
+        <Brazilian>A Lealdade de um %s1_UnitName foi comprada por inimigos infiltrados!</Brazilian>
+        <Portuguese>A Lealdade de um %s1_UnitName foi comprada por inimigos infiltrados!</Portuguese>
+        <Ukrainian>Лояльність %s1_UnitName була куплена ворожими агентами!</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_ESPIONAGE_TOO_EXPENSIVE</Tag>
+        <English>That action costs %d1_CostNum Espionage Points. You have %d2_HaveNum.</English>
+        <French>Cette action coûte %d1_CostNum points d'espionnage. Vous avez %d2_HaveNum points.</French>
+        <German>Diese Aktion kostet %d1_CostNum Spionagepunkte. Ihr habt %d2_HaveNum.</German>
+        <Italian>Quell'azione costa %d1_CostNum punti spionaggio. Ne hai %d2_HaveNum.</Italian>
+        <Spanish>Esta acción cuesta %d1_CostNum [NUM1:punto de espionaje:puntos de espionaje]. Tenéis %d2_HaveNum.</Spanish>
+        <Hungarian>Ez az akció %d1_CostNum kémkedési pontba kerül. Neked csak %d2_HaveNum van.</Hungarian>
+        <Polish>Ta misja kosztuje %d1_CostNum punktów szpiegostwa. Obecnie posiadasz %d2_HaveNum punktów.</Polish>
+        <Russian>Это действие обойдется в %d1_CostNum единиц шпионажа. У вас имеется %d2_HaveNum.</Russian>
+        <Japanese>これを行うには%d1_CostNum諜報ポイントが必要です。現在保有しているのは%d2_HaveNumポイントです。</Japanese>
+        <Korean>이 행동은 첩보 점수가 %d1_CostNum점 필요합니다. 당신은 %d2_HaveNum점입니다.</Korean>
+        <ChineseSimp>需花费%d1_CostNum谍报点数. 现有点数: %d2_HaveNum.</ChineseSimp>
+        <Czech>Tento čin stojí %d1_CostNum výzvědných bodů. Máte jen %d2_HaveNum.</Czech>
+        <Brazilian>A ação custa %d1_CostNum Pontos de Espionagem. Você possui %d2_HaveNum.</Brazilian>
+        <Portuguese>A ação custa %d1_CostNum Pontos de Espionagem. Você possui %d2_HaveNum.</Portuguese>
+        <Ukrainian>Ця дія коштує %d1_CostNum балі шпигунства. У вас є %d2_HaveNum.</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_ESPIONAGE_TRADE_ROUTE_MOD</Tag>
+        <English>%D1%%: for Trade Routes</English>
+        <French>%D1%% : pour les routes commerciales</French>
+        <German>%D1%%: für Handelswege</German>
+        <Italian>%D1%%: per le rotte commerciali</Italian>
+        <Spanish>%D1%%: Por rutas comerciales</Spanish>
+        <Hungarian>%D1%%: A kereskedelmi utakért</Hungarian>
+        <Polish>%D1%%: za szlaki handlowe</Polish>
+        <Russian>%D1%%: за Торговый Путь</Russian>
+        <Japanese>%D1%%：交易路により</Japanese>
+        <Korean>무역로로 %D1%%</Korean>
+        <ChineseSimp>%D1%%: 由于商路</ChineseSimp>
+        <Czech>%D1%%: za obchodní stezky</Czech>
+        <Brazilian>%D1%%: por Rotas de Comércio</Brazilian>
+        <Portuguese>%D1%%: por Rotas de Comércio</Portuguese>
+        <Ukrainian>%D1%%: за торгові шляхи</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_ESPIONAGE_USED_RADIATION</Tag>
+        <English>A dirty bomb was used, radioactive fallout has covered the area!</English>
+        <French>Un bombe nucléaire a été utilisée, un nuage radioactif a recouvert la zone!</French>
+        <German>Eine niederträtige Bombe wurde benutzt, radioaktiver Niederschlag bedeckt hat das Gebiet!</German>
+        <Italian>E' stata usata una "bomba sporca", l'area è ricoperta da scorie radioattive!</Italian>
+        <Spanish>Una bomba sucia ha sido detonada, ¡provocando contaminación radioactiva en el área!</Spanish>
+        <Polish>Brudna bomba została uëyta, odpady radioaktywne pokryły cały obszar!</Polish>
+        <Russian>Грязная Бомба была использована, покрыв окрестную территорию загрязнениями!</Russian>
+        <Czech>Použili špinavou bombu, radioaktivní spad pokryl celou oblast!</Czech>
+        <Brazilian>Uma bomba suja foi utilizada, chuva radioativa cobriu a área!</Brazilian>
+        <Portuguese>Uma bomba suja foi utilizada, chuva radioativa cobriu a área!</Portuguese>
+        <Korean>더티 밤이 사용되었습니다! 방사능 낙진이 지역을 뒤덮습니다!</Korean>
+        <Ukrainian>Була використана брудна бомба, радіоактивні опади накривають територію!</Ukrainian>
+        <ChineseSimp>一个脏弹已发射，该区域已经被辐射所覆盖</ChineseSimp>
+        <Hungarian>Radioaktív bombát robbantottak, a szennyeződés befedte a környező területet!</Hungarian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_ESPIONAGE_WAR_WEARINESS</Tag>
+        <English>Anti-War Rallies in %s1 have been causing trouble for local officials.</English>
+        <French>Les pacifistes se rassemblent dans %s1 et engendrent des troubles que les autorités locales peinent à contrôler.</French>
+        <Polish>Pochodzy anty-wojenne w %s1 przysporzyły problemów miejscowej władzy.</Polish>
+        <Korean>%s1에서의 반전 집회는 지역 공무원들의 골치꺼리입니다.</Korean>
+        <Czech>Protiválečná shromáždění v %s1 způsobují problémy místním autoritám.</Czech>
+        <Spanish>Las manifestaciones antibélicas en %s1 han estado causando problemas para las autoridades locales.</Spanish>
+        <Italian>Manifestazioni contro la guerra a %s1 hanno causato problemi alle autorità locali.</Italian>
+        <Brazilian>Comícios Anti-Guerra em %s1 tem causado problemas a autoridades locais.</Brazilian>
+        <German>Friedenskundgebungen in %s1 haben den lokalen Beamten Probleme bereitet.</German>
+        <Portuguese>Comícios Anti-Guerra em %s1 tem causado problemas a autoridades locais.</Portuguese>
+        <Russian>Митинги против войны в %s1 были причиной неприятностей для местных должностных лиц.</Russian>
+        <Ukrainian>Антивоєнні мітинги в %s1 стали причиною неприємностей для місцевих чиновників.</Ukrainian>
+        <Hungarian>%s1 városban a háborúellenes gyűlések problémákat okoztak a helyi tisztviselőknek.</Hungarian>
+        <ChineseSimp>在%s1的反战集会已经给当地官员造成麻烦</ChineseSimp>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_ESPIONAGE_WAR_WEARINESS_CAUGHT</Tag>
+        <English>Anti-War Rallies in %s1, incited by a %s2 spy, have been causing trouble for local officials.</English>
+        <French>Les pacifistes se rassemblent dans %s1, incités par un espion %s2, et engendrent des troubles que les autorités locales peinent à contrôler.</French>
+        <Polish>Pochody anty-wojenne w %s1, spowodowane przez szpiega %s2, przysporzyły problemów miejscowej władzy.</Polish>
+        <Korean>%s2 스파이에 의해 선동된 %s1에서의 반전 집회는 지역 공무원들의 골치꺼리입니다.</Korean>
+        <Czech>Protiválečná shromáždění v %s1, uspořádaná %s2 špehem, způsobují problémy místním autoritám.</Czech>
+        <Spanish>Las manifestaciones antibélicas en %s1, incitado por un espía de %s2, han estado causando problemas para las autoridades locales.</Spanish>
+        <Italian>Manifestazioni contro la guerra a %s1, aizzate da una spia %s2,  hanno causato problemi alle autorità locali.</Italian>
+        <Brazilian>Comícios Anti-Guerra em %s1, incitados por um espião %s2, tem causado problemas a autoridades locais.</Brazilian>
+        <German>Friedenskundgebungen in %s1, ausgelöst durch einen Spion von %s2, haben den lokalen Beamten Probleme bereitet.</German>
+        <Portuguese>Comícios Anti-Guerra em %s1, incitados por um espião %s2, tem causado problemas a autoridades locais.</Portuguese>
+        <Russian>Митинги против войны в %s1, подстрекаемые %s2 шпионом, были причиной неприятностей для местных должностных лиц.</Russian>
+        <Ukrainian>Антивоєнні мітинги в %s1, підбурювані шпигуном з %s2, стали причиною неприємностей для місцевих чиновників.</Ukrainian>
+        <Hungarian>%s1 városban egy %s2 kém által szervezett háborúellenes gyűlések problémákat okoztak a helyi tisztviselőknek.</Hungarian>
+    </TEXT>
+</Civ4GameText>

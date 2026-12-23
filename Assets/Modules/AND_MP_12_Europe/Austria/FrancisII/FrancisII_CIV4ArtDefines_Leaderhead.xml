@@ -1,0 +1,16 @@
+<?xml version="1.0"?>
+<!-- Sid Meier's Civilization 4 Beyond the Sword -->
+<!-- Modified by the Civ Gold Team -->
+<!-- -->
+<Civ4ArtDefines xmlns="x-schema:FrancisII_CIV4ArtDefinesSchema.xml">
+	<LeaderheadArtInfos>
+		<LeaderheadArtInfo>
+			<Type>ART_DEF_LEADER_FRANCIS_II</Type>
+			<Button>art/FrancisII/FrancisII.dds</Button>
+			<NIF>art/FrancisII/frederick_the_great.nif</NIF>
+			<KFM>art/FrancisII/frederick_the_great.kfm</KFM>
+			<NoShaderNIF>art/FrancisII/frederick_the_great_noshader.nif</NoShaderNIF>
+			<BackgroundKFM>art/FrancisII/frederick_the_great_BG.kfm</BackgroundKFM>
+		</LeaderheadArtInfo>
+	</LeaderheadArtInfos>
+</Civ4ArtDefines>

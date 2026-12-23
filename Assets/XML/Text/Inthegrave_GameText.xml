@@ -1,0 +1,189 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Civ4GameText>
+	<!-- f1rpo: start -->
+	<!-- Sexism, Racism:-->
+	<TEXT>
+		<Tag>TXT_KEY_MISC_ATTITUDE_PREJUDICE_NEGATIVE</Tag>
+		<English>%D1: "You are inferior to me."</English>
+	</TEXT>
+	<!-- May well remain unused. Just something to make sure that
+		 positive attitude doesn't remain hidden.
+		 This quote from "Falling Down" was the only thing that
+		 came to mind. -->
+	<TEXT>
+		<Tag>TXT_KEY_MISC_ATTITUDE_PREJUDICE_POSITIVE</Tag>
+		<English>%D1: "We're the same, you and me."</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_NO_TRAIN_DURING_STRIKE</Tag>
+		<English>[COLOR_WARNING_TEXT]Strike!!![COLOR_REVERT]</English>
+	</TEXT>
+	<!-- Era options -->
+	<TEXT>
+		<Tag>TXT_KEY_GAMEOPTION_NO_TRANSHUMAN_ERA</Tag>
+		<English>No Post-Atomic Tech</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_GAMEOPTION_NO_TRANSHUMAN_ERA_HELP</Tag>
+		<English>Disables the Information and Quantum eras; Future Tech becomes available at the end of the Atomic era.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_GAMEOPTION_NO_MODERN_ERA</Tag>
+		<English>No Post-Industrial Tech</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_GAMEOPTION_NO_MODERN_ERA_HELP</Tag>
+		<English>Disables the Atomic era and all subsequent eras; Future Tech becomes available at the end of the Industrial era.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_GAMEOPTION_NO_INDUSTRIAL_ERA</Tag>
+		<English>No Post-Renaissance Tech</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_GAMEOPTION_NO_INDUSTRIAL_ERA_HELP</Tag>
+		<English>Disables the Industrial era and all subsequent eras; Future Tech becomes available at the end of Renaissance.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_GAMEOPTION_NO_RENAISSANCE_ERA</Tag>
+		<English>No Post-Medieval Tech</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_GAMEOPTION_NO_RENAISSANCE_ERA_HELP</Tag>
+		<English>Disables the Renaissance era and all subsequent eras; Future Tech becomes available at the end of the Medieval era.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_GAMEOPTION_NO_MEDIEVAL_ERA</Tag>
+		<English>No Post-Classical Tech</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_GAMEOPTION_NO_MEDIEVAL_ERA_HELP</Tag>
+		<English>Disables the Medieval era and all subsequent eras; Future Tech becomes available at the end of the Classical era.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_GAMEOPTION_NO_CLASSICAL_ERA</Tag>
+		<English>Only Ancient Tech</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_GAMEOPTION_NO_CLASSICAL_ERA_HELP</Tag>
+		<English>Disables the Classical era and all subsequent eras; Future Tech becomes available at the end of the Ancient era.</English>
+	</TEXT>
+	<!-- Based on TXT_KEY_MISC_HEALTH_FROM_HANDICAP in Civ4GameTextInfos.xml -->
+	<TEXT>
+		<Tag>TXT_KEY_MISC_FROM_HANDICAP</Tag>
+		<English>[ICON_BULLET]%D1_Change%% from Difficulty Level</English>
+	</TEXT>
+	<!-- Based on TXT_KEY_PROMOTION_VERSUS_TEXT in CIV4GameTextInfos.xml -->
+	<TEXT>
+		<Tag>TXT_KEY_MISC_VS</Tag>
+		<English>vs.</English>
+	</TEXT>
+	<!-- f1rpo: end -->
+	<!-- Toffer -->
+	<TEXT>
+		<Tag>TXT_KEY_HELP_BUILDING_CRIME</Tag>
+		<English>[ICON_BULLET][COLOR_LIGHT_GREY]Crime:[COLOR_REVERT] %s1</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_HELP_BUILDING_CRIME_PER_POP</Tag>
+		<English>[ICON_BULLET][COLOR_LIGHT_GREY]Crime:[COLOR_REVERT] %s1/Population</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_HELP_CITY_CRIME_BASE</Tag>
+		<English>Crime overview[NEWLINE]* Base: %s1</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_HELP_CITY_CRIME_LOST_TO_CRIME</Tag>
+		<English>Lost to crime: %s1%F2</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_HELP_CITY_CRIME_GENERIC_PENALTY</Tag>
+		<English>%s1 penalty: %s2%F3</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_HELP_CITY_CRIME_BUILDINGS</Tag>
+		<English>* Buildings: %d1</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_HELP_CITY_CRIME_BUILDINGS_PER_POP</Tag>
+		<English>Buildings cause %s1 crime per population.[NEWLINE]* Valuate: %s2</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_HELP_CITY_CRIME_OTHER</Tag>
+		<English>* Other: %d1</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_HELP_CITY_CRIME_SUM</Tag>
+		<English>Total crime: %d1</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_MISSION_VOLLEY_HELP</Tag>
+		<English>Damage your foe from afar.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_INTERFACEMODE_VOLLEY_HELP</Tag>
+		<English>Volley is a ranged skirmish against a target, be it units, improvements or cities.[NEWLINE][NEWLINE]Collateral damage will be applied if unit is capable of it.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_VOLLEY_MULTIPLE_UNITS</Tag>
+		<English>%d1 selected units can volley here, values below are the average per unit.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_VOLLEY_ACCURACY</Tag>
+		<English>[ICON_BULLET]Volley Accuracy: %d1%%</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_VOLLEY_ACCURACY_SHORT</Tag>
+		<English>[ICON_BULLET]Accuracy: %d1%%</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_VOLLEY_EFFICIENCY</Tag>
+		<English>[ICON_BULLET]Volley Efficiency: %d1%%</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_VOLLEY_RANGE</Tag>
+		<English>[ICON_BULLET]Volley range: %d1</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_VOLLEY_DAMAGE</Tag>
+		<English>[ICON_BULLET]Damage: %d1 HP</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_VOLLEY_ROUNDS_SHORT</Tag>
+		<English>[ICON_BULLET]Rounds: %d1</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_VOLLEY_ROUNDS</Tag>
+		<English>[ICON_BULLET]Volley Rounds: %d1</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_VOLLEY_HIT_ENEMY_UNIT</Tag>
+		<English>Your %s1 volley struck an enemy %s2! (%d3 hit(s) dealt %d4%% damage)</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_VOLLEY_HIT_YOUR_UNIT</Tag>
+		<English>An enemy %s1 volley struck your %s2! (%d3 hit(s) dealt %d4%% damage)</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_VOLLEY_KILLED_ENEMY_UNIT</Tag>
+		<English>Your %s1 volley destroyed the %s2!</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_VOLLEY_KILLED_YOUR_UNIT</Tag>
+		<English>Your %s1 was destroyed by a %s3_owner_adjective %s2 volley!</English>
+	</TEXT>
+	<!-- ! Toffer -->
+	<!-- DarkLunaPhantom begin-->
+	<TEXT>
+		<Tag>TXT_KEY_BUILDING_FREE_IN_CITY_00</Tag>
+		<English>[ICON_BULLET]Free [COLOR_BUILDING_TEXT][LINK=literal]%s1_Name[\LINK][COLOR_REVERT] in Every Current City</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_BUILDING_FREE_IN_CITY_10</Tag>
+		<English>[ICON_BULLET]Free Connected [COLOR_BUILDING_TEXT][LINK=literal]%s1_Name[\LINK][COLOR_REVERT] in Every Current City</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_BUILDING_FREE_IN_CITY_11</Tag>
+		<English>[ICON_BULLET]Free Connected [COLOR_BUILDING_TEXT][LINK=literal]%s1_Name[\LINK][COLOR_REVERT] in Every City</English>
+	</TEXT>
+	<!-- DarkLunaPhantom end-->
+</Civ4GameText>

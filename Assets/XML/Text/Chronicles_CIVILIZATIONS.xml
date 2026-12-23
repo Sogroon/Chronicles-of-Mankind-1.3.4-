@@ -1,0 +1,30 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Civ4GameText>
+    <TEXT>
+        <Tag>TXT_KEY_CIV_SIOUX_ADJECTIVE</Tag>
+        <English>Sioux</English>
+        <French>
+            <Text>sioux:sioux:sioux:sioux</Text>
+            <Gender>Male:Female:Male:Female</Gender>
+            <Plural>0:0:1:1</Plural>
+        </French>
+        <German>siouxisch</German>
+        <Italian>sioux</Italian>
+        <Turkish>Siyu</Turkish>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_CIV_SIOUX_DESC</Tag>
+        <English>Sioux Empire</English>
+        <French>Indiens Sioux</French>
+        <German>Sioux Reich</German>
+        <Brazilian>Império Sioux</Brazilian>
+        <Italian>Impero sioux </Italian>
+        <Spanish>Imperio de Sioux</Spanish>
+        <Turkish>Siyu İmparatorluğu</Turkish>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_CIV_SIOUX_SHORT_DESC</Tag>
+        <English>Sioux</English>
+        <Turkish>Siyu</Turkish>
+    </TEXT>
+</Civ4GameText>

@@ -1,0 +1,17 @@
+<?xml version="1.0"?>
+<!-- Sid Meier's Civilization 4 Beyond the Sword -->
+<!-- Civilization Info -->
+<!-- -->
+<Civ4CivilizationInfos xmlns="x-schema:Khosrau_CIV4CivilizationsSchema.xml">
+	<CivilizationInfos>
+ 		<CivilizationInfo>
+			<Type>CIVILIZATION_PERSIA</Type>
+			<Leaders>
+				<Leader>
+					<LeaderName>LEADER_KHOSRAU</LeaderName>
+					<bLeaderAvailability>1</bLeaderAvailability>
+				</Leader>
+			</Leaders>
+		</CivilizationInfo>
+	</CivilizationInfos>
+</Civ4CivilizationInfos>

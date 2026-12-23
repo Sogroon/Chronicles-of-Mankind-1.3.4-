@@ -1,0 +1,284 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- edited with XMLSPY v2004 rel. 2 U (http://www.xmlspy.com) by Soren Johnson (Firaxis Games) -->
+<!-- Sid Meier's Civilization 4 -->
+<!-- Copyright Firaxis Games 2005 -->
+<!-- -->
+<!-- Game Text Objects -->
+<Civ4GameText xmlns="http://www.firaxis.com">
+	<TEXT>
+		<Tag>TXT_KEY_CIV_SLOVAKIA_DESC</Tag>
+		<English>Slovak Empire</English>
+		<French>Empire slovaque</French>
+		<German>Slovakische Reich</German>
+		<Italian>Impero slovacco</Italian>
+		<Spanish>Slovensk&#225; &#248;&#237;&#154;e</Spanish>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_CIV_SLOVAKIA_SHORT_DESC</Tag>
+		<English>Slovakia</English>
+		<French>Slovaque</French>
+		<German>Slowakei</German>
+		<Italian>Slovacchia</Italian>
+		<Spanish>Slovakia</Spanish>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_CIV_SLOVAKIA_ADJECTIVE</Tag>
+		<English>Slovak</English>
+		<French>Slovaque</French>
+		<German>Slowak</German>
+		<Italian>Slovacchia</Italian>
+		<Spanish>Slovensko</Spanish>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_LEADER_STEFANIK</Tag>
+		<English>Stefanik</English>
+		<French>Stefanik</French>
+		<German>Stefanik</German>
+		<Italian>Stefanik</Italian>
+		<Spanish>Stefanik</Spanish>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_LEADER_STUR</Tag>
+		<English>Stur</English>
+		<French>Stur</French>
+		<German>Stur</German>
+		<Italian>Stur</Italian>
+		<Spanish>Stur</Spanish>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_UNIT_SLOVAK_PARTYZAN</Tag>
+		<English>Partizan</English>
+		<French>Partizan</French>
+		<German>Partizan</German>
+		<Italian>Partizan</Italian>
+		<Spanish>Partizan</Spanish>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_CIV_SLOVAKIA_PEDIA</Tag>
+		<English>[TAB] Territory of todays Slovakia was colonized in 6-th century by Slavonians. Avar¥s danger ignited S·mo Empire rice. In year 791 was Avars defeated by Charles Great and here born Moravia and Nitra princedom. Later: Grat Moravia. After empire doom control area Hungary's Arpadians, Since the 12-th century was here Hungarian Kingdom. Tatarians fight here in 1241-1242 years and later colonized area germanians. To the end 13-th century was here rule of might oligarcha Matus Cak Trenciansky, master of Vah and Tatra mouintains. At the turn of 15 and 16 century ruled in area two weak Jagelonians: Vladislav II. A Ludvik II. After Ludvik death gets rule of Ferdinand I. of Habsburgs. In 1783 year is Hungary capital Budin again. After born national revival in co-operation with Czech national unions (Anton Bernolak). Franz Joseph I. refuse Slovakia question. After 1863 year is born Matice slovenska. Prague is center of slavic inteligenc (spolek Detvan, Hlasist...). Filosofist T. G. Masaryk influence. In start of 20-th century is situation of slovak peoples unmaintainable: Extreme hungarization. Czech and Slovak alliance idea carried under the direction T. G. Masaryk and Milana Rastislava Stefanika in 1918 year. - 1938: Munich diktat. In start next year shoot up Hitlers pressure to prime minister autonomous rule of Jozef Tiso, to proclaim autonomy (which breaks engagement between czechs and slovaks and allow occupation of Bohemia and Moravia). 3.14.1939 was born Slovak republic with president J. Tiso. Dissatisfy with Nazi regime lead to Slovak national uprising (29. august 1944). Part of partysans strike in rusian army and bring back with Red army. To the 1-th may 1945 is full slovakia area free, in Kosice city is session of temporary Slovak rule. 1960 coalition czechs a nd slovaks to the CSSR. 1989 CSFR. 1992 fission »SFR to the two autonomy states.</English>
+		<French>[TAB] Texts will be added with next version. </French>
+		<German>[TAB] Texts will be added with next version. </German>
+		<Italian>[TAB] Texts will be added with next version. </Italian>
+		<Spanish>[TAB] &#218;zem&#237; dne&#154;n&#237;ho Slovenska os&#237;dlili v 6. stolet&#237; Slovan&#233;. Sousedstv&#237; nom&#225;dsk&#253;ch Avar&#249; podn&#237;tilo vznik S&#225;movy &#248;&#237;&#154;e. V roce 791 Karel Velik&#253; Avary porazil a na &#250;zem&#237; vniklo kn&#237;&#158;ectv&#237; Moravsk&#233; a Nitransk&#233;, spojuj&#237;c&#237; se pozd&#236;ji do celku Velk&#225; Morava. Po z&#225;niku &#248;&#237;&#154;e okolo roku 907 (bitva u Bratislavy) za&#232;ali &#250;zem&#237; osidlovat Ma&#239;ar&#154;t&#237; Arp&#225;dovci.. Na po&#232;&#225;tku 12. stolet&#237; kn&#237;&#158;ectv&#237; skon&#232;ilo a zformovaly se budouc&#237; hranice Uhersk&#233;ho kr&#225;lovstv&#237;. Tatarsk&#253; vp&#225;d v letech 1241 a&#158; 1242 zp&#249;sobil, &#158;e mnoh&#233; oblasti Slovenska zpustly, musely tedy b&#253;t znovu kolonizov&#225;ny, a to N&#236;mci. D&#249;le&#158;itou &#250;lohu na &#250;zem&#237; hr&#225;la m&#236;sta: Bansk&#225; &#138;tiavnica, Bansk&#225; Bystrica a Kremnica. Koncem 13. stolet&#237; tu byla vl&#225;da mocn&#233;ho oligarchy Mat&#250;&#154;e &#200;&#225;ka Tren&#232;iansk&#233;ho, p&#225;na V&#225;hu a Tater. Na p&#248;elomu 15. a 16. stolet&#237; vl&#225;dli &#250;zem&#237; dva slab&#237; Jagelonci: Vladislav II. A Ludv&#237;k II. Na za&#232;&#225;tku 16. stolet&#237; op&#236;t n&#225;sledovaly soci&#225;ln&#237; ot&#248;esy - mohutn&#233; povst&#225;ni Juraja D&#243;&#158;i - ob&#236; byla krvav&#236; potla&#232;ena. Po smrti kr&#225;le Ludv&#237;ka Jagellonsk&#233;ho v bitv&#236; u Moh&#225;&#232;e 	nastupuje na &#250;zem&#237; Slovenska a Zadunajsk&#225; vl&#225;da Ferdinanda I. Habsbursk&#233;ho. Ve zbytku st&#225;tu se vytv&#225;&#248;&#237; Bud&#237;nsk&#253; pa&#154;al&#237;k a v Sedmihradsku vl&#225;dne J&#225;n Z&#225;polsk&#253;. Bratislava se roku 1536 st&#225;v&#225; hlavn&#237;m m&#236;stem Uher, je tak&#233; korunova&#232;n&#237;m m&#236;stem, kde je v d&#243;mu Sv. Martina korunov&#225;no 11 kr&#225;l&#249; (v&#232;etn&#236; Marie Terezie) a 8 kr&#225;loven - man&#158;elek. V obdob&#237; stavovsk&#253;ch povst&#225;n&#237; nejv&#237;ce trp&#237; &#250;zem&#237; Slovenska. Roku 1783 se hlavn&#237;m m&#236;stem Uher st&#225;v&#225; op&#236;t Bud&#237;n. Koncem stolet&#237; kodifikace sloven&#154;tiny, za&#232;&#225;tky n&#225;rodn&#237;ho obrozen&#237; v &#250;zk&#233;m kontaktu s &#232;esk&#253;m n&#225;rodn&#237;m hnut&#237;m (Anton Bernol&#225;k). Druh&#225; generace obrozenc&#249; Koll&#225;r, &#138;afa&#248;&#237;k - koncepce slovansk&#233; jednoty (po&#232;&#225;tek 19 stolet&#237;) je vyst&#248;&#237;d&#225;na t&#248;et&#237;, tzv. &#154;t&#250;rovskou generac&#237;. S&#237;l&#237;c&#237; ma&#239;arizace. Kodifikace slovensk&#233;ho jazyka v jeho sou&#232;asn&#233; podob&#236; (1843). V roce 1848 &#250;&#232;ast &#138;t&#250;ra, Hurbana a Hod&#158;i na V&#154;eslovansk&#233;m sjezdu v Praze. Slov&#225;ci p&#248;&#237;maj&#237; koncepci austroslavizmu, organizuj&#237; ve V&#237;dni Slovenskou n&#225;rodn&#237; radu, s podporou &#232;esk&#253;ch a chorvatsk&#253;ch vlastenc&#249; organizuj&#237; t&#248;i vojensk&#233; dobrovoln&#233; v&#253;pravy proti ma&#239;arsk&#253;m ko&#154;utovsk&#253;m sil&#225;m, up&#237;raj&#237;c&#237;m nema&#239;arsk&#253;m n&#225;rod&#249;m Uherska ve&#154;ker&#225; pr&#225;va. Po por&#225;&#158;ce revoluce nov&#253; panovn&#237;k Franti&#154;ek Josef I. odm&#237;t&#225; jak&#225;koliv &#248;e&#154;en&#237; slovensk&#233; ot&#225;zky. Po roce 1863 kr&#225;tk&#233; obdob&#237; pozdvi&#158;en&#237;: Matice slovensk&#225;, t&#248;i slovensk&#225; gymn&#225;zia. Zoufal&#233; hospod&#225;&#248;sk&#233; pom&#236;ry na venkov&#236; &#250;st&#237; v masovou emigraci do USA - tady Slov&#225;ci tvo&#248;ili na konci stolet&#237; druhou nejv&#236;t&#154;&#237; imigrantskou komunitu. Orientace Slov&#225;k&#249; na spolupr&#225;ci s Rumuny, Srby a Rus&#237;ny. Praha jako centrum slovensk&#233; inteligence (spolek Detvan, Hlasist&#233;, &#232;asopis Pr&#250;dy). Vliv filosofie T. G. Masaryka. Za&#232;&#225;tkem 20. stolet&#237; neudr&#158;iteln&#225; situace: nejvy&#154;&#154;&#237; stupe&#242; ma&#239;arizace, v &#154;kol&#225;ch od 1. t&#248;&#237;dy ma&#239;ar&#154;tina, ma&#239;arsk&#233; m&#154;e. Roku 1907 trag&#233;die v obci &#200;ernov&#225; u Ru&#158;omberku ñ &#158;and&#225;&#248;i 15 lid&#237; zabili, 60 zranili, kdy&#158; lid&#233; nedovolili ma&#239;arsk&#233;mu far&#225;&#248;i, aby vysv&#236;til jejich nov&#236; postaven&#253; kostel. Od roku 1908 Luha&#232;ovick&#233; porady &#232;esk&#233; a slovensk&#233; reprezentace. Idea spojen&#237; &#200;ech&#249; a Slov&#225;k&#249; se napl&#242;uje pod veden&#237;m T. G. Masaryka a Milana Rastislava &#138;tef&#225;nika v roce 1918.		1938 ñ Mnichovsk&#225; Dohoda ñ autonomn&#237; Slovensko p&#248;ich&#225;z&#237; V&#237;de&#242;skou arbitr&#225;&#158;&#237; o 1/5 rozlohy ñ ztr&#225;ta Ko&#154;ic. Po&#232;&#225;tkem n&#225;sleduj&#237;c&#237;ho roku roste tlak Hitlera na premi&#233;ra autonomn&#237; vl&#225;dy Jozefa Tisa, aby vyhl&#225;sil samostatnost (kter&#225; zlikviduje spojeneck&#233; z&#225;vazky &#200;RS a umo&#158;n&#237; obsazen&#237; &#200;ech a Moravy). 14. b&#248;ezna 1939 vyhla&#154;uje Slovensk&#253; sn&#236;m samostatnost pod ofici&#225;lnim n&#225;zvem Slovensk&#225; republika. Prezidentem sa st&#225;v&#225; J. Tiso. Nedemokratick&#253; klerofa&#154;istick&#253; st&#225;t je nucen odstoupit dal&#154;&#237; &#250;zem&#237; Ma&#239;arsku, vzd&#225;v&#225; se sv&#233; suverenity podpisem tzv. Ochrann&#233; dohody s N&#236;meckem. Relativn&#236; stabiln&#237; situace a toliko okrajov&#233; zapojen&#237; do v&#225;lky proti Polsku (jen osvobozen&#237; obc&#237; odstoupen&#253;ch ve V&#237;de&#242;sk&#233; arbitr&#225;&#158;i a vym&#236;n&#236;n&#253;ch za T&#236;&#154;&#237;nsko v roce 1920) a Rusku, p&#248;in&#225;&#154;&#237; hospod&#225;&#248;skou konjunkturu a relativn&#237; bohatstv&#237; lid&#237;, neexistuje nezam&#236;stnanost, ofici&#225;lni kultura a katolick&#225; c&#237;rkev se t&#236;&#154;&#237; velk&#233; podpo&#248;e. Dan&#237; jsou proti&#158;idovsk&#233; z&#225;kony, neexistence ob&#232;ansk&#253;ch pr&#225;v, totalitn&#237; re&#158;im. Nespokojenost s fa&#154;istick&#253;m re&#158;imem a v&#225;lkou proti Sov. Svazu &#250;st&#237; do Slovensk&#233;ho N&#225;rodn&#237;ho Povst&#225;n&#237; - SNP (29. srpen 1944). Jeho p&#248;ed&#232;asn&#233; vypuknut&#237; kv&#249;li prozrazen&#237;, &#154;patn&#225; organizace i veden&#237;, nasazen&#237; elitn&#237;ch n&#236;meck&#253;ch jednotek, ale tak&#233; slab&#233; ideologick&#233; zd&#249;vodn&#236;n&#237; zp&#249;sob&#237;, &#158;e skon&#232;&#237; u&#158; 27. &#248;&#237;jna obsazen&#237;m Bansk&#233; Bystrice. &#200;&#225;st partyz&#225;n&#249; p&#248;ech&#225;z&#237; p&#248;es frontu. V&#253;sledkem je p&#248;ihl&#225;&#154;en&#237; se Slovenska k &#200;SR, ale do federalizovan&#233;ho st&#225;tu i kdy&#158; s vysokou m&#237;rou autonomie. Do 1. kv&#236;tna 1945 je cel&#233; &#250;zem&#237; Slovenska osvobozeno, v Ko&#154;ic&#237;ch zased&#225; do&#232;asn&#225; vl&#225;da &#200;SR. Od roku 1949 kolektivizace, n&#225;stup prezidenta Novotn&#233;ho, od 1960 &#200;eskoslovensk&#225; socialistick&#225; republika, sou&#232;asn&#236; doch&#225;z&#237; ke zru&#154;en&#237; slovensk&#233; vl&#225;dy naz&#253;van&#233; Sbor pov&#236;&#248;enc&#249;. 1966 zvolen&#237; Alexandra Dub&#232;eka za 1. tajemn&#237;ka KSS. Od 1. ledna 1969 jsou vytvo&#248;eny dv&#236; samostatn&#233; n&#225;rodn&#237; republiky: &#200;esk&#225; a Slovensk&#225;. V roce 1989 po z&#225;sahu 17. listopadu na N&#225;rodn&#237; t&#248;&#237;d&#236; vznik VPN (Ve&#248;ejnost proti n&#225;sil&#237;) S&#233;rie demonstrac&#237; na n&#225;m. SNP v Bratislav&#236; na podporu student&#249;, VPN, OF, disidentu, vystoupen&#237; V Havla, A. Dub&#232;eka a Karla Kryla. Moder&#225;to&#248;i Milan K&#242;a&#158;ko a J&#225;n Budaj. Koncem roku V. Havel prezidentem a p&#248;edsedou N&#225;rodn&#237;ho shrom&#225;&#158;d&#236;n&#237; A. Dub&#232;ek. Za&#232;&#225;tkem nov&#233;ho roku zm&#236;na n&#225;zvu rebubliky na &#200;esk&#225; a slovensk&#225; federativn&#237; republika. Patov&#225; situace v rokov&#225;n&#237;ch o dal&#154;&#237;m uspo&#248;&#225;dan&#237; &#232;esko-slovensk&#253;ch vztah&#249; kon&#232;&#237; vyps&#225;n&#237;m p&#248;ed&#232;asn&#253;ch voleb (1992). Na Slovensku v&#237;t&#236;z&#237; HZDS (V. Me&#232;iar) a v &#200;ech&#225;ch ODS. U&#158; v l&#233;t&#236; 1992 bylo dohodnuto definitivn&#237;m rozd&#236;len&#237; &#200;SFR na dva samostatn&#233; st&#225;ty.
+	1. ledna 1993 ñ Slovensk&#253; parlament p&#248;&#237;j&#237;m&#225; deklaraci o svrchovanosti Slovensk&#233; republiky. </Spanish>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_LEADER_STEFANIK_PEDIA</Tag>
+		<English>[H1]Milan Rastislav Stefanik [\H1][NEWLINE][BOLD]Slovak politician and diplomat[\BOLD][NEWLINE][BOLD]Lived: [\BOLD] 1880 - 1919 [NEWLINE][PARAGRAPH:2][BOLD]Background:[\BOLD][NEWLINE][TAB]Milan Rastislav Stephanik (born July 21 1880 in Koshiariska - died May 4, 1919 in Ivanka pri Dunaji) was a Slovak politician, diplomat, and astronomer. During World War I, he was General of the French army, at the same time the Czechoslovak Minister of War, one of the leading members of the Czechoslovak National Council (i.e. resistance government), and he contributed decisively to the cause of Czechoslovak sovereignty. (The status of Czech- and Slovak-populated territories, among others, was in question until shortly before the disintegration of Austria-Hungary in 1918.)
+ätef·nik's personal motto was: To Believe, To Love and To Work (Veriù, milovaù, pracovaù).
+Studies
+He was born in Koöarisk· (near Myjava in Slovakia, at that time part of Austria-Hungary) on July 21, 1880. He had 12 brothers and sisters (2 of which died early). His father was a local Lutheran priest. As a strong Slovak patriot, he had troubles at Hungarian schools (Slovak ones were prohibited) and had to change the high school several times (Bratislava, Sopron, Szarvas).
+In 1898, he started to study construction engineering in Prague. In 1900 he switched to the Charles University where he was going to lectures of astronomy, physics, optics, mathematics and philosophy. He was also in Z¸rich for a short time within his studies. The Prague years had a great impact on ätef·nik, because he met many important personalities there: the lectures of philosophy were taught by Tom·ö Masaryk (the future first president of Czechoslovakia), who inspired ätef·nik with the idea of cooperation of the Czechs and the Slovaks. Furthermore, ätef·nik very actively participated in the work of the Slovak student association Detvan (and within Detvan of the so-called Hlasists group). His studies were largely financed by the Czech associations »eskoslovansk· jednota (Czechoslavic Unity), Radhoöù etc. - he himself could not afford them. In Prague, he wrote political and artistic texts, in which he tried to inform the Czechs on the disastrous situation of the Slovaks at that time. He graduated in 1904 with a doctorís degree in philosophy and with thorough knowledge of astronomy (he finished his studies with a thesis in astronomy). </English>
+		<French>[H1]Milan Rastislav Stefanik [\H1][NEWLINE][BOLD]Slovak politician and diplomat[\BOLD][NEWLINE][BOLD]Lived: [\BOLD] 1880 - 1919 [NEWLINE][PARAGRAPH:2][BOLD]Background:[\BOLD][NEWLINE][TAB]Texts will be added with next version.</French>
+		<German>[H1]Milan Rastislav Stefanik [\H1][NEWLINE][BOLD]Slovak politician and diplomat[\BOLD][NEWLINE][BOLD]Lived: [\BOLD] 1880 - 1919 [NEWLINE][PARAGRAPH:2][BOLD]Background:[\BOLD][NEWLINE][TAB]Texts will be added with next version.</German>
+		<Italian>[H1]Milan Rastislav Stefanik [\H1][NEWLINE][BOLD]Slovak politician and diplomat[\BOLD][NEWLINE][BOLD]Lived: [\BOLD] 1880 - 1919 [NEWLINE][PARAGRAPH:2][BOLD]Background:[\BOLD][NEWLINE][TAB]Texts will be added with next version.</Italian>
+		<Spanish>[H1]Milan Rastislav Stefanik [\H1][NEWLINE][BOLD] Slovensk&#253; politik a diplomat [\BOLD][NEWLINE][BOLD]Narozen: [\BOLD] 1880 - 1919 [NEWLINE][PARAGRAPH:2][BOLD]Background:[\BOLD][NEWLINE][TAB]Narodil se 21.&#232;ervence 1880 v Ko&#154;iarisk&#225;ch u Nitry. R. 1898 d&#237;ky stipendiu od Ñ&#200;eskoslovensk&#233; jednotyì za&#232;al studovat na &#200;esk&#233; technice v Praze, pak p&#248;e&#154;el na filozofickou univerzitu a posl&#233;ze se zam&#236;&#248;il na astronomii. R. 1903 zve&#248;ejnil v &#200;ase Ñ&#200;eskoslovensk&#253; n&#225;rodn&#237; programì s tez&#237;, &#158;e &#232;esk&#253; a slovensk&#253; n&#225;rod tvo&#248;&#237; spole&#232;n&#236; vy&#154;&#154;&#237; n&#225;rodn&#237; jednotu. V t&#233; dob&#236; pro pra&#158;sk&#233; tramvaje vymyslel zp&#249;sob automatick&#233;ho p&#248;ehazov&#225;n&#237; v&#253;hybek, brousil a prod&#225;val optick&#233; &#232;o&#232;ky, vynalezl patentn&#237; &#154;le a navrhl i letadlo. Nav&#154;t&#237;vil hv&#236;zd&#225;rnu v Palermu a v listopadu 1904 promoval na doktora. Stal se zam&#236;stnancem anglick&#233; observato&#248;e a p&#248;edn&#225;&#154;el v Oxfordu. Roku 1912 se st&#225;v&#225; francouzsk&#253;m ob&#232;anem a r.1914 je jmenov&#225;n ryt&#237;&#248;em &#200;estn&#233; legie. Je dvakr&#225;t operov&#225;n na &#158;alude&#232;n&#237; v&#248;edy a nejm&#233;n&#236; jedenkr&#225;t za rok podstupuje hospitalizaci v nemocnici. Na za&#232;&#225;tku  1.sv&#236;tov&#233; v&#225;lky se jako francouzsk&#253; ob&#232;an p&#248;ihl&#225;sil do arm&#225;dy, ta jej kv&#249;li jeho zdravotn&#237;mu stavu odm&#237;tla. Zkusil to tedy u letectva. Ne&#158; jej francouzsk&#225; vl&#225;da v z&#225;&#248;&#237; 1915 poslala do Srbska, m&#236;l za sebou 32 bojov&#253;ch let&#249;. 7.z&#225;&#248;&#237; 1915 se setkal s dobrovoln&#237;ky roty Nazdar, s nimi&#158; po&#232;aly francouzsk&#233; legie. Na balk&#225;nsk&#233; front&#236; podnikl 12 let&#249;, po jej&#237;m zhroucen&#237; se dostal do It&#225;lie. V t&#233; dob&#236; se v Pa&#248;&#237;&#158;i setk&#225;v&#225; s p&#225;ny Masarykem a Bene&#154;em a sjedn&#225;v&#225; jim p&#248;ijet&#237; u francouzsk&#233;ho ministersk&#233;ho p&#248;edsedy Brianda. Lid&#237;, jako byli Masaryk s Bene&#154;em, se pohybovaly kolem dohodov&#253;ch &#154;t&#225;b&#249; houfy. A&#158; sch&#249;zka sjednan&#225; &#138;tef&#225;nikem znamenala po&#232;&#225;tek v&#236;c&#237; &#232;eskoslovensk&#253;ch jako st&#225;tn&#237;ch. Memoranda, jimi&#158; TGM obda&#248;oval dohodov&#233; vl&#225;dy, by z&#249;stala nepov&#154;imnuta, neb&#253;t &#138;tef&#225;nika a bojov&#253;ch &#250;sp&#236;ch&#249; Legion&#225;&#248;&#249;. V tom a jen v tom je za&#232;&#225;tek &#232;eskoslovensk&#233;ho st&#225;tu. &#138;tef&#225;nik uzav&#248;el s gener&#225;lem Grazianim dohodu o z&#248;&#237;zen&#237; &#232;eskoslovensk&#233; arm&#225;dy (legi&#237;) v It&#225;lii, jednal ve Washingtonu, v &#232;ervnu 1918 byl jmenov&#225;n brig&#225;dn&#237;m gener&#225;lem a pak nav&#154;t&#237;vil na&#154;i arm&#225;du na Sibi&#248;i. Legion&#225;&#248;&#249;m m.j. &#248;ekl: "Bol&#154;evizmus je popieranie demokratizmu. Bol&#154;evizmus kri&#232;&#237; a reve; demokracia mysl&#237;, pou&#232;uje a presved&#232;uje." Na Sibi&#248;i nechal &#138;tef&#225;nik zatknout bol&#154;evick&#233; agit&#225;tory v Legi&#237;ch, a poslal je do &#200;eskoslovenska p&#248;ed soud. K soudu ale nikdy nedo&#154;lo. 4.kv&#236;tna 1919 odl&#233;t&#225; &#138;tef&#225;nik dvouplo&#154;n&#237;kem Caproni z Udine do vlasti. Lid&#233; &#232;ekaj&#237;c&#237; na bratislavsk&#233;m leti&#154;ti sly&#154;eli st&#248;elbu a vid&#236;li padaj&#237;c&#237; letadlo - tak zem&#248;el gener&#225;l &#138;tef&#225;nik. </Spanish>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_LEADER_STUR_PEDIA</Tag>
+		<English>[H1]Ludovit Stur [\H1][NEWLINE][BOLD]Leader of the Slovak national revival[\BOLD] Ludovit Stur (October 29, 1815 ñ January 12, 1856), known in his era as Ludevit Velislav Stur, was the leader of the Slovak national revival in the 19th century, the author of the Slovak language standard eventually leading to the contemporary Slovak literary language. Stur was an organizer of the Slovak volunteer campaigns during the 1848 Revolution in the Kingdom of Hungary, and a member of the Diet of the Kingdom of Hungary, as well as a politician, Slovak poet, journalist, publisher, teacher, philosopher and linguist. </English>
+		<French>[H1]Ludovit Stur [\H1][NEWLINE][BOLD]Leader of the Slovak national revival[\BOLD][NEWLINE][BOLD]Lived: [\BOLD] 1815 - 1856 [NEWLINE][PARAGRAPH:2][BOLD]Background:[\BOLD][NEWLINE][TAB]Texts will be added with next version.</French>
+		<German>[H1]Ludovit Stur [\H1][NEWLINE][BOLD]Leader of the Slovak national revival[\BOLD][NEWLINE][BOLD]Lived: [\BOLD] 1815 - 1856 [NEWLINE][PARAGRAPH:2][BOLD]Background:[\BOLD][NEWLINE][TAB]Texts will be added with next version.</German>
+		<Italian>[H1]Ludovit Stur [\H1][NEWLINE][BOLD]Leader of the Slovak national revival[\BOLD][NEWLINE][BOLD]Lived: [\BOLD] 1815 - 1856 [NEWLINE][PARAGRAPH:2][BOLD]Background:[\BOLD][NEWLINE][TAB]Texts will be added with next version.</Italian>
+		<Spanish>[H1]Ludov&#237;t &#138;t&#250;r [\H1][NEWLINE][BOLD]V&#249;dce slovensk&#233;ho n&#225;rodn&#237;ho obrozen&#237; [\BOLD][NEWLINE][BOLD]Narozen: [\BOLD] 1815 - 1856 [NEWLINE][PARAGRAPH:2][BOLD]Background:[\BOLD][NEWLINE][TAB]narodil se v Zay-Uhrovci (dnes Uhrovec), studoval v R&#225;bu (dne&#154;n&#237; Gyˆr) a pozd&#236;ji na evangelick&#233;m lyceu v Bratislav&#236;. Stal se &#232;lenem Spole&#232;nosti &#232;esko-slovensk&#233;, pozd&#236;ji byl zvolen jej&#237;m tajemn&#237;kem. P&#248;edn&#225;&#154;el d&#236;jiny Slovan&#249; a jejich literatury, vedl pam&#225;tnou slavnost na D&#236;v&#237;n&#236;, pod jeho veden&#237;m vzr&#249;st&#225; po&#232;et &#232;len&#249; Spole&#232;nosti &#232;esko-slovensk&#233;, kter&#225; byla ov&#154;em po studentsk&#253;ch nepokoj&#237;ch v roce 1837 zak&#225;z&#225;na. L. &#138;t&#250;r zalo&#158;il &#218;stav &#248;e&#232;i a literatury &#232;eskoslovansk&#233;, v r&#225;mci kter&#233;ho pokra&#232;ovala aktivita Spole&#232;nosti. V roce 1838 ode&#154;el z Bratislavy na vysoko&#154;kolsk&#233; studium do Halle, cestou se ale zdr&#158;el v Praze v kruhu &#232;esk&#253;ch vlastenc&#249;. Do Bratislavy se vracel v roce 1840 p&#248;es Prahu a Hradec Kr&#225;lov&#233;, kde p&#248;esp&#225;val v rodin&#236; vydavatele Jana Posp&#237;&#154;ila. Brzy pot&#233; napsal Star&#253; a nov&#253; v&#236;k Slov&#225;k&#249; (kni&#158;n&#236; vy&#154;el a&#158; v r.1935) V roce 1842 byl inici&#225;torem rekurzu na panovnick&#253; dv&#249;r ve V&#237;dni, aby vl&#225;da zastavila n&#225;rodnostn&#237; perzekuce ze strany Ma&#239;ar&#249;. Vyslovil se za nevyhnutelnost p&#248;ijmout nov&#253; spisovn&#253; jazyk, kter&#253; by sjednotil v&#154;echny Slov&#225;ky - tzv. "De&#242; vzkriesenia sloven&#232;iny". Na fa&#248;e v Hlbokom se º. &#138;t&#250;r, J. M. Hurban a M. M. Hod&#158;a dohodli na nutnosti nov&#233; kodifikace spisovn&#233; sloven&#232;iny na b&#225;zi st&#248;edoslovensk&#233;ho n&#225;&#248;e&#232;&#237;. 22 student&#249; uspo&#248;&#225;dalo protestn&#237; odchod z Bratislavy, kdy&#158; byl &#138;t&#250;r zbaven funkce z&#225;stupce prof. Palkovi&#232;e (13 z nich se zapisuje na lyceum v Levo&#232;i) V roce 1844 p&#237;&#154;e &#138;t&#250;r ÑN&#225;re&#232;ie slovensk&#233;, alebo potreba p&#237;sania v tomto n&#225;re&#232;&#237;ì (spis vy&#154;el v roku 1846) - z&#250;&#232;astnil se zakl&#225;daj&#237;c&#237;ho shrom&#225;&#158;d&#236;n&#237; celon&#225;rodn&#237;ho spolku Tatr&#237;n. V roce 1845 vy&#154;lo prvn&#237; &#232;&#237;slo &#138;t&#250;rov&#253;ch Slovensk&#253;ch N&#225;rodn&#237;ch novin (vych&#225;zely do 9. &#232;ervna 1848). Z&#250;&#232;astnil se 4. zased&#225;n&#237; Tatr&#237;na v &#200;achtic&#237;ch a uch&#225;zel se o poslaneck&#253; mand&#225;t za svobodn&#233; kr&#225;lovsk&#233; m&#236;sto Zvolen. Dvaat&#248;icetilet&#253; &#138;t&#250;r se skute&#232;n&#236; stal poslancem uhersk&#233;ho sn&#236;mu. M&#236;l zde pouze p&#236;t proslov&#249;. Pot&#233; odcestoval do Prahy, setkal se s lidmi ze spolku Sl&#225;vie - ze &#138;t&#250;rovy iniciativy byla v Praze zalo&#158;ena Slovansk&#225; Lipa, spolek na podporu vz&#225;jemn&#233; soudr&#158;nosti Slovan&#249;. Po n&#225;vratu na Slovensko byl jedn&#237;m z navrhovatel&#249; &#158;&#225;dosti slovensk&#233;ho n&#225;roda, zn&#236;n&#237; &#142;&#225;dost&#237; p&#248;e&#232;etl J. Francisci. To m&#236;lo za d&#249;sledek vyd&#225;n&#237; zatyka&#232;e na &#138;t&#250;ra, Hurbana a Hod&#158;u. &#138;t&#250;r se st&#225;hl do Prahy, kde se z&#250;&#232;astnil Slovansk&#233;ho sjezdu a pak odcestoval do Z&#225;h&#248;ebu, kdy&#158; Slovansk&#253; sjezd v Praze p&#248;eru&#154;ily boje. Ze Z&#225;h&#248;ebu odjel do V&#237;dn&#236;, aby se z&#250;&#232;astnil a p&#248;&#237;prav na ozbrojen&#233; povst&#225;n&#237; - ve V&#237;dni je vytvo&#248;en&#225; Slovensk&#225; n&#225;rodn&#237; rada, tvo&#248;en&#225; L. &#138;t&#250;rem, J. M. Hurbanem, M. M. Hod&#158;ou, B. Bloudkem, F. Zachem, B. Jane&#232;kem, B. Nos&#225;kem a D. B&#243;rikem - SNR na Myjav&#236; vypov&#236;d&#236;la poslu&#154;nost ma&#239;arsk&#233; vl&#225;d&#236; a vyzvala slovensk&#253; n&#225;rod k ozbrojen&#233;mu povst&#225;n&#237;. N&#225;sledovala &#138;t&#250;rova v&#253;zva k n&#225;rodu: &#200;o kaz&#237; Slov&#225;kov. Pak se &#138;t&#250;r sa stahuje k rodi&#232;&#249;m do Uhrovce, v roce 1850 bezv&#253;sledn&#236; pod&#225;v&#225; &#158;&#225;dost o vyd&#225;n&#237; n&#225;rodn&#237;ch novin a s deputac&#237; usiluje o povolen&#237; spolku Tatr&#237;n. V roce 1851 um&#237;r&#225; ºudov&#237;t&#249;v bratr Karel. Aby se postaral o jeho sedm d&#236;t&#237;, st&#236;huje se ºudov&#237;t k jeho rodin&#236; do Modr&#233;. Jeho svobodu omezuje policejn&#237; dozor. 27. &#232;ervence um&#237;r&#225; otec Samuel &#138;t&#250;r, matka se st&#236;huje do Tren&#232;&#237;na. Roku 1852 v Modr&#233; dokon&#232;uje &#138;t&#250;r d&#237;lo O n&#225;rodn&#253;ch pies&#242;ach a povestiach plemien slovansk&#253;ch. V pades&#225;t&#233;m t&#248;et&#237;m roce um&#237;r&#225; Ad&#233;la Ostrol&#250;ck&#225; ve V&#237;dni a n&#225;sledn&#236; v Tren&#232;&#237;n&#236; i jeho matka Anna &#138;t&#250;rov&#225;. &#138;t&#250;r vyd&#225;v&#225; sb&#237;rku b&#225;sn&#237; Spevy a piesne, vystupuje jako &#248;e&#232;n&#237;k p&#248;i odhalen&#237; pomn&#237;ku J&#225;na Holl&#233;ho na Dobrej Vode, na pam&#225;tku slovensk&#233;ho barda slo&#158;il b&#225;se&#242;. Tajn&#236; nav&#154;t&#237;vil srbsk&#233;ho kn&#237;&#158;ete Michala Obrenovi&#232;e na jeho statc&#237;ch v Ivanke pri Dunaji. V roce 1855 se ne&#154;&#157;astn&#236; post&#248;elil na honu za Modrou, v posledn&#237;ch chv&#237;l&#237;ch jeho &#158;ivota p&#248;i n&#236;m st&#225;l p&#248;edev&#154;&#237;m p&#248;&#237;tel J&#225;n Kalin&#232;iak, kter&#253; v tom &#232;ase p&#249;sobil v Modr&#233;. </Spanish>
+	</TEXT>
+	<TEXT>
+		<Tag>AI_DIPLO_FIRST_CONTACT_LEADER_STUR_1</Tag>
+		<English>Dobr&#253; den [CT_NAME]! I'm [OUR_NAME] of the mighty [OUR_EMPIRE]. Would you drink borovicka with us?</English>
+		<French>Dobry den [CT_NAME]! I'm [OUR_NAME] of the mighty [OUR_EMPIRE]. Would you drink borovicka with us?</French>
+		<German>Dobry den [CT_NAME]! I'm [OUR_NAME] of the mighty [OUR_EMPIRE]. Would you drink borovicka with us?</German>
+		<Italian>Dobry den [CT_NAME]! I'm [OUR_NAME] of the mighty [OUR_EMPIRE]. Would you drink borovicka with us?</Italian>
+		<Spanish>Dobr&#253; den [CT_NAME]! J&#225; jsem [OUR_NAME] mocn&#253; vl&#225;da&#248; [OUR_EMPIRE]. D&#225;&#154; si se mnou trochu borovi&#232;ky?</Spanish>
+	</TEXT>
+	<TEXT>
+		<Tag>AI_DIPLO_FIRST_CONTACT_LEADER_STEFANIK_1</Tag>
+		<English>Dobr&#253; den [CT_NAME]! I'm [OUR_NAME] of the mighty [OUR_EMPIRE]. Would you drink borovicka with us?</English>
+		<French>Dobry den [CT_NAME]! I'm [OUR_NAME] of the mighty [OUR_EMPIRE]. Would you drink borovicka with us?</French>
+		<German>Dobry den [CT_NAME]! I'm [OUR_NAME] of the mighty [OUR_EMPIRE]. Would you drink borovicka with us?</German>
+		<Italian>Dobry den [CT_NAME]! I'm [OUR_NAME] of the mighty [OUR_EMPIRE]. Would you drink borovicka with us?</Italian>
+		<Spanish>Dobr&#253; den [CT_NAME]! J&#225; jsem [OUR_NAME] mocn&#253; vl&#225;da&#248; [OUR_EMPIRE]. D&#225;&#154; si se mnou trochu borovi&#232;ky?</Spanish>
+	</TEXT>
+	<TEXT>
+		<Tag>AI_DIPLO_REFUSE_TO_TALK_LEADER_STUR_1</Tag>
+		<English>I'm too busy to speak with you, [CT_NAME]! Go away...</English>
+		<French>I'm too busy to speak with you, [CT_NAME]! Go away...</French>
+		<German>I'm too busy to speak with you, [CT_NAME]! Go away...</German>
+		<Italian>I'm too busy to speak with you, [CT_NAME]! Go away...</Italian>
+		<Spanish>Jsem p&#248;&#237;li&#154; zanepr&#225;zdn&#236;n, ne&#158; abych s tebou ztr&#225;cel &#232;as, [CT_NAME]! B&#236;&#158; pry&#232;...</Spanish>
+	</TEXT>
+	<TEXT>
+		<Tag>AI_DIPLO_REFUSE_TO_TALK_LEADER_STEFANIK_1</Tag>
+		<English>I'm too busy to speak with you, [CT_NAME]! Go away...</English>
+		<French>I'm too busy to speak with you, [CT_NAME]! Go away...</French>
+		<German>I'm too busy to speak with you, [CT_NAME]! Go away...</German>
+		<Italian>I'm too busy to speak with you, [CT_NAME]! Go away...</Italian>
+		<Spanish>Jsem p&#248;&#237;li&#154; zanepr&#225;zdn&#236;n, ne&#158; abych s tebou ztr&#225;cel &#232;as, [CT_NAME]! B&#236;&#158; pry&#232;...</Spanish>
+	</TEXT>
+	<TEXT>
+		<Tag>AI_DIPLO_NO_PEACE_LEADER_STUR_1</Tag>
+		<English>As long as there is God, I shall never run from battle. Fight or perish [CT_NAME]!</English>
+		<French>As long as there is God, I shall never run from battle. Fight or perish [CT_NAME]!</French>
+		<German>As long as there is God, I shall never run from battle. Fight or perish [CT_NAME]!</German>
+		<Italian>As long as there is God, I shall never run from battle. Fight or perish [CT_NAME]!</Italian>
+		<Spanish>Jako &#158;e je b&#249;h nade mnou, z boje ut&#237;kat nebudu. Bojuj nebo zhy&#242; [CT_NAME]!</Spanish>
+	</TEXT>
+	<TEXT>
+		<Tag>AI_DIPLO_NO_PEACE_LEADER_STEFANIK_1</Tag>
+		<English>As long as there is God, I shall never run from battle. Fight or perish [CT_NAME]!</English>
+		<French>As long as there is God, I shall never run from battle. Fight or perish [CT_NAME]!</French>
+		<German>As long as there is God, I shall never run from battle. Fight or perish [CT_NAME]!</German>
+		<Italian>As long as there is God, I shall never run from battle. Fight or perish [CT_NAME]!</Italian>
+		<Spanish>Jako &#158;e je b&#249;h nade mnou, z boje ut&#237;kat nebudu. Bojuj nebo zhy&#242; [CT_NAME]!</Spanish>
+	</TEXT>
+	<TEXT>
+		<Tag>AI_DIPLO_GREETINGS_ATT_FR_LEADER_STUR_1</Tag>
+		<English>Greetings, my friend [CT_NAME]. What may I do for you?</English>
+		<French>Greetings, my friend [CT_NAME]. What may I do for you?</French>
+		<German>Greetings, my friend [CT_NAME]. What may I do for you?</German>
+		<Italian>Greetings, my friend [CT_NAME]. What may I do for you?</Italian>
+		<Spanish>V&#237;tej, m&#249;j p&#248;&#237;teli [CT_NAME]. Co pro tebe mohu ud&#236;lat?</Spanish>
+	</TEXT>
+	<TEXT>
+		<Tag>AI_DIPLO_GREETINGS_ATT_FR_LEADER_STEFANIK_1</Tag>
+		<English>Greetings, my friend [CT_NAME]. What may I do for you?</English>
+		<French>Greetings, my friend [CT_NAME]. What may I do for you?</French>
+		<German>Greetings, my friend [CT_NAME]. What may I do for you?</German>
+		<Italian>Greetings, my friend [CT_NAME]. What may I do for you?</Italian>
+		<Spanish>V&#237;tej, m&#249;j p&#248;&#237;teli [CT_NAME]. Co pro tebe mohu ud&#236;lat?</Spanish>
+	</TEXT>
+	<TEXT>
+		<Tag>AI_DIPLO_GREETINGS_ATT_FUR_LEADER_STUR_1</Tag>
+		<English>My people would kill you because of your behavior, [CT_NAME], but I have pity on you.</English>
+		<French>My people would kill you because of your behavior, [CT_NAME], but I have pity on you.</French>
+		<German>My people would kill you because of your behavior, [CT_NAME], but I have pity on you.</German>
+		<Italian>My people would kill you because of your behavior, [CT_NAME], but I have pity on you.</Italian>
+		<Spanish>M&#249;j lid by t&#236; pro tv&#233; chov&#225;n&#237; ukamenoval, [CT_NAME], ale j&#225; s tebou budu m&#237;t slitov&#225;n&#237;.</Spanish>
+	</TEXT>
+	<TEXT>
+		<Tag>AI_DIPLO_GREETINGS_ATT_FUR_LEADER_STEFANIK_1</Tag>
+		<English>My people would kill you because of your behavior, [CT_NAME], but I have pity on you.</English>
+		<French>My people would kill you because of your behavior, [CT_NAME], but I have pity on you.</French>
+		<German>My people would kill you because of your behavior, [CT_NAME], but I have pity on you.</German>
+		<Italian>My people would kill you because of your behavior, [CT_NAME], but I have pity on you.</Italian>
+		<Spanish>M&#249;j lid by t&#236; pro tv&#233; chov&#225;n&#237; ukamenoval, [CT_NAME], ale j&#225; s tebou budu m&#237;t slitov&#225;n&#237;.</Spanish>
+	</TEXT>
+	<TEXT>
+		<Tag>AI_DIPLO_DEMAND_TRIBUTE_POWER_WEAKER_STUR_1</Tag>
+		<English>There is misery in our lands. Help us, great [CT_NAME], please...</English>
+		<French>There is misery in our lands. Help us, great [CT_NAME], please...</French>
+		<German>There is misery in our lands. Help us, great [CT_NAME], please...</German>
+		<Italian>There is misery in our lands. Help us, great [CT_NAME], please...</Italian>
+		<Spanish>N&#236;jak se n&#225;m v posledn&#237; dob&#236; neda&#248;&#237;. Pomoz n&#225;m [CT_NAME], pros&#237;m...</Spanish>
+	</TEXT>
+	<TEXT>
+		<Tag>AI_DIPLO_DEMAND_TRIBUTE_POWER_WEAKER_STEFANIK_1</Tag>
+		<English>Our state is in difficulties. Help us, great [CT_NAME], please...</English>
+		<French>Our state is in difficulties. Help us, great [CT_NAME], please...</French>
+		<German>Our state is in difficulties. Help us, great [CT_NAME], please...</German>
+		<Italian>Our state is in difficulties. Help us, great [CT_NAME], please...</Italian>
+		<Spanish>Dostali jsme se do ne&#232;ekan&#253;ch pot&#237;&#158;&#237;. Pomoz n&#225;m [CT_NAME], pros&#237;m...</Spanish>
+	</TEXT>
+	<TEXT>
+		<Tag>AI_DIPLO_DEMAND_TRIBUTE_POWER_EQUAL_STUR_1</Tag>
+		<English>As you know our armies are unbeatable. I request a small donation from you [CT_NAME].</English>
+		<French>As you know our armies are unbeatable. I request a small donation from you [CT_NAME].</French>
+		<German>As you know our armies are unbeatable. I request a small donation from you [CT_NAME].</German>
+		<Italian>As you know our armies are unbeatable. I request a small donation from you [CT_NAME].</Italian>
+		<Spanish>Na&#154;e arm&#225;dy jsou, jak jist&#236; v&#237;te, neporaziteln&#233;. &#142;&#225;d&#225;me od v&#225;s dar na usm&#237;&#248;en&#237; [CT_NAME].</Spanish>
+	</TEXT>
+	<TEXT>
+		<Tag>AI_DIPLO_DEMAND_TRIBUTE_POWER_EQUAL_STEFANIK_1</Tag>
+		<English>As you know our armies are unbeatable. I request a small donation from you [CT_NAME].</English>
+		<French>As you know our armies are unbeatable. I request a small donation from you [CT_NAME].</French>
+		<German>As you know our armies are unbeatable. I request a small donation from you [CT_NAME].</German>
+		<Italian>As you know our armies are unbeatable. I request a small donation from you [CT_NAME].</Italian>
+		<Spanish>Na&#154;e arm&#225;dy jsou, jak jist&#236; v&#237;te, neporaziteln&#233;. &#142;&#225;d&#225;me od v&#225;s dar na usm&#237;&#248;en&#237; [CT_NAME].</Spanish>
+	</TEXT>
+	<TEXT>
+		<Tag>AI_DIPLO_DEMAND_TRIBUTE_POWER_STRONGER_STUR_1</Tag>
+		<English>Your small country is too weak... Give us what is ours, [CT_NAME]!</English>
+		<French>Your small country is too weak... Give us what is ours, [CT_NAME]!</French>
+		<German>Your small country is too weak... Give us what is ours, [CT_NAME]!</German>
+		<Italian>Your small country is too weak... Give us what is ours, [CT_NAME]!</Italian>
+		<Spanish>Va&#154;e mal&#225; zem&#236; je p&#248;&#237;li&#154; unaven&#225;... Dejte n&#225;m, co je na&#154;e, [CT_NAME]!</Spanish>
+	</TEXT>	
+	<TEXT>
+		<Tag>AI_DIPLO_DEMAND_TRIBUTE_POWER_STRONGER_STEFANIK_1</Tag>
+		<English>Your small country is too weak... Give us what is ours, [CT_NAME]!</English>
+		<French>Your small country is too weak... Give us what is ours, [CT_NAME]!</French>
+		<German>Your small country is too weak... Give us what is ours, [CT_NAME]!</German>
+		<Italian>Your small country is too weak... Give us what is ours, [CT_NAME]!</Italian>
+		<Spanish>Va&#154;e mal&#225; zem&#236; je p&#248;&#237;li&#154; unaven&#225;... Dejte n&#225;m, co je na&#154;e, [CT_NAME]!</Spanish>
+	</TEXT>	
+	<!--TEXT>
+		<Tag>TXT_KEY_UNIT_SLOVAK_PARTYZAN_PEDIA</Tag>
+		<English>[TAB] Near second world war end expand in Slovakia opposition to nazism regime. Opposition should culminate to the Slovak national uprising, harmonize with coming rusian army. Augustin Malar two division unfortunately not append. As head support was here Czech paradesant corps. After start was defend near Banska Bystrica succesfull. From 20.10.1944 rebellious area was decrease. Slovak national council take decision withdraw to Donovaly. 28.10.1944 Slovak national council was discontinue the activities. Majority of rebels live out winter in mountains and in spring arrived rusian army and Czech paradesant corps. After here stand face to face nazi might with general Hˆfle and slovensti and slovak opposition ñ regular army: 60 000 mans and 20 000 partyzans. On the Slovak side adds French, Jugoslavians and Americans. </English>
+		<French>[TAB] Texts will be added with next version. </French>
+		<German>[TAB] Texts will be added with next version. </German>
+		<Italian>[TAB] Texts will be added with next version. </Italian>
+		<Spanish>[TAB] Ke konci druh&#233; sv. v&#225;lky rostl na slovensk&#233;m &#250;zem&#237; odpor proti nacistick&#233;mu re&#158;imu. Vy&#250;st&#236;n&#237;m tohoto odporu m&#236;lo b&#253;t Slovensk&#233; n&#225;rodn&#237; povst&#225;n&#237;, na&#232;asovan&#233; s p&#248;&#237;chodem sov&#236;tsk&#253;ch vojsk. Zklamaly v&#154;ak dv&#236; v&#253;chodoslovensk&#233; divize gener&#225;la Augustina Mal&#225;ra, kter&#233; se nep&#248;ipojily. Hlavn&#237; posilou se proto stal &#200;esk&#253; paradesantn&#237; sbor. Slovensk&#225; arm&#225;da vedla urputn&#233; boje. Zpo&#232;&#225;tku se obrana kolem Bansk&#233; Bystrice da&#248;ila. Od 20.10.1944 se povstaleck&#233; &#250;zem&#237; za&#232;alo zmen&#154;ovat. Slovensk&#233; n&#225;rodn&#237; rad&#236; nezbylo ne&#158; st&#225;hnout se do Donoval&#249;. Kdy&#158; 28.10.1944 p&#248;i&#154;li N&#236;mci do poloopu&#154;t&#236;n&#233; Bansk&#233; Bystrice, Slovensk&#225; n&#225;rodn&#237; rada ukon&#232;ila svoji &#232;innost. Vsichni v&#232;etn&#236; J&#225;na Goliana a Rudolfa Viesta se za&#232;ali stahovat p&#248;es Pra&#154;ivou do N&#237;zk&#253;ch Tater. Slovensk&#233; n&#225;rodn&#237; povst&#225;n&#237; bylo pora&#158;eno a 30.10.1944 Tiso na n&#225;m&#236;st&#237; v Bansk&#233; Bystrici d&#236;kuje eses&#225;k&#249;m za osvobozen&#237;. Konec slovensk&#233;ho n&#225;rodn&#237;ho povst&#225;n&#237; nem&#236;l povahu prohran&#233; v&#225;lky, ale prohran&#233; bitvy ñ v&#236;t&#154;ina povstalc&#249; p&#248;est&#225;la zimu v hor&#225;ch a do&#232;kala se pr&#237;chodu
+ sov&#236;tsk&#233; arm&#225;dy a &#200;esk&#233;ho sboru. Pak proti sob&#236; st&#225;la n&#236;meck&#225; nacistick&#225; moc v &#232;ele s gener&#225;lem Hˆflem a sloven&#154;t&#237; povstalci ñ pravideln&#225; arm&#225;da v po&#232;tu 60 000 mu&#158;&#249; a 20 000 partyz&#225;n&#249; v&#236;t&#154;inou pod sov&#236;tsk&#253;m velen&#237;m. Na stranu Slovenska se postavili i Francouzi, Jugosl&#225;vci a Ameri&#232;an&#233;.</Spanish>
+	</TEXT-->
+	<TEXT>
+		<Tag>TXT_KEY_UNIT_SLOVAK_ZBOJNIK_PEDIA</Tag>
+		<English>Zbojnik means: bandit, outlaw, brigand, highwayman, padder, robber.
+
+Juraj J√°no≈°√≠k (first name also Juro or Jurko, Slovak pronunciation: [Ààjuraj ÀàjaÀêno ÉiÀêk]; Polish: Jerzy Janosik Polish pronunciation: [Ààj…õ ê…® jaÀàn…î…ïik], Hungarian: J√°nosik Gy√∂rgy; baptised January 25, 1688, died March 17, 1713) was a famous Slovak highwayman. J√°no≈°√≠k has been the main character of many Slovak and Polish legends, novels, poems and films. He is a semi-legendary character in East-Central Europe.
+
+According to the legend, he robbed nobles and gave the loot to the poor, a deed often attributed to the famous Robin Hood. The legend was also known in neighbouring Silesia, the Margraviate of Moravia and later spread to the Kingdom of Bohemia. The actual robber had little to do with the modern legend, whose content partly reflects the ubiquitous folk myths of a hero taking from the rich and giving to the poor. However, the legend was also shaped in important ways by the activists and writers in the 19th century when J√°no≈°√≠k became the key highwayman character in stories that spread in the north counties of the Kingdom of Hungary (much in present Slovakia) and among the local Gorals and Polish tourists in the Podhale region north of the Tatras (Tatra). The image of J√°no≈°√≠k as a symbol of resistance to oppression was reinforced when poems about him became part of the Slovak and Czech middle and high school literature curriculum, and then again with the numerous films that propagated his modern legend in the 20th century. During the anti-Nazi Slovak National Uprising, one of the partisan groups bore his name.		</English>
+	</TEXT>
+	<!--TEXT>
+		<Tag>TXT_KEY_BUILDING_SLOVAK_PALACE_STRATEGY</Tag>
+		<English>Slovak palace in game (Bratislava Castle) have the same characteristics as palace for others civs</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_BUILDING_SLOVAK_PALACE_PEDIA</Tag>
+		<English>Informations about this castle you can find on: http://www.slovakheritage.org/Castles/bratislava.htm</English>
+	</TEXT>-->
+	<TEXT>
+		<Tag>TXT_KEY_BUILDING_SLOVAK_KRCMA_STRATEGY</Tag>
+		<English>A [COLOR_BUILDING_TEXT]Kr&#232;ma[COLOR_REVERT] is cheaper than a regular Tavern, slightly better at trade connections and provides happines with [COLOR_HIGHLIGHT_TEXT]Wine[COLOR_REVERT], and [COLOR_HIGHLIGHT_TEXT]Alcohol[COLOR_REVERT].</English>
+		<!--<French>Les [COLOR_BUILDING_TEXT]&#233;piceries[COLOR_REVERT] augmentent la richesse des villes. Elles am&#233;liorent &#233;galement leur sant&#233; en leur donnant acc&#232;s aux [COLOR_HIGHLIGHT_TEXT]&#233;pices[COLOR_REVERT], au [COLOR_HIGHLIGHT_TEXT]sucre[COLOR_REVERT], au [COLOR_HIGHLIGHT_TEXT]vin[COLOR_REVERT] ou aux [COLOR_HIGHLIGHT_TEXT]bananes[COLOR_REVERT].</French>-->
+		<!--<German>Ein [COLOR_BUILDING_TEXT]Kr&#228;mer[COLOR_REVERT] steigert den Wohlstand einer Stadt. Dar&#252;ber hinaus erh&#246;ht der Zugriff auf verschiedene Ressourcen die Zufriedenheit der Bev&#246;lkerung. F&#252;r den Bau einer [COLOR_BUILDING_TEXT]Bank[COLOR_REVERT] ist ebenfalls ein [COLOR_BUILDING_TEXT]Kr&#228;mer[COLOR_REVERT] erforderlich.</German>-->
+		<!--<Italian>Il [COLOR_BUILDING_TEXT]droghiere[COLOR_REVERT] aumenta la ricchezza della citt&#224;. Inoltre, con l'accesso a varie risorse, aumenta la salute dei cittadini ed &#232; richiesto per la costruzione delle [COLOR_BUILDING_TEXT]banche[COLOR_REVERT].</Italian>-->
+		<!--<Spanish> [COLOR_BUILDING_TEXT]Kr&#232;ma[COLOR_REVERT] umoc&#242;uje m&#236;stsk&#233; bohatstv&#237; a tak&#233; zdrav&#237; ve m&#236;st&#236;, kde je postavena ve spojen&#237; s [COLOR_HIGHLIGHT_TEXT]ko&#248;en&#237;m[COLOR_REVERT], [COLOR_HIGHLIGHT_TEXT]cukrem[COLOR_REVERT], [COLOR_HIGHLIGHT_TEXT]v&#237;nem[COLOR_REVERT] a [COLOR_HIGHLIGHT_TEXT]ban·ny[COLOR_REVERT].</Spanish>-->
+	</TEXT>
+	<!--TEXT>
+		<Tag>TXT_KEY_UNIT_SLOVAK_PARTYZAN_STRATEGY</Tag>
+		<English>This unit is the first modern era soldier. Use it to counter ememies with lots of gunpowder units.</English>
+		<Spanish>Toto je prvn&#237; siln· jednotka modern&#237; &#233;ry. Vhodn· pro boj s gunpowder jednotkami.</Spanish>
+	</TEXT-->
+	<TEXT>
+		<Tag>TXT_KEY_UNIT_SLOVAK_ZBOJNIK</Tag>
+		<English>Zbojnik</English>
+		<French>Zbojnik</French>
+		<German>Zbojnik</German>
+		<Italian>Zbojnik</Italian>
+		<Spanish>Zbojn&#237;k</Spanish>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_UNIT_SLOVAK_ZBOJNIK_STRATEGY</Tag>
+		<English>The Slovak Zbojnik has many advantages over the Adventurer it replases: can attack, requires no Horse resource, available at Usury and starts with Looter too.</English>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_BUILDING_SLOVAK_KRCMA_PEDIA</Tag>
+		<English>[TAB] Kr&#232;ma is good old Slovak inn. In this places was from ancient times closed bargains, busineses and folk bards here singed their balads. This place was a market too, usually under single ownership (unlike the older bazaar-style markets, which contain dozens or hundreds of small independent operations. [PARAGRAPH:1]</English>
+		<Spanish> [TAB] Kr&#232;ma je star&#225; dobr&#225; slovensk&#225; hospoda. Zde se uzav&#237;raly uobchody, smlouvy a lidov&#237; p&#236;vci zde p&#236;li sv&#233; balady. Tato m&#237;sta slou&#158;ila tak&#233; k p&#248;&#237;m&#233;mu, nebo v&#253;mn&#236;nn&#233;mu obchodu.</Spanish>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_BUILDING_SLOVAK_KRCMA</Tag>
+		<English>Krcma</English>
+		<French>
+			<Text>Krcma</Text>
+		</French>
+		<German>
+			<Text>Krcma</Text>
+		</German>
+		<Italian>
+			<Text>Krcma</Text>
+		</Italian>
+		<Spanish>
+			<Text>Krcma</Text>
+		</Spanish>
+	</TEXT>
+</Civ4GameText>

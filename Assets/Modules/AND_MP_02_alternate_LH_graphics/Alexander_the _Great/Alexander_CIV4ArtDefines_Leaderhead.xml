@@ -1,0 +1,16 @@
+<?xml version="1.0"?>
+<!-- Sid Meier's Civilization 4 Beyond the Sword -->
+<!-- Modified by the Civ Gold Team -->
+<!-- -->
+<Civ4ArtDefines xmlns="x-schema:CIV4ArtDefinesSchema.xml">
+	<LeaderheadArtInfos>
+		<LeaderheadArtInfo>
+			<Type>ART_DEF_LEADER_ALEXANDER</Type>
+			<Button>art/Alexander_the _Great/btn_lh_greece_alexander.dds</Button>
+			<NIF>art/Alexander_the _Great/alexander.nif</NIF>
+			<KFM>art/Alexander_the _Great/alexander.kfm</KFM>
+			<NoShaderNIF>art/Alexander_the _Great/alexander_NONSHADER.nif</NoShaderNIF>
+			<BackgroundKFM>art/Alexander_the _Great/alexander_BG.kfm</BackgroundKFM>
+		</LeaderheadArtInfo>
+	</LeaderheadArtInfos>
+</Civ4ArtDefines>

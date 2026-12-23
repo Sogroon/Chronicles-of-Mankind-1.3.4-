@@ -1,0 +1,48 @@
+<?xml version="1.0"?>
+<!-- edited with XMLSPY v2004 rel. 2 U (http://www.xmlspy.com) by Jon Shafer (Firaxis Games) -->
+<!-- Sid Meier's Civilization 4 -->
+<!-- Copyright Firaxis Games 2005 -->
+<!-- -->
+<!-- Map Infos. This file contains the maps included in the game -->
+<Civ4MapSwitchInfos xmlns="x-schema:AND_CIV4GameInfoSchema.xml">
+	<MapSwitchInfos>
+		<MapSwitchInfo>
+			<Type>MAPSWITCH_EXAMPLE</Type>
+			<Description>TXT_KEY_MAPSWITCH_EXAMPLE</Description>
+			<Help>TXT_KEY_MAPSWITCH_EXAMPLE_HELP</Help>
+			<Map>MAP_EXAMPLE2</Map>
+			<SwitchEvent>EndGameTurn</SwitchEvent>
+			<bManual/>
+		</MapSwitchInfo>
+		<MapSwitchInfo>
+			<Type>MAPSWITCH_EXAMPLE2</Type>
+			<Description>TXT_KEY_MAPSWITCH_EXAMPLE</Description>
+			<Help>TXT_KEY_MAPSWITCH_EXAMPLE_HELP</Help>
+			<Map>MAP_EXAMPLE</Map>
+			<SwitchEvent>EndGameTurn</SwitchEvent>
+			<bManual/>
+		</MapSwitchInfo>
+	</MapSwitchInfos>
+</Civ4MapSwitchInfos>
+<!--
+<Civ4MapSwitchInfos xmlns="x-schema:CIV4GameInfoSchema.xml">
+	<MapSwitchInfos>
+		<MapSwitchInfo>
+			<Type>MAPSWITCH_EXAMPLE</Type>
+			<Description>TXT_KEY_MAPSWITCH_EXAMPLE</Description>
+			<Help>TXT_KEY_MAPSWITCH_EXAMPLE_HELP</Help>
+			<Map>MAP_EXAMPLE2</Map>
+			<SwitchEvent>EndGameTurn</SwitchEvent>
+			<bManual/>
+		</MapSwitchInfo>
+		<MapSwitchInfo>
+			<Type>MAPSWITCH_EXAMPLE2</Type>
+			<Description>TXT_KEY_MAPSWITCH_EXAMPLE</Description>
+			<Help>TXT_KEY_MAPSWITCH_EXAMPLE_HELP</Help>
+			<Map>MAP_EXAMPLE</Map>
+			<SwitchEvent>EndGameTurn</SwitchEvent>
+			<bManual/>
+		</MapSwitchInfo>
+	</MapSwitchInfos>
+</Civ4MapSwitchInfos>
+-->

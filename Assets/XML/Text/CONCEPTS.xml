@@ -1,0 +1,4078 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Civ4GameText>
+    <TEXT>
+        <Tag>TXT_KEY_CONCEPT_ABOMBARD_TEXT</Tag>
+        <English>Archer Bombard</English>
+        <French>Bombardement d'archer</French>
+        <German>Bogenschützenbombardierung</German>
+        <Italian>Lancio di frecce a raffica</Italian>
+        <Polish>Atak łuczniczy</Polish>
+        <Spanish>Bombardeo de Arqueros</Spanish>
+        <Russian>Дистанционный обстрел</Russian>
+        <Korean>궁병 포격</Korean>
+        <Czech>Ostřelování</Czech>
+        <Brazilian>Bombardeio de Flechas</Brazilian>
+        <Greek>Τοξότης Βομβαρδιστικό</Greek>
+        <Portuguese>Bombardeio de Flechas</Portuguese>
+        <Danish>Byeskydnings bombardement</Danish>
+        <ChineseSimp>箭矢轰炸</ChineseSimp>
+        <Turkish>Okçu Bombardımanı</Turkish>
+        <Ukrainian>Обстріл з луку</Ukrainian>
+        <Arabic>رامي سهام القنابل</Arabic>
+        <Hungarian>Nyílzápor</Hungarian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_CONCEPT_ACTIVE_DEFENSE_TEXT</Tag>
+        <English>Active Defense</English>
+        <French>Défense active</French>
+        <German>Aktive Verteidigung</German>
+        <Italian>Difesa attiva</Italian>
+        <Polish>Aktywna obrona</Polish>
+        <Russian>Активная защита</Russian>
+        <Korean>능동 방어</Korean>
+        <Czech>Aktivní obrana</Czech>
+        <Spanish>Defensa activa</Spanish>
+        <Brazilian>Defesa Ativa</Brazilian>
+        <Greek>Ενεργή Αμυνα</Greek>
+        <Portuguese>Defesa Ativa</Portuguese>
+        <Danish>Aktivt forsvar</Danish>
+        <ChineseSimp>积极防御</ChineseSimp>
+        <Dutch>Actieve verdediging</Dutch>
+        <Ukrainian>Активний захист</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_CONCEPT_ADVANCED_CARGO</Tag>
+        <English>Advanced Cargo</English>
+        <French>Cargaison améliorée</French>
+        <Polish>Zaawansowany Przewóz</Polish>
+        <German>Erweitertes Frachtkonzept</German>
+        <Spanish>Carga avanzada</Spanish>
+        <Brazilian>Carga Avançada</Brazilian>
+        <Portuguese>Carga Avançada</Portuguese>
+        <Czech>Pokročilý náklad</Czech>
+        <Danish>Avanceret last</Danish>
+        <ChineseSimp>高级货运</ChineseSimp>
+        <Greek>Προηγμένο Φορτίο</Greek>
+        <Russian>Дополнительная загрузка</Russian>
+        <Korean>고급 화물</Korean>
+        <Italian>Carico avanzato</Italian>
+        <Ukrainian>Розвинене вантажоперевезення</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_CONCEPT_ADVANCED_COMBAT_ODDS_TEXT</Tag>
+        <English>Advanced Combat Odds</English>
+        <French>Probabilité de combat avancée</French>
+        <Polish>Zawansowane Szanse Walki</Polish>
+        <German>Erweiterte Siegchancen</German>
+        <Spanish>Probabilidades de Combate Avanzadas (ACO)</Spanish>
+        <Italian>Probabilità di Combattimento Avanzate (ACO)</Italian>
+        <Korean>진보된 전투 확률 활성화</Korean>
+        <Brazilian>Probabilidades de Combate Avançadas</Brazilian>
+        <Portuguese>Probabilidades de Combate Avançadas</Portuguese>
+        <Czech>Pokročilé bitevní statistiky</Czech>
+        <Danish>Advanceret Kamp-Odds</Danish>
+        <ChineseSimp>高级战斗胜率</ChineseSimp>
+        <Russian>Расширенные боевые шансы</Russian>
+        <Turkish>Gelişmiş Savaş Oranları</Turkish>
+        <Ukrainian>Просунуті бойові шанси</Ukrainian>
+        <Dutch>Geavanceerde gevechtskansen</Dutch>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_CONCEPT_ADVANCED_ESPIONAGE_SPREAD_TEXT</Tag>
+        <English>Advanced Espionage</English>
+        <French>Espionnage avancé</French>
+        <Polish>Zaawansowane Szpiegostwo</Polish>
+        <Korean>진보된 첩보활동</Korean>
+        <Spanish>Espionaje avanzado</Spanish>
+        <Brazilian>Espionagem Avançada</Brazilian>
+        <German>Erweiterte Spionage</German>
+        <Czech>Pokročilé vyzvědačství</Czech>
+        <Portuguese>Espionagem Avançada</Portuguese>
+        <Danish>Avanceret spionage</Danish>
+        <Italian>Spionaggio avanzato</Italian>
+        <Russian>Расширенный шпионаж</Russian>
+        <Greek>Προηγμένη Κατασκοπεία.</Greek>
+        <Turkish>Gelişmiş Casusluk</Turkish>
+        <Dutch>Geavanceerde spionage</Dutch>
+        <Ukrainian>Просунуте шпигунство</Ukrainian>
+        <ChineseSimp>高级间谍</ChineseSimp>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_CONCEPT_AIAUTOPLAY_TEXT</Tag>
+        <English>AI Autoplay</English>
+        <French>IA automatique</French>
+        <Polish>Automatyczna Gra SI</Polish>
+        <Russian>Автоуправление AI</Russian>
+        <Korean>AI 자동실행</Korean>
+        <Brazilian>Auto-Jogo pela AI</Brazilian>
+        <German>KI automatisches Spielen</German>
+        <Portuguese>Auto-Jogo pela AI</Portuguese>
+        <Czech>Automatické ovládání um. inteligence</Czech>
+        <Danish>AI Autospil</Danish>
+        <Ukrainian>Автогра AI</Ukrainian>
+        <Italian>Gioco automatico IA</Italian>
+        <ChineseSimp>ai 自动游戏</ChineseSimp>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_CONCEPT_AIR_BOMBING_TEXT</Tag>
+        <English>Airbomb Missions</English>
+        <French>Missions de bombardement aérien</French>
+        <German>
+            <Text>Luftbombardierungsmissionen</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </German>
+        <Italian>Missioni di bombardamento</Italian>
+        <Spanish>Misiones de bombardeo aéreo</Spanish>
+        <Polish>Misje bombardowania</Polish>
+        <Russian>Авиабомбардировка</Russian>
+        <Korean>공중 폭격임무</Korean>
+        <Brazilian>Missões de Bombardeio Aéreo</Brazilian>
+        <Bulgarian>Бомбардировъчни мисии</Bulgarian>
+        <Portuguese>Missões de Bombardeio Aéreo</Portuguese>
+        <Czech>Mise shazování bomb</Czech>
+        <Danish>Luftbombardements missioner</Danish>
+        <Dutch>Luchtbommissies</Dutch>
+        <Ukrainian>Місії авіабомбардування</Ukrainian>
+        <ChineseSimp>轰炸任务</ChineseSimp>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_CONCEPT_AIR_COMBAT</Tag>
+        <English>Air Combat</English>
+        <French>
+            <Text>Combat aérien</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </French>
+        <German>
+            <Text>Luftkampf</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </German>
+        <Italian>
+            <Text>Combattimento aereo</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Italian>
+        <Spanish>
+            <Text>Combate aéreo</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Spanish>
+        <Hungarian>Légi harc</Hungarian>
+        <Polish>Walka powietrzna</Polish>
+        <Russian>Воздушный бой</Russian>
+        <Japanese>空戦</Japanese>
+        <Korean>공중 전투</Korean>
+        <ChineseSimp>空战</ChineseSimp>
+        <Brazilian>Combate Aéreo</Brazilian>
+        <Portuguese>Combate Aéreo</Portuguese>
+        <Czech>Vzdušný boj</Czech>
+        <Danish>Luftkamp</Danish>
+        <Greek>Μάχη Αέρος</Greek>
+        <Dutch>Luchtgevecht</Dutch>
+        <Ukrainian>Повітряний бій</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_CONCEPT_AIR_PROMOTIONS</Tag>
+        <English>Air Unit Promotions</English>
+        <French>
+            <Text>Promotions d'unités aériennes</Text>
+            <Gender>Female</Gender>
+            <Plural>1</Plural>
+        </French>
+        <German>
+            <Text>Beförderungen Lufteinheiten</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </German>
+        <Italian>
+            <Text>Promozioni unità aeree</Text>
+            <Gender>Female</Gender>
+            <Plural>1</Plural>
+        </Italian>
+        <Spanish>
+            <Text>Ascensos de las unidades aéreas</Text>
+            <Gender>Male</Gender>
+            <Plural>1</Plural>
+        </Spanish>
+        <Hungarian>Légi egységek képesítései</Hungarian>
+        <Polish>Promocje jednostek powietrznych</Polish>
+        <Russian>Продвижения для авиации</Russian>
+        <Japanese>航空ユニットのレベルアップ</Japanese>
+        <Korean>공중 유닛 스킬</Korean>
+        <ChineseSimp>空军单位晋升</ChineseSimp>
+        <Brazilian>Promoções de Unidades Aéreas</Brazilian>
+        <Portuguese>Promoções de Unidades Aéreas</Portuguese>
+        <Czech>Povýšení vzdušných jednotek</Czech>
+        <Danish>Flyenheds forfremmelser</Danish>
+        <Ukrainian>Підвищення повітряних підрозділів</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_CONCEPT_AIR_UNITS</Tag>
+        <English>Air Units</English>
+        <French>
+            <Text>Unités aériennes</Text>
+            <Gender>Female</Gender>
+            <Plural>1</Plural>
+        </French>
+        <German>
+            <Text>Lufteinheiten</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </German>
+        <Italian>
+            <Text>Unità aeree</Text>
+            <Gender>Female</Gender>
+            <Plural>1</Plural>
+        </Italian>
+        <Spanish>
+            <Text>Unidades aéreas</Text>
+            <Gender>Female</Gender>
+            <Plural>1</Plural>
+        </Spanish>
+        <Finnish>Lentoyksiköt</Finnish>
+        <Hungarian>Légierõ</Hungarian>
+        <Polish>Jednostki powietrzne</Polish>
+        <Russian>Авиация</Russian>
+        <Japanese>航空ユニット</Japanese>
+        <Korean>공중 유닛</Korean>
+        <ChineseSimp>空中单位</ChineseSimp>
+        <Portuguese>
+            <Text>Unidades Aéreas</Text>
+            <Gender>Female</Gender>
+            <Plural>1</Plural>
+        </Portuguese>
+        <Brazilian>Unidades Aéreas</Brazilian>
+        <Czech>Letecké jednotky</Czech>
+        <Catalan>Unitats aèries</Catalan>
+        <Danish>Flyenheder</Danish>
+        <Greek>Μονάδες Αέρος</Greek>
+        <Turkish>Hava Üniteleri</Turkish>
+        <Dutch>Luchteenheden</Dutch>
+        <Ukrainian>Повітряні</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_CONCEPT_ALL_TILES</Tag>
+        <English>All Tiles (%d1)</English>
+        <French>Toutes les cases (%d1)</French>
+        <German>Geländefelder: %d1</German>
+        <Italian>Tutte le caselle (%d1)</Italian>
+        <Spanish>Todas las C. (%d1)</Spanish>
+        <Polish>Wszystkie Pola (%d1)</Polish>
+        <Japanese>全てのタイル (%d1)</Japanese>
+        <Korean>모든 타일 (%d1)</Korean>
+        <Brazilian>Todos os Terrenos (%d1)</Brazilian>
+        <Portuguese>Todos os Terrenos (%d1)</Portuguese>
+        <Czech>Všechna pole (%d1)</Czech>
+        <Danish>Alle felter (%d1)</Danish>
+        <Russian>Все плитки (%d1)</Russian>
+        <Dutch>Alle tegels (%d1)</Dutch>
+        <Ukrainian>Всі клітини (%d1)</Ukrainian>
+        <ChineseSimp>所有地格 (%d1)</ChineseSimp>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_CONCEPT_ANIMALS</Tag>
+        <English>Animals</English>
+        <French>
+            <Text>Animaux</Text>
+            <Gender>Male</Gender>
+            <Plural>1</Plural>
+        </French>
+        <German>
+            <Text>Tiere</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </German>
+        <Italian>
+            <Text>Animali</Text>
+            <Gender>Male</Gender>
+            <Plural>1</Plural>
+        </Italian>
+        <Spanish>
+            <Text>Animales</Text>
+            <Gender>Male</Gender>
+            <Plural>1</Plural>
+        </Spanish>
+        <Finnish>Eläimet</Finnish>
+        <Hungarian>Vadállatok</Hungarian>
+        <Polish>Zwierzęta</Polish>
+        <Russian>Животные</Russian>
+        <Japanese>動物</Japanese>
+        <Korean>동물</Korean>
+        <ChineseSimp>野兽</ChineseSimp>
+        <Portuguese>
+            <Text>Animais</Text>
+            <Gender>Male</Gender>
+            <Plural>1</Plural>
+        </Portuguese>
+        <Brazilian>Animais</Brazilian>
+        <Czech>Zvířata</Czech>
+        <Bulgarian>Животни</Bulgarian>
+        <Danish>Vilddyr</Danish>
+        <Dutch>Dieren</Dutch>
+        <Ukrainian>Тварини</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_CONCEPT_APOSTOLIC_PALACE</Tag>
+        <English>Apostolic Palace and UN</English>
+        <French>Palais apostolique et Nations Unies</French>
+        <German>Apostolischer Palast und Vereinte Nationen</German>
+        <Italian>Palazzo Apostolico e Nazioni Unite</Italian>
+        <Spanish>Palacio Apostólico y ONU</Spanish>
+        <Hungarian>Apostoli palota</Hungarian>
+        <Polish>Pałac Apostolski i ONZ</Polish>
+        <Russian>Апостольский дворец и ООН</Russian>
+        <Japanese>バチカン宮殿と国連</Japanese>
+        <Korean>교황청과 유엔</Korean>
+        <ChineseSimp>教皇宫与联合国</ChineseSimp>
+        <Brazilian>Palácio Apostólico e ONU</Brazilian>
+        <Czech>Apoštolský palác a OSN</Czech>
+        <Portuguese>Palácio Apostólico e ONU</Portuguese>
+        <Danish>Apostolske palads og De Forenede Nationer</Danish>
+        <Ukrainian>Апостольський палац та ООН</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_CONCEPT_BARBARIANS</Tag>
+        <English>Barbarians</English>
+        <French>
+            <Text>Barbares</Text>
+            <Gender>Male</Gender>
+            <Plural>1</Plural>
+        </French>
+        <German>
+            <Text>Barbaren</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </German>
+        <Italian>
+            <Text>Barbari</Text>
+            <Gender>Male</Gender>
+            <Plural>1</Plural>
+        </Italian>
+        <Spanish>
+            <Text>Bárbaros</Text>
+            <Gender>Male</Gender>
+            <Plural>1</Plural>
+        </Spanish>
+        <Finnish>Barbaarit</Finnish>
+        <Hungarian>Barbárok</Hungarian>
+        <Polish>Barbarzyńcy</Polish>
+        <Russian>Варвары</Russian>
+        <Japanese>蛮族</Japanese>
+        <Korean>야만족</Korean>
+        <ChineseSimp>蛮族</ChineseSimp>
+        <Arabic>البرابرة</Arabic>
+        <Portuguese>
+            <Text>Bárbaros</Text>
+            <Gender>Male</Gender>
+            <Plural>1</Plural>
+        </Portuguese>
+        <Brazilian>Bárbaros</Brazilian>
+        <Czech>Barbaři</Czech>
+        <Catalan>Bàrbars</Catalan>
+        <Greek>Βάρβαροι</Greek>
+        <Bulgarian>Варвари</Bulgarian>
+        <Danish>Barbarerne</Danish>
+        <Turkish>Barbarlar</Turkish>
+        <Dutch>Barbaren</Dutch>
+        <Ukrainian>Варвари</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_CONCEPT_BASE_MODIFIER</Tag>
+        <English>Modifiers (%D1%%)</English>
+        <French>Modificateurs (%D1%%)</French>
+        <German>Modifikatoren: %D1%%</German>
+        <Italian>Modificatori (%D1%%)</Italian>
+        <Spanish>Modificadores (%D1%%)</Spanish>
+        <Polish>Modyfikatory (%D1%%)</Polish>
+        <Japanese>補正 (%D1%%)</Japanese>
+        <Korean>수정치 (%D1%%)</Korean>
+        <Brazilian>Modificadores (%D1%%)</Brazilian>
+        <Portuguese>Modificadores (%D1%%)</Portuguese>
+        <Czech>Modifikátory (%D1%%)</Czech>
+        <Danish>Modifikationer (%D1%%)</Danish>
+        <Russian>Модификаторы (%D1%%)</Russian>
+        <Ukrainian>Модифікатори (%D1%%)</Ukrainian>
+        <ChineseSimp>修正 (%D1%%)</ChineseSimp>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_CONCEPT_BATTLE_EFFECTS_TEXT</Tag>
+        <English>Battle Effects</English>
+        <French>Effets de bataille</French>
+        <German>Kampfeffekte</German>
+        <Italian>Effetti della battaglia</Italian>
+        <Polish>Efekty bitwy</Polish>
+        <Spanish>Efectos de Batalla</Spanish>
+        <Russian>Последствия боя</Russian>
+        <Korean>전투 효과</Korean>
+        <Brazilian>Efeitos da Batalha</Brazilian>
+        <Portuguese>Efeitos da Batalha</Portuguese>
+        <Czech>Projevy bitvy</Czech>
+        <Danish>Slageffekter</Danish>
+        <Greek>Συνέπειες Μάχης</Greek>
+        <Ukrainian>Бойові ефекти</Ukrainian>
+        <Turkish>Savaş Etkileri</Turkish>
+        <ChineseSimp>战斗影响</ChineseSimp>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_CONCEPT_BONUS_GOLD_MODIFIERS</Tag>
+        <English>Resources</English>
+        <French>Ressources</French>
+        <Polish>Surowce</Polish>
+        <German>Ressourcen</German>
+        <Spanish>Recursos</Spanish>
+        <Finnish>Luonnonvarat</Finnish>
+        <Hungarian>Nyersanyagok</Hungarian>
+        <Italian>Risorse</Italian>
+        <Russian>Ресурсы</Russian>
+        <Japanese>資源</Japanese>
+        <Korean>자원</Korean>
+        <ChineseSimp>资源</ChineseSimp>
+        <Portuguese>Recursos</Portuguese>
+        <Brazilian>Recursos</Brazilian>
+        <Czech>Suroviny</Czech>
+        <Catalan>Recursos</Catalan>
+        <Bulgarian>Ресурси</Bulgarian>
+        <Turkish>Kaynaklar</Turkish>
+        <Danish>Ressourcer</Danish>
+        <Greek>Πόροι</Greek>
+        <Ukrainian>Ресурси</Ukrainian>
+        <Arabic>موارد</Arabic>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_CONCEPT_BORDERS</Tag>
+        <English>Borders</English>
+        <French>
+            <Text>Frontières</Text>
+            <Gender>Female</Gender>
+            <Plural>1</Plural>
+        </French>
+        <German>
+            <Text>Grenzen</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </German>
+        <Italian>
+            <Text>Confini</Text>
+            <Gender>Male</Gender>
+            <Plural>1</Plural>
+        </Italian>
+        <Spanish>
+            <Text>Fronteras</Text>
+            <Gender>Female</Gender>
+            <Plural>1</Plural>
+        </Spanish>
+        <Finnish>Rajat</Finnish>
+        <Hungarian>Határok</Hungarian>
+        <Polish>Granice</Polish>
+        <Russian>Границы</Russian>
+        <Japanese>勢力圏</Japanese>
+        <Korean>국경</Korean>
+        <ChineseSimp>国界</ChineseSimp>
+        <Portuguese>
+            <Text>Fronteiras</Text>
+            <Gender>Female</Gender>
+            <Plural>1</Plural>
+        </Portuguese>
+        <Brazilian>Fronteiras</Brazilian>
+        <Czech>Hranice</Czech>
+        <Catalan>Fronteres</Catalan>
+        <Bulgarian>Граници</Bulgarian>
+        <Danish>Grænser</Danish>
+        <Greek>Σύνορα</Greek>
+        <Dutch>Grenzen</Dutch>
+        <Ukrainian>Кордони</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_CONCEPT_BUG_CITY_CYCLE_ARROWS_TEXT</Tag>
+        <English>City Cycle Arrows</English>
+        <Polish>Strzałki Przełáczania Miast</Polish>
+        <French>Flèches de ville</French>
+        <German>Städtepfeile</German>
+        <Spanish>Flechas Circular Ciudad</Spanish>
+        <Italian>Frecce di scorrimento cittadino</Italian>
+        <Japanese>都市巡回矢印</Japanese>
+        <Korean>도시 전환 화살표</Korean>
+        <Brazilian>Setas de Seleção de Cidades</Brazilian>
+        <Portuguese>Setas de Seleção de Cidades</Portuguese>
+        <Czech>Šipky pro přepínání mezi městy</Czech>
+        <Danish>Byskiftnings pile</Danish>
+        <Russian>Цикличная городская стрельба</Russian>
+        <Ukrainian>Стрілки для перемикання між містами</Ukrainian>
+        <Turkish>Şehir Döngüsü Okları</Turkish>
+        <ChineseSimp>城市循环箭头</ChineseSimp>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_CONCEPT_BUG_CULTURAL_AND_GREAT_PERSON_TURNS_TEXT</Tag>
+        <English>Cultural and Great Person Turns</English>
+        <Polish>Iloäâ tur dla Kultury i Wielkich Ludzi</Polish>
+        <French>Tours de culture et personnages illustres</French>
+        <Korean>도시의 문화/위인 턴수</Korean>
+        <Spanish>Turn de cultural y gran persona</Spanish>
+        <Brazilian>Turnos de Cultura e Grandes Pessoas</Brazilian>
+        <German>Runden der Kultur und Großer Persönlichkeiten</German>
+        <Portuguese>Turnos de Cultura e Grandes Pessoas</Portuguese>
+        <Czech>Kola kultury a velkých osobností</Czech>
+        <Danish>Kulturelle og fantastiske personer tæller </Danish>
+        <Russian>Шаги культуры и великих людей</Russian>
+        <Ukrainian>Ходи до культурного розширення та появи Великої людини</Ukrainian>
+        <ChineseSimp>文化提升和伟人出现提示</ChineseSimp>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_CONCEPT_BUG_GREAT_PERSON_PROGRESS_BAR_TEXT</Tag>
+        <English>Great General Progress Bar</English>
+        <Polish>Pasek Postępu Wielkiego Generała</Polish>
+        <French>Barre de progression des généraux illustres</French>
+        <Korean>위대한 장군 상태바</Korean>
+        <Spanish>Barra de progreso de gran general</Spanish>
+        <Brazilian>Barra de Progresso Grande General</Brazilian>
+        <German>Fortschrittsanzeige des Großen Generals</German>
+        <Italian>Barra di progresso dei Grandi generali</Italian>
+        <Portuguese>Barra de Progresso Grande General</Portuguese>
+        <Czech>Ukazatel postupu výjimečných generálů</Czech>
+        <Danish>Fantastiske Generaler fremskridtbar</Danish>
+        <Russian>Процесс появления Великого Генерала</Russian>
+        <Ukrainian>Прогрес появи Великого генерала</Ukrainian>
+        <ChineseSimp>伟人积累条</ChineseSimp>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_CONCEPT_BUG_GREAT_PERSON_TECH_PREFERENCIES_TEXT</Tag>
+        <English>Great Person Technology Preferences</English>
+        <Polish>Preferencje Technologiczne Wielkich Ludzi</Polish>
+        <French>Préférences technologiques pour personnages illustres</French>
+        <Korean>개선된 위인 기술 발견</Korean>
+        <Spanish>Preferencias tecnologícas de gran personas</Spanish>
+        <Brazilian>Preferências de Tecnologia de Grandes Pessoas</Brazilian>
+        <German>Technologieeinstellungen Großer Persönlichkeiten</German>
+        <Portuguese>Preferências de Tecnologia de Grandes Pessoas</Portuguese>
+        <Czech>Technologická upřednostnění velkých osobností</Czech>
+        <Danish>Fantastiske personers teknologi præferencer</Danish>
+        <Russian>Предпочтение Великого Ученого</Russian>
+        <Italian>Preferenze tecnologiche dei grandi personaggi</Italian>
+        <Ukrainian>Технологічні преференції Великої людини</Ukrainian>
+        <ChineseSimp>伟人科技倾向</ChineseSimp>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_CONCEPT_BUG_IMPROVED_GLANCE_TAB_TEXT</Tag>
+        <English>Improved Glance Tab</English>
+        <French>Onglet d'aperçu amélioré</French>
+        <Polish>Ulepszona Zakładka ?Glance?</Polish>
+        <Spanish>Tab de vista mejorada</Spanish>
+        <Brazilian>Guia de Relance Melhorada</Brazilian>
+        <German>Verbesserter Überblick</German>
+        <Portuguese>Guia de Relance Melhorada</Portuguese>
+        <Danish>Forbedret overbliksfane</Danish>
+        <Czech>Vylepšená záložka Rychlý pohled</Czech>
+        <Russian>Улучшенный обзор закладки</Russian>
+        <Korean>개선된 개관 탭</Korean>
+        <Ukrainian>Покращена вкладка швидкого огляду</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_CONCEPT_BUG_MILITARY_ADVISOR_TEXT</Tag>
+        <English>BUG Military Advisor</English>
+        <Polish>Doradca Wojskowy BUG</Polish>
+        <French>Conseiller militaire BUG</French>
+        <German>BUG Militärberater</German>
+        <Spanish>BUG Consejero Militar</Spanish>
+        <Italian>Evoluto</Italian>
+        <Japanese>BUG軍事担当相</Japanese>
+        <Korean>BUG 군사 자문관</Korean>
+        <Brazilian>Conselheiro Militar BUG</Brazilian>
+        <Portuguese>Conselheiro Militar BUG</Portuguese>
+        <Czech>BUG vojenský poradce</Czech>
+        <Danish>BUG militærrådgiver</Danish>
+        <Russian>BUG военного советника</Russian>
+        <Turkish>BUG askeri Danışman</Turkish>
+        <Ukrainian>Військовий радник BUG</Ukrainian>
+        <ChineseSimp>BUG军事顾问</ChineseSimp>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_CONCEPT_BUG_NOT_JUST_ANOTHER_GAME_CLOCK_TEXT</Tag>
+        <English>Not Just Another Game Clock</English>
+        <French>Pas seulement une nouvelle horloge</French>
+        <Spanish>No es sólo una otra reloj de juego</Spanish>
+        <Brazilian>Não Apenas mais um Relógio do Jogo</Brazilian>
+        <Portuguese>Não Apenas mais um Relógio do Jogo</Portuguese>
+        <Czech>Nejen další herní hodiny</Czech>
+        <Danish>"Ikke bare et anden spilleur"</Danish>
+        <Russian>Дополнительные игровые часы</Russian>
+        <Korean>단순한 게임 시계가 아닙니다</Korean>
+        <German>Nicht bloß eine weitere In-Game Uhr</German>
+        <Ukrainian>Не просто ще один ігровий годинник</Ukrainian>
+        <ChineseSimp>不只是另一个游戏时钟</ChineseSimp>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_CONCEPT_BUG_OVERLAY_TEXT</Tag>
+        <English>Strategy Overlay</English>
+        <French>Affichage stratégique</French>
+        <Polish>Warstwa Strategiczna</Polish>
+        <German>Strategie-Overlay</German>
+        <Spanish>Nivel Estratégico</Spanish>
+        <Italian>Livello strategico</Italian>
+        <Brazilian>Estratégia de Sobreposição </Brazilian>
+        <Portuguese>Estratégia de Sobreposição </Portuguese>
+        <Czech>Strategická vrstva</Czech>
+        <Danish>Strategioverlag</Danish>
+        <Russian>Программирование стратегии</Russian>
+        <Korean>전략 오버레이</Korean>
+        <Ukrainian>Стратегічний шар</Ukrainian>
+        <ChineseSimp>战略总览</ChineseSimp>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_CONCEPT_BUG_RAW_YIELDS_TEXT</Tag>
+        <English>Raw Yields</English>
+        <Polish>Surowce Pól</Polish>
+        <French>Rendements bruts</French>
+        <German>Anzeige der Roherträge</German>
+        <Spanish>Rendimientos en Bruto</Spanish>
+        <Italian>Rendite lorde</Italian>
+        <Russian>"Сырое" производство</Russian>
+        <Japanese>基礎産出量</Japanese>
+        <Korean>순 생산량</Korean>
+        <Brazilian>Rendimentos Brutos</Brazilian>
+        <Czech>Hrubé výnosy</Czech>
+        <Portuguese>Rendimentos Brutos</Portuguese>
+        <Danish>Rå udbytte</Danish>
+        <Finnish>Raa'at sadot</Finnish>
+        <Ukrainian>Необроблена врожайність</Ukrainian>
+        <Turkish>Ham Verim</Turkish>
+        <ChineseSimp>原始产出</ChineseSimp>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_CONCEPT_BUG_REMINDERS_TEXT</Tag>
+        <English>Reminders</English>
+        <Polish>Przypomnienia</Polish>
+        <French>Rappels</French>
+        <Korean>알림 관리자</Korean>
+        <Spanish>Recordatorios</Spanish>
+        <Brazilian>Lembretes</Brazilian>
+        <German>Erinnerungen</German>
+        <Portuguese>Lembretes</Portuguese>
+        <Czech>Připomínky</Czech>
+        <Danish>Påmindelser</Danish>
+        <Russian>Напоминания</Russian>
+        <Italian>Promemoria</Italian>
+        <Dutch>Herinneringen</Dutch>
+        <Ukrainian>Нагадування</Ukrainian>
+        <ChineseSimp>提醒者</ChineseSimp>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_CONCEPT_BUG_WHIP_ASSISTANT_TEXT</Tag>
+        <English>Whip Assistant</English>
+        <Polish>Asystent Przyspieszania</Polish>
+        <French>Adjoint maître-esclave</French>
+        <Korean>긴급생산 도우미</Korean>
+        <Spanish>Asistente de látigo</Spanish>
+        <Brazilian>Assistente de Chicote</Brazilian>
+        <Portuguese>Assistente de Chicote</Portuguese>
+        <Czech>Pomocník s bičováním</Czech>
+        <Danish>'Pisk assistent'</Danish>
+        <Russian>Помощник</Russian>
+        <German>Abholzungsberater</German>
+        <Ukrainian>Помічник по жорстокому ставленню</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_CONCEPT_BUILDINGS</Tag>
+        <English>Buildings</English>
+        <French>
+            <Text>Bâtiments</Text>
+            <Gender>Male</Gender>
+            <Plural>1</Plural>
+        </French>
+        <German>
+            <Text>Gebäude</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </German>
+        <Italian>
+            <Text>Edifici</Text>
+            <Gender>Male</Gender>
+            <Plural>1</Plural>
+        </Italian>
+        <Spanish>
+            <Text>Edificios</Text>
+            <Gender>Male</Gender>
+            <Plural>1</Plural>
+        </Spanish>
+        <Finnish>Rakennukset</Finnish>
+        <Hungarian>Épületek</Hungarian>
+        <Polish>Budynki</Polish>
+        <Russian>Постройки</Russian>
+        <Japanese>建造物</Japanese>
+        <Korean>건물</Korean>
+        <ChineseSimp>建筑</ChineseSimp>
+        <Portuguese>
+            <Text>Edifícios</Text>
+            <Gender>Male</Gender>
+            <Plural>1</Plural>
+        </Portuguese>
+        <Brazilian>Edifícios</Brazilian>
+        <Czech>Budovy</Czech>
+        <Catalan>Edificis</Catalan>
+        <Turkish>Binalar</Turkish>
+        <Danish>Bygninger</Danish>
+        <Greek>Κτήρια</Greek>
+        <Dutch>Gebouwen</Dutch>
+        <Ukrainian>Будівлі</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_CONCEPT_CASTLE_IMPROVEMENTS_TEXT</Tag>
+        <English>Castle Improvements</English>
+        <French>Aménagements du château</French>
+        <Polish>Ulepszenia Zamku</Polish>
+        <Korean>성 효과 개선</Korean>
+        <Spanish>Mejoras de castillo</Spanish>
+        <Brazilian>Melhorias do Castelo</Brazilian>
+        <German>Burgenverbesserungen</German>
+        <Czech>Vylepšení hradu</Czech>
+        <Italian>Miglioramenti del castello</Italian>
+        <Portuguese>Melhorias do Castelo</Portuguese>
+        <Danish>Slotsforbedringer</Danish>
+        <Russian>Замковые улучшения</Russian>
+        <Dutch>Kasteelverbeteringen</Dutch>
+        <Ukrainian>Покращення замку</Ukrainian>
+        <ChineseSimp>城堡改进设施</ChineseSimp>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_CONCEPT_CHANGECIV_TEXT</Tag>
+        <English>Civ Changer</English>
+        <French>Changer de civ.</French>
+        <German>Civ-Wechsler</German>
+        <Italian>Cambia civiltà</Italian>
+        <Polish>Zmiana cywilizacji</Polish>
+        <Russian>Смена цивилизации</Russian>
+        <Korean>문명 변경</Korean>
+        <Spanish>Cambiador de Civ</Spanish>
+        <Brazilian>Alternador de Civilizações</Brazilian>
+        <Portuguese>Alternador de Civilizações</Portuguese>
+        <Czech>Přepínač civilizací</Czech>
+        <Danish>CIV skifter</Danish>
+        <Ukrainian>Перемикання між цивілізаціями</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_CONCEPT_CITIES</Tag>
+        <English>Cities</English>
+        <French>
+            <Text>Villes</Text>
+            <Gender>Female</Gender>
+            <Plural>1</Plural>
+        </French>
+        <German>
+            <Text>Städte</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </German>
+        <Italian>
+            <Text>Città</Text>
+            <Gender>Female</Gender>
+            <Plural>1</Plural>
+        </Italian>
+        <Spanish>
+            <Text>Ciudades</Text>
+            <Gender>Female</Gender>
+            <Plural>1</Plural>
+        </Spanish>
+        <Finnish>Kaupungit</Finnish>
+        <Hungarian>Városok</Hungarian>
+        <Polish>Miasta</Polish>
+        <Russian>Города</Russian>
+        <Japanese>都市</Japanese>
+        <Korean>도시</Korean>
+        <ChineseSimp>城市</ChineseSimp>
+        <Portuguese>
+            <Text>Cidades</Text>
+            <Gender>Female</Gender>
+            <Plural>1</Plural>
+        </Portuguese>
+        <Brazilian>Cidades</Brazilian>
+        <Czech>Města</Czech>
+        <Greek>Πόλεις</Greek>
+        <Catalan>Ciutats</Catalan>
+        <Danish>Byer</Danish>
+        <Turkish>Şehirler</Turkish>
+        <Dutch>Steden</Dutch>
+        <Ukrainian>Міста</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_CONCEPT_CITY_NETWORK</Tag>
+        <English>City Network</English>
+        <French>
+            <Text>Réseau urbain</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </French>
+        <German>
+            <Text>Städtenetz</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </German>
+        <Italian>
+            <Text>Rete cittadina</Text>
+            <Gender>Female</Gender>
+            <Plural>0</Plural>
+        </Italian>
+        <Spanish>
+            <Text>Red de ciudades</Text>
+            <Gender>Female</Gender>
+            <Plural>0</Plural>
+        </Spanish>
+        <Finnish>Kaupunkiverkko</Finnish>
+        <Hungarian>Városhálózat</Hungarian>
+        <Polish>Sieâ miast</Polish>
+        <Russian>Сеть городов</Russian>
+        <Japanese>都市網</Japanese>
+        <Korean>도시 연결망</Korean>
+        <ChineseSimp>城市网络</ChineseSimp>
+        <Portuguese>
+            <Text>Rede Urbana</Text>
+            <Gender>Female</Gender>
+            <Plural>0</Plural>
+        </Portuguese>
+        <Brazilian>Rede Urbana</Brazilian>
+        <Catalan>Xarxa de ciutats</Catalan>
+        <Czech>Síť měst</Czech>
+        <Danish>Bynetværk</Danish>
+        <Dutch>Stadsnetwerk</Dutch>
+        <Ukrainian>Міська мережа</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_CONCEPT_CITY_TILES</Tag>
+        <English>City's Tiles (%d1)</English>
+        <French>Cases de la ville (%d1)</French>
+        <German>Geländefelder: %d1</German>
+        <Italian>Caselle della città (%d1)</Italian>
+        <Spanish>C. de la ciudad (%d1)</Spanish>
+        <Polish>Pola Miasta (%d1)</Polish>
+        <Japanese>都市タイル (%d1)</Japanese>
+        <Korean>도시 타일 (%d1)</Korean>
+        <Brazilian>Terrenos da Cidade (%d1)</Brazilian>
+        <Portuguese>Terrenos da Cidade (%d1)</Portuguese>
+        <Czech>Městská pole (%d1)</Czech>
+        <Danish>Byens felter (%d1)</Danish>
+        <Russian>Городские клетки (%d1)</Russian>
+        <Ukrainian>Міські клітини (%d1)</Ukrainian>
+        <ChineseSimp>城市地格 (%d1)</ChineseSimp>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_CONCEPT_CITYSCREEN_SPECIAL</Tag>
+        <English>Special</English>
+        <French>Spécial</French>
+        <Italian>Speciali</Italian>
+        <Polish>Specjalne</Polish>
+        <Spanish>Especial</Spanish>
+        <Brazilian>Especial</Brazilian>
+        <German>Spezial</German>
+        <Portuguese>Especial</Portuguese>
+        <Czech>Zvláštní</Czech>
+        <Danish>Specielle</Danish>
+        <Russian>Специальные</Russian>
+        <Korean>특수</Korean>
+        <Dutch>Speciaal</Dutch>
+        <Ukrainian>Особливості</Ukrainian>
+        <ChineseSimp>特别的</ChineseSimp>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_CONCEPT_CITYSCREEN_WONDERS</Tag>
+        <English>Wonders</English>
+        <French>Merveilles</French>
+        <Italian>Meraviglie</Italian>
+        <Polish>Cuda</Polish>
+        <German>Weltwunder</German>
+        <Spanish>Maravillas</Spanish>
+        <Finnish>Ihmeet</Finnish>
+        <Hungarian>Csodák</Hungarian>
+        <Russian>Чудеса</Russian>
+        <Japanese>文化遺産</Japanese>
+        <Korean>불가사의</Korean>
+        <ChineseSimp>奇观</ChineseSimp>
+        <Portuguese>Maravilhas</Portuguese>
+        <Brazilian>Maravilhas</Brazilian>
+        <Czech>Divy</Czech>
+        <Catalan>Meravelles</Catalan>
+        <Danish>Vidundere</Danish>
+        <Greek>Θαύματα</Greek>
+        <Turkish>Harikalar</Turkish>
+        <Dutch>Wonderen</Dutch>
+        <Ukrainian>Дива</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_CONCEPT_CIVICS</Tag>
+        <English>Civics</English>
+        <French>
+            <Text>Doctrine</Text>
+            <Gender>Female</Gender>
+            <Plural>0</Plural>
+        </French>
+        <German>
+            <Text>Staatsformen</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </German>
+        <Italian>
+            <Text>Forme di governo</Text>
+            <Gender>Male</Gender>
+            <Plural>1</Plural>
+        </Italian>
+        <Spanish>
+            <Text>Principios</Text>
+            <Gender>Male</Gender>
+            <Plural>1</Plural>
+        </Spanish>
+        <Finnish>Valtiomuodot</Finnish>
+        <Hungarian>Civ-viszonyok</Hungarian>
+        <Polish>Doktryny</Polish>
+        <Russian>Институты власти</Russian>
+        <Japanese>社会制度</Japanese>
+        <Korean>사회제도</Korean>
+        <ChineseSimp>内政法令</ChineseSimp>
+        <Czech>Zřízení</Czech>
+        <Portuguese>
+            <Text>Opções Cívicas</Text>
+            <Gender>Female</Gender>
+            <Plural>1</Plural>
+        </Portuguese>
+        <Brazilian>Opções Cívicas</Brazilian>
+        <Catalan>Principis</Catalan>
+        <Turkish>Vatandaslik bilgisi</Turkish>
+        <Danish>Doctrin</Danish>
+        <Ukrainian>Інститути влади</Ukrainian>
+        <Arabic>الحضارات</Arabic>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_CONCEPT_COLONIES</Tag>
+        <English>Colonies</English>
+        <German>
+            <Text>Kolonien</Text>
+            <Gender>Female</Gender>
+            <Plural>0</Plural>
+        </German>
+        <Italian>
+            <Text>Colonie</Text>
+            <Gender>Female</Gender>
+            <Plural>1</Plural>
+        </Italian>
+        <Spanish>
+            <Text>Colonias</Text>
+            <Gender>Female</Gender>
+            <Plural>1</Plural>
+        </Spanish>
+        <Finnish>Siirtomaat</Finnish>
+        <Hungarian>Kolóniák</Hungarian>
+        <Polish>Kolonie</Polish>
+        <Russian>Колонии</Russian>
+        <Japanese>植民地</Japanese>
+        <Korean>식민지</Korean>
+        <ChineseSimp>殖民地</ChineseSimp>
+        <Czech>Kolonie</Czech>
+        <Brazilian>Colônias</Brazilian>
+        <Portuguese>Colónias</Portuguese>
+        <Danish>Kolonier</Danish>
+        <Greek>Αποικίες</Greek>
+        <Dutch>Koloniën</Dutch>
+        <Ukrainian>Колонії</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_CONCEPT_COMBAT</Tag>
+        <English>Combat</English>
+        <German>
+            <Text>Kampf</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </German>
+        <Italian>
+            <Text>Combattimento</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Italian>
+        <Spanish>
+            <Text>Combate</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Spanish>
+        <Finnish>Taistelu</Finnish>
+        <Hungarian>Ütközet</Hungarian>
+        <Polish>Walka</Polish>
+        <Russian>Битва</Russian>
+        <Japanese>戦闘</Japanese>
+        <Korean>전투</Korean>
+        <ChineseSimp>战斗</ChineseSimp>
+        <Portuguese>
+            <Text>Combate</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Portuguese>
+        <Brazilian>Combate</Brazilian>
+        <Arabic>معركة</Arabic>
+        <Czech>Boj</Czech>
+        <Danish>Kamp</Danish>
+        <Greek>Μάχη</Greek>
+        <Turkish>Savaş</Turkish>
+        <Ukrainian>Бій</Ukrainian>
+        <Dutch>Gevecht</Dutch>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_CONCEPT_COMMERCE</Tag>
+        <English>Commerce</English>
+        <German>
+            <Text>Wirtschaft</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </German>
+        <Italian>
+            <Text>Commercio</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Italian>
+        <Spanish>
+            <Text>Comercio</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Spanish>
+        <Finnish>Valtiovarat</Finnish>
+        <Hungarian>Kereskedelem</Hungarian>
+        <Polish>Handel</Polish>
+        <Russian>Коммерция</Russian>
+        <Japanese>商業</Japanese>
+        <Korean>상업</Korean>
+        <ChineseSimp>商业</ChineseSimp>
+        <Portuguese>
+            <Text>Comércio</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Portuguese>
+        <Brazilian>Comércio</Brazilian>
+        <Catalan>Comerç</Catalan>
+        <Czech>Komerce</Czech>
+        <Danish>Handel</Danish>
+        <Greek>Εμπόριο</Greek>
+        <Turkish>Ticaret</Turkish>
+        <Ukrainian>Економіка</Ukrainian>
+        <Dutch>Commercie</Dutch>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_CONCEPT_CORPORATIONS</Tag>
+        <English>Corporations</English>
+        <French>
+            <Text>Sociétés commerciales</Text>
+            <Gender>Female</Gender>
+            <Plural>1</Plural>
+        </French>
+        <German>
+            <Text>Kapitalgesellschaften</Text>
+            <Gender>Female</Gender>
+            <Plural>0</Plural>
+        </German>
+        <Italian>
+            <Text>Corporazioni</Text>
+            <Gender>Female</Gender>
+            <Plural>1</Plural>
+        </Italian>
+        <Spanish>
+            <Text>Corporaciones</Text>
+            <Gender>Female</Gender>
+            <Plural>1</Plural>
+        </Spanish>
+        <Finnish>Korporaatiot</Finnish>
+        <Hungarian>Vállalatok</Hungarian>
+        <Polish>Korporacje</Polish>
+        <Russian>Корпорации</Russian>
+        <Japanese>企業</Japanese>
+        <Korean>주식회사</Korean>
+        <ChineseSimp>商业公司</ChineseSimp>
+        <Czech>Korporace</Czech>
+        <Brazilian>Corporações</Brazilian>
+        <Portuguese>Corporações</Portuguese>
+        <Danish>Selskaber</Danish>
+        <Greek>Επιχειρήσεις</Greek>
+        <Turkish>Şirketler</Turkish>
+        <Ukrainian>Корпорації</Ukrainian>
+        <Dutch>Corporaties</Dutch>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_CONCEPT_CULTURE</Tag>
+        <English>Culture</English>
+        <German>
+            <Text>Kultur</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </German>
+        <Italian>
+            <Text>Cultura</Text>
+            <Gender>Female</Gender>
+            <Plural>0</Plural>
+        </Italian>
+        <Spanish>
+            <Text>Cultura</Text>
+            <Gender>Female</Gender>
+            <Plural>0</Plural>
+        </Spanish>
+        <Finnish>Kulttuuri</Finnish>
+        <Hungarian>Kultúra</Hungarian>
+        <Polish>Kultura</Polish>
+        <Russian>Культура</Russian>
+        <Czech>Kultura</Czech>
+        <Japanese>文化力</Japanese>
+        <Korean>문화</Korean>
+        <ChineseSimp>文化</ChineseSimp>
+        <Danish>Kultur</Danish>
+        <Portuguese>
+            <Text>Cultura</Text>
+            <Gender>Female</Gender>
+            <Plural>0</Plural>
+        </Portuguese>
+        <Brazilian>Cultura</Brazilian>
+        <Greek>Κουλτούρα</Greek>
+        <Arabic>الثقافة</Arabic>
+        <Catalan>Cultura</Catalan>
+        <Bulgarian>Култура</Bulgarian>
+        <Turkish>Kültür</Turkish>
+        <Ukrainian>Культура</Ukrainian>
+        <Dutch>Cultuur</Dutch>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_CONCEPT_DIPLOMACY</Tag>
+        <English>Diplomacy</English>
+        <French>
+            <Text>Diplomatie</Text>
+            <Gender>Female</Gender>
+            <Plural>0</Plural>
+        </French>
+        <German>
+            <Text>Diplomatie</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </German>
+        <Italian>
+            <Text>Diplomazia</Text>
+            <Gender>Female</Gender>
+            <Plural>0</Plural>
+        </Italian>
+        <Spanish>
+            <Text>Diplomacia</Text>
+            <Gender>Female</Gender>
+            <Plural>0</Plural>
+        </Spanish>
+        <Finnish>Diplomatia</Finnish>
+        <Hungarian>Diplomácia</Hungarian>
+        <Polish>Dyplomacja</Polish>
+        <Russian>Дипломатия</Russian>
+        <Japanese>外交</Japanese>
+        <Korean>외교</Korean>
+        <ChineseSimp>外交</ChineseSimp>
+        <Portuguese>
+            <Text>Diplomacia</Text>
+            <Gender>Female</Gender>
+            <Plural>0</Plural>
+        </Portuguese>
+        <Brazilian>Diplomacia</Brazilian>
+        <Czech>Diplomacie</Czech>
+        <Catalan>Diplomàcia</Catalan>
+        <Danish>Diplomati</Danish>
+        <Turkish>Diplomasi</Turkish>
+        <Dutch>Diplomatie</Dutch>
+        <Ukrainian>Дипломатія</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_CONCEPT_DIPLOMACY_TEXT</Tag>
+        <English>Advanced Diplomacy</English>
+        <French>Diplomatie avancée</French>
+        <German>Verbesserte Diplomatie</German>
+        <Polish>Zaawansowana Dyplomacja</Polish>
+        <Korean>진보된 외교</Korean>
+        <Czech>Pokročilá diplomacie</Czech>
+        <Spanish>Diplomacia avanzada</Spanish>
+        <Brazilian>Diplomacia Avançada</Brazilian>
+        <Italian>Diplomazia avanzata</Italian>
+        <Danish>Avanceret diplomati</Danish>
+        <Portuguese>Diplomacia Avançada</Portuguese>
+        <Russian>Расширенная дипломатия</Russian>
+        <Greek>Προηγμένη Διπλωματία.</Greek>
+        <Turkish>Gelişmiş Diplamasi</Turkish>
+        <Dutch>Geavanceerde diplomatie</Dutch>
+        <Ukrainian>Просунута дипломатія</Ukrainian>
+        <ChineseSimp>高级外交</ChineseSimp>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_CONCEPT_DOMESTIC_TRADE</Tag>
+        <English>Domestic Trade</English>
+        <French>Commerce intérieur</French>
+        <German>Binnenhandel</German>
+        <Italian>Commercio interno</Italian>
+        <Spanish>Comercio Doméstico</Spanish>
+        <Finnish>Kotimaan kauppa</Finnish>
+        <Polish>Handel wewnętrzny</Polish>
+        <Japanese>国内交易</Japanese>
+        <Korean>국내 무역</Korean>
+        <Brazilian>Comércio Interno</Brazilian>
+        <Czech>Domácí obchod</Czech>
+        <Portuguese>Comércio Interno</Portuguese>
+        <Danish>Indenrigs handel</Danish>
+        <Russian>Внутренняя торговля</Russian>
+        <ChineseSimp>国内贸易</ChineseSimp>
+        <Turkish>Yerli Ticaret</Turkish>
+        <Ukrainian>Внутрішня торгівля</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_CONCEPT_DRAFT</Tag>
+        <English>Draft</English>
+        <French>
+            <Text>Conscription</Text>
+            <Gender>Female</Gender>
+            <Plural>0</Plural>
+        </French>
+        <German>
+            <Text>Rekrutieren</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </German>
+        <Italian>
+            <Text>Leva</Text>
+            <Gender>Female</Gender>
+            <Plural>0</Plural>
+        </Italian>
+        <Spanish>
+            <Text>Reclut.</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Spanish>
+        <Spanish>
+            <Text>Reclutamiento</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Spanish>
+        <Finnish>Värväys</Finnish>
+        <Hungarian>Sorozás</Hungarian>
+        <Polish>Pobór</Polish>
+        <Russian>Призыв</Russian>
+        <Japanese>徴兵</Japanese>
+        <Korean>징병</Korean>
+        <ChineseSimp>强制征召</ChineseSimp>
+        <Portuguese>
+            <Text>Recrutamento</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Portuguese>
+        <Brazilian>Recrutamento</Brazilian>
+        <Catalan>Reclutament</Catalan>
+        <Czech>Odvádění</Czech>
+        <Dutch>Concept</Dutch>
+        <Ukrainian>Проекти</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_CONCEPT_DYNAMIC_EXPERIENCE_TEXT</Tag>
+        <English>Dynamic XP</English>
+        <French>EXP dynamique</French>
+        <Polish>Dynamiczne XP</Polish>
+        <German>Dynamische XP</German>
+        <Korean>동적 경험치</Korean>
+        <Spanish>Dinámica XP</Spanish>
+        <Brazilian>EXP Dinâmica</Brazilian>
+        <Portuguese>EXP Dinâmica</Portuguese>
+        <Czech>Dynamické zkušenosti</Czech>
+        <Danish>Dynamisk XP</Danish>
+        <Italian>Esperienza dinamica</Italian>
+        <Russian>Динамический опыт юнитов</Russian>
+        <Dutch>Dynamische XP</Dutch>
+        <Ukrainian>Динамічні бали досвіду</Ukrainian>
+        <Turkish>Dinamik XP</Turkish>
+        <ChineseSimp>动态xp</ChineseSimp>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_CONCEPT_EMPLOYED_CITIZENS_TEXT</Tag>
+        <English>Employed Citizens</English>
+        <French>Emploi des citoyens</French>
+        <Polish>Zatrudnij Mieszkańców</Polish>
+        <Korean>시민 고용</Korean>
+        <Spanish>Ciudadanos empleados</Spanish>
+        <Brazilian>Cidadãos Empregados</Brazilian>
+        <German>Bürger mit Arbeit</German>
+        <Italian>Cittadini occupati</Italian>
+        <Portuguese>Cidadãos Empregados</Portuguese>
+        <Czech>Zaměstnaní obyvatelé</Czech>
+        <Danish>Beskæftigede borgere</Danish>
+        <Russian>Работающие граждане</Russian>
+        <Finnish>Työllistetyt kansalaiset</Finnish>
+        <Dutch>Burgers in dienst</Dutch>
+        <Ukrainian>Зайняті громадяни</Ukrainian>
+        <ChineseSimp>需要市民</ChineseSimp>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_CONCEPT_ENHANCED_TECH_CONQUEST_TEXT</Tag>
+        <English>Enhanced Tech Conquest</English>
+        <French>Conquête de technologies améliorée</French>
+        <Polish>Rozszerzony Podbój Technologii</Polish>
+        <Japanese>高められた征服時の技術</Japanese>
+        <Korean>향상된 기술 정복</Korean>
+        <Spanish>Conquista de tecnología mejorada</Spanish>
+        <Brazilian>Conquista de Tecnologia Avançada</Brazilian>
+        <German>Verbesserte Technologieeroberung</German>
+        <Portuguese>Conquista de Tecnologia Avançada</Portuguese>
+        <Czech>Vylepšené dobývání technologií</Czech>
+        <Danish>Forbedret Tek erobring</Danish>
+        <Russian>Захват лучших технологий</Russian>
+        <Ukrainian>Технології через завоювання</Ukrainian>
+        <ChineseSimp>高级科技获取</ChineseSimp>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_CONCEPT_ETHNIC_CITYSTYLES_TEXT</Tag>
+        <English>Ethnic Citystyles</English>
+        <French>Styles de villes ethniques</French>
+        <Polish>Etniczne Style Miast</Polish>
+        <Russian>Этнический стиль городов </Russian>
+        <Japanese>民族の都市様式</Japanese>
+        <Spanish>Estilos étnicos de ciudades </Spanish>
+        <Brazilian>Estilo Étnico de Cidades</Brazilian>
+        <German>Etnische Stadtstile</German>
+        <Italian>Stili cittadini in base all'etnia</Italian>
+        <Portuguese>Estilo Étnico de Cidades</Portuguese>
+        <Czech>Etnické styly měst</Czech>
+        <Danish>Etnisk Bystil</Danish>
+        <Korean>민족별 도시스타일</Korean>
+        <Ukrainian>Етнічні стилі міст</Ukrainian>
+        <ChineseSimp>种族城市风格</ChineseSimp>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_CONCEPT_EVENTS</Tag>
+        <English>Events</English>
+        <French>
+            <Text>Évènements</Text>
+            <Gender>Male</Gender>
+            <Plural>1</Plural>
+        </French>
+        <German>
+            <Text>Ereignisse</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </German>
+        <Italian>
+            <Text>Eventi</Text>
+            <Gender>Male</Gender>
+            <Plural>1</Plural>
+        </Italian>
+        <Spanish>
+            <Text>Sucesos</Text>
+            <Gender>Male</Gender>
+            <Plural>1</Plural>
+        </Spanish>
+        <Hungarian>Események</Hungarian>
+        <Polish>Zdarzenia losowe</Polish>
+        <French>
+            <Text>Évènements</Text>
+            <Gender>Male</Gender>
+            <Plural>1</Plural>
+        </French>
+        <Russian>События</Russian>
+        <Japanese>イベント</Japanese>
+        <Korean>이벤트</Korean>
+        <ChineseSimp>事件</ChineseSimp>
+        <Czech>Události</Czech>
+        <Brazilian>Eventos</Brazilian>
+        <Portuguese>Eventos</Portuguese>
+        <Turkish>Etkinlikler</Turkish>
+        <Danish>Begivenheder</Danish>
+        <Dutch>Evenementen</Dutch>
+        <Ukrainian>Події</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_CONCEPT_EXPLORATION</Tag>
+        <English>Exploration</English>
+        <German>
+            <Text>Erkundung</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </German>
+        <Italian>
+            <Text>Esplorazione</Text>
+            <Gender>Female</Gender>
+            <Plural>0</Plural>
+        </Italian>
+        <Spanish>
+            <Text>Exploración</Text>
+            <Gender>Female</Gender>
+            <Plural>0</Plural>
+        </Spanish>
+        <Finnish>Tutkimusmatkailu</Finnish>
+        <Hungarian>Felfedezés</Hungarian>
+        <Polish>Odkrycia</Polish>
+        <Russian>Исследование</Russian>
+        <Japanese>探検</Japanese>
+        <Korean>탐험</Korean>
+        <ChineseSimp>探索</ChineseSimp>
+        <Portuguese>
+            <Text>Exploração</Text>
+            <Gender>Female</Gender>
+            <Plural>0</Plural>
+        </Portuguese>
+        <Brazilian>Exploração</Brazilian>
+        <Czech>Průzkum</Czech>
+        <Catalan>Exploració</Catalan>
+        <Danish>Opdagelse</Danish>
+        <Turkish>Keşif</Turkish>
+        <Dutch>Ontdekking</Dutch>
+        <Ukrainian>Розвідка</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_CONCEPT_FENGAGE_TEXT</Tag>
+        <English>Fighter Engagement</English>
+        <French>Engagement aérien</French>
+        <German>Jägereinsatz</German>
+        <Italian>Ingaggio</Italian>
+        <Polish>Angaëowanie myäliwców</Polish>
+        <Spanish>Lucha de Cazas</Spanish>
+        <Russian>Преследование</Russian>
+        <Korean>전투기 교전</Korean>
+        <Brazilian>Engajamento</Brazilian>
+        <Czech>Stíhací útok</Czech>
+        <Portuguese>Engajamento</Portuguese>
+        <Danish>Jæger kamphandlinger</Danish>
+        <ChineseSimp>战斗合作</ChineseSimp>
+        <Ukrainian>Завдання винищувачів</Ukrainian>
+        <Turkish>Savaşçı Katılımı</Turkish>
+        <Hungarian>Vadászgép harc</Hungarian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_CONCEPT_FIXED_BORDERS_TEXT</Tag>
+        <English>Fixed Borders</English>
+        <French>Frontières fixes</French>
+        <German>Fixierte Grenzen</German>
+        <Polish>Stałe Granice</Polish>
+        <Korean>국경 고정</Korean>
+        <Spanish>Fronteras fijas</Spanish>
+        <Brazilian>Fronteiras Fixas</Brazilian>
+        <Portuguese>Fronteiras Fixas</Portuguese>
+        <Czech>Pevné hranice</Czech>
+        <Danish>Faste grænser</Danish>
+        <Russian>Фиксированные границы</Russian>
+        <Dutch>Vaststaande grenzen</Dutch>
+        <Ukrainian>Фіксовані кордони</Ukrainian>
+        <Italian>Confini bloccati</Italian>
+        <ChineseSimp>固定边界</ChineseSimp>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_CONCEPT_FLANK_ATTACK</Tag>
+        <English>Improved Siege Combat</English>
+        <French>
+            <Text>Techniques de siège avancées</Text>
+            <Gender>Female</Gender>
+            <Plural>1</Plural>
+        </French>
+        <German>
+            <Text>Fortgeschrittener Belagerungskampf</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </German>
+        <Italian>
+            <Text>Combattimento d'assedio migliorato</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Italian>
+        <Spanish>
+            <Text>Combate de asedio mejorado</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Spanish>
+        <Hungarian>Továbbfejlesztett ostrom harcászat</Hungarian>
+        <Polish>Ulepszona walka oblęënicza</Polish>
+        <Russian>Улучшенная осадная тактика</Russian>
+        <Japanese>改善された攻城戦</Japanese>
+        <Korean>개량된 공성 전투</Korean>
+        <ChineseSimp>攻城战的改进</ChineseSimp>
+        <Brazilian>Combate de Cerco Melhorado </Brazilian>
+        <Portuguese>Combate de Cerco Melhorado </Portuguese>
+        <Czech>Vylepšený obléhací boj</Czech>
+        <Danish>Forbedret belejringskamp</Danish>
+        <Ukrainian>Покращені облоги</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_CONCEPT_FOOD</Tag>
+        <English>Food</English>
+        <French>
+            <Text>Nourriture</Text>
+            <Gender>Female</Gender>
+            <Plural>0</Plural>
+        </French>
+        <German>
+            <Text>Nahrung</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </German>
+        <Italian>
+            <Text>Cibo</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Italian>
+        <Spanish>
+            <Text>Alimentos</Text>
+            <Gender>Male</Gender>
+            <Plural>1</Plural>
+        </Spanish>
+        <Finnish>Ruoka</Finnish>
+        <Hungarian>Élelem</Hungarian>
+        <Polish>Ëywnoäâ</Polish>
+        <Russian>Продовольствие</Russian>
+        <Japanese>食料</Japanese>
+        <Korean>식량</Korean>
+        <ChineseSimp>食物</ChineseSimp>
+        <Portuguese>
+            <Text>Alimentos</Text>
+            <Gender>Male</Gender>
+            <Plural>1</Plural>
+        </Portuguese>
+        <Brazilian>Alimentos</Brazilian>
+        <Catalan>Aliments</Catalan>
+        <Czech>Jídlo</Czech>
+        <Danish>Mad</Danish>
+        <Turkish>Yiyecek</Turkish>
+        <Dutch>Voedsel</Dutch>
+        <Ukrainian>Продовольство</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_CONCEPT_FOREIGN_TRADE</Tag>
+        <English>Foreign Trade</English>
+        <French>Commerce extérieur</French>
+        <German>Außenhandel</German>
+        <Italian>Commercio estero</Italian>
+        <Spanish>Comercio Exterior</Spanish>
+        <Finnish>Ulkomaan kauppa</Finnish>
+        <Polish>Handel Zagraniczny</Polish>
+        <Hungarian>Külkereskedelem</Hungarian>
+        <Russian>Иноземная торговля</Russian>
+        <Japanese>対外交易</Japanese>
+        <Korean>대외 무역</Korean>
+        <ChineseSimp>国际贸易</ChineseSimp>
+        <Czech>Zahraniční obchod</Czech>
+        <Brazilian>Comércio Exterior</Brazilian>
+        <Portuguese>Comércio Exterior</Portuguese>
+        <Danish>Udenrigshandel</Danish>
+        <Turkish>Yabancı Ticareti</Turkish>
+        <Dutch>Buitenlandse handel</Dutch>
+        <Ukrainian>Закордонна торгівля</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_CONCEPT_FORT</Tag>
+        <English>Updated Forts</English>
+        <French>Forts mis à jour</French>
+        <German>Verbesserte Festungen</German>
+        <Italian>Forti migliorati</Italian>
+        <Spanish>Fuertes actualizados</Spanish>
+        <Hungarian>Modernizált erõdök</Hungarian>
+        <Polish>Ulepszenie fortyfikacji</Polish>
+        <Russian>Улучшенные форты</Russian>
+        <Japanese>強化された要塞</Japanese>
+        <Korean>갱신된 요새</Korean>
+        <ChineseSimp>要塞的改进</ChineseSimp>
+        <Brazilian>Fortes Atualizados</Brazilian>
+        <Portuguese>Fortes Atualizados</Portuguese>
+        <Czech>Vylepšené pevnosti</Czech>
+        <Danish>Opdaterede befæstninger</Danish>
+        <Dutch>Geüpdatete forten</Dutch>
+        <Ukrainian>Покращені форти</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_CONCEPT_GOLDEN_AGE</Tag>
+        <English>Golden Age</English>
+        <French>
+            <Text>Age d'or</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </French>
+        <German>
+            <Text>Goldenes Zeitalter</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </German>
+        <Italian>
+            <Text>Età dell'oro</Text>
+            <Gender>Female</Gender>
+            <Plural>0</Plural>
+        </Italian>
+        <Spanish>
+            <Text>Edad de oro</Text>
+            <Gender>Female</Gender>
+            <Plural>0</Plural>
+        </Spanish>
+        <Finnish>Kulta-aika</Finnish>
+        <Hungarian>Aranykor</Hungarian>
+        <Polish>Złoty Wiek</Polish>
+        <Russian>Золотой Век</Russian>
+        <Japanese>黄金時代</Japanese>
+        <Korean>황금기</Korean>
+        <ChineseSimp>黄金时代</ChineseSimp>
+        <Portuguese>
+            <Text>Era Dourada</Text>
+            <Gender>Female</Gender>
+            <Plural>0</Plural>
+        </Portuguese>
+        <Brazilian>Era Dourada</Brazilian>
+        <Czech>Zlatý věk</Czech>
+        <Arabic>العصر الذهبي</Arabic>
+        <Catalan>Edat daurada</Catalan>
+        <Danish>Guldalder</Danish>
+        <Greek>Χρυσός Αιώνας</Greek>
+        <Turkish>Altın Çap</Turkish>
+        <Ukrainian>Золотий вік</Ukrainian>
+        <Dutch>Gouden Eeuw</Dutch>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_CONCEPT_GREAT_COMMANDERS_TEXT</Tag>
+        <English>Great Commanders</English>
+        <French>Commandants illustres</French>
+        <German>Große Anführer</German>
+        <Polish>Wielcy Dowódcy</Polish>
+        <Korean>위대한 지휘관</Korean>
+        <Spanish>Grandes comandantes</Spanish>
+        <Brazilian>Grandes Comandantes</Brazilian>
+        <Greek>Μεγάλοι Διοικητές</Greek>
+        <Italian>Grandi comandanti</Italian>
+        <Portuguese>Grandes Comandantes</Portuguese>
+        <Czech>Velcí velitelé</Czech>
+        <Danish>Fantastiske kommandører</Danish>
+        <Russian>Великие полководцы</Russian>
+        <Turkish>Büyük Komutanlar</Turkish>
+        <Ukrainian>Великі воєначальники</Ukrainian>
+        <ChineseSimp>大指挥官</ChineseSimp>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_CONCEPT_GREAT_GENERALS</Tag>
+        <English>Great Generals</English>
+        <French>Généraux illustres</French>
+        <German>Große Generäle</German>
+        <Italian>Grandi generali</Italian>
+        <Spanish>Los grandes generales</Spanish>
+        <Finnish>Suurkenraalit</Finnish>
+        <Hungarian>Nagy hadvezérek</Hungarian>
+        <Polish>Wielki Generał</Polish>
+        <Russian>Великие Генералы</Russian>
+        <Japanese>大将軍</Japanese>
+        <Korean>위대한 장군</Korean>
+        <ChineseSimp>大军事家</ChineseSimp>
+        <Brazilian>Grandes Generais</Brazilian>
+        <Portuguese>Grandes Generais</Portuguese>
+        <Czech>Výjimeční generálové</Czech>
+        <Danish>Fantastiske Generaler</Danish>
+        <Greek>Μεγάλοι Στρατηγοί</Greek>
+        <Ukrainian>Великі генерали</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_CONCEPT_GREAT_PEOPLE</Tag>
+        <English>Great People</English>
+        <French>
+            <Text>Personnages illustres</Text>
+            <Gender>Male</Gender>
+            <Plural>1</Plural>
+        </French>
+        <German>
+            <Text>Große Persönlichkeiten</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </German>
+        <Italian>
+            <Text>Grandi personaggi</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Italian>
+        <Spanish>
+            <Text>Grandes personajes</Text>
+            <Gender>Male</Gender>
+            <Plural>1</Plural>
+        </Spanish>
+        <Finnish>Suurmiehet</Finnish>
+        <Hungarian>A Haza Nagyjai</Hungarian>
+        <Polish>Wielcy Ludzie</Polish>
+        <Russian>Великие Люди</Russian>
+        <Japanese>偉人</Japanese>
+        <Korean>위인</Korean>
+        <ChineseSimp>历史伟人</ChineseSimp>
+        <Portuguese>
+            <Text>Grandes Pessoas</Text>
+            <Gender>Male</Gender>
+            <Plural>1</Plural>
+        </Portuguese>
+        <Brazilian>Grandes Pessoas</Brazilian>
+        <Catalan>Grans personatges</Catalan>
+        <Czech>Velké osobnosti</Czech>
+        <Danish>Fantastisk personer</Danish>
+        <Turkish>Büyük İnsanlar</Turkish>
+        <Ukrainian>Великі люди</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_CONCEPT_GREAT_SPY</Tag>
+        <English>Great Spy / Spy Specialist</English>
+        <French>
+            <Text>Espion illustre / Spécialiste de l'espionnage:Espions illustres / Spécialistes de l'espionnages</Text>
+            <Gender>Male</Gender>
+            <Plural>0:1</Plural>
+        </French>
+        <German>
+            <Text>Großer Spion/Spion-Spezialist</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </German>
+        <Italian>
+            <Text>Grande spia / Spia specialista</Text>
+            <Gender>Female</Gender>
+            <Plural>0</Plural>
+        </Italian>
+        <Spanish>
+            <Text>Gran espía/espía especialista</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Spanish>
+        <Hungarian>Nagy kém / Kém specialista</Hungarian>
+        <Polish>Wielki szpieg / szpieg</Polish>
+        <Russian>Великий шпион / Специалист-шпион</Russian>
+        <Japanese>大スパイ/スパイマスター</Japanese>
+        <Korean>위대한 스파이 / 스파이 전문가</Korean>
+        <ChineseSimp>大间谍/间谍类专业人员</ChineseSimp>
+        <Brazilian>Grande Espião / Espião Especialista</Brazilian>
+        <Portuguese>Grande Espião / Espião Especialista</Portuguese>
+        <Czech>Velký špeh / Špeh odborník</Czech>
+        <Danish>Fantastiske spioner / spion specialister</Danish>
+        <Ukrainian>Великі шпигуни / Шпигуни-спеціалісти</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_CONCEPT_HAPPINESS</Tag>
+        <English>Happiness</English>
+        <French>
+            <Text>Bonheur</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </French>
+        <German>
+            <Text>Zufriedenheit</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </German>
+        <Italian>
+            <Text>Felicità</Text>
+            <Gender>Female</Gender>
+            <Plural>0</Plural>
+        </Italian>
+        <Spanish>
+            <Text>Felicidad</Text>
+            <Gender>Female</Gender>
+            <Plural>0</Plural>
+        </Spanish>
+        <Finnish>Onnellisuus</Finnish>
+        <Hungarian>Boldogság</Hungarian>
+        <Polish>Zadowolenie</Polish>
+        <Russian>Счастье</Russian>
+        <Czech>Štěstí</Czech>
+        <Japanese>満足</Japanese>
+        <Korean>행복</Korean>
+        <ChineseSimp>快乐</ChineseSimp>
+        <Portuguese>
+            <Text>Felicidade</Text>
+            <Gender>Female</Gender>
+            <Plural>0</Plural>
+        </Portuguese>
+        <Brazilian>Felicidade</Brazilian>
+        <Catalan>Felicitat</Catalan>
+        <Danish>Lykke</Danish>
+        <Turkish>Mutluluk</Turkish>
+        <Ukrainian>Щастя</Ukrainian>
+        <Dutch>Geluk</Dutch>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_CONCEPT_HEALTH</Tag>
+        <English>Health</English>
+        <French>
+            <Text>Santé</Text>
+            <Gender>Female</Gender>
+            <Plural>0</Plural>
+        </French>
+        <German>
+            <Text>Gesundheit</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </German>
+        <Italian>
+            <Text>Salute</Text>
+            <Gender>Female</Gender>
+            <Plural>0</Plural>
+        </Italian>
+        <Spanish>
+            <Text>Salud</Text>
+            <Gender>Female</Gender>
+            <Plural>0</Plural>
+        </Spanish>
+        <Finnish>Terveys</Finnish>
+        <Hungarian>Egészség</Hungarian>
+        <Polish>Zdrowie</Polish>
+        <Russian>Здоровье</Russian>
+        <Japanese>衛生</Japanese>
+        <Korean>위생</Korean>
+        <ChineseSimp>健康</ChineseSimp>
+        <Portuguese>
+            <Text>Saúde</Text>
+            <Gender>Female</Gender>
+            <Plural>0</Plural>
+        </Portuguese>
+        <Brazilian>Saúde</Brazilian>
+        <Czech>Zdraví</Czech>
+        <Catalan>Salut</Catalan>
+        <Danish>Sundhed</Danish>
+        <Turkish>Sağlık</Turkish>
+        <Ukrainian>Здоров'я</Ukrainian>
+        <Dutch>Gezondheid</Dutch>
+        <Arabic>الصحة</Arabic>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_CONCEPT_HURRY_PRODUCTION</Tag>
+        <English>Hurry Production</English>
+        <French>
+            <Text>Production accélérée</Text>
+            <Gender>Female</Gender>
+            <Plural>0</Plural>
+        </French>
+        <German>
+            <Text>Produktion beschleunigen</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </German>
+        <Italian>
+            <Text>Produzione accelerata</Text>
+            <Gender>Female</Gender>
+            <Plural>0</Plural>
+        </Italian>
+        <Spanish>
+            <Text>Acelerar la producción</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Spanish>
+        <Finnish>Tuotannon kiirehtiminen</Finnish>
+        <Hungarian>Munkasürgetés</Hungarian>
+        <Polish>Przyspieszenie produkcji</Polish>
+        <Russian>Ускорение производства</Russian>
+        <Japanese>生産速度の向上</Japanese>
+        <Korean>생산 속도의 향상</Korean>
+        <ChineseSimp>加速生产</ChineseSimp>
+        <Portuguese>
+            <Text>Acelerar Produção</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Portuguese>
+        <Czech>Urychlit výrobu</Czech>
+        <Brazilian>Acelerar Produção</Brazilian>
+        <Catalan>Acceleració de la producció</Catalan>
+        <Danish>Haste produktion</Danish>
+        <Dutch>Versnel productie</Dutch>
+        <Ukrainian>Прискорити виробництво</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_CONCEPT_IMPROVEMENTS</Tag>
+        <English>Improvements</English>
+        <French>
+            <Text>Aménagements</Text>
+            <Gender>Female</Gender>
+            <Plural>1</Plural>
+        </French>
+        <German>
+            <Text>Modernisierungen</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </German>
+        <Italian>
+            <Text>Miglioramenti</Text>
+            <Gender>Male</Gender>
+            <Plural>1</Plural>
+        </Italian>
+        <Spanish>
+            <Text>Mejoras</Text>
+            <Gender>Female</Gender>
+            <Plural>1</Plural>
+        </Spanish>
+        <Finnish>Oheisrakenteet</Finnish>
+        <Hungarian>Fejlesztések</Hungarian>
+        <Polish>Ulepszenia</Polish>
+        <Russian>Улучшения</Russian>
+        <Japanese>資源活用</Japanese>
+        <Korean>자원 시설</Korean>
+        <ChineseSimp>区域设施</ChineseSimp>
+        <Portuguese>
+            <Text>Melhoramentos</Text>
+            <Gender>Male</Gender>
+            <Plural>1</Plural>
+        </Portuguese>
+        <Brazilian>Melhoramentos</Brazilian>
+        <Catalan>Millores</Catalan>
+        <Czech>Vylepšení</Czech>
+        <Danish>Forbedringer</Danish>
+        <Turkish>Gelistirmeler</Turkish>
+        <Ukrainian>Поліпшення</Ukrainian>
+        <Dutch>Verbeteringen</Dutch>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_CONCEPT_INFLUENCE_DRIVEN_WAR_TEXT</Tag>
+        <English>Influence Driven War</English>
+        <French>Influence culturelle de la guerre</French>
+        <Polish>Wpływ Wojenny</Polish>
+        <Korean>전쟁에 의한 영향력</Korean>
+        <Spanish>Influencia conducido guerra</Spanish>
+        <Brazilian>Influência no Direcionamento da Guerra</Brazilian>
+        <Portuguese>Influência no Direcionamento da Guerra</Portuguese>
+        <Czech>Vlivem řízená válka</Czech>
+        <Danish>Indflydelsesdrevet krig</Danish>
+        <Russian>Влияние управляемой войны</Russian>
+        <German>Einflussnehmende Kriegsführung</German>
+        <Ukrainian>Вплив від війни</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_CONCEPT_INQUISITION_TEXT</Tag>
+        <English>Inquisition</English>
+        <Polish>Inkwizycja</Polish>
+        <Russian>Инквизиция</Russian>
+        <Japanese>異端者審問</Japanese>
+        <Korean>종교 재판</Korean>
+        <Czech>Inkvizice</Czech>
+        <Brazilian>Inquisição</Brazilian>
+        <Portuguese>Inquisição</Portuguese>
+        <Danish>Inkvisitionen</Danish>
+        <Turkish>Engizisyon</Turkish>
+        <Italian>Inquisizione</Italian>
+        <Dutch>Inquisitie</Dutch>
+        <Ukrainian>Інквізиція</Ukrainian>
+        <ChineseSimp>宗教审判</ChineseSimp>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_CONCEPT_IRRIGATION</Tag>
+        <English>Irrigation</English>
+        <German>Bewässerung</German>
+        <Italian>Irrigazione</Italian>
+        <Spanish>Riego</Spanish>
+        <Finnish>Kastelu</Finnish>
+        <Hungarian>Öntözés</Hungarian>
+        <Polish>Nawadnianie</Polish>
+        <Russian>Орошение</Russian>
+        <Japanese>灌漑</Japanese>
+        <Korean>관개</Korean>
+        <ChineseSimp>灌溉</ChineseSimp>
+        <Czech>Zavlažování</Czech>
+        <Brazilian>Irrigação</Brazilian>
+        <Portuguese>Irrigação</Portuguese>
+        <Danish>Overrisling</Danish>
+        <Turkish>Sulama</Turkish>
+        <Dutch>Irrigatie</Dutch>
+        <Ukrainian>Іригація</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_CONCEPT_LARGER_CITIES_TEXT</Tag>
+        <English>Larger Cities</English>
+        <French>Villes plus larges</French>
+        <German>Größere Städte</German>
+        <Polish>Większe Miasta</Polish>
+        <Korean>대도시</Korean>
+        <Czech>Větší města</Czech>
+        <Spanish>Ciudades más grandes</Spanish>
+        <Brazilian>Cidades Maiores</Brazilian>
+        <Italian>Città più grandi</Italian>
+        <Portuguese>Cidades Maiores</Portuguese>
+        <Danish>Større byer</Danish>
+        <Russian>Крупные города</Russian>
+        <Greek>Μεγαλύτερες Πόλεις.</Greek>
+        <Turkish>Büyük Şehirler</Turkish>
+        <Finnish>Suuremmat kaupungit</Finnish>
+        <Dutch>Grotere steden</Dutch>
+        <Ukrainian>Великі міста</Ukrainian>
+        <ChineseSimp>更大的城市</ChineseSimp>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_CONCEPT_LATE_START</Tag>
+        <English>Advanced Start</English>
+        <French>Départ avancé</French>
+        <German>Fortgeschrittener Start</German>
+        <Italian>Avvio veloce</Italian>
+        <Spanish>Inicio avanzado</Spanish>
+        <Hungarian>Gyorsított kezdés</Hungarian>
+        <Polish>Zaawansowany start</Polish>
+        <Russian>Продвинутый старт</Russian>
+        <Japanese>先行スタート</Japanese>
+        <Korean>고급 스타트</Korean>
+        <ChineseSimp>高级开局</ChineseSimp>
+        <Brazilian>Início Avançado</Brazilian>
+        <Portuguese>Início Avançado</Portuguese>
+        <Czech>Pokročilý začátek</Czech>
+        <Danish>Avanceret Start</Danish>
+        <Turkish>Gelişmiş Başlangıç</Turkish>
+        <Dutch>Geavanceerde start</Dutch>
+        <Ukrainian>Просунутий старт</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_CONCEPT_LEADERS</Tag>
+        <English>Leaders</English>
+        <French>
+            <Text>Héros</Text>
+            <Gender>Male</Gender>
+            <Plural>1</Plural>
+        </French>
+        <German>
+            <Text>Staatsoberhäupter</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </German>
+        <Italian>
+            <Text>Leader</Text>
+            <Gender>Male</Gender>
+            <Plural>1</Plural>
+        </Italian>
+        <Spanish>
+            <Text>Líderes</Text>
+            <Gender>Male</Gender>
+            <Plural>1</Plural>
+        </Spanish>
+        <Finnish>Johtajat</Finnish>
+        <Hungarian>Vezetõk</Hungarian>
+        <Polish>Przywódcy</Polish>
+        <Russian>Лидеры</Russian>
+        <Japanese>指導者</Japanese>
+        <Korean>지도자</Korean>
+        <ChineseSimp>领袖</ChineseSimp>
+        <Portuguese>
+            <Text>Líderes</Text>
+            <Gender>Male</Gender>
+            <Plural>1</Plural>
+        </Portuguese>
+        <Brazilian>Líderes</Brazilian>
+        <Catalan>Líders</Catalan>
+        <Czech>Vůdci</Czech>
+        <Turkish>Liderler</Turkish>
+        <Danish>Ledere</Danish>
+        <Dutch>Leiders</Dutch>
+        <Ukrainian>Лідери</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_CONCEPT_LIBERATION</Tag>
+        <English>City Liberation</English>
+        <French>Libération de ville</French>
+        <German>Stadtbefreiung</German>
+        <Italian>Liberazione cittadina</Italian>
+        <Spanish>Liberación de ciudades</Spanish>
+        <Hungarian>Város felszabadítás</Hungarian>
+        <Polish>Wyzwolenie miasta</Polish>
+        <Russian>Освобождение городов</Russian>
+        <Japanese>都市を解放</Japanese>
+        <Korean>도시 해방</Korean>
+        <ChineseSimp>城市的独立</ChineseSimp>
+        <Czech>Osvobozování měst</Czech>
+        <Brazilian>Libertação de Cidade</Brazilian>
+        <Portuguese>Libertação de Cidade</Portuguese>
+        <Danish>Bybefrielse</Danish>
+        <Dutch>Stadsbevrijding</Dutch>
+        <Ukrainian>Визволення міст</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_CONCEPT_MAINTENANCE</Tag>
+        <English>Maintenance</English>
+        <French>
+            <Text>Entretien </Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </French>
+        <German>
+            <Text>Unterhalt</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </German>
+        <Italian>
+            <Text>Mantenimento</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Italian>
+        <Spanish>
+            <Text>Mantenimiento</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Spanish>
+        <Finnish>Huolto</Finnish>
+        <Hungarian>Fenntartási költség</Hungarian>
+        <Polish>Utrzymanie</Polish>
+        <Russian>Содержание</Russian>
+        <Japanese>維持管理</Japanese>
+        <Korean>유지 관리</Korean>
+        <ChineseSimp>维护费</ChineseSimp>
+        <Portuguese>
+            <Text>Manutenção</Text>
+            <Gender>Female</Gender>
+            <Plural>0</Plural>
+        </Portuguese>
+        <Brazilian>Manutenção</Brazilian>
+        <Czech>Údržba</Czech>
+        <Catalan>Manteniment</Catalan>
+        <Danish>Vedligeholdelse</Danish>
+        <Turkish>Bakım</Turkish>
+        <Dutch>Onderhoud</Dutch>
+        <Ukrainian>Утримання</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_CONCEPT_MAPS</Tag>
+        <English>Maps</English>
+        <French>
+            <Text>Cartes</Text>
+            <Gender>Female</Gender>
+            <Plural>1</Plural>
+        </French>
+        <German>
+            <Text>Karten</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </German>
+        <Italian>
+            <Text>Mappe</Text>
+            <Gender>Female</Gender>
+            <Plural>1</Plural>
+        </Italian>
+        <Spanish>
+            <Text>Mapas</Text>
+            <Gender>Male</Gender>
+            <Plural>1</Plural>
+        </Spanish>
+        <Finnish>Kartat</Finnish>
+        <Hungarian>Térképek</Hungarian>
+        <Polish>Mapy</Polish>
+        <Russian>Карты</Russian>
+        <Japanese>地図</Japanese>
+        <Korean>지도</Korean>
+        <ChineseSimp>地图</ChineseSimp>
+        <Portuguese>
+            <Text>Mapas</Text>
+            <Gender>Male</Gender>
+            <Plural>1</Plural>
+        </Portuguese>
+        <Brazilian>Mapas</Brazilian>
+        <Czech>Mapy</Czech>
+        <Catalan>Mapes</Catalan>
+        <Danish>Baner</Danish>
+        <Turkish>Haritalar</Turkish>
+        <Ukrainian>Мапи</Ukrainian>
+        <Arabic>الخرائط</Arabic>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_CONCEPT_MASTERY_TEXT</Tag>
+        <English>Mastery Victory</English>
+        <French>Victoire de maître</French>
+        <German>Meistersieg</German>
+        <Polish>Totalna Dominacja</Polish>
+        <Korean>완전한 승리</Korean>
+        <Czech>Mistrovské vítězství</Czech>
+        <Spanish>Victoria de maestría</Spanish>
+        <Brazilian>Vitória de Mestre</Brazilian>
+        <Portuguese>Vitória de Mestre</Portuguese>
+        <Danish>Master Victory</Danish>
+        <Russian>Мастерство победы</Russian>
+        <Finnish>Hallintavoitto</Finnish>
+        <Ukrainian>Перемога Пануванням</Ukrainian>
+        <Italian>Vittoria di Dominazione:</Italian>
+        <ChineseSimp>精通胜利</ChineseSimp>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_CONCEPT_MOUNTAINS_TEXT</Tag>
+        <English>Mountains Mod</English>
+        <French>Mod montagnes</French>
+        <German>Berge-Mod</German>
+        <Polish>Eksploatacja Gór</Polish>
+        <Korean>산악 모드</Korean>
+        <Spanish> Mod de montañas</Spanish>
+        <Brazilian>Mod Montanhas</Brazilian>
+        <Portuguese>Mod Montanhas</Portuguese>
+        <Czech>Mód na hory</Czech>
+        <Danish>Bjerg modifikation</Danish>
+        <Russian>Мод используемых гор</Russian>
+        <Ukrainian>Гірський мод</Ukrainian>
+        <Italian>Mod Mountains</Italian>
+        <ChineseSimp>山脉mod</ChineseSimp>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_CONCEPT_MOVEMENT</Tag>
+        <English>Movement</English>
+        <French>
+            <Text>Mouvement</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </French>
+        <German>
+            <Text>Fortbewegung</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </German>
+        <Italian>
+            <Text>Movimento</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Italian>
+        <Spanish>
+            <Text>Movimiento</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Spanish>
+        <Finnish>Liikkuminen</Finnish>
+        <Hungarian>Mozgáspont</Hungarian>
+        <Polish>Ruch</Polish>
+        <Russian>Движение</Russian>
+        <Japanese>移動</Japanese>
+        <Korean>이동</Korean>
+        <ChineseSimp>移动</ChineseSimp>
+        <Portuguese>
+            <Text>Movimento</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Portuguese>
+        <Brazilian>Movimento</Brazilian>
+        <Czech>Pohyb</Czech>
+        <Catalan>Moviment</Catalan>
+        <Danish>Bevægelse</Danish>
+        <Dutch>Beweging</Dutch>
+        <Ukrainian>Пересування</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_CONCEPT_MULTIPLE_PRODUCTION_TEXT</Tag>
+        <English>Multiple Production</English>
+        <French>Production multiple</French>
+        <German>Mehrfachproduktion</German>
+        <Polish>Zwielokrotniona Produkcja</Polish>
+        <Spanish>Producción Múltiple</Spanish>
+        <Italian>Produzione multipla</Italian>
+        <Czech>Hromadná výroba</Czech>
+        <Korean>다중 생산</Korean>
+        <Brazilian>Produção Múltipla</Brazilian>
+        <Portuguese>Produção Múltipla</Portuguese>
+        <Danish>Mérproduktion</Danish>
+        <Russian>Несколько производств</Russian>
+        <Greek>Πολλαπλή Ερευνα.</Greek>
+        <Turkish>Çoklu Üretim</Turkish>
+        <Ukrainian>Багато виробництв</Ukrainian>
+        <ChineseSimp>多项生产</ChineseSimp>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_CONCEPT_NUKES</Tag>
+        <English>Nukes</English>
+        <French>
+            <Text>Armes nucléaires</Text>
+            <Gender>Female</Gender>
+            <Plural>1</Plural>
+        </French>
+        <German>
+            <Text>Atomraketen</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </German>
+        <Italian>
+            <Text>Bombe nucleari</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Italian>
+        <Spanish>
+            <Text>Armas nucleares</Text>
+            <Gender>Female</Gender>
+            <Plural>1</Plural>
+        </Spanish>
+        <Finnish>Ydinaseet</Finnish>
+        <Hungarian>A-bombák</Hungarian>
+        <Polish>Broń jádrowa</Polish>
+        <Russian>Атомные бомбы</Russian>
+        <Japanese>核兵器</Japanese>
+        <Korean>핵무기</Korean>
+        <ChineseSimp>核弹</ChineseSimp>
+        <Portuguese>
+            <Text>Armas Nucleares</Text>
+            <Gender>Female</Gender>
+            <Plural>1</Plural>
+        </Portuguese>
+        <Brazilian>Armas Nucleares</Brazilian>
+        <Czech>Jaderné zbraně</Czech>
+        <Catalan>Bombes atòmiques</Catalan>
+        <Danish>Atomvåben</Danish>
+        <Ukrainian>Ядерна зброя</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_CONCEPT_OCCASIONAL_PROMOTIONS_TEXT</Tag>
+        <English>Occasional Promotions</English>
+        <French>Promotions occasionelles</French>
+        <German>Gelegentliche Beförderung</German>
+        <Polish>Promocje Bitewne</Polish>
+        <Korean>경우에 따른 진급</Korean>
+        <Spanish>Promociones ocasionales</Spanish>
+        <Brazilian>Promoções Ocasionais</Brazilian>
+        <Portuguese>Promoções Ocasionais</Portuguese>
+        <Czech>Příležitostná povýšení</Czech>
+        <Danish>Lejlighedsvis forfremmelse</Danish>
+        <Russian>Случайные улучшения</Russian>
+        <Italian>Promozioni occasionali</Italian>
+        <Ukrainian>Випадкові підвищення</Ukrainian>
+        <ChineseSimp>意外晋升</ChineseSimp>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_CONCEPT_OPP_FIRE_TEXT</Tag>
+        <English>Opportunity Fire</English>
+        <French>Opportunité de tir</French>
+        <German>Gelegenheitstreffer</German>
+        <Italian>Fuoco di opportunità</Italian>
+        <Polish>Ogień zaporowy</Polish>
+        <Spanish>Ataque de Oportunidad</Spanish>
+        <Russian>Опережающий удар</Russian>
+        <Korean>기회 사격</Korean>
+        <Brazilian>Fogo de Oportunidade</Brazilian>
+        <Portuguese>Fogo de Oportunidade</Portuguese>
+        <Czech>Příležitostná palba</Czech>
+        <Danish>Mulighedsskud</Danish>
+        <Ukrainian>Можливий вогонь</Ukrainian>
+        <Turkish>Fırsat Ateşi</Turkish>
+        <ChineseSimp>火力机会</ChineseSimp>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_CONCEPT_OWNED_TILES</Tag>
+        <English>Owned Tiles (%d1)</English>
+        <French>Cases possédées (%d1)</French>
+        <German>Geländefelder: %d1</German>
+        <Italian>Caselle possedute (%d1)</Italian>
+        <Spanish>C. propias (%d1)</Spanish>
+        <Polish>Własne Pola (%d1)</Polish>
+        <Japanese>所有タイル (%d1)</Japanese>
+        <Korean>소유 타일 (%d1)</Korean>
+        <Brazilian>Terrenos Possuídos (%d1)</Brazilian>
+        <Portuguese>Terrenos Possuídos (%d1)</Portuguese>
+        <Czech>Vlastněná pole (%d1)</Czech>
+        <Danish>Ejet felt (%d1)</Danish>
+        <Russian>Собственности плитки (%d1)</Russian>
+        <Ukrainian>Власні клітини (%d1)</Ukrainian>
+        <ChineseSimp>拥有的地格 (%d1)</ChineseSimp>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_CONCEPT_PLAYER_GOLD_MODIFIERS</Tag>
+        <English>Civics and events</English>
+        <French>Doctrines et évènements</French>
+        <Polish>Doktryny i Wydarzenia</Polish>
+        <Spanish>Doctrinas y eventos</Spanish>
+        <Brazilian>Opções Cívicas e Eventos</Brazilian>
+        <Italian>Civiltà ed eventi</Italian>
+        <Portuguese>Opções Cívicas e Eventos</Portuguese>
+        <Czech>Zřízení a události</Czech>
+        <Danish>Doctriner og begivenheder</Danish>
+        <Russian>Формы правления и события</Russian>
+        <Korean>시빅과 이벤트</Korean>
+        <German>Staatsformen und Ereignisse</German>
+        <Ukrainian>Події та інститути влади</Ukrainian>
+        <ChineseSimp>法令及其相关事件</ChineseSimp>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_CONCEPT_PRODUCTION</Tag>
+        <English>Production</English>
+        <German>
+            <Text>Produktion</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </German>
+        <Italian>
+            <Text>Produzione</Text>
+            <Gender>Female</Gender>
+            <Plural>0</Plural>
+        </Italian>
+        <Spanish>
+            <Text>Producción</Text>
+            <Gender>Female</Gender>
+            <Plural>0</Plural>
+        </Spanish>
+        <Finnish>Tuotanto</Finnish>
+        <Hungarian>Termelés</Hungarian>
+        <Polish>Produkcja</Polish>
+        <Russian>Производство</Russian>
+        <Japanese>生産</Japanese>
+        <Korean>생산</Korean>
+        <ChineseSimp>生产</ChineseSimp>
+        <Portuguese>
+            <Text>Produção</Text>
+            <Gender>Female</Gender>
+            <Plural>0</Plural>
+        </Portuguese>
+        <Brazilian>Produção</Brazilian>
+        <Catalan>Producció</Catalan>
+        <Czech>Produkce</Czech>
+        <Danish>Produktion</Danish>
+        <Turkish>Üretim</Turkish>
+        <Dutch>Productie</Dutch>
+        <Ukrainian>Виробництво</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_CONCEPT_PRODUCTION_MODIFIER</Tag>
+        <English>%s1 (%D2%%)</English>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_CONCEPT_PROMOTIONS</Tag>
+        <English>Promotions</English>
+        <German>
+            <Text>Beförderungen</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </German>
+        <Italian>
+            <Text>Promozioni</Text>
+            <Gender>Female</Gender>
+            <Plural>1</Plural>
+        </Italian>
+        <Spanish>
+            <Text>Ascensos</Text>
+            <Gender>Male</Gender>
+            <Plural>1</Plural>
+        </Spanish>
+        <Finnish>Ylennykset</Finnish>
+        <Hungarian>Képesítések</Hungarian>
+        <Polish>Promocje</Polish>
+        <Russian>Продвижения по службе</Russian>
+        <Japanese>戦闘スキル</Japanese>
+        <Korean>진급</Korean>
+        <ChineseSimp>单位晋升</ChineseSimp>
+        <Portuguese>
+            <Text>Promoções</Text>
+            <Gender>Female</Gender>
+            <Plural>1</Plural>
+        </Portuguese>
+        <Brazilian>Promoções</Brazilian>
+        <Catalan>Ascensos</Catalan>
+        <Czech>Povýšení</Czech>
+        <Danish>Forfremmelser</Danish>
+        <Turkish>Terfiler</Turkish>
+        <Ukrainian>Підвищення</Ukrainian>
+        <Dutch>Promoties</Dutch>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_CONCEPT_RAZING_TEXT</Tag>
+        <English>Razing a City</English>
+        <German>eine Stadt abreißen</German>
+        <Polish>Zniszczenie Miasta</Polish>
+        <Brazilian>Destruindo uma cidade</Brazilian>
+        <Russian>Разрушить город</Russian>
+        <Ukrainian>Руйнування міста</Ukrainian>
+        <ChineseSimp>摧毁城市</ChineseSimp>
+        <Spanish>Arrasando una ciudad</Spanish>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_CONCEPT_RBOMBARD_TEXT</Tag>
+        <English>Ranged Bombardment</English>
+        <French>Bombardement à distance</French>
+        <German>Fernbombardierung</German>
+        <Italian>Bombardamento ad area</Italian>
+        <Spanish>Cañoneo de alcance</Spanish>
+        <Polish>Atak dystansowy</Polish>
+        <Russian>Дистанционный удар</Russian>
+        <Korean>원거리 포격</Korean>
+        <Czech>Dálkové bombardování</Czech>
+        <Brazilian>Bombardeio de Longo Alcance</Brazilian>
+        <Portuguese>Bombardeio de Longo Alcance</Portuguese>
+        <Danish>Distance bombardement</Danish>
+        <ChineseSimp>范围轰炸</ChineseSimp>
+        <Ukrainian>Далекобійне бомбардування</Ukrainian>
+        <Turkish>Uzaktan Bombardıman</Turkish>
+        <Hungarian>Távolsági bombázás</Hungarian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_CONCEPT_REALISTIC_CORPORATIONS_TEXT</Tag>
+        <English>Realistic Corporations</English>
+        <French>Corporations réalistes</French>
+        <Polish>Realistyczne Korporacje</Polish>
+        <Czech>Realistické společnosti</Czech>
+        <Korean>사실적인 주식회사</Korean>
+        <Spanish>Corporaciones realistas</Spanish>
+        <Brazilian>Corporações Realistas</Brazilian>
+        <German>Realistische Kooperationen</German>
+        <Italian>Corporazioni realistiche</Italian>
+        <Portuguese>Corporações Realistas</Portuguese>
+        <Danish>Realistiske selskaber</Danish>
+        <Russian>Реалистичные корпорации</Russian>
+        <Greek>Ρεαλιστικές Επιχειρήσεις.</Greek>
+        <Turkish>Gerçekçi Şirketler</Turkish>
+        <Ukrainian>Реалістичні корпорації</Ukrainian>
+        <ChineseSimp>真实公司传播</ChineseSimp>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_CONCEPT_REALISTIC_CULTURES_SPREAD_TEXT</Tag>
+        <English>Realistic Culture Spread</English>
+        <French>Propagation culturelle réaliste</French>
+        <Polish>Realistyczne Rozszerzanie Kultury</Polish>
+        <German>Realistische Kulturausbreitung</German>
+        <Czech>Realistické šíření kultury</Czech>
+        <Korean>사실적인 문화 전파</Korean>
+        <Spanish>Difusión de la cultura realista</Spanish>
+        <Brazilian>Propagação Cultural Realista</Brazilian>
+        <Italian>Diffusione realistica della Cultura</Italian>
+        <Portuguese>Propagação Cultural Realista</Portuguese>
+        <Danish>Realistisk kulturspredning</Danish>
+        <Russian>Реалистичное распространение культуры</Russian>
+        <Turkish>Gerçekçi Kültür Yayılması</Turkish>
+        <Ukrainian>Реалістичне поширення культури</Ukrainian>
+        <ChineseSimp>真实文化传播</ChineseSimp>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_CONCEPT_RELIGION</Tag>
+        <English>Religion</English>
+        <Italian>
+            <Text>Religione</Text>
+            <Gender>Female</Gender>
+            <Plural>0</Plural>
+        </Italian>
+        <Spanish>
+            <Text>Religión</Text>
+            <Gender>Female</Gender>
+            <Plural>0</Plural>
+        </Spanish>
+        <Finnish>Uskonto</Finnish>
+        <Hungarian>Vallás</Hungarian>
+        <Polish>Religia</Polish>
+        <Russian>Религия</Russian>
+        <Czech>Náboženství</Czech>
+        <Japanese>宗教</Japanese>
+        <Korean>종교</Korean>
+        <ChineseSimp>宗教信仰</ChineseSimp>
+        <Portuguese>
+            <Text>Religião</Text>
+            <Gender>Female</Gender>
+            <Plural>0</Plural>
+        </Portuguese>
+        <Brazilian>Religião</Brazilian>
+        <Greek>Θρησκεία</Greek>
+        <Arabic>الديانة</Arabic>
+        <Catalan>Religió</Catalan>
+        <Bulgarian>Религия</Bulgarian>
+        <Turkish>Din</Turkish>
+        <Ukrainian>Релігійна система</Ukrainian>
+        <Dutch>Religie</Dutch>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_CONCEPT_RELIGIOUS_SHRINES</Tag>
+        <English>Religious Shrines</English>
+        <French>Lieux saints</French>
+        <German>Schreine</German>
+        <Italian>Santuari</Italian>
+        <Spanish>Santuarios</Spanish>
+        <Finnish>Pyhätöt</Finnish>
+        <Polish>Kapliczki Religijne</Polish>
+        <Japanese>宗教の祭殿</Japanese>
+        <Korean>종교 성지</Korean>
+        <Brazilian>Santuários Religiosos</Brazilian>
+        <Czech>Náboženské svatyně</Czech>
+        <Portuguese>Santuários Religiosos</Portuguese>
+        <Danish>Religiøse helligdomme</Danish>
+        <Russian>Религиозные святыни</Russian>
+        <Ukrainian>Релігійні святині</Ukrainian>
+        <ChineseSimp>宗教圣地</ChineseSimp>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_CONCEPT_RESEARCH</Tag>
+        <English>Research</English>
+        <French>
+            <Text>Recherche</Text>
+            <Gender>Female</Gender>
+            <Plural>0</Plural>
+        </French>
+        <German>
+            <Text>Forschung</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </German>
+        <Italian>
+            <Text>Ricerca</Text>
+            <Gender>Female</Gender>
+            <Plural>0</Plural>
+        </Italian>
+        <Spanish>
+            <Text>Investigación</Text>
+            <Gender>Female</Gender>
+            <Plural>0</Plural>
+        </Spanish>
+        <Finnish>Tutkimus</Finnish>
+        <Hungarian>Kutatás</Hungarian>
+        <Polish>Badania naukowe</Polish>
+        <Russian>Научные изыскания</Russian>
+        <Japanese>研究</Japanese>
+        <Korean>연구</Korean>
+        <ChineseSimp>科研</ChineseSimp>
+        <Portuguese>
+            <Text>Pesquisa</Text>
+            <Gender>Female</Gender>
+            <Plural>0</Plural>
+        </Portuguese>
+        <Brazilian>Pesquisa</Brazilian>
+        <Czech>Výzkum</Czech>
+        <Catalan>Recerca</Catalan>
+        <Danish>Forskning</Danish>
+        <Turkish>Araştırma</Turkish>
+        <Dutch>Onderzoek</Dutch>
+        <Ukrainian>Дослідження</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_CONCEPT_RESISTANCE</Tag>
+        <English>Resistance</English>
+        <French>
+            <Text>Résistance</Text>
+            <Gender>Female</Gender>
+            <Plural>0</Plural>
+        </French>
+        <German>
+            <Text>Widerstand</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </German>
+        <Italian>
+            <Text>Resistenza</Text>
+            <Gender>Female</Gender>
+            <Plural>0</Plural>
+        </Italian>
+        <Spanish>
+            <Text>Resistencia</Text>
+            <Gender>Female</Gender>
+            <Plural>0</Plural>
+        </Spanish>
+        <Finnish>Vastarinta</Finnish>
+        <Hungarian>Ellenállás</Hungarian>
+        <Polish>Bunt</Polish>
+        <Russian>Сопротивление</Russian>
+        <Japanese>抵抗</Japanese>
+        <Korean>저항</Korean>
+        <ChineseSimp>抵抗</ChineseSimp>
+        <Portuguese>
+            <Text>Resistência</Text>
+            <Gender>Female</Gender>
+            <Plural>0</Plural>
+        </Portuguese>
+        <Brazilian>Resistência</Brazilian>
+        <Catalan>Resistència</Catalan>
+        <Czech>Odpor</Czech>
+        <Danish>Modstand</Danish>
+        <Turkish>Direnç</Turkish>
+        <Dutch>Weerstand</Dutch>
+        <Ukrainian>Опір</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_CONCEPT_RESOURCES</Tag>
+        <English>Resources</English>
+        <French>
+            <Text>Ressources</Text>
+            <Gender>Female</Gender>
+            <Plural>1</Plural>
+        </French>
+        <German>
+            <Text>Ressourcen</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </German>
+        <Italian>
+            <Text>Risorse</Text>
+            <Gender>Female</Gender>
+            <Plural>1</Plural>
+        </Italian>
+        <Spanish>
+            <Text>Recursos</Text>
+            <Gender>Male</Gender>
+            <Plural>1</Plural>
+        </Spanish>
+        <Finnish>Luonnonvarat</Finnish>
+        <Hungarian>Nyersanyagok</Hungarian>
+        <Polish>Surowce</Polish>
+        <Russian>Ресурсы</Russian>
+        <Japanese>資源</Japanese>
+        <Korean>자원</Korean>
+        <ChineseSimp>资源</ChineseSimp>
+        <Portuguese>
+            <Text>Recursos</Text>
+            <Gender>Male</Gender>
+            <Plural>1</Plural>
+        </Portuguese>
+        <Brazilian>Recursos</Brazilian>
+        <Czech>Suroviny</Czech>
+        <Catalan>Recursos</Catalan>
+        <Bulgarian>Ресурси</Bulgarian>
+        <Turkish>Kaynaklar</Turkish>
+        <Danish>Ressourcer</Danish>
+        <Greek>Πόροι</Greek>
+        <Ukrainian>Ресурси</Ukrainian>
+        <Arabic>موارد</Arabic>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_CONCEPT_REV_BARBARIANCIV_TEXT</Tag>
+        <English>BarbarianCiv</English>
+        <French>Civ. barbares</French>
+        <Polish>Cywilizacja barbarzyńców</Polish>
+        <Italian>Civilità barbariche</Italian>
+        <Russian>Варвары</Russian>
+        <Japanese>蛮族</Japanese>
+        <Korean>야만인 문명</Korean>
+        <Spanish>Civ bárbaras</Spanish>
+        <Brazilian>Civilizações Bárbaras</Brazilian>
+        <German>Barbarben Ziv.</German>
+        <Portuguese>Civilizações Bárbaras</Portuguese>
+        <Czech>Barbarské civilizace</Czech>
+        <Danish>Barbariske civilizationer</Danish>
+        <Ukrainian>Варварські цивілізації</Ukrainian>
+        <ChineseSimp>野蛮人文明</ChineseSimp>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_CONCEPT_REV_DYNAMIC_NAMES_TEXT</Tag>
+        <English>Dynamic Civ Names</English>
+        <French>Noms de civ. dynamiques</French>
+        <Polish>Dynamiczne nazwy cywilizacji</Polish>
+        <Korean>동적 문명 명칭</Korean>
+        <Spanish>Nombres de Civ dinámicos</Spanish>
+        <Brazilian>Nomes Dinâmicos das Civilizações</Brazilian>
+        <Czech>Dynamické názvy civilizací</Czech>
+        <German>Dynamische Civ-Namen</German>
+        <Italian>Nomi delle Città dinamici</Italian>
+        <Portuguese>Nomes Dinâmicos das Civilizações</Portuguese>
+        <Danish>Dynamiske civ navne</Danish>
+        <Russian>Динамические имена цивилизаций</Russian>
+        <Ukrainian>Динамічні назви цивілізацій</Ukrainian>
+        <ChineseSimp>动态文明国名</ChineseSimp>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_CONCEPT_REV_TECH_DIFFUSION_TEXT</Tag>
+        <English>Tech Diffusion</English>
+        <Polish>Dyfuzja technologii</Polish>
+        <French>Diffusion technologique</French>
+        <Japanese>技術の拡散</Japanese>
+        <Korean>기술 확산</Korean>
+        <Spanish>Difusión de tecnología</Spanish>
+        <Brazilian>Difusão de Tecnologia</Brazilian>
+        <German>Technologiediffusion</German>
+        <Italian>Diffusione della tecnologia</Italian>
+        <Portuguese>Difusão de Tecnologia</Portuguese>
+        <Czech>Šíření technologií</Czech>
+        <Danish>Tek spredning</Danish>
+        <Russian>Самораспространение технологий</Russian>
+        <Ukrainian>Розповсюдження технологій</Ukrainian>
+        <ChineseSimp>科技传播</ChineseSimp>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_CONCEPT_REVDCM_TEXT</Tag>
+        <English>Revolution</English>
+        <French>Révolution</French>
+        <Polish>Rewolucje</Polish>
+        <Spanish>Revolución</Spanish>
+        <Finnish>Vallankumous</Finnish>
+        <Hungarian>Forradalom</Hungarian>
+        <Italian>Rivoluzione</Italian>
+        <Russian>Революции</Russian>
+        <Japanese>革命</Japanese>
+        <Korean>혁명</Korean>
+        <ChineseSimp>革命</ChineseSimp>
+        <Portuguese>Revolução</Portuguese>
+        <Brazilian>Revolução</Brazilian>
+        <Czech>Revoluce</Czech>
+        <Catalan>Revolució</Catalan>
+        <Turkish>Devrim</Turkish>
+        <Dutch>Revolutie</Dutch>
+        <Ukrainian>Революції</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_CONCEPT_REVOLUTION</Tag>
+        <English>Revolution</English>
+        <French>
+            <Text>Révolution</Text>
+            <Gender>Female</Gender>
+            <Plural>0</Plural>
+        </French>
+        <Italian>
+            <Text>Rivoluzione</Text>
+            <Gender>Female</Gender>
+            <Plural>0</Plural>
+        </Italian>
+        <Spanish>
+            <Text>Revolución</Text>
+            <Gender>Female</Gender>
+            <Plural>0</Plural>
+        </Spanish>
+        <Finnish>Vallankumous</Finnish>
+        <Hungarian>Forradalom</Hungarian>
+        <Polish>Rewolucja</Polish>
+        <Russian>Революция</Russian>
+        <Japanese>革命</Japanese>
+        <Korean>혁명</Korean>
+        <ChineseSimp>革命</ChineseSimp>
+        <Portuguese>
+            <Text>Revolução</Text>
+            <Gender>Female</Gender>
+            <Plural>0</Plural>
+        </Portuguese>
+        <Brazilian>Revolução</Brazilian>
+        <Czech>Revoluce</Czech>
+        <Catalan>Revolució</Catalan>
+        <Turkish>Devrim</Turkish>
+        <Dutch>Revolutie</Dutch>
+        <Ukrainian>Революції</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_CONCEPT_ROM_ADVANCED_SCOREBOARD_TEXT</Tag>
+        <English>Advanced Scoreboard</English>
+        <French>Tableau d'affichage avancé</French>
+        <Polish>Zaawansowana Tablica Wyników</Polish>
+        <Korean>진보된 점수판</Korean>
+        <Spanish>Marcador avanzado</Spanish>
+        <Brazilian>Placar Avançado</Brazilian>
+        <German>Fortgeschrittene Punkteanzeige</German>
+        <Portuguese>Placar Avançado</Portuguese>
+        <Czech>Pokročilá deska se skóre</Czech>
+        <Danish>Avanceret resultattavle</Danish>
+        <Russian>Расширенное табло</Russian>
+        <Turkish>Gelişmiş Skor Tahtası</Turkish>
+        <Italian>Punteggio avanzato</Italian>
+        <Ukrainian>Просунута таблиця результатів</Ukrainian>
+        <ChineseSimp>高级计分板</ChineseSimp>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_CONCEPT_ROM_AUTOLOG_TEXT</Tag>
+        <English>Autolog</English>
+        <Czech>Autozáznam</Czech>
+        <Russian>Автоотчет</Russian>
+        <Korean>자동 로그</Korean>
+        <Italian>Registro automatico</Italian>
+        <Ukrainian>Автожурналювання</Ukrainian>
+        <ChineseSimp>自动日志</ChineseSimp>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_CONCEPT_ROM_BETTER_BTS_AI_TEXT</Tag>
+        <English>Better BTS AI</English>
+        <Polish>Lepsza SI w BTS</Polish>
+        <French>Meilleure IA BTS</French>
+        <Korean>향상된 BTS AI</Korean>
+        <Spanish>Mejor AI BTS</Spanish>
+        <Brazilian>AI BTS Melhorada</Brazilian>
+        <Portuguese>AI BTS Melhorada</Portuguese>
+        <Czech>Vylepšená BTS um. inteligence</Czech>
+        <Danish>Bedre BTS AI</Danish>
+        <Russian>Больше BTS AI</Russian>
+        <German>Bessere BTS AI</German>
+        <Ukrainian>Кращій BTS AI</Ukrainian>
+        <ChineseSimp>更强的Better BTS AI</ChineseSimp>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_CONCEPT_ROM_BETTER_ESPIONAGE_SCREEN_TEXT</Tag>
+        <English>Better Espionage Screen</English>
+        <French>Ecran d'espionnage amélioré</French>
+        <Polish>Lepszy Ekran Szpiegostwa</Polish>
+        <German>Besserer Spionagebildschirm</German>
+        <Spanish>Pantalla de Espionaje Mejorada</Spanish>
+        <Italian>Schermata di spionaggio migliorata</Italian>
+        <Japanese>諜報画面の改良</Japanese>
+        <Korean>향상된 첩보 화면</Korean>
+        <Brazilian>Tela de Espionagem Melhorada</Brazilian>
+        <Portuguese>Tela de Espionagem Melhorada</Portuguese>
+        <Czech>Lepší vyzvědačská obrazovka</Czech>
+        <Danish>Bedre spionage skærm</Danish>
+        <Russian>Больше экрана шпионажа</Russian>
+        <Ukrainian>Покращений екран шпигунства</Ukrainian>
+        <Turkish>Daha İyi Casus Ekran</Turkish>
+        <ChineseSimp>更好的间谍界面</ChineseSimp>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_CONCEPT_ROM_BUILDING_UPGRADE_LINES_TEXT</Tag>
+        <English>Building Upgrade Lines</English>
+        <French>Chaînes d'amélioration des bâtiments</French>
+        <Polish>Äcieëki Udoskonaleń Budynków</Polish>
+        <Korean>건물 업그레이드 단계</Korean>
+        <Spanish>Líneas de mejora de edificios</Spanish>
+        <Brazilian>Linhas de Atualização de Edifícios</Brazilian>
+        <Portuguese>Linhas de Atualização de Edifícios</Portuguese>
+        <Czech>Řetězové vylepšení budov</Czech>
+        <Danish>Bygnings opgraderinglinjer</Danish>
+        <Russian>Строительство улучшенной линии</Russian>
+        <German>Gebäudeverbesserungen</German>
+        <Ukrainian>Реконструкція будівель</Ukrainian>
+        <ChineseSimp>建筑升级链</ChineseSimp>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_CONCEPT_ROM_CIV4LERTS_TEXT</Tag>
+        <English>Civ4lerts</English>
+        <French>Civ4lertes</French>
+        <Korean>개선된 알림(Civ4lerts)</Korean>
+        <Brazilian>Alertas Civ4</Brazilian>
+        <Portuguese>Alertas Civ4</Portuguese>
+        <Czech>Civ4 upozornění</Czech>
+        <Danish>Civ4larm</Danish>
+        <Italian>Avvisi</Italian>
+        <Ukrainian>Оповіщення для цивілізацій</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_CONCEPT_ROM_CIVIC_SPECIFIC_BUILDINGS_TEXT</Tag>
+        <English>Civic Specific Buildings</English>
+        <French>Bâtiments spécifiques aux doctrines</French>
+        <Polish>Unikalne Budynki Doktryn</Polish>
+        <Korean>사회제도 고유 건물</Korean>
+        <Spanish>Edificios específicos de doctrinas</Spanish>
+        <Brazilian>Edifícios Civis Específicos</Brazilian>
+        <Italian>Edifici specifici di governo</Italian>
+        <Portuguese>Edifícios Civis Específicos</Portuguese>
+        <Czech>Specifické budovy zřízení</Czech>
+        <Danish>Doctrin specifikke bygninger</Danish>
+        <Russian>Постройка национальных зданий</Russian>
+        <German>Gebäude einer Staatsform</German>
+        <Ukrainian>Особливі будівлі від інститутів влади</Ukrainian>
+        <ChineseSimp>政策特定建筑</ChineseSimp>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_CONCEPT_ROM_CIVICS_TEXT</Tag>
+        <English>Civics</English>
+        <Polish>Doktryny</Polish>
+        <French>Doctrines</French>
+        <German>Staatsformen</German>
+        <Spanish>Principios</Spanish>
+        <Finnish>Valtiomuodot</Finnish>
+        <Hungarian>Civ-viszonyok</Hungarian>
+        <Italian>Forme di governo</Italian>
+        <Russian>Институты власти</Russian>
+        <Japanese>社会制度</Japanese>
+        <Korean>사회제도</Korean>
+        <ChineseSimp>内政法令</ChineseSimp>
+        <Czech>Zřízení</Czech>
+        <Portuguese>Opções Cívicas</Portuguese>
+        <Brazilian>Opções Cívicas</Brazilian>
+        <Catalan>Principis</Catalan>
+        <Turkish>Vatandaslik bilgisi</Turkish>
+        <Danish>Doctriner</Danish>
+        <Ukrainian>Інститути влади</Ukrainian>
+        <Arabic>الحضارات</Arabic>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_CONCEPT_ROM_IMPROVEMENTS_TEXT</Tag>
+        <English>Improvements</English>
+        <Polish>Udoskonalenia</Polish>
+        <French>Aménagements</French>
+        <German>Modernisierungen</German>
+        <Spanish>Mejoras</Spanish>
+        <Finnish>Oheisrakenteet</Finnish>
+        <Hungarian>Fejlesztések</Hungarian>
+        <Italian>Miglioramenti</Italian>
+        <Russian>Улучшения</Russian>
+        <Japanese>資源活用</Japanese>
+        <Korean>자원 활용시설</Korean>
+        <ChineseSimp>区域设施</ChineseSimp>
+        <Portuguese>Melhoramentos</Portuguese>
+        <Brazilian>Melhoramentos</Brazilian>
+        <Catalan>Millores</Catalan>
+        <Czech>Vylepšení</Czech>
+        <Danish>Forbedringer</Danish>
+        <Turkish>Gelistirmeler</Turkish>
+        <Ukrainian>Поліпшення</Ukrainian>
+        <Dutch>Verbeteringen</Dutch>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_CONCEPT_ROM_LIMITED_RELIGION_TEXT</Tag>
+        <English>Limited Religions</English>
+        <French>Religions limitées</French>
+        <Polish>Limit Religii</Polish>
+        <German>Begrenzte Religionen</German>
+        <Spanish>Religiones Limitadas</Spanish>
+        <Korean>제한된 종교</Korean>
+        <Brazilian>Religiões Limitadas</Brazilian>
+        <Czech>Omezená náboženství</Czech>
+        <Italian>Religioni limitate</Italian>
+        <Greek>Περιορισμένες Θρησκίες</Greek>
+        <Portuguese>Religiões Limitadas</Portuguese>
+        <Danish>Begrænsede religioner</Danish>
+        <Russian>Ограничение религий</Russian>
+        <Finnish>Rajoitetut uskonnot</Finnish>
+        <Ukrainian>Обмеження по релігіям</Ukrainian>
+        <Turkish>Sınırlı Dinler</Turkish>
+        <ChineseSimp>有限宗教</ChineseSimp>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_CONCEPT_ROM_MAPS_TEXT</Tag>
+        <English>Maps and Scenarios</English>
+        <Polish>Mapy i Scenariusze</Polish>
+        <French>Cartes et scénarios</French>
+        <Korean>지도와 시나리오</Korean>
+        <Czech>Mapy a scénáře</Czech>
+        <Spanish>Mapas y escenarios</Spanish>
+        <Brazilian>Mapas e Cenários</Brazilian>
+        <German>Karten und Szenarios</German>
+        <Italian>Mappe e Scenari</Italian>
+        <Portuguese>Mapas e Cenários</Portuguese>
+        <Danish>Kort og scenarier</Danish>
+        <Russian>Карты и сценарии</Russian>
+        <Finnish>Kartat ja Skenaariot</Finnish>
+        <Ukrainian>Мапи та сценарії</Ukrainian>
+        <ChineseSimp>地图和剧情</ChineseSimp>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_CONCEPT_ROM_MAPSCRIPTS_TEXT</Tag>
+        <English>Mapscripts</English>
+        <Polish>Skrypty Map</Polish>
+        <French>Scripts de carte</French>
+        <Spanish>Escritura de mapas</Spanish>
+        <Brazilian>Scripts de Mapas</Brazilian>
+        <German>Kartenskripte</German>
+        <Portuguese>Scripts de Mapas</Portuguese>
+        <Czech>Předpisy map</Czech>
+        <Danish>Kortscrpts</Danish>
+        <Russian>Скрипты карты</Russian>
+        <Korean>지도 스크립트</Korean>
+        <Ukrainian>Скрипти мап</Ukrainian>
+        <Italian>Mapscript</Italian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_CONCEPT_ROM_MODULE_HOLY_WARS_TEXT</Tag>
+        <English>Module - Holy Wars</English>
+        <French>Module - guerres saintes</French>
+        <Polish>Moduł - Święte Wojny</Polish>
+        <Korean>모듈 - 종교 전쟁</Korean>
+        <Czech>Modul - Svaté války</Czech>
+        <Spanish>Módulo - guerras santas</Spanish>
+        <Brazilian>Módulo - Guerras Santas</Brazilian>
+        <German>Modul - Heiliger Krieg</German>
+        <Italian>Modulo - Guerre sante</Italian>
+        <Portuguese>Módulo - Guerras Santas</Portuguese>
+        <Danish>Modul - Hellig krig</Danish>
+        <Russian>Модуль - священные войны</Russian>
+        <Finnish>Moduuli - Pyhät sodat</Finnish>
+        <Dutch>Module - Heilige oorlogen</Dutch>
+        <Ukrainian>Модуль Священна війна</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_CONCEPT_ROM_MODULE_STATIC_LH_TEXT</Tag>
+        <English>Module - Static Leaderheads</English>
+        <French>Module - animations dirigeants desactivées</French>
+        <Polish>Moduł - Statyczne Głowy Przywódców</Polish>
+        <Korean>모듈 - 정지된 지도자</Korean>
+        <Spanish>Módulo - Cabezas de dirigente estáticas</Spanish>
+        <Brazilian>Módulo - Líderes Estáticos</Brazilian>
+        <Italian>Modulo - Leader statici</Italian>
+        <Portuguese>Módulo - Líderes Estáticos</Portuguese>
+        <Czech>Modul - Nehybné portréty vůdců</Czech>
+        <Danish>Modul - statiske lederhoveder</Danish>
+        <Russian>Модуль - статические лидеры</Russian>
+        <German>Modul - Statische Bilder der Anführer</German>
+        <Finnish>Moduuli - Staattiset johtajat</Finnish>
+        <Ukrainian>Модуль Статичні лідери</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_CONCEPT_ROM_MODULE_UN_FORCES_TEXT</Tag>
+        <English>Module - UN Peacekeeping Forces</English>
+        <French>Module - forces de maintien de la paix de l'ONU</French>
+        <Polish>Moduł - Pokojowy Siły UN</Polish>
+        <Korean>모듈 - UN 평화 유지군</Korean>
+        <Spanish>Módulo - Fuerzas de mantenimiento de la paz de las Naciones Unidas</Spanish>
+        <Brazilian>Módulo - Forças de Manutenção de Paz da ONU</Brazilian>
+        <German>Modul - V.N.-Friedenstruppen</German>
+        <Italian>Modulo - Forze di pace ONU</Italian>
+        <Portuguese>Módulo - Forças de Manutenção de Paz da ONU</Portuguese>
+        <Czech>Modul - Mírové síly OSN</Czech>
+        <Danish>Modul - FN 's fredsbevarende styrker</Danish>
+        <Russian>Модуль - силы ООН по поддержанию мира</Russian>
+        <Finnish>Moduuli - YK:n Rauhanturvajoukot</Finnish>
+        <Ukrainian>Модуль Миротворчі сили ООН</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_CONCEPT_ROM_MODULES_CIV_SPECIFIC_UNITARTSTYLES_TEXT</Tag>
+        <English>Modules - Civ Specific UnitArtStyles</English>
+        <French>Modules - graphismes spécifiques aux civ.</French>
+        <Polish>Moduły - Specyficzne UnitArtStyles dla Civ</Polish>
+        <Korean>모듈 - Civ Specific UnitArtStyles</Korean>
+        <Spanish>Módulo - Estilos étnicos de unidades</Spanish>
+        <Brazilian>Módulos - Estilos Específicos de Unidades </Brazilian>
+        <Portuguese>Módulos - Estilos Específicos de Unidades </Portuguese>
+        <Czech>Modul - Specifický vzhled pro jednotky civilizací</Czech>
+        <Danish>Moduler - Civ specifikke EnhedskunstStil</Danish>
+        <Russian>Модули - Civ специальных UnitArtStyles</Russian>
+        <German>Modul - Civ spezifisches Aussehen der Einheiten</German>
+        <Ukrainian>Модуль Специфічні підвищення підрозділів для цивілізацій</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_CONCEPT_ROM_MOVEMENT_LIMITS_TEXT</Tag>
+        <English>Movement Limits</English>
+        <Czech>Omezení pohybu</Czech>
+        <German>Bewegungsbeschränkungen</German>
+        <Spanish>Límites de Movimiento</Spanish>
+        <French>Limites de mouvement</French>
+        <Polish>Limit Ruchu</Polish>
+        <Brazilian>Limites de Movimento</Brazilian>
+        <Russian>Лимит передвижения</Russian>
+        <Ukrainian>Обмеження пересування</Ukrainian>
+        <ChineseSimp>移动力限制</ChineseSimp>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_CONCEPT_ROM_NO_BUILDING_GRAPHICS_TEXT</Tag>
+        <English>Module - No Building Graphics</English>
+        <French>Module - pas de graphismes de bâtiments</French>
+        <Polish>Moduł - Brak Grafiki Budynków</Polish>
+        <Korean>모듈 - No Building Graphics</Korean>
+        <Spanish>Módulo - Ningún gráfico de edificios</Spanish>
+        <Brazilian>Módulo - Sem Gráficos de Edifício</Brazilian>
+        <Portuguese>Módulo - Sem Gráficos de Edifício</Portuguese>
+        <Czech>Module - Bez zobrazení budov</Czech>
+        <Danish>Modul - ingen bygninggrafik</Danish>
+        <Russian>Модуль - нет графики строений</Russian>
+        <German>Modul - Ohne Gebäudegrafik</German>
+        <Finnish>Moduuli - Ei grafiikoita rakennuksista</Finnish>
+        <Ukrainian>Модуль Без графіки будівель</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_CONCEPT_ROM_RELIGION_TEXT</Tag>
+        <English>Religions</English>
+        <Polish>Religie</Polish>
+        <German>Religionen</German>
+        <Spanish>Religiones</Spanish>
+        <Finnish>Uskonnot</Finnish>
+        <Hungarian>Vallások</Hungarian>
+        <Italian>Religioni</Italian>
+        <Russian>Религии</Russian>
+        <Japanese>宗教</Japanese>
+        <Korean>종교</Korean>
+        <ChineseSimp>信仰</ChineseSimp>
+        <Portuguese>Religiões</Portuguese>
+        <Brazilian>Religiões</Brazilian>
+        <Czech>Náboženství</Czech>
+        <Danish>Religioner</Danish>
+        <Turkish>Dinler</Turkish>
+        <Ukrainian>Релігії</Ukrainian>
+        <Dutch>Religies</Dutch>
+        <Arabic>ديانات</Arabic>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_CONCEPT_ROM_RELIGIOUS_VICTORY_TEXT</Tag>
+        <English>Religious Victory</English>
+        <French>Victoire religieuse</French>
+        <Polish>Zwycięstwo Religijne</Polish>
+        <Korean>종교 승리</Korean>
+        <Czech>Náboženské vítězství</Czech>
+        <Spanish>Victoria religiosa</Spanish>
+        <Brazilian>Vitória Religiosa</Brazilian>
+        <German>Religiöser Sieg</German>
+        <Italian>Vittoria religiosa</Italian>
+        <Portuguese>Vitória Religiosa</Portuguese>
+        <Danish>Religiøs sejr</Danish>
+        <Russian>Религиозная победа</Russian>
+        <Turkish>Dini Zafer</Turkish>
+        <Finnish>Uskonnollinen voitto</Finnish>
+        <Dutch>Religieuze overwinning</Dutch>
+        <Ukrainian>Релігійна перемога</Ukrainian>
+        <ChineseSimp>宗教胜利</ChineseSimp>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_CONCEPT_ROM_SCIENTIFIC_VICTORY_TEXT</Tag>
+        <English>Scientific Victory</English>
+        <French>Victoire scientifique</French>
+        <Polish>Zwycięstwo Naukowe</Polish>
+        <Korean>과학 승리</Korean>
+        <Czech>Vědecké vítězství</Czech>
+        <Spanish>Victoria científica</Spanish>
+        <Brazilian>Vitória Científica</Brazilian>
+        <German>Wissenschaftssieg</German>
+        <Italian>Vittoria scientifica</Italian>
+        <Portuguese>Vitória Científica</Portuguese>
+        <Danish>Videnskabelig sejr</Danish>
+        <Russian>Научная победа</Russian>
+        <Turkish>Bilimsel Zafer</Turkish>
+        <Finnish>Tieteellinen voitto</Finnish>
+        <Dutch>Wetenschappelijke overwinning</Dutch>
+        <Ukrainian>Наукова перемога</Ukrainian>
+        <ChineseSimp>科学化胜利</ChineseSimp>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_CONCEPT_ROM_SPECIALIST_STACKER_TEXT</Tag>
+        <English>Specialist Stacker</English>
+        <French>Regroupement de spécialistes</French>
+        <Polish>Stosy Specjalistów</Polish>
+        <Korean>위인 중첩</Korean>
+        <Spanish>Apilador de especialistas</Spanish>
+        <Brazilian>Empilhador de Especialista</Brazilian>
+        <Portuguese>Empilhador de Especialista</Portuguese>
+        <Czech>Seskupování odborníků</Czech>
+        <Danish>Specialist stabler</Danish>
+        <Russian>Специалист укладчик</Russian>
+        <German>Spezialisten-Stapler</German>
+        <Turkish>Uzman İstifçi</Turkish>
+        <Ukrainian>Фахівець-укладальник </Ukrainian>
+        <ChineseSimp>专家堆叠</ChineseSimp>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_CONCEPT_ROM_SUPER_SPIES_TEXT</Tag>
+        <English>Super Spies</English>
+        <Polish>Super Szpiedzy</Polish>
+        <French>Super espions</French>
+        <Korean>수퍼 스파이</Korean>
+        <Spanish>Súper espías</Spanish>
+        <Brazilian>Super Espiões</Brazilian>
+        <German>Superspione</German>
+        <Italian>Super spie</Italian>
+        <Portuguese>Super Espiões</Portuguese>
+        <Czech>Super špehové</Czech>
+        <Danish>Super spioner</Danish>
+        <Russian>Супер шпионы</Russian>
+        <Turkish>Süper Casus</Turkish>
+        <Finnish>Supervakoojat</Finnish>
+        <Dutch>Superspionnen</Dutch>
+        <Ukrainian>Супершпигуни</Ukrainian>
+        <ChineseSimp>超级间谍</ChineseSimp>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_CONCEPT_ROM_UNIT_NAMING_TEXT</Tag>
+        <English>Unit Naming</English>
+        <Polish>Nazewnictwo Jednostek</Polish>
+        <French>Affectation de noms d'unités</French>
+        <German>Einheitennamen</German>
+        <Spanish>Nombre Unidades</Spanish>
+        <Italian>Scelta nomi delle unità</Italian>
+        <Japanese>ユニット命名</Japanese>
+        <Korean>유닛 이름짓기</Korean>
+        <Brazilian>Nomeação de Unidades</Brazilian>
+        <Portuguese>Nomeação de Unidades</Portuguese>
+        <Czech>Pojmenovávání jednotek</Czech>
+        <Danish>Enhedsnavngivning</Danish>
+        <Russian>Наименование юнита</Russian>
+        <Turkish>Ünite Adlandırma</Turkish>
+        <Ukrainian>Найменування підрозділів</Ukrainian>
+        <ChineseSimp>单位命名</ChineseSimp>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_CONCEPT_ROM_WIDER_CITY_BAR_TEXT</Tag>
+        <English>Wide City Bars</English>
+        <French>Barre de ville larges</French>
+        <Polish>Szeroki Pasek Miasta</Polish>
+        <Korean>넓어진 도시 상태바</Korean>
+        <Spanish>Mayor bares de ciudades</Spanish>
+        <Brazilian>Barras Extensas de Cidade</Brazilian>
+        <Italian>Barra cittadina più ampia</Italian>
+        <Portuguese>Barras Extensas de Cidade</Portuguese>
+        <Czech>Široké městské panely</Czech>
+        <Danish>Brede by barer</Danish>
+        <Russian>Широкие границы города</Russian>
+        <German>Stadtbalken</German>
+        <Ukrainian>Широкі стрічки міст</Ukrainian>
+        <ChineseSimp>更宽的城市条</ChineseSimp>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_CONCEPT_RUTHLESS_AI_TEXT</Tag>
+        <English>Ruthless AI</English>
+        <French>AI sans merci</French>
+        <Polish>Bezwzględne AI</Polish>
+        <German>Skrupellose KI</German>
+        <Korean>무자비한 인공지능</Korean>
+        <Czech>Nelítostná um. inteligence</Czech>
+        <Spanish>AI despiadado</Spanish>
+        <Brazilian>AI Implacável</Brazilian>
+        <Arabic>ذكاء اصطناعي لا يرحم</Arabic>
+        <Bulgarian>Безпощадно AI</Bulgarian>
+        <Catalan>IA despietada</Catalan>
+        <Danish>Betingelsesløs AI</Danish>
+        <Greek>Αδίστακτο AI</Greek>
+        <Italian>Intelligenza artificiale spietata</Italian>
+        <Portuguese>AI Implacável</Portuguese>
+        <ChineseTrad>殘酷的 AI</ChineseTrad>
+        <Dutch>Onverbiddelijke AI</Dutch>
+        <Russian>Беспощадный AI</Russian>
+        <Turkish>Acımazsız yapay zeka</Turkish>
+        <Finnish>Armoton tekoäly</Finnish>
+        <Ukrainian>Безжальний AI</Ukrainian>
+        <ChineseSimp>无情ai</ChineseSimp>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_CONCEPT_SAD_TEXT</Tag>
+        <English>Surround and Destroy</English>
+        <French>Encercler et détruire</French>
+        <German>Umzingle und Zerstöre</German>
+        <Polish>Otocz i Zniszcz</Polish>
+        <Czech>Obklič a znič</Czech>
+        <Korean>포위 및 파괴</Korean>
+        <Spanish>Rodear y destruir</Spanish>
+        <Brazilian>Cercar e Destruir</Brazilian>
+        <Italian>Accerchia e distruggi</Italian>
+        <Portuguese>Cercar e Destruir</Portuguese>
+        <Danish>Omring og ødelæg</Danish>
+        <Russian>Окружить и уничтожить</Russian>
+        <Turkish>Kuşat ve Yok Et</Turkish>
+        <Finnish>Ympäröi ja tuhoa</Finnish>
+        <Ukrainian>Оточити та знищити</Ukrainian>
+        <ChineseSimp>包围和摧毁</ChineseSimp>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_CONCEPT_SEA_TRADE</Tag>
+        <English>Naval Trade Routes</English>
+        <French>
+            <Text>Routes commerciales navales</Text>
+            <Gender>Female</Gender>
+            <Plural>1</Plural>
+        </French>
+        <German>
+            <Text>Marinehandelswege</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </German>
+        <Italian>
+            <Text>Rotte commerciali navali</Text>
+            <Gender>Female</Gender>
+            <Plural>1</Plural>
+        </Italian>
+        <Spanish>
+            <Text>Rutas comerciales navales</Text>
+            <Gender>Female</Gender>
+            <Plural>1</Plural>
+        </Spanish>
+        <Finnish>Merikauppareitit</Finnish>
+        <Hungarian>Tengeri kereskedelmi utak</Hungarian>
+        <Polish>Morskie szlaki handlowe</Polish>
+        <Russian>Морские Торговые Пути</Russian>
+        <Japanese>海上交易路</Japanese>
+        <Korean>해상 무역로</Korean>
+        <ChineseSimp>海上商路</ChineseSimp>
+        <Brazilian>Rotas Comerciais Navais</Brazilian>
+        <Czech>Námořní obchodní trasy</Czech>
+        <Portuguese>Rotas Comerciais Navais</Portuguese>
+        <Danish>Maritime handelsruter</Danish>
+        <Ukrainian>Морські торговельні маршрути</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_CONCEPT_SEA_TUNNELS_TEXT</Tag>
+        <English>Sea Tunnels</English>
+        <French>Tunnels sous-marins</French>
+        <German>Meerestunnel</German>
+        <Polish>Podwodne Tunele</Polish>
+        <Korean>해양 터널</Korean>
+        <Czech>Podmořské tunely</Czech>
+        <Spanish>Túneles submarinos</Spanish>
+        <Brazilian>Túneis Marítimos</Brazilian>
+        <Italian>Tunnel marini</Italian>
+        <Portuguese>Túneis Marítimos</Portuguese>
+        <Danish>Havtunneler</Danish>
+        <Russian>Подводный туннель</Russian>
+        <Turkish>Deniz Tünelleri</Turkish>
+        <Finnish>Meritunnelit</Finnish>
+        <Ukrainian>Підводні тунелі</Ukrainian>
+        <ChineseSimp>海洋隧道</ChineseSimp>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_CONCEPT_SPACESHIP</Tag>
+        <English>Spaceship</English>
+        <French>
+            <Text>Vaisseau spatial</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </French>
+        <German>
+            <Text>Raumschiff</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </German>
+        <Italian>
+            <Text>Astronave</Text>
+            <Gender>Female</Gender>
+            <Plural>0</Plural>
+        </Italian>
+        <Spanish>
+            <Text>Nave espacial</Text>
+            <Gender>Female</Gender>
+            <Plural>0</Plural>
+        </Spanish>
+        <Finnish>Avaruusalus</Finnish>
+        <Hungarian>Ûrhajó</Hungarian>
+        <Polish>Statek Kosmiczny</Polish>
+        <Russian>Космический Корабль</Russian>
+        <Japanese>宇宙船</Japanese>
+        <Korean>우주선</Korean>
+        <ChineseSimp>太空飞船</ChineseSimp>
+        <Portuguese>
+            <Text>Nave Espacial</Text>
+            <Gender>Female</Gender>
+            <Plural>0</Plural>
+        </Portuguese>
+        <Brazilian>Nave Espacial</Brazilian>
+        <Czech>Kosmická loď</Czech>
+        <Catalan>Nau espacial</Catalan>
+        <Danish>Rumskib</Danish>
+        <Turkish>Uzay Gemisi</Turkish>
+        <Dutch>Ruimteschip</Dutch>
+        <Ukrainian>Космічний корабель</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_CONCEPT_SPECIALISTS</Tag>
+        <English>Specialists</English>
+        <French>
+            <Text>Spécialistes</Text>
+            <Gender>Male</Gender>
+            <Plural>1</Plural>
+        </French>
+        <German>
+            <Text>Spezialisten</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </German>
+        <Italian>
+            <Text>Specialisti</Text>
+            <Gender>Male</Gender>
+            <Plural>0:1</Plural>
+        </Italian>
+        <Spanish>
+            <Text>Especialistas</Text>
+            <Gender>Male</Gender>
+            <Plural>1</Plural>
+        </Spanish>
+        <Finnish>Ammattilaiset</Finnish>
+        <Hungarian>Specialisták</Hungarian>
+        <Polish>Specjaliäci</Polish>
+        <Russian>Специалисты</Russian>
+        <Japanese>専門家</Japanese>
+        <Korean>전문가</Korean>
+        <ChineseSimp>专业人员</ChineseSimp>
+        <Portuguese>
+            <Text>Especialistas</Text>
+            <Gender>Male</Gender>
+            <Plural>1</Plural>
+        </Portuguese>
+        <Brazilian>Especialistas</Brazilian>
+        <Catalan>Especialistes</Catalan>
+        <Czech>Odborníci</Czech>
+        <Danish>Specialister</Danish>
+        <Turkish>Uzmanlar</Turkish>
+        <Ukrainian>Спеціалісти</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_CONCEPT_SPIES</Tag>
+        <English>Spies</English>
+        <French>
+            <Text>Espions</Text>
+            <Gender>Male</Gender>
+            <Plural>1</Plural>
+        </French>
+        <German>
+            <Text>Spione</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </German>
+        <Italian>
+            <Text>Spie</Text>
+            <Gender>Female</Gender>
+            <Plural>0:1</Plural>
+        </Italian>
+        <Spanish>
+            <Text>Espías</Text>
+            <Gender>Male</Gender>
+            <Plural>1</Plural>
+        </Spanish>
+        <Finnish>Vakoojat</Finnish>
+        <Hungarian>Kémek</Hungarian>
+        <Polish>Szpiedzy</Polish>
+        <Russian>Шпионы</Russian>
+        <Japanese>スパイ</Japanese>
+        <Korean>스파이</Korean>
+        <ChineseSimp>间谍</ChineseSimp>
+        <Portuguese>
+            <Text>Espiões</Text>
+            <Gender>Female</Gender>
+            <Plural>1</Plural>
+        </Portuguese>
+        <Brazilian>Espiões</Brazilian>
+        <Catalan>Espies</Catalan>
+        <Czech>Špioni</Czech>
+        <Danish>Spioner</Danish>
+        <Dutch>Spionnen</Dutch>
+        <Ukrainian>Шпигуни</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_CONCEPT_STACK_ATTACK_TEXT</Tag>
+        <English>Combined Arms Stack Attack</English>
+        <French>Attaque d'armes combinées</French>
+        <German>Kombinierter Einheiten-Stapelangriff</German>
+        <Italian>Attacco di gruppo</Italian>
+        <Polish>Atakowanie stosem</Polish>
+        <Russian>Боевое взаимодействие</Russian>
+        <Korean>중첩 병력 연합 공격</Korean>
+        <Spanish>Ataque combinado</Spanish>
+        <Brazilian>Ataque Combinado de Pilhas de Unidades</Brazilian>
+        <Portuguese>Ataque Combinado de Pilhas de Unidades</Portuguese>
+        <Czech>Kombinovaný ozbrojený útok skupin</Czech>
+        <Danish>Kombineret våben stakangreb</Danish>
+        <Ukrainian>Комплексний напад військовим стеком</Ukrainian>
+        <ChineseSimp>堆叠攻击</ChineseSimp>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_CONCEPT_SUBTOTAL</Tag>
+        <English>Subtotal</English>
+        <French>Sous-total</French>
+        <German>Zwischensumme</German>
+        <Italian>Subtotale</Italian>
+        <Polish>Suma Częäciowa</Polish>
+        <Japanese>小計</Japanese>
+        <Korean>소계</Korean>
+        <Czech>Mezisoučet</Czech>
+        <Russian>Итого</Russian>
+        <Dutch>Subtotaal</Dutch>
+        <Ukrainian>Проміжні підсумки</Ukrainian>
+        <ChineseSimp>小计</ChineseSimp>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_CONCEPT_TECHNOLOGY</Tag>
+        <English>Technology</English>
+        <French>
+            <Text>Technologie</Text>
+            <Gender>Female</Gender>
+            <Plural>0</Plural>
+        </French>
+        <German>
+            <Text>Technologie</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </German>
+        <Italian>
+            <Text>Tecnologia</Text>
+            <Gender>Female</Gender>
+            <Plural>0</Plural>
+        </Italian>
+        <Spanish>
+            <Text>Tecnología</Text>
+            <Gender>Female</Gender>
+            <Plural>0</Plural>
+        </Spanish>
+        <Finnish>Teknologia</Finnish>
+        <Hungarian>Kutatási területek</Hungarian>
+        <Polish>Technologia</Polish>
+        <Russian>Технологии</Russian>
+        <Japanese>テクノロジー</Japanese>
+        <Korean>기술</Korean>
+        <ChineseSimp>科技</ChineseSimp>
+        <Portuguese>
+            <Text>Tecnologia</Text>
+            <Gender>Female</Gender>
+            <Plural>0</Plural>
+        </Portuguese>
+        <Brazilian>Tecnologia</Brazilian>
+        <Czech>Technologie</Czech>
+        <Catalan>Tecnologia</Catalan>
+        <Danish>Teknologi</Danish>
+        <Greek>Τεχνολογία</Greek>
+        <Turkish>Teknoloji</Turkish>
+        <Dutch>Technologie</Dutch>
+        <Ukrainian>Технологія</Ukrainian>
+        <Arabic>تقنية</Arabic>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_CONCEPT_TERRAFORMING_TEXT</Tag>
+        <English>Terraforming</English>
+        <French>Terraformation</French>
+        <German>Terraformen</German>
+        <Polish>Przekształcanie Terenu</Polish>
+        <Korean>테라포밍(지구화)</Korean>
+        <Spanish>Terraformación</Spanish>
+        <Brazilian>Terraformação</Brazilian>
+        <Czech>Terraformace</Czech>
+        <Italian>Terraformazione</Italian>
+        <Portuguese>Terraformação</Portuguese>
+        <Danish>Terraformning</Danish>
+        <Russian>Терраформирование</Russian>
+        <Turkish>Terraform</Turkish>
+        <Ukrainian>Тераформування</Ukrainian>
+        <ChineseSimp>地形改造 eg：改为草原 平原etc</ChineseSimp>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_CONCEPT_TERRAIN</Tag>
+        <English>Terrain</English>
+        <German>
+            <Text>Gelände</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </German>
+        <Italian>
+            <Text>Terreno</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Italian>
+        <Spanish>
+            <Text>Terreno</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Spanish>
+        <Finnish>Maasto</Finnish>
+        <Hungarian>Mezõtípus</Hungarian>
+        <Polish>Teren</Polish>
+        <Russian>Ландшафт</Russian>
+        <Japanese>地形</Japanese>
+        <Korean>지형</Korean>
+        <ChineseSimp>地形</ChineseSimp>
+        <Portuguese>
+            <Text>Terreno</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Portuguese>
+        <Brazilian>Terreno</Brazilian>
+        <Catalan>Terreny</Catalan>
+        <Czech>Terén</Czech>
+        <Danish>Terræn</Danish>
+        <Turkish>Arazi</Turkish>
+        <Dutch>Terrein</Dutch>
+        <Ukrainian>Місцевість</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_CONCEPT_TOTAL</Tag>
+        <English>Total</English>
+        <German>Summe</German>
+        <Italian>Totale</Italian>
+        <Polish>Razem</Polish>
+        <Japanese>総計</Japanese>
+        <Korean>합계</Korean>
+        <Czech>Celkem</Czech>
+        <Greek>Σύνολο</Greek>
+        <Russian>Итого</Russian>
+        <Turkish>Toplam</Turkish>
+        <Finnish>Yhteensä</Finnish>
+        <Dutch>Totaal</Dutch>
+        <Ukrainian>Всього</Ukrainian>
+        <ChineseSimp>总计</ChineseSimp>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_CONCEPT_TRADE</Tag>
+        <English>Trade</English>
+        <French>
+            <Text>Échanges</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </French>
+        <German>
+            <Text>Handel</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </German>
+        <Italian>
+            <Text>Scambi commerciali</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Italian>
+        <Spanish>
+            <Text>Intercambio</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Spanish>
+        <Finnish>Kaupankäynti</Finnish>
+        <Hungarian>Kereskedés</Hungarian>
+        <Polish>Wymiana</Polish>
+        <French>
+            <Text>Échanges</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </French>
+        <Russian>Торговля</Russian>
+        <Japanese>交易</Japanese>
+        <Korean>무역</Korean>
+        <ChineseSimp>贸易</ChineseSimp>
+        <Portuguese>
+            <Text>Comércio</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Portuguese>
+        <Brazilian>Comércio</Brazilian>
+        <Czech>Obchod</Czech>
+        <Greek>Ανταλλαγή</Greek>
+        <Catalan>Intercanvis</Catalan>
+        <Danish>Handel</Danish>
+        <Arabic>التجارة</Arabic>
+        <Turkish>Ticaret</Turkish>
+        <Ukrainian>Торгівля</Ukrainian>
+        <Dutch>Handel</Dutch>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_CONCEPT_TRANSPORT</Tag>
+        <English>Transport</English>
+        <Italian>
+            <Text>Trasporto</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Italian>
+        <Spanish>
+            <Text>Transporte</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Spanish>
+        <Finnish>Joukkojen kuljetus</Finnish>
+        <Hungarian>Szállítás</Hungarian>
+        <Russian>Транспорт</Russian>
+        <Japanese>輸送艦</Japanese>
+        <Korean>수송</Korean>
+        <ChineseSimp>运输</ChineseSimp>
+        <Portuguese>
+            <Text>Transporte</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Portuguese>
+        <Brazilian>Transporte</Brazilian>
+        <Czech>Doprava</Czech>
+        <Turkish>Taşıma</Turkish>
+        <Ukrainian>Транспорт</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_CONCEPT_TREASURY</Tag>
+        <English>Treasury</English>
+        <French>
+            <Text>Trésor</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </French>
+        <German>
+            <Text>Schatzkammer</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </German>
+        <Italian>
+            <Text>Tesoro</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Italian>
+        <Spanish>
+            <Text>Tesoro</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Spanish>
+        <Finnish>Valtion kassa</Finnish>
+        <Hungarian>Kincstár</Hungarian>
+        <Polish>Skarbiec</Polish>
+        <Russian>Казна</Russian>
+        <Japanese>国庫</Japanese>
+        <Korean>국고</Korean>
+        <ChineseSimp>国库</ChineseSimp>
+        <Portuguese>
+            <Text>Tesouro</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Portuguese>
+        <Brazilian>Tesouro</Brazilian>
+        <Catalan>Tresor</Catalan>
+        <Czech>Pokladnice</Czech>
+        <Danish>Skattekammer</Danish>
+        <Ukrainian>Казначейство</Ukrainian>
+        <Turkish>Hazine</Turkish>
+        <Greek>Εθνικό Θυσαυροφυλάκειο</Greek>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_CONCEPT_UNITED_NATIONS</Tag>
+        <English>United Nations</English>
+        <French>
+            <Text>Nations Unies</Text>
+            <Gender>Female</Gender>
+            <Plural>1</Plural>
+        </French>
+        <German>
+            <Text>Vereinte Nationen</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </German>
+        <Italian>
+            <Text>Nazioni Unite</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Italian>
+        <Spanish>
+            <Text>Naciones Unidas</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Spanish>
+        <Finnish>Yhdistyneet kansakunnat</Finnish>
+        <Hungarian>ENSZ</Hungarian>
+        <Polish>Organizacja Narodów Zjednoczonych</Polish>
+        <Russian>ООН</Russian>
+        <Japanese>国際連合</Japanese>
+        <Korean>유엔</Korean>
+        <ChineseSimp>联合国</ChineseSimp>
+        <Portuguese>
+            <Text>Nações Unidas</Text>
+            <Gender>Female</Gender>
+            <Plural>1</Plural>
+        </Portuguese>
+        <Brazilian>Nações Unidas</Brazilian>
+        <Czech>Organizace spojených národů</Czech>
+        <Catalan>Nacions Unides</Catalan>
+        <Danish>Forenede Nationer</Danish>
+        <Greek>Ηνωμένα Έθνη</Greek>
+        <Turkish>Birleşmiş Milletler</Turkish>
+        <Dutch>Verenigde Naties</Dutch>
+        <Ukrainian>ООН</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_CONCEPT_UNITS</Tag>
+        <English>Units</English>
+        <French>
+            <Text>Unités</Text>
+            <Gender>Female</Gender>
+            <Plural>1</Plural>
+        </French>
+        <German>
+            <Text>Einheiten</Text>
+            <Gender>Male:Male</Gender>
+            <Plural>0:1</Plural>
+        </German>
+        <Italian>
+            <Text>Unità</Text>
+            <Gender>Female</Gender>
+            <Plural>1</Plural>
+        </Italian>
+        <Spanish>
+            <Text>Unidades</Text>
+            <Gender>Female</Gender>
+            <Plural>1</Plural>
+        </Spanish>
+        <Finnish>Yksiköt</Finnish>
+        <Hungarian>Egységek</Hungarian>
+        <Polish>Jednostki</Polish>
+        <Russian>Отряды</Russian>
+        <Japanese>ユニット</Japanese>
+        <Korean>유닛</Korean>
+        <ChineseSimp>单位</ChineseSimp>
+        <Portuguese>
+            <Text>Unidades</Text>
+            <Gender>Female</Gender>
+            <Plural>1</Plural>
+        </Portuguese>
+        <Brazilian>Unidades</Brazilian>
+        <Czech>Jednotky</Czech>
+        <Catalan>Unitats</Catalan>
+        <Turkish>Birimler</Turkish>
+        <Danish>Enheder</Danish>
+        <Dutch>Eenheden</Dutch>
+        <Ukrainian>Підрозділи</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_CONCEPT_VASSAL_STATES</Tag>
+        <English>Vassal States</English>
+        <French>États vassaux</French>
+        <German>Vasallenstaaten</German>
+        <Italian>Stati vassalli</Italian>
+        <Spanish>Los estados vasallos</Spanish>
+        <Finnish>Vasallivaltiot</Finnish>
+        <Hungarian>Hûbéres államok</Hungarian>
+        <Polish>Państwo wasalne</Polish>
+        <Russian>Вассальные государства</Russian>
+        <Japanese>属国</Japanese>
+        <Korean>종속국</Korean>
+        <ChineseSimp>附庸国</ChineseSimp>
+        <Czech>Vazalské státy</Czech>
+        <Brazilian>Estados Vassalos</Brazilian>
+        <Portuguese>Estados Vassalos</Portuguese>
+        <Danish>Vasalstater</Danish>
+        <Turkish>Derebeylik Devletleri</Turkish>
+        <Ukrainian>Васальні держави</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_CONCEPT_VICTORY</Tag>
+        <English>Victory</English>
+        <French>
+            <Text>Victoire</Text>
+            <Gender>Female</Gender>
+            <Plural>0</Plural>
+        </French>
+        <German>
+            <Text>Sieg</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </German>
+        <Italian>
+            <Text>Vittoria</Text>
+            <Gender>Female</Gender>
+            <Plural>0</Plural>
+        </Italian>
+        <Spanish>
+            <Text>Victoria</Text>
+            <Gender>Female</Gender>
+            <Plural>0</Plural>
+        </Spanish>
+        <Finnish>Voitto</Finnish>
+        <Hungarian>Gyõzelem</Hungarian>
+        <Polish>Zwycięstwo</Polish>
+        <Russian>Победа</Russian>
+        <Japanese>勝利</Japanese>
+        <Korean>승리</Korean>
+        <ChineseSimp>胜利</ChineseSimp>
+        <Portuguese>
+            <Text>Vitória</Text>
+            <Gender>Female</Gender>
+            <Plural>0</Plural>
+        </Portuguese>
+        <Brazilian>Vitória</Brazilian>
+        <Czech>Vítězství</Czech>
+        <Catalan>Victòria</Catalan>
+        <Danish>Sejr</Danish>
+        <Turkish>Zafer</Turkish>
+        <Dutch>Overwinning</Dutch>
+        <Ukrainian>Перемога</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_CONCEPT_WAR</Tag>
+        <English>War</English>
+        <French>
+            <Text>Guerre</Text>
+            <Gender>Female</Gender>
+            <Plural>0</Plural>
+        </French>
+        <German>
+            <Text>Krieg</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </German>
+        <Italian>
+            <Text>Guerra</Text>
+            <Gender>Female</Gender>
+            <Plural>0</Plural>
+        </Italian>
+        <Spanish>
+            <Text>Guerra</Text>
+            <Gender>Female</Gender>
+            <Plural>0</Plural>
+        </Spanish>
+        <Finnish>Sota</Finnish>
+        <Hungarian>Háború</Hungarian>
+        <Polish>Wojna</Polish>
+        <Russian>Война</Russian>
+        <Japanese>戦争</Japanese>
+        <Korean>전쟁</Korean>
+        <ChineseSimp>战争</ChineseSimp>
+        <Portuguese>
+            <Text>Guerra</Text>
+            <Gender>Female</Gender>
+            <Plural>0</Plural>
+        </Portuguese>
+        <Brazilian>Guerra</Brazilian>
+        <Czech>Válka</Czech>
+        <Catalan>Guerra</Catalan>
+        <Danish>Krig</Danish>
+        <Turkish>Savaş</Turkish>
+        <Ukrainian>Війна</Ukrainian>
+        <Dutch>Oorlog</Dutch>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_CONCEPT_WAR_WEARINESS</Tag>
+        <English>War Weariness</English>
+        <French>
+            <Text>Lassitude de la guerre</Text>
+            <Gender>Female</Gender>
+            <Plural>0</Plural>
+        </French>
+        <German>
+            <Text>Kriegsmüdigkeit</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </German>
+        <Italian>
+            <Text>Stanchezza da guerra</Text>
+            <Gender>Female</Gender>
+            <Plural>0</Plural>
+        </Italian>
+        <Spanish>
+            <Text>Hastío bélico</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Spanish>
+        <Finnish>Sotaväsymys</Finnish>
+        <Hungarian>Háborús kimerültség</Hungarian>
+        <Polish>Znuëenie Wojná</Polish>
+        <Russian>Усталость от войны</Russian>
+        <Japanese>厭戦感情</Japanese>
+        <Korean>전쟁 피로도</Korean>
+        <ChineseSimp>厌战情绪</ChineseSimp>
+        <Portuguese>
+            <Text>Fadiga de Guerra</Text>
+            <Gender>Female</Gender>
+            <Plural>0</Plural>
+        </Portuguese>
+        <Brazilian>Fadiga de Guerra</Brazilian>
+        <Catalan>Fastig de la guerra</Catalan>
+        <Czech>Válečná podrážděnost</Czech>
+        <Danish>Krigstræthed</Danish>
+        <Dutch>Oorlogsvermoeidheid</Dutch>
+        <Ukrainian>Втома від війни</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_CONCEPT_WEALTH</Tag>
+        <English>Wealth</English>
+        <French>
+            <Text>Richesse</Text>
+            <Gender>Female</Gender>
+            <Plural>0</Plural>
+        </French>
+        <German>
+            <Text>Wohlstand</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </German>
+        <Italian>
+            <Text>Ricchezza</Text>
+            <Gender>Female</Gender>
+            <Plural>0</Plural>
+        </Italian>
+        <Spanish>
+            <Text>Riqueza</Text>
+            <Gender>Female</Gender>
+            <Plural>0</Plural>
+        </Spanish>
+        <Finnish>Varojen käyttö</Finnish>
+        <Hungarian>Gazdagodás</Hungarian>
+        <Polish>Bogactwo</Polish>
+        <Russian>Богатство</Russian>
+        <Japanese>富</Japanese>
+        <Korean>부</Korean>
+        <ChineseSimp>财富</ChineseSimp>
+        <Portuguese>
+            <Text>Riqueza</Text>
+            <Gender>Female</Gender>
+            <Plural>0</Plural>
+        </Portuguese>
+        <Brazilian>Riqueza</Brazilian>
+        <Catalan>Riquesa</Catalan>
+        <Czech>Bohatství</Czech>
+        <Danish>Rigdom</Danish>
+        <Turkish>Varlık</Turkish>
+        <Ukrainian>Багатство</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_CONCEPT_WONDERS</Tag>
+        <English>Wonders</English>
+        <French>
+            <Text>Merveilles</Text>
+            <Gender>Female</Gender>
+            <Plural>0</Plural>
+        </French>
+        <German>
+            <Text>Wunder</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </German>
+        <Italian>
+            <Text>Meraviglie</Text>
+            <Gender>Male</Gender>
+            <Plural>0</Plural>
+        </Italian>
+        <Spanish>
+            <Text>Maravillas</Text>
+            <Gender>Female</Gender>
+            <Plural>1</Plural>
+        </Spanish>
+        <Finnish>Ihmeet</Finnish>
+        <Hungarian>Csodák</Hungarian>
+        <Polish>Cuda</Polish>
+        <Russian>Чудеса</Russian>
+        <Japanese>文化遺産</Japanese>
+        <Korean>불가사의</Korean>
+        <ChineseSimp>奇观</ChineseSimp>
+        <Portuguese>
+            <Text>Maravilhas</Text>
+            <Gender>Female</Gender>
+            <Plural>1</Plural>
+        </Portuguese>
+        <Brazilian>Maravilhas</Brazilian>
+        <Czech>Divy</Czech>
+        <Catalan>Meravelles</Catalan>
+        <Danish>Vidundere</Danish>
+        <Greek>Θαύματα</Greek>
+        <Turkish>Harikalar</Turkish>
+        <Dutch>Wonderen</Dutch>
+        <Ukrainian>Дива</Ukrainian>
+    </TEXT>
+    <TEXT>
+        <Tag>TXT_KEY_CONCEPT_WORKED_TILES</Tag>
+        <English>Worked Tiles (%d1)</English>
+        <French>Cases utilisées (%d1)</French>
+        <German>Geländefelder: %d1</German>
+        <Italian>Caselle migliorate (%d1)</Italian>
+        <Spanish>C. Trabajadas (%d1)</Spanish>
+        <Polish>Uëywane Pola (%d1)</Polish>
+        <Japanese>労働タイル (%d1)</Japanese>
+        <Korean>작업 타일 (%d1)</Korean>
+        <Brazilian>Terrenos Trabalhados (%d1)</Brazilian>
+        <Portuguese>Terrenos Trabalhados (%d1)</Portuguese>
+        <Czech>Opracovávaná pole (%d1)</Czech>
+        <Danish>Bearbejde felter (%d1)</Danish>
+        <Russian>Обрабатываемые плитки (%d1)</Russian>
+        <Turkish>Çalışılmış Alanlar (% d1)</Turkish>
+        <Ukrainian>Працюючі клітини (%d1)</Ukrainian>
+        <ChineseSimp>工作格子(%d1)</ChineseSimp>
+    </TEXT>
+</Civ4GameText>
