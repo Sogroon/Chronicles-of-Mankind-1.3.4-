@@ -2,20 +2,20 @@
 
 A total conversion mod for **Sid Meier's Civilization IV: Beyond the Sword**, with an extensive custom C++ game core (DLL), Python scripting, and XML data.
 
-This repository contains the **source code and data files only**: C++ (`.cpp`, `.h`), XML, and Python. Art and sound files are not stored here (see [Downloads](#downloads)).
+This repository contains the **source code and data files only**: C++ (`.cpp`, `.h`), XML, and Python.
 
 ## Repository contents
 
 | Folder | Contents |
 |---|---|
 | `CvGameCoreDLL/` | C++ source of the game core (DLL) and its Visual Studio project files |
-| `Assets/` | XML data and Python scripts (art and sound excluded) |
+| `Assets/` | XML data and Python scripts |
 
 The build toolchain and libraries (the `deps/` folder: compiler toolkit, platform SDK, Boost, Python) are **not** included, because they are third-party files with their own terms.
 
 ## Downloads
 
-The playable mod (including art and sound) and the compiled `CvGameCoreDLL.dll` are published under **Releases**. Large art and sound packages are split into several zip files, each under 2 GB. Each zip keeps the mod's folder structure (`Assets/...`), and every file appears in only one zip. Unzip them all into the same mod folder.
+The compiled `CvGameCoreDLL.dll` and the downloadable mod packages are published under **Releases**.
 
 [Add a link to the Releases page here, and to the forum thread if you like.]
 
@@ -32,20 +32,28 @@ The playable mod (including art and sound) and the compiled `CvGameCoreDLL.dll` 
 Chronicles of Mankind is built on the work of others. Thank you to:
 
 - **Firaxis Games / 2K**, for Civilization IV: Beyond the Sword and its SDK.
-- **BetterBTS**, **A New Dawn**, and **RevDCM**, whose source code this mod's game core is derived from. [Add the authors' names exactly as given in each project's own readme or credits file.]
+- **BetterBTS**, **A New Dawn**, and **RevDCM**, whose source code this mod's game core is derived from. [Zappara, Afforess, 45°, Vokarya, dbkblk]
+- **F1rpo** , **Keldath** and others for their practical help and advices
 - **RapidXML** by its author(s), included under `rapidxml/` with its own license in `rapidxml/license.txt`.
-- **bssth** and **LightLiar**, for the OpenCiv4 port of the game core. [Keep this line only if they agree to be named here.]
-- [Add any other mod components, modders, and testers.]
+- **Python** (Python Software Foundation), whose standard library is included under `Assets/openciv4-demo-com-nexus-39f5e31/python/` with its own license in `LICENSE.txt` there.
+- **bssth** and **LightLiar**, for the OpenCiv4 port of the game core.
+- **ZaZpany** for the Bonasus port of the game core.
+
+
 
 ## Permissions and licensing
 
-**The status of this repository's license is still being worked out.** Until it is settled, please treat the following as the rules:
+These permissions cover **only the original code and data files created by Nexus for Chronicles of Mankind**. Code and files that come from Firaxis, BetterBTS, A New Dawn, RevDCM, RapidXML, Python or any other third party **keep their own licenses and copyright notices**, and nothing here changes those terms.
 
-- The source is shared so that it can be **read, built, and ported** (for example, to OpenCiv4).
-- [Choose and edit what you allow: modified versions, redistribution, using parts in other mods, commercial use, and so on.]
-- If you want to reuse code outside these purposes, ask first: [forum thread or contact link].
-- Code that comes from Firaxis, BetterBTS, A New Dawn, RevDCM, RapidXML, or any other third party **keeps its original license and copyright notices**. Nothing here changes those terms.
-- This mod is provided "as is", without warranty of any kind.
+Nexus grants the following permissions for CoM's own contributions:
+
+1. **Reading, building and porting.** Anyone may read and build this source and port it to other platforms, including OpenCiv4.
+2. **Use by other modders.** Any modder may use CoM's own code and data files in their own work, including modified versions. Giving credits to the original modders (including Nexus) is a kind and respectful thing. So, try not to forget it ;) 
+3. **Distribution** The mod may be offered for one-click installation, for example on openciv4.org, on these conditions: credit to Nexus is kept, players need their own legitimate copy of Civilization IV: Beyond the Sword, and no Firaxis game files are redistributed.
+
+Any source published for a port must keep the credits and license notices listed in this README.
+
+This mod is provided "as is", without warranty of any kind.
 
 Chronicles of Mankind is an unofficial fan modification and is not affiliated with or endorsed by Firaxis Games, 2K, or Take-Two Interactive.
 
